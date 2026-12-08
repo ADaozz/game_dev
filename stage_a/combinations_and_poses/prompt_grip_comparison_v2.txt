@@ -1,0 +1,14 @@
+Use your built-in image_gen tool (NOT scripts, NOT vector/SVG) to generate ONE crisp two-panel medieval fantasy game-asset character & prop fitting reference sheet strictly matching the armored knight from Image 1 and the two ornate display swords from Image 2, then copy the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/stage_a/combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png
+
+IMPORTANT: Reply with the exact saved file path once copied. Do not modify any other files.
+
+IMAGE GENERATION BRIEF (16:9 WIDE TWO-PANEL GAME-ART CATALOG SHEET ON DARK CHARCOAL-SLATE STUDIO BACKDROP):
+- STRICT IDENTITY LOCK: Both panels show the EXACT same dark-gothic armored knight from Image 1 (weathered dark gunmetal fluted plate armor, swept twin-finned helm, tall asymmetrical left pauldron with dark burgundy cloak, compact lamellar right arm, empty left hand).
+- LEFT PANEL ("KNIGHT + SWORD A"):
+  - Full-body grounded 3/4 oblique studio standing pose holding the TOP straight cruciform medieval sword from Image 2 strictly ONE-HANDED in his right articulated gauntlet, blade angled calmly downward-forward in clear silhouette. Left hand resting relaxed at side.
+  - Upper-left framed close-up detail inset showing the right articulated steel gauntlet cleanly holding the straight burgundy leather-wrapped one-handed handle right below the symmetrical dark-iron cruciform crossguard (verifying ergonomic single-hand grip fit and wrist clearance).
+- RIGHT PANEL ("KNIGHT + SWORD B"):
+  - Identical grounded 3/4 oblique studio standing pose (same scale, camera angle, and footing for 1:1 silhouette comparison) holding the BOTTOM slightly longer slender subtly-curved knuckle-bow sword from Image 2 strictly ONE-HANDED in his right articulated gauntlet, clearly showcasing the longer curved blade profile and asymmetrical forged-iron knuckle-bow guard. Left hand relaxed at side.
+  - Upper-right framed close-up detail inset showing the right articulated steel gauntlet cleanly nested INSIDE the curved forged-iron knuckle-bow guard around the burgundy leather-wrapped single-hand handle with realistic finger/wrist clearance.
+- STYLE: Clean museum-grade dark-fantasy game concept reference painting matching Image 1 & Image 2's weathered matte dark gunmetal iron, selective cold silver edges, and muted deep burgundy cloth. Minimal clean captions: "KNIGHT + SWORD A" on left, "KNIGHT + SWORD B" on right. Neutral studio display, zero text clutter, zero watermarks.

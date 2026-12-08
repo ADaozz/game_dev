@@ -1,0 +1,277 @@
+{
+  "manifest_version": "2.1.0",
+  "project": "Combat Art Benchmark 01 — Research-Driven HD-2D Combat Asset Pipeline",
+  "phase": "P0_MANDATORY_PRE_RESEARCH (Gate R — Conditionally Approved & Revised v2.1)",
+  "generated_at": "2026-12-08T15:35:00+08:00",
+  "revision_log": "REVISION_LOG.md",
+  "tooling_and_sampling_disclosure": {
+    "local_shell_available": true,
+    "extraction_pipeline_status": "FFMPEG_FFPROBE_1080P60_VERIFIED",
+    "tools_installed": {
+      "ffmpeg": "Gyan.FFmpeg 9.1 (C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Links/ffmpeg.exe)",
+      "ffprobe": "Gyan.FFmpeg 9.1 (C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Links/ffprobe.exe)",
+      "yt_dlp": "2026.12.6",
+      "python": "3.14.7",
+      "pillow": "13.0.0"
+    },
+    "strict_video_quality_gate": {
+      "min_height_px": 1080,
+      "min_fps": 59.5,
+      "preferred_codec": "h264 (avc1)",
+      "zero_browser_ui_crop": true,
+      "clips_downloaded_and_ffprobe_verified": 13,
+      "fine_analysis_windows_extracted": 11,
+      "contact_sheets_generated": 7,
+      "portable_clean_keyframes_exported": 74,
+      "candidates_auto_rejected_below_gate": 9
+    },
+    "actual_extraction_method": "Mandatory developer articles and Dead Cells Wiki tables read directly in full; gameplay video streams pre-screened via yt-dlp to enforce >=1080p and >=59.5fps; short action segments downloaded as pure video-only H.264 MP4s and verified with ffprobe (-show_frames pts_time); exact 1-frame passthrough PNGs extracted via ffmpeg (-fps_mode passthrough); per-frame RGB MAD computed across combat ROI strictly as an observational visual-change / visual-pause indicator (NOT equated to internal game-logic hitstop); composed into 7 zero-UI PNG Contact Sheets and visually audited via multimodal read_file.",
+    "frame_quantization_precision_ms": "±8.33 ms (±0.5 frame at 60.00 fps) / ±8.34 ms (at 59.94 fps) — stream timestamp quantization ONLY",
+    "manual_phase_annotation_uncertainty_ms": "±16.7 to ±50.0 ms (±1 to ±3 frames) depending on visual onset/recovery ambiguity; strictly distinguished from stream quantization precision.",
+    "hitbox_observation_disclaimer": "Visual VFX envelope, physical weapon sweep, and internal collision hitbox are strictly distinct; internal collision hitboxes cannot be verified from video frames alone.",
+    "contact_sheets_metadata_file": "contact_sheets/ffprobe_contact_sheets_metadata.json",
+    "workspace_baseline_status": "CATHEDRAL_V7_NOT_MOUNTED (Active workspace moved to D:/combat_art_benchmark_01; Cathedral V7 / CAM B / Mode C real engine files absent — verified zero hits on C:/ and D:/)"
+  },
+  "core_sources_verified": [
+    {
+      "id": "src_dc_art_pipeline_2018",
+      "game": "Dead Cells",
+      "type": "developer_article",
+      "title": "Art Design Deep Dive: Using a 3D pipeline for 2D animation in Dead Cells",
+      "author": "Thomas Vasseur (Motion Twin)",
+      "published_date": "2018-01-25",
+      "url": "https://www.gamedeveloper.com/production/art-design-deep-dive-using-a-3d-pipeline-for-2d-animation-in-i-dead-cells-i-",
+      "verification_status": "FULL_READ_AND_VISUAL_INSPECTION",
+      "notes": "Read in full and visually inspected 7 embedded figures (3DS Max low-poly rig ~50px sprite height, FBX Cruncher GUI 150x150 canvas dx=-75 dy=-71, pose-to-pose rule 'never add interpolation frames in-between key frames', PNG + normal map + toon shader, 3DS Max retake workflow, flickering pixel tradeoff)."
+    },
+    {
+      "id": "src_dc_50_weapons_2017",
+      "game": "Dead Cells",
+      "type": "developer_interview_article",
+      "title": "Designing each of the 50 weapons in Dead Cells to feel distinctive",
+      "author": "Joel Couture (interviewing Steve Filby, Sébastien Bénard, Thomas Vasseur)",
+      "published_date": "2017-07-07",
+      "url": "https://www.gamedeveloper.com/design/designing-each-of-the-50-weapons-in-i-dead-cells-i-to-feel-distinctive",
+      "verification_status": "FULL_READ_WITH_3_BROKEN_EXTERNAL_GIFS_LOGGED",
+      "notes": "Read in full (Bénard hitstop formula: 1-frame freeze + slowdown of a few tenths of a second + blood spray + SFX; Vasseur +0.2s hesitation frame on backswing; 30-60 min 3D retake vs 3-4 days 2D).",
+      "missing_assets": [
+        "https://static.dead-cells.com/data/presskit/gif/IceBomb.gif (0x0 broken on source page)",
+        "https://static.dead-cells.com/data/presskit/gif/0c5238ae_8368070.gif (0x0 broken on source page)",
+        "https://static.dead-cells.com/data/presskit/gif/boss.gif (0x0 broken on source page)"
+      ]
+    },
+    {
+      "id": "src_dc_wiki_timing",
+      "game": "Dead Cells",
+      "type": "wiki_primary_mechanics_tables",
+      "urls": [
+        "https://deadcells.wiki.gg/wiki/Rusty_Sword",
+        "https://deadcells.wiki.gg/wiki/Balanced_Blade",
+        "https://deadcells.wiki.gg/wiki/Broadsword",
+        "https://deadcells.wiki.gg/wiki/War_Spear",
+        "https://deadcells.wiki.gg/wiki/Shields",
+        "https://deadcells.wiki.gg/wiki/Front_Line_Shield",
+        "https://deadcells.wiki.gg/wiki/Parry_Shield",
+        "https://deadcells.wiki.gg/wiki/Cudgel",
+        "https://deadcells.wiki.gg/wiki/Mechanics",
+        "https://deadcells.wiki.gg/wiki/Melee_weapons"
+      ],
+      "verification_status": "HTTP_200_DIRECT_EXTRACTION"
+    },
+    {
+      "id": "src_dc_broadsword_1080p60",
+      "game": "Dead Cells",
+      "subject": "Broadsword (Heavy 2H) Hit 2 full cycle, hitstop freeze & over-shoulder inertia",
+      "type": "ffmpeg_1080p60_gameplay_clip",
+      "title": "ALWAYS A GOOD CHOICE! - Dead Cells Broadsword Showcase - Ps5 Live",
+      "channel": "Daniel SaN",
+      "url": "https://www.youtube.com/watch?v=lK0oNt-1M-E",
+      "clip_section": "00:00:53-00:00:56",
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 59.94, "r_frame_rate": "60000/1001", "codec": "h264", "frame_count": 180 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis",
+      "measurement_error": "±8.34 ms (±0.5 frame at 59.94 fps)",
+      "contact_sheet": "contact_sheets/cs_01_dead_cells_broadsword_1080p60.png",
+      "panel_count": 8,
+      "frame_range": "f=070..118"
+    },
+    {
+      "id": "src_dc_shield_parry_1080p60",
+      "game": "Dead Cells",
+      "subject": "Ice Shield parry contact gate & full-body cyan dome occlusion anti-pattern",
+      "type": "ffmpeg_1080p60_gameplay_clip",
+      "title": "Dead Cells Complete Shields Guide | Learn How to Parry and Block with the Press of a SINGLE Button!",
+      "channel": "Disappointed Giant",
+      "url": "https://www.youtube.com/watch?v=rTZYjQ5rXP8",
+      "clip_section": "00:02:11-00:02:15",
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 59.94, "r_frame_rate": "60000/1001", "codec": "h264", "frame_count": 240 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis (real-time 60fps from f=149 onward)",
+      "measurement_error": "±8.34 ms (±0.5 frame at 59.94 fps)",
+      "contact_sheet": "contact_sheets/cs_02_dead_cells_shield_parry_1080p60.png",
+      "panel_count": 8,
+      "frame_range": "f=149..194"
+    },
+    {
+      "id": "src_hades_stygian_vs_arthur_1080p60",
+      "game": "Hades",
+      "subject": "Fixed isometric camera comparison: Standard Stygian Blade (1H) vs. Aspect of Arthur (2H Swing 1 full recovery + Swing 3 finisher & Black-Ink-to-White impact inversion)",
+      "type": "ffmpeg_1080p60_gameplay_clip",
+      "title": "Hades: Stygian Blade Tutorial and Tips",
+      "channel": "Wyrds",
+      "url": "https://www.youtube.com/watch?v=k-pFhv3ucmg",
+      "clip_sections": ["00:01:24-00:01:28", "00:10:53-00:10:57"],
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "r_frame_rate": "60/1", "codec": "h264", "frame_count_per_clip": 240 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis",
+      "measurement_error": "±8.33 ms (±0.5 frame at 60.00 fps); MAD=0.0 explicitly isolates creator freezes at f=132 (Std) and f=182 (Arthur Hit 3); Arthur Swing 1 (f=000..032) is 100% un-frozen through full standing recovery.",
+      "contact_sheet": "contact_sheets/cs_03_hades_stygian_vs_arthur_1080p60.png",
+      "panel_count": 18,
+      "frame_ranges": {
+        "standard_1h": "f=108..128",
+        "arthur_2h_swing1_full": "f=000..032",
+        "arthur_2h_swing3": "f=164..180"
+      }
+    },
+    {
+      "id": "src_b2_ruego_1080p60",
+      "game": "Blasphemous II",
+      "subject": "Ruego al Alba (Balanced Gothic 1H Sword) Hit 2 exact hitstop freeze & Hit 3 full standing recovery",
+      "type": "ffmpeg_1080p60_official_showcase",
+      "title": "Blasphemous II Weapon Showcase | Ruego Al Alba | The Praying Blade",
+      "channel": "Team17",
+      "url": "https://www.youtube.com/watch?v=DOfB48tK7qk",
+      "clip_section": "00:00:23-00:00:26",
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "r_frame_rate": "60/1", "codec": "h264", "frame_count": 180 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis",
+      "measurement_error": "±8.33 ms (±0.5 frame at 60.00 fps)",
+      "contact_sheet": "contact_sheets/cs_04_blasphemous2_ruego_al_alba_1080p60.png",
+      "panel_count": 12,
+      "frame_ranges": {
+        "hit2": "f=068..094",
+        "hit3_full_recovery": "f=102..134"
+      }
+    },
+    {
+      "id": "src_b2_veredicto_1080p60",
+      "game": "Blasphemous II",
+      "subject": "Veredicto (Extreme Head-Heavy War Censer) pendulum windup, 433.3 ms 1-toe back-arch, overhead smash & ground drag",
+      "type": "ffmpeg_1080p60_official_showcase",
+      "title": "Blasphemous II Weapon Showcase | Veredicto | The War Censer",
+      "channel": "Team17",
+      "url": "https://www.youtube.com/watch?v=ZbgVW7wGHP8",
+      "clip_section": "00:00:34-00:00:37",
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "r_frame_rate": "60/1", "codec": "h264", "frame_count": 180 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis",
+      "measurement_error": "±8.33 ms (±0.5 frame at 60.00 fps); official trailer cuts to new clip at f=116 before upright standing recovery",
+      "contact_sheet": "contact_sheets/cs_05_blasphemous2_veredicto_heavy_1080p60.png",
+      "panel_count": 8,
+      "frame_range": "f=064..108"
+    },
+    {
+      "id": "src_b2_sarmiento_1080p60",
+      "game": "Blasphemous II",
+      "subject": "Sarmiento & Centella (Rapier & Dagger) crossed-blade parry -> dash-through -> pure linear horizontal piercing beam",
+      "type": "ffmpeg_1080p60_official_showcase",
+      "title": "Blasphemous 2 - Official Weapon Showcase Trailer ( Sarmiento & Centella)",
+      "channel": "GameTrailers",
+      "url": "https://www.youtube.com/watch?v=yh_rt-Fky0Y",
+      "clip_sections": ["00:00:28-00:00:31", "00:00:38-00:00:42"],
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "r_frame_rate": "60/1", "codec": "h264", "frame_count": 240 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis",
+      "measurement_error": "±8.33 ms (±0.5 frame at 60.00 fps)",
+      "contact_sheet": "contact_sheets/cs_06_blasphemous2_sarmiento_rapier_1080p60.png",
+      "panel_count": 8,
+      "frame_range": "f=094..178"
+    },
+    {
+      "id": "src_b2_parry_1080p60",
+      "game": "Blasphemous II",
+      "subject": "Ruego al Alba sword parry, localized front-plane ward, two-stage hitstop crack & ~14px backward foot recoil slide",
+      "type": "ffmpeg_1080p60_gameplay_clip",
+      "title": "Parry Mechanics | Blasphemous 2",
+      "channel": "lowhound1",
+      "url": "https://www.youtube.com/watch?v=V4qydQrgbu8",
+      "clip_sections": ["00:03:28-00:03:32", "00:00:21-00:00:27"],
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "r_frame_rate": "60/1", "codec": "h264", "frame_count": 240 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis",
+      "measurement_error": "±8.33 ms (±0.5 frame at 60.00 fps)",
+      "contact_sheet": "contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png",
+      "panel_count": 8,
+      "frame_range": "f=075..141"
+    },
+    {
+      "id": "src_hk_nail_parry_1080p60",
+      "game": "Hollow Knight",
+      "subject": "Supplementary 1080p60 gold standard: Radiant Pure Vessel nail-on-nail clash freeze, razor white X-sparks & zero silhouette occlusion",
+      "type": "ffmpeg_1080p60_gameplay_clip",
+      "title": "Hitless Pure Vessel Parry Damage Only",
+      "channel": "Suscat",
+      "url": "https://www.youtube.com/watch?v=QuNjs4bMO9I",
+      "clip_section": "00:00:14-00:00:20",
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "r_frame_rate": "60/1", "codec": "h264", "frame_count": 360 },
+      "sampling_method": "FFmpeg 1-frame passthrough + ffprobe pts_time + RGB MAD analysis",
+      "measurement_error": "±8.33 ms (±0.5 frame at 60.00 fps)",
+      "contact_sheet": "contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png",
+      "panel_count": 4,
+      "frame_range": "f=277..322"
+    }
+  ],
+  "auxiliary_1080p60_clips_verified_during_scouting": [
+    {
+      "id": "aux_dc_balanced_blade",
+      "game": "Dead Cells",
+      "url": "https://www.youtube.com/watch?v=FAVsYLn7A18",
+      "title": "Dead Cells - Balanced Blade showcase run (4 boss cells active)",
+      "channel": "DocFirebird",
+      "clip_section": "00:00:25-00:00:31",
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "codec": "h264" },
+      "note": "Verified 1080p60 scout clip confirming fast light 1H blade cadence against deadcells.wiki.gg exact 6-hit table."
+    },
+    {
+      "id": "aux_hades_arthur_combat",
+      "game": "Hades",
+      "url": "https://www.youtube.com/watch?v=cpnOOhSftGc",
+      "title": "YOU MAY BE USING THE SWORD WRONG... | Intermediate Guide | Hades v1.37",
+      "channel": "sleet gaming",
+      "clip_section": "00:08:57-00:09:01",
+      "ffprobe_verified": { "width": 1920, "height": 1080, "fps": 60.0, "codec": "h264" },
+      "note": "Verified 1080p60 combat cross-check confirming Aspect of Arthur live dungeon readability."
+    }
+  ],
+  "rejected_low_quality_candidates": [
+    { "youtube_id": "xqxHzr6SS0E", "game": "Dead Cells", "title": "Dead Cells v34 - Balanced Blade Showcase! (5BC)", "max_resolution": "720p", "max_fps": 30.0, "reason": "REJECTED_BELOW_1080P_AND_60FPS" },
+    { "youtube_id": "Ffo2CQo3vCI", "game": "Dead Cells", "title": "300% damage Balanced Blade Win. Dead Cells 5BC finish with commentary.", "max_resolution": "720p", "max_fps": 59.0, "reason": "REJECTED_BELOW_1080P_AND_60FPS" },
+    { "youtube_id": "kBBMN_V7RKI", "game": "Hades", "title": "Hades - Highlights from first run with Aspect of Arthur", "max_resolution": "1080p", "max_fps": 30.0, "reason": "REJECTED_BELOW_60FPS" },
+    { "youtube_id": "YHHba7tDwaY", "game": "Hades", "title": "Hades Gameplay 100% Escape // Aspect of Arthur // Nintendo Switch", "max_resolution": "720p", "max_fps": 30.0, "reason": "REJECTED_BELOW_1080P_AND_60FPS" },
+    { "youtube_id": "pb-pQb_NJmA", "game": "Hades", "title": "Hades (2018) - Aspect of Arthur Sword Gameplay", "max_resolution": "720p", "max_fps": 60.0, "reason": "REJECTED_BELOW_1080P" },
+    { "youtube_id": "2m_j6Ziz3vQ", "game": "Hollow Knight", "title": "Hollow Knight - Pure Vessel (Radiant Difficulty, Nail Only, No Damage)", "max_resolution": "1080p", "max_fps": 30.0, "reason": "REJECTED_BELOW_60FPS" },
+    { "youtube_id": "kHFN7pJ9iyk", "game": "Salt and Sanctuary", "title": "Salt and Sanctuary: Parry", "max_resolution": "720p", "max_fps": 30.0, "reason": "REJECTED_BELOW_1080P_AND_60FPS" },
+    { "youtube_id": "y-jd81oTHhc", "game": "Salt and Sanctuary", "title": "Salt and Sanctuary - Episode 2 - Parry Paradise", "max_resolution": "1080p", "max_fps": 30.0, "reason": "REJECTED_BELOW_60FPS" },
+    { "youtube_id": "pxYeE_2LrTU", "game": "Salt and Sanctuary", "title": "Salt and Sanctuary – Experimenting with parries", "max_resolution": "720p", "max_fps": 30.0, "reason": "REJECTED_BELOW_1080P_AND_60FPS" }
+  ],
+  "supplementary_literature_sources_unstepped": [
+    {
+      "game": "Salt and Sanctuary",
+      "scope": "2D soulslike stamina commitment, 1H sword vs 2H greatsword weight, weapon-only parry/riposte",
+      "frame_stepped": false,
+      "note": "3 low-res/30fps clips rejected by quality gate; 4K60 candidate tiACokeiUeQ passed screening but P0 frame extraction focused on the 3 core titles + Hollow Knight clash contrast. Documented via verified literature only without fabricating frame counts."
+    },
+    {
+      "game": "The Last Faith",
+      "scope": "Gothic pixel-art weapon silhouette readability and soulslike weight",
+      "frame_stepped": false,
+      "note": "Documented as contextual gothic-pixel reference only; no frame counts fabricated."
+    },
+    {
+      "game": "Octopath Traveler II",
+      "scope": "HD-2D pixel cluster craftsmanship, subtle head-to-body ratio elevation for combat expressiveness, sprite integration with 3D lighting (ART REFERENCE ONLY, NOT real-time combat timing)",
+      "frame_stepped": false,
+      "note": "Art-only HD-2D reference per task brief Section 1.1."
+    }
+  ],
+  "blocked_or_unavailable_sources": [
+    {
+      "url": "https://hades.fandom.com/wiki/Stygian_Blade",
+      "status": "BLOCKED_HTTP_403_CLOUDFLARE_TURNSTILE",
+      "action": "Stopped immediately without bypass per safety policy; substituted direct 1080p60 FFmpeg courtyard analysis (CS-03)."
+    }
+  ]
+}

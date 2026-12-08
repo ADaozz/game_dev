@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Combat Art Benchmark 01 — P0 强制前置调研图文总览 (Gate R)</title>
+<style>
+  :root {
+    --bg: #0d1117; --panel: #161b22; --panel2: #1c222d; --border: #2d3646;
+    --text: #e6edf3; --muted: #9aa7b8; --accent: #58a6ff; --gold: #f0b429; --red: #f85149; --green: #3fb950;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .wrap { max-width: 1360px; margin: 0 auto; padding: 28px 24px 64px; }
+  header { background: linear-gradient(135deg, #161b22, #1b2434); border: 1px solid var(--border); border-radius: 14px; padding: 26px 28px; margin-bottom: 24px; }
+  h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: .2px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-top: 14px; }
+  .kpi { background: rgba(13,17,23,.65); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+  .kpi .v { font-size: 22px; font-weight: 700; color: var(--gold); }
+  .kpi .l { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .nav-links a { color: var(--accent); text-decoration: none; background: rgba(88,166,255,.1); border: 1px solid rgba(88,166,255,.3); padding: 5px 11px; border-radius: 7px; font-size: 13px; }
+  .nav-links a:hover { background: rgba(88,166,255,.22); }
+  section { margin-top: 28px; }
+  h2 { font-size: 20px; margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); color: #f0f6fc; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; }
+  .box { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
+  .box h3 { margin: 0 0 8px; font-size: 16px; color: var(--gold); }
+  .box ul { margin: 0; padding-left: 18px; color: #c9d1d9; font-size: 14px; }
+  .box li { margin-bottom: 6px; }
+  .sheet-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin-bottom: 20px; }
+  .sheet-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { background: rgba(240,180,41,.14); border: 1px solid rgba(240,180,41,.4); color: var(--gold); font-weight: 600; font-size: 13px; padding: 3px 10px; border-radius: 999px; }
+  .meta { color: var(--muted); font-size: 12.5px; font-family: Consolas, monospace; }
+  .takeaway { margin: 6px 0 12px; font-size: 14px; color: #d6dee8; }
+  .img-wrap { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); background: #090c10; cursor: zoom-in; }
+  .img-wrap img { width: 100%; height: auto; display: block; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; font-size: 13px; }
+  th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  th { background: var(--panel2); color: var(--gold); font-weight: 600; }
+  code { background: rgba(110,118,129,.22); padding: 1px 5px; border-radius: 4px; font-family: Consolas, monospace; font-size: 12px; }
+  .lightbox { display: none; position: fixed; inset: 0; background: rgba(5,8,13,.93); z-index: 9999; padding: 24px; flex-direction: column; align-items: center; justify-content: center; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 86vh; border: 1px solid var(--border); border-radius: 8px; }
+  .lightbox .cap { color: var(--text); margin-top: 10px; font-size: 14px; }
+  .lightbox .close { position: fixed; top: 16px; right: 24px; color: #fff; font-size: 28px; cursor: pointer; background: rgba(255,255,255,.12); border: none; width: 42px; height: 42px; border-radius: 50%; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Combat Art Benchmark 01 — P0 强制前置调研图文总览（Gate R 验收包）</h1>
+    <p class="sub">研究驱动 · 武器形态驱动 · 原生 1080p60 FFmpeg 零 UI 逐帧提取（流时间量化精度 ±8.33 ms（人工相界误差另计 ±16.7–50.0 ms））· RGB MAD 视觉停顿观察指标（不直接等同游戏逻辑 Hitstop）</p>
+    <div class="kpi-grid">
+      <div class="kpi"><div class="v">7 组 / 74 帧</div><div class="l">纯视频 1080p60 PNG Contact Sheets</div></div>
+      <div class="kpi"><div class="v">±8.33 ms</div><div class="l">ffprobe pts_time 半帧量化精度</div></div>
+      <div class="kpi"><div class="v">9 条拒收</div><div class="l">自动剔除 &lt;1080p 或 &lt;60fps 视频</div></div>
+      <div class="kpi"><div class="v">12f / 36 ticks</div><div class="l">attack_01 非均匀斜下外斩提案 (600 ms)</div></div>
+      <div class="kpi"><div class="v">8f 三段门控</div><div class="l">perfect_parry 局部接触+锻造热传导</div></div>
+    </div>
+    <div class="nav-links">
+      <a href="COMBAT_REFERENCE_STUDY.md">总报告 (MD)</a>
+      <a href="weapon_motion_comparison.md">跨武器 16 维度对比 (MD)</a>
+      <a href="motion_annotations/KINEMATIC_ANNOTATIONS.md">逐帧运动学标注 (MD)</a>
+      <a href="timing_analysis/TIMING_AND_CADENCE_ANALYSIS.md">时序与节奏分析 (MD)</a>
+      <a href="contact_sheets/CONTACT_SHEETS_INDEX.md">Contact Sheet 索引 (MD)</a>
+      <a href="source_links/PRIMARY_SOURCES.md">一手来源与开源管线 (MD)</a>
+      <a href="references_manifest.json">Manifest (JSON)</a>
+      <a href="timing_analysis/timing_data.json">Timing Data (JSON)</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. 调研核心结论（5 个强制问题精要）</h2>
+    <div class="grid-2">
+      <div class="box">
+        <h3>① 什么决定武器用法？为何不能仅靠改播速复用动画？</h3>
+        <ul>
+          <li>由 <strong>质量分布与转动惯量、握柄结构、刃面几何、总长空间避让、护手防御结构</strong> 五大物理约束决定。</li>
+          <li>仅把单手剑放慢播双手剑会缺失深蹲配重、双手杠杆与过肩惯性随动（见 CS-01 / CS-03 / CS-05 实证）；将挥砍弧套给刺剑违背穿刺力学（CS-06 零月牙弧纯直线射线）。</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>② 同类武器复用边界与强制重验门限</h3>
+        <ul>
+          <li><strong>允许同族复用 (sword_1h_balanced)</strong>：人体大运动链骨架、8 阶段宏观节奏、单时间轴驱动与事件框架。</li>
+          <li><strong>条件微调 (A 级)</strong>：单手平衡带内 12%–18% 刃长/微弧差异 → 保留人物主动作，局部微调 <code>WeaponSocket</code> 腕角并同步重算 3D 轨迹/Hitbox 与 F07 离地净空。</li>
+          <li><strong>严禁复用 (B 级)</strong>：质量破单手阈值（Arthur/Broadsword）、质心极端外移（Veredicto）、纯穿刺针刃（Sarmiento）必须新建独立动作族。</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>③ 固定镜头 HD-2D 最优表现法则</h3>
+        <ul>
+          <li><strong>3D 骨骼母版 + 主动像素簇精修</strong>：承袭 Dead Cells 3D 统一锚点/遮挡/UV 遮罩，并用手工像素簇消除纯 3D 降采样闪烁。</li>
+          <li><strong>动态 Hitstop 与非均匀帧长</strong>：绝不均匀插帧、绝不把顿帧烘烤进美术帧；命中时由战斗逻辑动态挂起 3–4 ticks。</li>
+          <li><strong>局部接触驱动、零剪影遮挡</strong>：融合 Blasphemous II 刃前局部光盾+物理后滑（CS-07A）与 Hollow Knight 锐白 X 叉闪光（CS-07B），严禁 CS-02 式全屏光穹。</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>④ Gate R 原创设计定案建议（待人工确认）</h3>
+        <ul>
+          <li><strong>attack_01 (12 帧)</strong>：候选方案 A — <strong>35°–45° 斜下外斩</strong>，非均匀 <strong>36 ticks = 600 ms</strong>（F05 前共 15 ticks/250ms（含 F00–F03 蓄势 13t + F04 加速 2t），仅作 Stage B ~500/600/700ms 候选之一）。</li>
+          <li><strong>perfect_parry (8 帧)</strong>：<code>P00–P01</code> 立刃 → <code>P02</code> 可保持 → <code>P03–P07</code> 严格接触事件触发（锐利火星 + 3–6px 微滑 + 接触点起燃沿刃双向锻造热传导）。</li>
+          <li><strong>双单手剑原型</strong>：<strong>Sword A</strong>（经典对称十字直剑）vs. <strong>Sword B</strong>（刃长多 12%–18%、微弧不对称护弓教会战剑）；mass/CoM/MoI 严格保留 <code>null</code> 至 Stage B 建模后再估算。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>2. 七组纯视频 1080p60 FFmpeg Contact Sheets（点击图片可全屏放大）</h2>
+    
+    <article class="sheet-card">
+      <div class="sheet-head">
+        <span class="badge">CS-01 · Dead Cells · Heavy 2H</span>
+        <span class="meta">YouTube lK0oNt-1M-E (1920×1080 @ 59.94 fps, H.264) · 8 帧 · 1988×824 px</span>
+      </div>
+      <p class="takeaway">贴地深蹲蓄力 (+300.3ms) → 前踏 12–15px + 210° 金弧暴击 (+400.4ms, MAD=21.5) → 视觉停顿低谷 (+450.5ms, MAD=2.8，连招中段 Hit 2) → 巨大惯性甩过左肩后方 (+600.6ms) → 收招（全段 ~750ms 精准吻合 Wiki 0.75s）。</p>
+      <a href="contact_sheets/cs_01_dead_cells_broadsword_1080p60.png" target="_blank" class="img-wrap" title="点击查看原图或放大">
+        <img src="contact_sheets/cs_01_dead_cells_broadsword_1080p60.png" alt="CS-01 | Dead Cells — Broadsword (Heavy 2H) Native 1080p60 FFmpeg Contact Sheet" loading="lazy" onclick="openLightbox(event, 'contact_sheets/cs_01_dead_cells_broadsword_1080p60.png', `CS-01 | Dead Cells — Broadsword (Heavy 2H) Native 1080p60 FFmpeg Contact Sheet`)" />
+      </a>
+    </article>
+    
+    <article class="sheet-card">
+      <div class="sheet-head">
+        <span class="badge">CS-02 · Dead Cells · 遮挡反面案例</span>
+        <span class="meta">YouTube rTZYjQ5rXP8 (1920×1080 @ 59.94 fps, H.264) · 8 帧 · 1988×824 px</span>
+      </div>
+      <p class="takeaway">f=158 (+150.1ms) 证实接触前零提前闪光；但 f=161–167 (~100ms) 爆发的巨型青白冰穹彻底吞没玩家剪影，确立本项目 Stage H 严禁全屏光穹遮挡主体的红线。</p>
+      <a href="contact_sheets/cs_02_dead_cells_shield_parry_1080p60.png" target="_blank" class="img-wrap" title="点击查看原图或放大">
+        <img src="contact_sheets/cs_02_dead_cells_shield_parry_1080p60.png" alt="CS-02 | Dead Cells — Ice Shield Parry (1080p60 FFmpeg) & Silhouette Occlusion Warning" loading="lazy" onclick="openLightbox(event, 'contact_sheets/cs_02_dead_cells_shield_parry_1080p60.png', `CS-02 | Dead Cells — Ice Shield Parry (1080p60 FFmpeg) & Silhouette Occlusion Warning`)" />
+      </a>
+    </article>
+    
+    <article class="sheet-card">
+      <div class="sheet-head">
+        <span class="badge">CS-03 · Hades · 固定斜视角 & 同槽位重构</span>
+        <span class="meta">YouTube k-pFhv3ucmg (1920×1080 @ 60.00 fps, H.264) · 18 帧 · 2192×1057 px</span>
+      </div>
+      <p class="takeaway">同 Stygian Blade 槽位下，Standard 1H (+200ms 命中, ~1.3 地砖) 与 Aspect of Arthur 2H（Swing 1 完整无定格 533.3ms 收招 + 墨黑涂抹→纯白反色冻结闪 f=014；Swing 3 2.2× 宽幅 ~2.8 地砖）完全切换独立动作族。</p>
+      <a href="contact_sheets/cs_03_hades_stygian_vs_arthur_1080p60.png" target="_blank" class="img-wrap" title="点击查看原图或放大">
+        <img src="contact_sheets/cs_03_hades_stygian_vs_arthur_1080p60.png" alt="CS-03 | Hades (Fixed Isometric) — Standard Stygian Blade (1H) vs. Aspect of Arthur (2H Broadsword)" loading="lazy" onclick="openLightbox(event, 'contact_sheets/cs_03_hades_stygian_vs_arthur_1080p60.png', `CS-03 | Hades (Fixed Isometric) — Standard Stygian Blade (1H) vs. Aspect of Arthur (2H Broadsword)`)" />
+      </a>
+    </article>
+    
+    <article class="sheet-card">
+      <div class="sheet-head">
+        <span class="badge">CS-04 · Blasphemous II · 均衡哥特单手剑标杆</span>
+        <span class="meta">Team17 Official DOfB48tK7qk (1920×1080 @ 60.00 fps, H.264) · 12 帧 · 1988×1238 px</span>
+      </div>
+      <p class="takeaway">Hit 2 银刃肩后平架前摇 133.4ms → 接触闪纯白 200.0ms (MAD=24.1) → 贴刃钢蓝弧+金针 233.4ms (MAD=36.3) → 视觉低变化停顿 6–8f (MAD=0.7→0.1，连招中段 Hit 2)；Hit 3 完整直立收招 533.3ms。</p>
+      <a href="contact_sheets/cs_04_blasphemous2_ruego_al_alba_1080p60.png" target="_blank" class="img-wrap" title="点击查看原图或放大">
+        <img src="contact_sheets/cs_04_blasphemous2_ruego_al_alba_1080p60.png" alt="CS-04 | Blasphemous II — Ruego al Alba (Balanced Gothic Sword) Native 1080p60 FFmpeg Contact Sheet" loading="lazy" onclick="openLightbox(event, 'contact_sheets/cs_04_blasphemous2_ruego_al_alba_1080p60.png', `CS-04 | Blasphemous II — Ruego al Alba (Balanced Gothic Sword) Native 1080p60 FFmpeg Contact Sheet`)" />
+      </a>
+    </article>
+    
+    <article class="sheet-card">
+      <div class="sheet-head">
+        <span class="badge">CS-05 · Blasphemous II · 极端头重战香炉</span>
+        <span class="meta">Team17 Official ZbgVW7wGHP8 (1920×1080 @ 60.00 fps, H.264) · 8 帧 · 1988×824 px</span>
+      </div>
+      <p class="takeaway">双手宽握重力下坠起摆 → 433.3ms 前脚完全离地单脚尖极致反弓（待机独立重攻击，不与连招中段直接换算倍率）→ 500ms 过顶 200° 砸地 → 566.6ms 冲击波 (MAD=43.6) → 733ms+ 贴地重拖，（该商用游戏取消格挡属特定玩法取舍，不转化为本项目所有重武器禁格挡规则）。</p>
+      <a href="contact_sheets/cs_05_blasphemous2_veredicto_heavy_1080p60.png" target="_blank" class="img-wrap" title="点击查看原图或放大">
+        <img src="contact_sheets/cs_05_blasphemous2_veredicto_heavy_1080p60.png" alt="CS-05 | Blasphemous II — Veredicto (Extreme Head-Heavy War Censer) Native 1080p60 FFmpeg Contact Sheet" loading="lazy" onclick="openLightbox(event, 'contact_sheets/cs_05_blasphemous2_veredicto_heavy_1080p60.png', `CS-05 | Blasphemous II — Veredicto (Extreme Head-Heavy War Censer) Native 1080p60 FFmpeg Contact Sheet`)" />
+      </a>
+    </article>
+    
+    <article class="sheet-card">
+      <div class="sheet-head">
+        <span class="badge">CS-06 · Blasphemous II · 双持刺剑匕首</span>
+        <span class="meta">GameTrailers Official yh_rt-Fky0Y (1920×1080 @ 60.00 fps, H.264) · 8 帧 · 1988×824 px</span>
+      </div>
+      <p class="takeaway">双刃青十字弹反 (+50ms) → 交叉过顶架开 (+400ms) → 穿身残影 (+600ms) → 零月牙挥砍弧的纯水平直线穿刺射线 (+700ms) → 锁肘击剑长弓步。</p>
+      <a href="contact_sheets/cs_06_blasphemous2_sarmiento_rapier_1080p60.png" target="_blank" class="img-wrap" title="点击查看原图或放大">
+        <img src="contact_sheets/cs_06_blasphemous2_sarmiento_rapier_1080p60.png" alt="CS-06 | Blasphemous II — Sarmiento & Centella (Rapier & Dagger) Parry & Linear Piercing Thrust (1080p60)" loading="lazy" onclick="openLightbox(event, 'contact_sheets/cs_06_blasphemous2_sarmiento_rapier_1080p60.png', `CS-06 | Blasphemous II — Sarmiento & Centella (Rapier & Dagger) Parry & Linear Piercing Thrust (1080p60)`)" />
+      </a>
+    </article>
+    
+    <article class="sheet-card">
+      <div class="sheet-head">
+        <span class="badge">CS-07 · 格挡与拼刀双黄金正例 (B2 + Hollow Knight)</span>
+        <span class="meta">V4qydQrgbu8 & QuNjs4bMO9I (均 1920×1080 @ 60.00 fps, H.264) · 12 帧 · 1988×1238 px</span>
+      </div>
+      <p class="takeaway">Blasphemous II：100ms 胸前 50° 立刃 → 150ms 刃前局部光盾（主体 100% 清晰）→ 650ms 锐利白刺 + ~14px 足部物理后滑；Hollow Knight：MAD=0.0 纯净冻结 + 锐利纯白对角 X 叉接触闪光，主角零遮挡。</p>
+      <a href="contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png" target="_blank" class="img-wrap" title="点击查看原图或放大">
+        <img src="contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png" alt="CS-07 | Parry & Weapon-Contact Gold Standards — Blasphemous II Sword Parry vs. Hollow Knight Nail Clash (1080p60)" loading="lazy" onclick="openLightbox(event, 'contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png', `CS-07 | Parry & Weapon-Contact Gold Standards — Blasphemous II Sword Parry vs. Hollow Knight Nail Clash (1080p60)`)" />
+      </a>
+    </article>
+    
+  </section>
+
+  <section>
+    <h2>3. 低分辨率 / 低帧率候选视频自动拒收审计（共 9 条，零解析）</h2>
+    <table>
+      <thead><tr><th>YouTube ID</th><th>游戏</th><th>标题</th><th>最高探测流</th><th>拒收判定</th></tr></thead>
+      <tbody><tr><td><code>xqxHzr6SS0E</code></td><td>Dead Cells</td><td>Dead Cells v34 - Balanced Blade Showcase! (5BC)</td><td><code>720p @ 30fps</code></td><td>REJECTED_BELOW_1080P_AND_60FPS</td></tr><tr><td><code>Ffo2CQo3vCI</code></td><td>Dead Cells</td><td>300% damage Balanced Blade Win. Dead Cells 5BC finish with commentary.</td><td><code>720p @ 59fps</code></td><td>REJECTED_BELOW_1080P_AND_60FPS</td></tr><tr><td><code>kBBMN_V7RKI</code></td><td>Hades</td><td>Hades - Highlights from first run with Aspect of Arthur</td><td><code>1080p @ 30fps</code></td><td>REJECTED_BELOW_60FPS</td></tr><tr><td><code>YHHba7tDwaY</code></td><td>Hades</td><td>Hades Gameplay 100% Escape // Aspect of Arthur // Nintendo Switch</td><td><code>720p @ 30fps</code></td><td>REJECTED_BELOW_1080P_AND_60FPS</td></tr><tr><td><code>pb-pQb_NJmA</code></td><td>Hades</td><td>Hades (2018) - Aspect of Arthur Sword Gameplay</td><td><code>720p @ 60fps</code></td><td>REJECTED_BELOW_1080P</td></tr><tr><td><code>2m_j6Ziz3vQ</code></td><td>Hollow Knight</td><td>Hollow Knight - Pure Vessel (Radiant Difficulty, Nail Only, No Damage)</td><td><code>1080p @ 30fps</code></td><td>REJECTED_BELOW_60FPS</td></tr><tr><td><code>kHFN7pJ9iyk</code></td><td>Salt and Sanctuary</td><td>Salt and Sanctuary: Parry</td><td><code>720p @ 30fps</code></td><td>REJECTED_BELOW_1080P_AND_60FPS</td></tr><tr><td><code>y-jd81oTHhc</code></td><td>Salt and Sanctuary</td><td>Salt and Sanctuary - Episode 2 - Parry Paradise</td><td><code>1080p @ 30fps</code></td><td>REJECTED_BELOW_60FPS</td></tr><tr><td><code>pxYeE_2LrTU</code></td><td>Salt and Sanctuary</td><td>Salt and Sanctuary – Experimenting with parries</td><td><code>720p @ 30fps</code></td><td>REJECTED_BELOW_1080P_AND_60FPS</td></tr></tbody>
+    </table>
+  </section>
+</div>
+
+<div class="lightbox" id="lb" onclick="closeLightbox()">
+  <button class="close" onclick="closeLightbox()">&times;</button>
+  <img id="lb-img" src="" alt="" onclick="event.stopPropagation()" />
+  <div class="cap" id="lb-cap"></div>
+</div>
+<script>
+function openLightbox(e, src, cap) {
+  e.preventDefault();
+  document.getElementById('lb-img').src = src;
+  document.getElementById('lb-cap').textContent = cap;
+  document.getElementById('lb').classList.add('open');
+}
+function closeLightbox() { document.getElementById('lb').classList.remove('open'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+</script>
+</body>
+</html>

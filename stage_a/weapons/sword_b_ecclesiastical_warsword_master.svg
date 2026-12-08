@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  
+  <defs>
+    <!-- Background gradient -->
+    <radialGradient id="bgGrad" cx="48%" cy="45%" r="72%">
+      <stop offset="0%" stop-color="#1b2029"/>
+      <stop offset="60%" stop-color="#12161d"/>
+      <stop offset="100%" stop-color="#0b0d12"/>
+    </radialGradient>
+
+    <!-- Subtle forged iron grain filter (balanced midtones, not over-darkened) -->
+    <filter id="ironGrain" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.72  0 0 0 0 0.76  0 0 0 0 0.82  0 0 0 0.16 0" in="noise" result="tint"/>
+      <feComposite in="tint" in2="SourceGraphic" operator="atop" result="comp"/>
+      <feBlend in="SourceGraphic" in2="comp" mode="soft-light"/>
+    </filter>
+
+    <filter id="softShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.62"/>
+    </filter>
+
+    <filter id="glowForge" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- Weathered gunmetal steel bevel gradients -->
+    <linearGradient id="bladeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d5dfed"/>
+      <stop offset="14%" stop-color="#8b98ac"/>
+      <stop offset="55%" stop-color="#454f60"/>
+      <stop offset="100%" stop-color="#222833"/>
+    </linearGradient>
+    <linearGradient id="bladeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b2029"/>
+      <stop offset="40%" stop-color="#353d4b"/>
+      <stop offset="86%" stop-color="#7c899e"/>
+      <stop offset="100%" stop-color="#cfd9e8"/>
+    </linearGradient>
+    <linearGradient id="fullerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#12161d"/>
+      <stop offset="45%" stop-color="#262d38"/>
+      <stop offset="80%" stop-color="#3b4454"/>
+      <stop offset="100%" stop-color="#151921"/>
+    </linearGradient>
+    <linearGradient id="bladeHorizTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d8e2f0"/>
+      <stop offset="18%" stop-color="#8e9bb0"/>
+      <stop offset="55%" stop-color="#485263"/>
+      <stop offset="100%" stop-color="#202530"/>
+    </linearGradient>
+    <linearGradient id="bladeHorizBot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1f28"/>
+      <stop offset="42%" stop-color="#363e4d"/>
+      <stop offset="84%" stop-color="#8390a5"/>
+      <stop offset="100%" stop-color="#d3ddeb"/>
+    </linearGradient>
+    <linearGradient id="bladeCurvedFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c212b"/>
+      <stop offset="22%" stop-color="#394252"/>
+      <stop offset="55%" stop-color="#525d70"/>
+      <stop offset="84%" stop-color="#9aa7bc"/>
+      <stop offset="100%" stop-color="#dde6f2"/>
+    </linearGradient>
+    <linearGradient id="spineDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5e697b"/>
+      <stop offset="40%" stop-color="#29303c"/>
+      <stop offset="100%" stop-color="#14181f"/>
+    </linearGradient>
+    <linearGradient id="gunmetalVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6e7a8e"/>
+      <stop offset="28%" stop-color="#3e4655"/>
+      <stop offset="70%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gunmetalHoriz" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#191e27"/>
+      <stop offset="25%" stop-color="#485264"/>
+      <stop offset="52%" stop-color="#687488"/>
+      <stop offset="78%" stop-color="#303846"/>
+      <stop offset="100%" stop-color="#161a22"/>
+    </linearGradient>
+    <linearGradient id="burgGrip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#692a38"/>
+      <stop offset="35%" stop-color="#471c26"/>
+      <stop offset="78%" stop-color="#2a1017"/>
+      <stop offset="100%" stop-color="#1a090e"/>
+    </linearGradient>
+    <linearGradient id="tarnishBronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b7f70"/>
+      <stop offset="50%" stop-color="#564e45"/>
+      <stop offset="100%" stop-color="#2e2924"/>
+    </linearGradient>
+    <linearGradient id="bloodGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c0d16" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#8f1724" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#470810" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="forgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8c3a" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#ff5a22" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ff8c3a" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Subtle background studio grid -->
+    <pattern id="gridPat" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#232a36" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+  <rect width="1920" height="1080" fill="url(#gridPat)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1920" height="92" fill="#121720" opacity="0.95"/>
+  <line x1="0" y1="92" x2="1920" y2="92" stroke="#303b4d" stroke-width="2"/>
+  <text x="48" y="42" fill="#edf2fa" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="28" font-weight="700">SWORD B — 修长微弧不对称护弓教会战剑 (Ecclesiastical Knuckle-Bow War Sword)</text>
+  <text x="48" y="72" fill="#9aa8bc" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="15">STAGE A ART MASTER  |  GRIP: ONE-HANDED  |  LENGTH DELTA: CANDIDATE +12%–18% (NOT LOCKED)  |  PHYSICS: NULL UNTIL STAGE B</text>
+  <rect x="1595" y="24" width="277" height="44" rx="6" fill="#232c3b" stroke="#53637d" stroke-width="1.2"/>
+  <text x="1733" y="51" text-anchor="middle" fill="#e6b85c" font-family="Consolas, sans-serif" font-size="14" font-weight="700">ASYMMETRIC SUBTLY CURVED</text>
+
+  <!-- Section 1: Primary Flat Elevation -->
+  <text x="56" y="138" fill="#e6b85c" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">01. PRIMARY FLAT ELEVATION (主视图 · 修长微弧单主刃与不对称哥特护弓)</text>
+  <line x1="56" y1="150" x2="1620" y2="150" stroke="#2c3545" stroke-width="1"/>
+  <line x1="100" y1="330" x2="1650" y2="330" stroke="#3b485e" stroke-width="1" stroke-dasharray="6,6" opacity="0.6"/>
+  
+    <g transform="translate(115,330) scale(1.08)" filter="url(#softShadow)">
+      <!-- Elongated Faceted Gothic Teardrop Counterweight Pommel -->
+      <g filter="url(#ironGrain)">
+        <path d="M 0,4 Q 12,-14 48,-17 L 88,-14 L 88,14 L 44,21 Q 10,18 0,4 Z"
+              fill="url(#gunmetalVert)" stroke="#11151c" stroke-width="2"/>
+        <path d="M 6,4 Q 28,-5 84,-4" fill="none" stroke="#9aa8bd" stroke-width="1.5" opacity="0.75"/>
+        <polygon points="36,-8 58,-9 64,0 56,9 36,8 28,0" fill="url(#tarnishBronze)" stroke="#14171f" stroke-width="1.2"/>
+      </g>
+
+      <!-- Strict 1H Slightly Contoured Muted Burgundy Leather Grip -->
+      <path d="M 86,-13 Q 160,-15 234,-15 L 236,15 Q 160,16 86,14 Z"
+            fill="url(#burgGrip)" stroke="#14090d" stroke-width="1.6"/>
+      <path d="M 94.0,-12 C 99.0,-4 99.0,4 95.0,13 L 101.0,13 C 105.0,4 105.0,-4 100.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 95.0,-10 C 99.0,-3 99.0,4 96.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 107.5,-12 C 112.5,-4 112.5,4 108.5,13 L 114.5,13 C 118.5,4 118.5,-4 113.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 108.5,-10 C 112.5,-3 112.5,4 109.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 121.0,-12 C 126.0,-4 126.0,4 122.0,13 L 128.0,13 C 132.0,4 132.0,-4 127.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 122.0,-10 C 126.0,-3 126.0,4 123.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 134.5,-12 C 139.5,-4 139.5,4 135.5,13 L 141.5,13 C 145.5,4 145.5,-4 140.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 135.5,-10 C 139.5,-3 139.5,4 136.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 148.0,-12 C 153.0,-4 153.0,4 149.0,13 L 155.0,13 C 159.0,4 159.0,-4 154.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 149.0,-10 C 153.0,-3 153.0,4 150.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 161.5,-12 C 166.5,-4 166.5,4 162.5,13 L 168.5,13 C 172.5,4 172.5,-4 167.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 162.5,-10 C 166.5,-3 166.5,4 163.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 175.0,-12 C 180.0,-4 180.0,4 176.0,13 L 182.0,13 C 186.0,4 186.0,-4 181.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 176.0,-10 C 180.0,-3 180.0,4 177.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 188.5,-12 C 193.5,-4 193.5,4 189.5,13 L 195.5,13 C 199.5,4 199.5,-4 194.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 189.5,-10 C 193.5,-3 193.5,4 190.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 202.0,-12 C 207.0,-4 207.0,4 203.0,13 L 209.0,13 C 213.0,4 213.0,-4 208.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 203.0,-10 C 207.0,-3 207.0,4 204.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 215.5,-12 C 220.5,-4 220.5,4 216.5,13 L 222.5,13 C 226.5,4 226.5,-4 221.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 216.5,-10 C 220.5,-3 220.5,4 217.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/>
+      <rect x="85" y="-15" width="7" height="30" rx="2" fill="url(#gunmetalVert)" stroke="#11141c" stroke-width="1"/>
+      <rect x="225" y="-16" width="8" height="32" rx="2" fill="url(#gunmetalVert)" stroke="#11141c" stroke-width="1"/>
+
+      <!-- Slender Subtly-Curved Single-Edged Blade (Reinforced top spine, convex lower primary cutting edge) -->
+      <g filter="url(#ironGrain)">
+        <!-- Main curved blade body (subtly sweeping up ~26px near tip; clipped false edge top distal 18%) -->
+        <path d="M 256,-19
+                 Q 680,-22 1085,-38
+                 L 1170,-34 L 1320,-48
+                 Q 1130,-8 920,6
+                 Q 600,22 256,22 Z"
+              fill="url(#bladeCurvedFace)" stroke="#141820" stroke-width="1.4"/>
+        <!-- Reinforced darker faceted upper spine strip -->
+        <path d="M 256,-19 Q 680,-22 1085,-38 L 1080,-28 Q 680,-12 256,-9 Z"
+              fill="url(#spineDark)"/>
+        <!-- Clipped distal false-edge bevel highlight (top near tip) -->
+        <path d="M 1085,-38 L 1170,-34 L 1320,-48 L 1168,-26 L 1080,-28 Z"
+              fill="#8f9eb4" opacity="0.65"/>
+        <!-- Narrow offset fuller hugging upper spine -->
+        <path d="M 282,-7 Q 650,-9 965,-21 Q 982,-18 964,-13 Q 650,-1 282,1 Z"
+              fill="url(#fullerGrad)" stroke="#12161d" stroke-width="1"/>
+        <path d="M 285,0.5 Q 650,-1.5 960,-13.5" fill="none" stroke="#8b99af" stroke-width="1" opacity="0.6"/>
+        <!-- Primary Convex Honed Cutting Edge (Razor Silver Specular along lower curve) -->
+        <path d="M 256,21.2 Q 600,21.2 920,5.2 Q 1130,-8.8 1319,-47.8"
+              fill="none" stroke="#e9f0fa" stroke-width="2.1" opacity="0.95"/>
+        <path d="M 1086,-37.5 L 1170,-33.5 L 1319,-47.8"
+              fill="none" stroke="#cdd8e8" stroke-width="1.3" opacity="0.8"/>
+        <!-- Subtle weathering nicks -->
+        <path d="M 670,15 L 673,12 L 676,15 M 990,-1 L 993,-4 L 996,-1" fill="none" stroke="#11141a" stroke-width="1.2"/>
+        
+        <!-- Restrained offset lancet rib etch near forte -->
+        <g stroke="#9db0c9" stroke-width="1.05" fill="none" opacity="0.45">
+          <path d="M 278,-9 L 368,-10"/>
+          <path d="M 288,-3 L 350,-4 L 362,1 L 348,5 L 288,4 Z"/>
+          <line x1="305" y1="-3" x2="305" y2="5"/>
+          <line x1="326" y1="-3" x2="326" y2="5"/>
+        </g>
+        
+      </g>
+
+      <!-- Distinctive Asymmetrical Gothic Knuckle-Bow Guard (protects dominant fingers on +Y edge side) -->
+      <g filter="url(#ironGrain)">
+        <!-- Swept Gothic Knuckle-Bow Bar curving from ricasso under grip back to pommel neck -->
+        <path d="M 244,18
+                 C 258,72 222,94 156,92
+                 C 98,90 74,64 78,16
+                 L 92,16
+                 C 90,54 108,74 156,76
+                 C 208,78 236,60 226,18 Z"
+              fill="url(#gunmetalVert)" stroke="#101319" stroke-width="2"/>
+        <!-- Knuckle-bow lancet rib ridge & piercing -->
+        <path d="M 235,28 C 244,68 214,84 156,84 C 106,83 84,60 85,22"
+              fill="none" stroke="#a7b5ca" stroke-width="1.5" opacity="0.75"/>
+        <!-- Asymmetric decorative gothic lancet side-flange / knuckle shield -->
+        <path d="M 220,16 L 260,20 C 266,46 250,62 228,64 C 234,46 226,30 220,16 Z"
+              fill="url(#gunmetalHoriz)" stroke="#101319" stroke-width="1.6"/>
+        <ellipse cx="241" cy="40" rx="5" ry="11" fill="#101318" stroke="#7c8a9f" stroke-width="1"/>
+        <!-- Short crisp rear quillon spur on spine side (-Y) -->
+        <path d="M 228,-16 L 244,-18 L 266,-44 L 252,-54 L 236,-34 L 224,-18 Z"
+              fill="url(#gunmetalVert)" stroke="#101319" stroke-width="1.8"/>
+        <path d="M 236,-20 L 258,-46" stroke="#b3c1d4" stroke-width="1.3" opacity="0.75"/>
+        <!-- Central guard collar & forged gothic beak over ricasso -->
+        <path d="M 224,-22 L 256,-24 L 284,-14 L 264,0 L 282,16 L 254,25 L 224,22 Z"
+              fill="url(#gunmetalHoriz)" stroke="#101319" stroke-width="2"/>
+        <polygon points="234,-11 262,-7 262,8 234,11" fill="url(#tarnishBronze)" stroke="#14171f" stroke-width="1.2"/>
+      </g>
+    </g>
+    
+
+  <g font-family="Consolas, Microsoft YaHei, sans-serif" font-size="13" fill="#b7c4d6" stroke="#62738c" stroke-width="1">
+    <!-- Teardrop Pommel -->
+    <line x1="158" y1="354" x2="158" y2="452"/><circle cx="158" cy="354" r="3" fill="#e6b85c"/>
+    <text x="158" y="472" text-anchor="middle" stroke="none" fill="#e6edf6" font-weight="700">修长水滴配重球</text>
+    <text x="158" y="490" text-anchor="middle" stroke="none" fill="#8f9eb4">Counterweight Pommel</text>
+
+    <!-- Knuckle Bow Guard -->
+    <line x1="295" y1="428" x2="365" y2="470"/><circle cx="295" cy="428" r="3" fill="#e6b85c"/>
+    <text x="372" y="474" stroke="none" fill="#e6b85c" font-weight="700">独立不对称哥特护弓（护指环 + 侧护片 · 单手握持间隙严格验证）</text>
+
+    <!-- Rear Quillon Spur -->
+    <line x1="395" y1="274" x2="435" y2="188"/><circle cx="395" cy="274" r="3" fill="#e6b85c"/>
+    <text x="442" y="192" stroke="none" fill="#e6edf6" font-weight="700">背侧短后护刺（与十字护手区隔）</text>
+
+    <!-- Reinforced Spine + Offset Fuller -->
+    <line x1="940" y1="296" x2="940" y2="215"/><circle cx="940" cy="296" r="3" fill="#7aa9e6"/>
+    <text x="940" y="205" text-anchor="middle" stroke="none" fill="#e6edf6" font-weight="700">强化厚刀背 + 贴背窄血槽（清晰区分刃背与主切削刃）</text>
+
+    <!-- Convex Primary Cutting Edge -->
+    <line x1="940" y1="346" x2="940" y2="430"/><circle cx="940" cy="346" r="3" fill="#d5e2f5"/>
+    <text x="940" y="448" text-anchor="middle" stroke="none" fill="#e6edf6" font-weight="700">外弧单侧主切削刃（斜斩须严格切线对齐）</text>
+
+    <!-- Clipped False Edge Tip -->
+    <line x1="1490" y1="286" x2="1490" y2="215"/><circle cx="1490" cy="286" r="3" fill="#d5e2f5"/>
+    <text x="1450" y="205" text-anchor="middle" stroke="none" fill="#e6edf6" font-weight="700">近尖端修长反刃削尖（微弧延伸 · 候选 +12%–18%）</text>
+  </g>
+
+  <!-- Section 2: Spine Thickness & Distal Taper Profile -->
+  <text x="56" y="555" fill="#e6b85c" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="15" font-weight="700">02. SPINE-THICKNESS &amp; DISTAL TAPER PROFILE (刀背厚度侧视 · 不对称侧护片轮廓)</text>
+  <line x1="56" y1="567" x2="1520" y2="567" stroke="#2c3545" stroke-width="1"/>
+  <g transform="translate(115, 625)" filter="url(#softShadow)">
+    <path d="M 0,0 Q 15,-12 86,-11 L 86,11 Q 15,12 0,0 Z" fill="url(#gunmetalVert)" stroke="#11141c" stroke-width="1.5"/>
+    <rect x="86" y="-10" width="146" height="20" rx="4" fill="url(#burgGrip)" stroke="#14090d" stroke-width="1.4"/>
+    <!-- Guard with asymmetric side flange jutting slightly on one side -->
+    <path d="M 232,-13 L 260,-13 L 260,24 L 242,24 L 232,13 Z" fill="url(#gunmetalVert)" stroke="#101319" stroke-width="1.6"/>
+    <!-- Slender longer distal taper -->
+    <polygon points="260,-8.5 760,-5.4 1160,-2.6 1320,0 1160,2.6 760,5.4 260,8.5" fill="url(#bladeHorizTop)" stroke="#161b24" stroke-width="1.1"/>
+    <line x1="262" y1="-3" x2="1316" y2="0" stroke="#dce6f4" stroke-width="1.2" opacity="0.8"/>
+  </g>
+
+  <!-- Section 3: Cross-Sections -->
+  <g transform="translate(56, 710)">
+    <rect x="0" y="0" width="600" height="315" rx="10" fill="#151a23" stroke="#2b3546" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#e6b85c" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="14" font-weight="700">03. ASYMMETRIC BLADE CROSS-SECTIONS</text>
+
+    <!-- Single-edged Reinforced Spine Wedge -->
+    <g transform="translate(145, 145)">
+      <path d="M -68,-14 L -68,14 L -26,14 Q -10,8 6,14 L 84,0 L 6,-14 Q -10,-8 -26,-14 Z"
+            fill="url(#gunmetalVert)" stroke="#cfd9e8" stroke-width="1.8"/>
+      <text x="0" y="54" text-anchor="middle" fill="#dde6f4" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="700">厚背单刃楔形截面</text>
+      <text x="0" y="74" text-anchor="middle" fill="#8b9ab0" font-family="Consolas, sans-serif" font-size="12">Thick Spine + Offset Fuller</text>
+    </g>
+
+    <!-- Clipped False Edge Tip Section -->
+    <g transform="translate(435, 145)">
+      <polygon points="-62,0 8,-14 74,0 8,14" fill="url(#gunmetalVert)" stroke="#cfd9e8" stroke-width="1.8"/>
+      <line x1="-62" y1="0" x2="74" y2="0" stroke="#161b23" stroke-width="1.1"/>
+      <text x="0" y="54" text-anchor="middle" fill="#dde6f4" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="700">远端反刃削尖截面</text>
+      <text x="0" y="74" text-anchor="middle" fill="#8b9ab0" font-family="Consolas, sans-serif" font-size="12">Asymmetric False-Edge Taper</text>
+    </g>
+
+    <g transform="translate(22, 248)" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="12" fill="#9fb0c7">
+      <text x="0" y="14">• 相比 Sword A：刃宽更收窄以控制总重，避免落入重剑/双手剑门槛。</text>
+      <text x="0" y="36">• Stage B 实测红线：若+12%–18%破坏单手操控，优先收缩刃长保合理性。</text>
+    </g>
+  </g>
+
+  <!-- Section 4: Magnified Knuckle-Bow Inset -->
+  <g transform="translate(690, 710)">
+    <rect x="0" y="0" width="1175" height="315" rx="10" fill="#151a23" stroke="#2b3546" stroke-width="1.4"/>
+    <text x="24" y="34" fill="#e6b85c" font-family="Consolas, Microsoft YaHei, sans-serif" font-size="14" font-weight="700">04. MAGNIFIED ASYMMETRIC KNUCKLE-BOW &amp; GRIP STUDY (2.0× 护弓与单手握柄特写)</text>
+    <clipPath id="clipB"><rect x="18" y="48" width="760" height="252" rx="6"/></clipPath>
+    <rect x="18" y="48" width="760" height="252" rx="6" fill="#0e1218" stroke="#242d3c"/>
+    <g clip-path="url(#clipB)">
+      
+    <g transform="translate(56,122) scale(1.42)" filter="url(#softShadow)">
+      <!-- Elongated Faceted Gothic Teardrop Counterweight Pommel -->
+      <g filter="url(#ironGrain)">
+        <path d="M 0,4 Q 12,-14 48,-17 L 88,-14 L 88,14 L 44,21 Q 10,18 0,4 Z"
+              fill="url(#gunmetalVert)" stroke="#11151c" stroke-width="2"/>
+        <path d="M 6,4 Q 28,-5 84,-4" fill="none" stroke="#9aa8bd" stroke-width="1.5" opacity="0.75"/>
+        <polygon points="36,-8 58,-9 64,0 56,9 36,8 28,0" fill="url(#tarnishBronze)" stroke="#14171f" stroke-width="1.2"/>
+      </g>
+
+      <!-- Strict 1H Slightly Contoured Muted Burgundy Leather Grip -->
+      <path d="M 86,-13 Q 160,-15 234,-15 L 236,15 Q 160,16 86,14 Z"
+            fill="url(#burgGrip)" stroke="#14090d" stroke-width="1.6"/>
+      <path d="M 94.0,-12 C 99.0,-4 99.0,4 95.0,13 L 101.0,13 C 105.0,4 105.0,-4 100.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 95.0,-10 C 99.0,-3 99.0,4 96.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 107.5,-12 C 112.5,-4 112.5,4 108.5,13 L 114.5,13 C 118.5,4 118.5,-4 113.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 108.5,-10 C 112.5,-3 112.5,4 109.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 121.0,-12 C 126.0,-4 126.0,4 122.0,13 L 128.0,13 C 132.0,4 132.0,-4 127.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 122.0,-10 C 126.0,-3 126.0,4 123.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 134.5,-12 C 139.5,-4 139.5,4 135.5,13 L 141.5,13 C 145.5,4 145.5,-4 140.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 135.5,-10 C 139.5,-3 139.5,4 136.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 148.0,-12 C 153.0,-4 153.0,4 149.0,13 L 155.0,13 C 159.0,4 159.0,-4 154.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 149.0,-10 C 153.0,-3 153.0,4 150.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 161.5,-12 C 166.5,-4 166.5,4 162.5,13 L 168.5,13 C 172.5,4 172.5,-4 167.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 162.5,-10 C 166.5,-3 166.5,4 163.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 175.0,-12 C 180.0,-4 180.0,4 176.0,13 L 182.0,13 C 186.0,4 186.0,-4 181.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 176.0,-10 C 180.0,-3 180.0,4 177.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 188.5,-12 C 193.5,-4 193.5,4 189.5,13 L 195.5,13 C 199.5,4 199.5,-4 194.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 189.5,-10 C 193.5,-3 193.5,4 190.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 202.0,-12 C 207.0,-4 207.0,4 203.0,13 L 209.0,13 C 213.0,4 213.0,-4 208.0,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 203.0,-10 C 207.0,-3 207.0,4 204.0,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/><path d="M 215.5,-12 C 220.5,-4 220.5,4 216.5,13 L 222.5,13 C 226.5,4 226.5,-4 221.5,-12 Z" fill="#210c12" opacity="0.72"/><path d="M 216.5,-10 C 220.5,-3 220.5,4 217.5,11" fill="none" stroke="#7d3647" stroke-width="1.2" opacity="0.55"/>
+      <rect x="85" y="-15" width="7" height="30" rx="2" fill="url(#gunmetalVert)" stroke="#11141c" stroke-width="1"/>
+      <rect x="225" y="-16" width="8" height="32" rx="2" fill="url(#gunmetalVert)" stroke="#11141c" stroke-width="1"/>
+
+      <!-- Slender Subtly-Curved Single-Edged Blade (Reinforced top spine, convex lower primary cutting edge) -->
+      <g filter="url(#ironGrain)">
+        <!-- Main curved blade body (subtly sweeping up ~26px near tip; clipped false edge top distal 18%) -->
+        <path d="M 256,-19
+                 Q 680,-22 1085,-38
+                 L 1170,-34 L 1320,-48
+                 Q 1130,-8 920,6
+                 Q 600,22 256,22 Z"
+              fill="url(#bladeCurvedFace)" stroke="#141820" stroke-width="1.4"/>
+        <!-- Reinforced darker faceted upper spine strip -->
+        <path d="M 256,-19 Q 680,-22 1085,-38 L 1080,-28 Q 680,-12 256,-9 Z"
+              fill="url(#spineDark)"/>
+        <!-- Clipped distal false-edge bevel highlight (top near tip) -->
+        <path d="M 1085,-38 L 1170,-34 L 1320,-48 L 1168,-26 L 1080,-28 Z"
+              fill="#8f9eb4" opacity="0.65"/>
+        <!-- Narrow offset fuller hugging upper spine -->
+        <path d="M 282,-7 Q 650,-9 965,-21 Q 982,-18 964,-13 Q 650,-1 282,1 Z"
+              fill="url(#fullerGrad)" stroke="#12161d" stroke-width="1"/>
+        <path d="M 285,0.5 Q 650,-1.5 960,-13.5" fill="none" stroke="#8b99af" stroke-width="1" opacity="0.6"/>
+        <!-- Primary Convex Honed Cutting Edge (Razor Silver Specular along lower curve) -->
+        <path d="M 256,21.2 Q 600,21.2 920,5.2 Q 1130,-8.8 1319,-47.8"
+              fill="none" stroke="#e9f0fa" stroke-width="2.1" opacity="0.95"/>
+        <path d="M 1086,-37.5 L 1170,-33.5 L 1319,-47.8"
+              fill="none" stroke="#cdd8e8" stroke-width="1.3" opacity="0.8"/>
+        <!-- Subtle weathering nicks -->
+        <path d="M 670,15 L 673,12 L 676,15 M 990,-1 L 993,-4 L 996,-1" fill="none" stroke="#11141a" stroke-width="1.2"/>
+        
+        <!-- Restrained offset lancet rib etch near forte -->
+        <g stroke="#9db0c9" stroke-width="1.05" fill="none" opacity="0.45">
+          <path d="M 278,-9 L 368,-10"/>
+          <path d="M 288,-3 L 350,-4 L 362,1 L 348,5 L 288,4 Z"/>
+          <line x1="305" y1="-3" x2="305" y2="5"/>
+          <line x1="326" y1="-3" x2="326" y2="5"/>
+        </g>
+        
+      </g>
+
+      <!-- Distinctive Asymmetrical Gothic Knuckle-Bow Guard (protects dominant fingers on +Y edge side) -->
+      <g filter="url(#ironGrain)">
+        <!-- Swept Gothic Knuckle-Bow Bar curving from ricasso under grip back to pommel neck -->
+        <path d="M 244,18
+                 C 258,72 222,94 156,92
+                 C 98,90 74,64 78,16
+                 L 92,16
+                 C 90,54 108,74 156,76
+                 C 208,78 236,60 226,18 Z"
+              fill="url(#gunmetalVert)" stroke="#101319" stroke-width="2"/>
+        <!-- Knuckle-bow lancet rib ridge & piercing -->
+        <path d="M 235,28 C 244,68 214,84 156,84 C 106,83 84,60 85,22"
+              fill="none" stroke="#a7b5ca" stroke-width="1.5" opacity="0.75"/>
+        <!-- Asymmetric decorative gothic lancet side-flange / knuckle shield -->
+        <path d="M 220,16 L 260,20 C 266,46 250,62 228,64 C 234,46 226,30 220,16 Z"
+              fill="url(#gunmetalHoriz)" stroke="#101319" stroke-width="1.6"/>
+        <ellipse cx="241" cy="40" rx="5" ry="11" fill="#101318" stroke="#7c8a9f" stroke-width="1"/>
+        <!-- Short crisp rear quillon spur on spine side (-Y) -->
+        <path d="M 228,-16 L 244,-18 L 266,-44 L 252,-54 L 236,-34 L 224,-18 Z"
+              fill="url(#gunmetalVert)" stroke="#101319" stroke-width="1.8"/>
+        <path d="M 236,-20 L 258,-46" stroke="#b3c1d4" stroke-width="1.3" opacity="0.75"/>
+        <!-- Central guard collar & forged gothic beak over ricasso -->
+        <path d="M 224,-22 L 256,-24 L 284,-14 L 264,0 L 282,16 L 254,25 L 224,22 Z"
+              fill="url(#gunmetalHoriz)" stroke="#101319" stroke-width="2"/>
+        <polygon points="234,-11 262,-7 262,8 234,11" fill="url(#tarnishBronze)" stroke="#14171f" stroke-width="1.2"/>
+      </g>
+    </g>
+    
+    </g>
+    <g transform="translate(804, 64)" font-family="Microsoft YaHei, sans-serif" font-size="13.5" fill="#cfd9e8">
+      <text x="0" y="16" fill="#e6b85c" font-weight="700">设计核心特征（单手高辨识异形）：</text>
+      <text x="0" y="46">• 不对称独立护弓：弧形锻铁护弓包裹主手四指，</text>
+      <text x="14" y="68">与 Sword A 十字护手在 64–96px 下即清晰可辨。</text>
+      <text x="0" y="98">• 单侧微弧切削刃：重心预期略前移，配以修长</text>
+      <text x="14" y="120">水滴配重球与护弓铁料拉回单手平衡带。</text>
+      <text x="0" y="150">• Stage B 重点压力测试：护弓对板甲手套间隙、</text>
+      <text x="14" y="172">单刃切线对齐与全连续轨迹地面净空（如实判定</text>
+      <text x="14" y="194">A 级或 B 级，绝不掩盖问题）。</text>
+      <text x="0" y="232" fill="#89a8d4" font-family="Consolas, sans-serif" font-size="12">Status: Candidate Master (Mass/CoM/MoI = null)</text>
+    </g>
+  </g>
+</svg>

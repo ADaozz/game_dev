@@ -1,0 +1,359 @@
+{
+  "schema_version": "2.1.0",
+  "generated_at": "2026-12-08T15:35:00+08:00",
+  "revision_note": "Revised per Gate R conditional approval (see REVISION_LOG.md): (1) RGB MAD strictly labeled as visual-change/visual-pause indicator, NOT internal game-logic Hitstop; (2) stream timestamp quantization precision (±8.33 ms) explicitly separated from manual phase-boundary annotation error (±16.7–50.0 ms); (3) visual VFX envelope, physical weapon motion sweep, and internal collision hitbox separated; (4) attack_context tags added (neutral_standalone / combo_mid_hit / combo_finisher / parry_counter) to prevent cross-state comparison; (5) attack_01 36-tick candidate corrected to pre_active_startup_ticks = 15 (250.0 ms before F05) and marked as one of three Stage B rhythm candidates (~500ms / 600ms / 700ms); (6) parry & forging decoupled into independent events and dynamic collision contact points.",
+  "logic_clock_hz": 60,
+  "tick_ms": 16.6667,
+  "measurement_methodology_notes": {
+    "stream_quantization_precision_ms": "±8.33 ms (±0.5f @ 60.00 fps) / ±8.34 ms (@ 59.94 fps)",
+    "manual_phase_boundary_error_ms": "±16.7 to ±50.0 ms (±1 to ±3 frames) depending on visual onset/recovery boundary clarity",
+    "rgb_mad_scope": "Observational pixel-change / visual-pause indicator ONLY; cannot directly verify internal engine logic Hitstop without engine logs or source access",
+    "hitbox_scope": "Video observation records visual VFX envelope and visible weapon silhouette only; internal game collision hitboxes are unverified"
+  },
+  "wiki_exact_published": {
+    "dead_cells": {
+      "source": "https://deadcells.wiki.gg/",
+      "timing_format": "Total (Windup + Lock + Cancellable) in seconds",
+      "weapons": [
+        {
+          "id": "rusty_sword",
+          "morphology": "light_1h_sword",
+          "combo_hits": 3,
+          "combo_duration_s": 0.69,
+          "hits": [
+            { "hit": 1, "context": "neutral_combo_starter", "total_s": 0.60, "windup_s": 0.10, "lock_s": 0.00, "cancellable_s": 0.50, "breach_bonus": 0.0 },
+            { "hit": 2, "context": "combo_mid_hit", "total_s": 0.10, "windup_s": 0.10, "lock_s": 0.00, "cancellable_s": 0.00, "breach_bonus": 0.5 },
+            { "hit": 3, "context": "combo_finisher", "total_s": 0.49, "windup_s": 0.24, "lock_s": 0.25, "cancellable_s": 0.00, "breach_bonus": 1.5 }
+          ]
+        },
+        {
+          "id": "balanced_blade",
+          "morphology": "fast_combo_1h_sword",
+          "combo_hits": 6,
+          "combo_duration_s": 1.46,
+          "hits": [
+            { "hit": 1, "context": "neutral_combo_starter", "total_s": 0.15, "windup_s": 0.10, "lock_s": 0.05, "cancellable_s": 0.00, "breach_bonus": -0.90 },
+            { "hit": 2, "context": "combo_mid_hit", "total_s": 0.25, "windup_s": 0.10, "lock_s": 0.15, "cancellable_s": 0.00, "breach_bonus": -0.90 },
+            { "hit": 3, "context": "combo_mid_hit", "total_s": 0.12, "windup_s": 0.07, "lock_s": 0.05, "cancellable_s": 0.00, "breach_bonus": -0.90 },
+            { "hit": 4, "context": "combo_mid_hit", "total_s": 0.22, "windup_s": 0.07, "lock_s": 0.15, "cancellable_s": 0.00, "breach_bonus": -0.75 },
+            { "hit": 5, "context": "combo_mid_hit", "total_s": 0.12, "windup_s": 0.07, "lock_s": 0.05, "cancellable_s": 0.00, "breach_bonus": -0.75 },
+            { "hit": 6, "context": "combo_finisher", "total_s": 0.60, "windup_s": 0.30, "lock_s": 0.30, "cancellable_s": 0.00, "breach_bonus": -0.50 }
+          ]
+        },
+        {
+          "id": "war_spear",
+          "morphology": "two_handed_polearm_spear",
+          "combo_hits": 3,
+          "combo_duration_s": 0.88,
+          "hits": [
+            { "hit": 1, "context": "neutral_combo_starter", "total_s": 0.38, "windup_s": 0.38, "lock_s": 0.00, "cancellable_s": 0.00, "breach_bonus": 2.0 },
+            { "hit": 2, "context": "combo_mid_hit", "total_s": 0.10, "windup_s": 0.10, "lock_s": 0.00, "cancellable_s": 0.00, "breach_bonus": 1.0 },
+            { "hit": 3, "context": "combo_finisher", "total_s": 0.40, "windup_s": 0.20, "lock_s": 0.20, "cancellable_s": 0.00, "breach_bonus": 1.0 }
+          ]
+        },
+        {
+          "id": "broadsword",
+          "morphology": "heavy_2h_broadsword",
+          "combo_hits": 3,
+          "combo_duration_s": 2.25,
+          "combo_persists_through_roll_parry": true,
+          "hits": [
+            { "hit": 1, "context": "neutral_combo_starter", "total_s": 0.60, "windup_s": 0.40, "lock_s": 0.20, "cancellable_s": 0.00, "breach_bonus": 1.00 },
+            { "hit": 2, "context": "combo_mid_hit", "total_s": 0.75, "windup_s": 0.50, "lock_s": 0.25, "cancellable_s": 0.00, "breach_bonus": 0.25 },
+            { "hit": 3, "context": "combo_finisher", "total_s": 0.90, "windup_s": 0.50, "lock_s": 0.40, "cancellable_s": 0.00, "breach_bonus": -0.50 }
+          ]
+        }
+      ],
+      "shields": {
+        "hold_block_startup_s": 0.37,
+        "hold_auto_parry_window_s": 0.20,
+        "tap_parry_active_window_s": null,
+        "tap_parry_active_window_note": "Not numerically published on deadcells.wiki.gg/wiki/Shields",
+        "whiff_parry_lockout_s": 0.60,
+        "standard_block_absorption_pct": 75,
+        "parry_damage_taken_pct": 0,
+        "parry_resets_cooldown": true,
+        "cudgel_block_stun_s": 3.5,
+        "cudgel_parry_stun_s": 5.5,
+        "breach_tier1_stun_s": 1.4
+      }
+    }
+  },
+  "ffprobe_1080p60_visual_observations": [
+    {
+      "contact_sheet": "CS-01",
+      "game": "Dead Cells",
+      "weapon": "Broadsword (Heavy 2H — Hit 2)",
+      "attack_context": "combo_mid_hit",
+      "source_url": "https://www.youtube.com/watch?v=lK0oNt-1M-E",
+      "verified_stream": "1920x1080 @ 59.94 fps (h264)",
+      "clip_section": "0:53-0:56",
+      "ref_frame": 70,
+      "stream_quantization_error_ms": "±8.34 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.4 ms (±1–2 frames on Hit 1->2 transition and recovery settle)",
+      "events": {
+        "ready_hit1_end": { "frame": 70, "delta_ms": 0.0, "visual_mad": 0.0 },
+        "anticipation_draw": { "frame": 76, "delta_ms": 100.1, "visual_mad": 6.75 },
+        "peak_windup_ground_crouch": { "frame": 88, "delta_ms": 300.3, "visual_mad": 4.94 },
+        "active_visual_impact_854_crit": { "frame": 94, "delta_ms": 400.4, "visual_mad": 21.47 },
+        "visual_pause_dip": { "frame": 97, "delta_ms": 450.5, "visual_mad": 2.81, "note": "Visual-change dip indicator only; not direct proof of internal logic hitstop duration" },
+        "release_hitflash_blood": { "frame": 100, "delta_ms": 500.5, "visual_mad": 11.35 },
+        "over_shoulder_follow_through": { "frame": 106, "delta_ms": 600.6, "visual_mad": 6.84 },
+        "recovery_stance": { "frame": 118, "delta_ms": 800.8, "visual_mad": 4.96 }
+      },
+      "cycle_summary": "Combo mid-hit (Hit 2) visual cycle ~750–800 ms; consistent in order of magnitude with Wiki Hit 2 = 0.75 s."
+    },
+    {
+      "contact_sheet": "CS-02",
+      "game": "Dead Cells",
+      "weapon": "Ice Shield Parry (Silhouette Occlusion Study)",
+      "attack_context": "defensive_parry_reaction",
+      "source_url": "https://www.youtube.com/watch?v=rTZYjQ5rXP8",
+      "verified_stream": "1920x1080 @ 59.94 fps (h264)",
+      "clip_section": "2:11-2:15",
+      "ref_frame": 149,
+      "stream_quantization_error_ms": "±8.34 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.4 ms",
+      "events": {
+        "telegraph_realtime_resume": { "frame": 149, "delta_ms": 0.0, "visual_mad": 1.68 },
+        "enemy_lunge": { "frame": 152, "delta_ms": 50.1, "visual_mad": 2.91 },
+        "pre_contact_zero_vfx_gate": { "frame": 158, "delta_ms": 150.1, "visual_mad": 2.56 },
+        "parry_contact_dome_eruption": { "frame": 161, "delta_ms": 200.2, "visual_mad": 8.81 },
+        "parry_visual_pause_dome_hold": { "frame": 167, "delta_ms": 300.3, "visual_mad": 5.77 },
+        "dome_crack_text": { "frame": 176, "delta_ms": 450.4, "visual_mad": 20.61 },
+        "shockwave_crescent": { "frame": 182, "delta_ms": 550.5, "visual_mad": 25.87 },
+        "recovery_stance": { "frame": 194, "delta_ms": 750.7, "visual_mad": 11.16 }
+      }
+    },
+    {
+      "contact_sheet": "CS-03A",
+      "game": "Hades",
+      "weapon": "Stygian Blade (Standard 1H Aspect)",
+      "attack_context": "neutral_standalone_or_combo_starter",
+      "source_url": "https://www.youtube.com/watch?v=k-pFhv3ucmg",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "1:24-1:28",
+      "ref_frame": 108,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms",
+      "events": {
+        "ready": { "frame": 108, "delta_ms": 0.0, "visual_mad": 20.93 },
+        "windup_1h_draw": { "frame": 110, "delta_ms": 33.3, "visual_mad": 21.29 },
+        "lunge_accel": { "frame": 118, "delta_ms": 166.7, "visual_mad": 20.96 },
+        "active_visual_impact_20dmg": { "frame": 120, "delta_ms": 200.0, "visual_mad": 22.36 },
+        "visual_vfx_arc_1_3_tiles": { "frame": 124, "delta_ms": 266.7, "visual_mad": 1.36, "note": "Visual VFX arc width (~1.3 tiles); internal hitbox unverified" },
+        "follow_through": { "frame": 128, "delta_ms": 333.3, "visual_mad": 21.41 }
+      },
+      "missing_data_note": "Creator pauses video at f=132 (MAD=0.0); recovery after f=128 unmeasured."
+    },
+    {
+      "contact_sheet": "CS-03B",
+      "game": "Hades",
+      "weapon": "Stygian Blade (Aspect of Arthur 2H — Swing 1 Post-Impact to Recovery)",
+      "attack_context": "neutral_combo_starter_post_impact_segment",
+      "source_url": "https://www.youtube.com/watch?v=k-pFhv3ucmg",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "10:53-10:54",
+      "ref_frame": 0,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms (pre-impact startup precedes clip start)",
+      "events": {
+        "impact_start_80dmg": { "frame": 0, "delta_ms": 0.0, "visual_mad": 0.0 },
+        "black_ink_smear_start": { "frame": 2, "delta_ms": 33.3, "visual_mad": 9.39 },
+        "black_ink_peak_2_5_tiles": { "frame": 10, "delta_ms": 166.7, "visual_mad": 9.67 },
+        "white_inversion_visual_pause": { "frame": 14, "delta_ms": 233.3, "visual_mad": 0.06 },
+        "hollow_decay_lines": { "frame": 20, "delta_ms": 333.3, "visual_mad": 15.46 },
+        "full_standing_recovery": { "frame": 32, "delta_ms": 533.3, "visual_mad": 1.07 }
+      }
+    },
+    {
+      "contact_sheet": "CS-03C",
+      "game": "Hades",
+      "weapon": "Stygian Blade (Aspect of Arthur 2H — Swing 3 Finisher)",
+      "attack_context": "combo_finisher",
+      "source_url": "https://www.youtube.com/watch?v=k-pFhv3ucmg",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "10:55-10:56",
+      "ref_frame": 164,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±50.0 ms (Hit 2->3 blend onset visually gradual)",
+      "events": {
+        "hit2_to_hit3_transition": { "frame": 164, "delta_ms": 0.0, "visual_mad": 0.43 },
+        "deep_2h_shoulder_pull_dust": { "frame": 170, "delta_ms": 100.0, "visual_mad": 0.02 },
+        "peak_coiled_torque": { "frame": 172, "delta_ms": 133.4, "visual_mad": 2.26 },
+        "hit3_black_ink_cleave_200dmg": { "frame": 174, "delta_ms": 166.7, "visual_mad": 11.89 },
+        "half_inversion_split": { "frame": 178, "delta_ms": 233.4, "visual_mad": 0.07 },
+        "visual_vfx_220deg_white_cleave_2_8_tiles": { "frame": 180, "delta_ms": 266.7, "visual_mad": 0.02 }
+      },
+      "missing_data_note": "Creator freezes video at f=182; Swing 3 recovery unmeasured."
+    },
+    {
+      "contact_sheet": "CS-04A",
+      "game": "Blasphemous II",
+      "weapon": "Ruego al Alba (Balanced Gothic 1H Sword — Hit 2)",
+      "attack_context": "combo_mid_hit",
+      "source_url": "https://www.youtube.com/watch?v=DOfB48tK7qk",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "0:23-0:26",
+      "ref_frame": 68,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms (±1–2f); NOT directly comparable to neutral-initiated Veredicto",
+      "events": {
+        "ready_approach": { "frame": 68, "delta_ms": 0.0, "visual_mad": 0.0 },
+        "crouch_coil": { "frame": 72, "delta_ms": 66.7, "visual_mad": 1.99 },
+        "shoulder_horizontal_windup": { "frame": 76, "delta_ms": 133.4, "visual_mad": 3.12 },
+        "contact_white_flash": { "frame": 80, "delta_ms": 200.0, "visual_mad": 24.05 },
+        "peak_slash_gold_needle": { "frame": 82, "delta_ms": 233.4, "visual_mad": 36.33 },
+        "visual_pause_mid": { "frame": 86, "delta_ms": 300.0, "visual_mad": 0.69 },
+        "visual_pause_end": { "frame": 90, "delta_ms": 366.7, "visual_mad": 0.10 },
+        "follow_through_retract": { "frame": 94, "delta_ms": 433.4, "visual_mad": 6.13 }
+      },
+      "observed_visual_pause_window": "6–8 video frames (100–133 ms) of near-zero pixel change (MAD 0.69 -> 0.10 across f=084..090); observational visual pause only, internal game-logic hitstop ticks unverified."
+    },
+    {
+      "contact_sheet": "CS-04B",
+      "game": "Blasphemous II",
+      "weapon": "Ruego al Alba (Balanced Gothic 1H Sword — Hit 3)",
+      "attack_context": "combo_finisher",
+      "source_url": "https://www.youtube.com/watch?v=DOfB48tK7qk",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "0:23-0:26",
+      "ref_frame": 102,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms",
+      "events": {
+        "hit3_high_shoulder_windup": { "frame": 102, "delta_ms": 0.0, "visual_mad": 3.09 },
+        "overhead_cleave_peak": { "frame": 108, "delta_ms": 100.0, "visual_mad": 45.68 },
+        "arc_dissipation_lunge": { "frame": 122, "delta_ms": 333.3, "visual_mad": 4.88 },
+        "upright_standing_recovery": { "frame": 134, "delta_ms": 533.3, "visual_mad": 0.02 }
+      }
+    },
+    {
+      "contact_sheet": "CS-05",
+      "game": "Blasphemous II",
+      "weapon": "Veredicto (Extreme Head-Heavy War Censer)",
+      "attack_context": "neutral_standalone_heavy_attack",
+      "source_url": "https://www.youtube.com/watch?v=ZbgVW7wGHP8",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "0:34-0:37",
+      "ref_frame": 64,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms; neutral-initiated attack — do NOT compute raw multiplier ratios against combo mid-hit CS-04A",
+      "events": {
+        "wide_2h_grip_ready": { "frame": 64, "delta_ms": 0.0, "visual_mad": 0.0 },
+        "gravity_drop_start": { "frame": 70, "delta_ms": 100.0, "visual_mad": 3.54 },
+        "pendulum_bottom": { "frame": 74, "delta_ms": 166.6, "visual_mad": 0.98 },
+        "rear_torque_lift": { "frame": 84, "delta_ms": 333.3, "visual_mad": 1.41 },
+        "peak_single_toe_back_arch": { "frame": 90, "delta_ms": 433.3, "visual_mad": 3.66 },
+        "overhead_200deg_smash": { "frame": 94, "delta_ms": 500.0, "visual_mad": 12.15 },
+        "ground_shockwave_white_flash": { "frame": 98, "delta_ms": 566.6, "visual_mad": 43.64 },
+        "heavy_ground_drag_inertia": { "frame": 108, "delta_ms": 733.3, "visual_mad": 4.20 }
+      },
+      "missing_data_note": "Official Team17 trailer cuts at f=116 (+866.7 ms); upright standing recovery unmeasured."
+    },
+    {
+      "contact_sheet": "CS-06",
+      "game": "Blasphemous II",
+      "weapon": "Sarmiento & Centella (Rapier & Dagger)",
+      "attack_context": "parry_counter_thrust",
+      "source_url": "https://www.youtube.com/watch?v=yh_rt-Fky0Y",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "0:38-0:42",
+      "ref_frame": 94,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms",
+      "events": {
+        "incoming_strike": { "frame": 94, "delta_ms": 0.0, "visual_mad": 0.0 },
+        "dual_blade_cyan_cross_contact": { "frame": 97, "delta_ms": 50.0, "visual_mad": 17.04 },
+        "parry_starburst_visual_pause": { "frame": 106, "delta_ms": 200.0, "visual_mad": 21.24 },
+        "crossed_overhead_deflection": { "frame": 118, "delta_ms": 400.0, "visual_mad": 2.62 },
+        "dash_through_blur": { "frame": 130, "delta_ms": 600.0, "visual_mad": 3.47 },
+        "linear_piercing_beam_zero_arc": { "frame": 136, "delta_ms": 700.0, "visual_mad": 0.06 },
+        "locked_arm_fencing_lunge": { "frame": 148, "delta_ms": 900.0, "visual_mad": 2.50 },
+        "narrow_asymmetric_stance_recovery": { "frame": 178, "delta_ms": 1400.0, "visual_mad": 0.01 }
+      }
+    },
+    {
+      "contact_sheet": "CS-07A",
+      "game": "Blasphemous II",
+      "weapon": "Ruego al Alba (Sword Parry, Localized Ward & ~14px Recoil Slide)",
+      "attack_context": "defensive_parry_reaction",
+      "source_url": "https://www.youtube.com/watch?v=V4qydQrgbu8",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "3:28-3:32",
+      "ref_frame": 75,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms",
+      "events": {
+        "ready_enemy_windup": { "frame": 75, "delta_ms": 0.0, "visual_mad": 0.02 },
+        "chest_50deg_guard_raise": { "frame": 81, "delta_ms": 100.0, "visual_mad": 6.59 },
+        "localized_front_plane_ward": { "frame": 84, "delta_ms": 150.0, "visual_mad": 0.16 },
+        "visual_pause_red_crack": { "frame": 99, "delta_ms": 400.0, "visual_mad": 5.86 },
+        "white_spikes_14px_foot_slide": { "frame": 114, "delta_ms": 650.0, "visual_mad": 8.19 },
+        "teal_blade_discharge": { "frame": 123, "delta_ms": 800.0, "visual_mad": 1.96 },
+        "recoil_brake": { "frame": 132, "delta_ms": 950.0, "visual_mad": 1.70 },
+        "neutral_recovery": { "frame": 141, "delta_ms": 1100.0, "visual_mad": 0.02 }
+      }
+    },
+    {
+      "contact_sheet": "CS-07B",
+      "game": "Hollow Knight",
+      "weapon": "Pure Nail (Radiant Pure Vessel Nail-on-Nail Clash — Supplementary 1080p60)",
+      "attack_context": "active_slash_weapon_clash",
+      "source_url": "https://www.youtube.com/watch?v=QuNjs4bMO9I",
+      "verified_stream": "1920x1080 @ 60.00 fps (h264)",
+      "clip_section": "0:14-0:20",
+      "ref_frame": 277,
+      "stream_quantization_error_ms": "±8.33 ms",
+      "manual_phase_annotation_error_ms": "±16.7 to ±33.3 ms",
+      "events": {
+        "boss_slash_onset": { "frame": 277, "delta_ms": 0.0, "visual_mad": 8.35 },
+        "visual_pause_clash": { "frame": 286, "delta_ms": 150.0, "visual_mad": 0.03 },
+        "razor_white_contact_x_sparks": { "frame": 304, "delta_ms": 450.0, "visual_mad": 0.09 },
+        "clash_recoil_release": { "frame": 322, "delta_ms": 750.0, "visual_mad": 24.71 }
+      }
+    }
+  ],
+  "stage_b_candidate_timing_hypotheses": {
+    "status": "UNVERIFIED_CANDIDATE_FOR_STAGE_B_EXPERIMENTS",
+    "note": "Conceptual direction approved at Gate R; exact cadence, arc angle, and frame picks MUST be determined experimentally in Stage B Blender motion tests across ~500ms, ~600ms, and ~700ms candidates. Do NOT pre-lock ±1 tick adaptation limits.",
+    "animation_family": "sword_1h_balanced",
+    "rhythm_candidates_ms": [500, 600, 700],
+    "example_600ms_candidate_attack_01": {
+      "art_frame_count": 12,
+      "total_logic_ticks_60hz": 36,
+      "total_duration_ms_excluding_dynamic_hitstop": 600.0,
+      "anticipation_coil_ticks_F00_to_F03": 13,
+      "anticipation_coil_ms_F00_to_F03": 216.7,
+      "total_pre_active_startup_ticks_before_F05": 15,
+      "total_pre_active_startup_ms_before_F05": 250.0,
+      "active_window_ticks_F05_to_F07": 6,
+      "active_window_ms_F05_to_F07": 100.0,
+      "follow_through_ticks_F08_to_F09": 7,
+      "recovery_ticks_F10_to_F11": 8,
+      "frames": [
+        { "frame": "F00", "phase": "ready_pose", "duration_ticks": 2, "duration_ms": 33.3 },
+        { "frame": "F01", "phase": "anticipation_start", "duration_ticks": 3, "duration_ms": 50.0 },
+        { "frame": "F02", "phase": "anticipation_draw", "duration_ticks": 4, "duration_ms": 66.7 },
+        { "frame": "F03", "phase": "anticipation_peak_hold", "duration_ticks": 4, "duration_ms": 66.7 },
+        { "frame": "F04", "phase": "weight_transfer_accel_pre_active", "duration_ticks": 2, "duration_ms": 33.3 },
+        { "frame": "F05", "phase": "active_strike_entry", "duration_ticks": 2, "duration_ms": 33.3 },
+        { "frame": "F06", "phase": "active_strike_peak", "duration_ticks": 2, "duration_ms": 33.3 },
+        { "frame": "F07", "phase": "active_strike_exit", "duration_ticks": 2, "duration_ms": 33.3 },
+        { "frame": "F08", "phase": "follow_through_overshoot", "duration_ticks": 3, "duration_ms": 50.0 },
+        { "frame": "F09", "phase": "follow_through_brake", "duration_ticks": 4, "duration_ms": 66.7 },
+        { "frame": "F10", "phase": "recovery_cancel_open", "duration_ticks": 4, "duration_ms": 66.7 },
+        { "frame": "F11", "phase": "return_to_stance", "duration_ticks": 4, "duration_ms": 66.7 }
+      ]
+    },
+    "candidate_perfect_parry_8f_architecture": {
+      "art_frame_count": 8,
+      "active_guard_window_independent_from_perfect_parry_window": true,
+      "hold_guard_maintains_perfect_parry": false,
+      "perfect_parry_and_forging_are_distinct_events": true,
+      "contact_point_source": "dynamic_combat_collision_event (NEVER hardcoded mid-blade)",
+      "formal_balance_numbers_status": "DEFERRED_TO_GAMEPLAY_DESIGN (do not invent or override)",
+      "substates": ["guard_raise (P00-P01)", "guard_hold_loop (P02 — normal guard only, finite perfect parry window expires)", "event_driven_contact_and_recovery (P03-P07 triggered on parry contact event; forging VFX conditionally triggered by separate forging_success event)"]
+    }
+  }
+}

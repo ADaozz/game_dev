@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Combat Art Benchmark 01 — Stage A / Gate A 视觉母版与规范总览</title>
+<style>
+  :root { --bg:#0d1117; --p1:#161b22; --p2:#1d2430; --bd:#2f394a; --tx:#e6edf3; --mt:#9aa8bc; --gold:#f0b429; --acc:#58a6ff; --red:#f28b82; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--tx); line-height:1.6; }
+  .wrap { max-width:1400px; margin:0 auto; padding:28px 24px 64px; }
+  header { background:linear-gradient(135deg,#151b24,#1d2536); border:1px solid var(--bd); border-radius:14px; padding:26px 28px; margin-bottom:24px; }
+  h1 { margin:0 0 8px; font-size:26px; }
+  .sub { margin:0 0 14px; color:var(--mt); font-size:14px; }
+  .banner-warn { background:rgba(160,45,45,.22); border:1px solid rgba(242,139,130,.5); color:#ffd6d2; padding:10px 14px; border-radius:8px; font-size:13.5px; margin-top:12px; }
+  .links { display:flex; flex-wrap:wrap; gap:9px; margin-top:14px; }
+  .links a { color:var(--acc); text-decoration:none; background:rgba(88,166,255,.1); border:1px solid rgba(88,166,255,.32); padding:5px 11px; border-radius:7px; font-size:13px; }
+  .links a:hover { background:rgba(88,166,255,.22); }
+  .card { background:var(--p1); border:1px solid var(--bd); border-radius:12px; padding:16px 18px; margin-bottom:22px; }
+  .chead { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; align-items:center; margin-bottom:8px; }
+  .badge { background:rgba(240,180,41,.14); border:1px solid rgba(240,180,41,.42); color:var(--gold); font-weight:700; font-size:13.5px; padding:3px 11px; border-radius:999px; }
+  .dim { color:var(--mt); font-size:12.5px; font-family:Consolas,monospace; }
+  .desc { margin:4px 0 12px; font-size:14px; color:#d3dce8; }
+  .img-box { display:block; border-radius:8px; overflow:hidden; border:1px solid var(--bd); background:#090c10; cursor:zoom-in; text-align:center; }
+  .img-box img { max-width:100%; max-height:780px; width:auto; height:auto; display:block; margin:0 auto; }
+  code { background:rgba(110,118,129,.22); padding:1px 5px; border-radius:4px; font-family:Consolas,monospace; font-size:12px; }
+  .lb { display:none; position:fixed; inset:0; background:rgba(5,8,13,.94); z-index:9999; padding:24px; flex-direction:column; align-items:center; justify-content:center; }
+  .lb.open { display:flex; }
+  .lb img { max-width:96vw; max-height:86vh; border:1px solid var(--bd); border-radius:8px; }
+  .lb .cap { margin-top:10px; font-size:14px; color:var(--tx); }
+  .lb .x { position:fixed; top:16px; right:24px; background:rgba(255,255,255,.12); color:#fff; border:none; border-radius:50%; width:42px; height:42px; font-size:26px; cursor:pointer; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Combat Art Benchmark 01 — Stage A / Gate A 艺术母版与工程规范图文总览</h1>
+    <p class="sub">原创暗黑哥特游侠骑士（参考狂战士铠甲骨架） · 双原创单手剑（Sword A / Sword B） · 64px/80px/96px 独立像素绘制 · 三级兼容与 Stage B 实验预案</p>
+    <div class="banner-warn">
+      <strong>Gate A 范围与阻塞声明：</strong>本轮严格停止于 Gate A（未制作完整 12 帧攻击动画与批量武器帧）；Cathedral V7 / CAM B / Mode C 本地 Godot 工程尚未挂载，<code>64px/80px/96px</code> 实机比例测试如实记录为阻塞项，绝不伪造实机截图。
+    </div>
+    <div class="links">
+      <a href="STAGE_A_GATE_A_REPORT.md">Gate A 验收总报告 (MD)</a>
+      <a href="ASSET_PROVENANCE_AND_PROMPTS.md">来源、提示词与源文件清册 (MD)</a>
+      <a href="specs/weapon_profile_sword_a.yaml">Sword A Profile (YAML)</a>
+      <a href="specs/weapon_profile_sword_b.yaml">Sword B Profile (YAML)</a>
+      <a href="specs/WEAPON_ANIMATION_FAMILY_SPEC.md">三级动作兼容规范 (MD)</a>
+      <a href="specs/STAGE_B_MOTION_EXPERIMENT_PLAN.md">Stage B 动作实验预案 (MD)</a>
+      <a href="specs/PARRY_AND_FORGING_MECHANICS_SPEC.md">格挡与锻造事件规范 (MD)</a>
+      <a href="../research/combat/REVISION_LOG.md">Gate R 七项修订日志 (MD)</a>
+    </div>
+  </header>
+  
+    <article class="card">
+      <div class="chead"><span class="badge">A1 · 骑士原创角色英雄母版</span><span class="dim">1122×1402 px · <code>character/knight_art_master_hero.png</code></span></div>
+      <p class="desc">参考《剑风传奇》狂战士铠甲之锐利叠层暗铁板甲、掠翼尖盔与残破大披风骨架，100% 原创暗黑哥特游侠骑士；哑光风化古旧锻铁 + 选择性冷银锐边 + 暗酒红破旧披风 + 锁甲关节活动槽。</p>
+      <a href="character/knight_art_master_hero.png" target="_blank" class="img-box" onclick="openLB(event, 'character/knight_art_master_hero.png', `A1 · 骑士原创角色英雄母版`)">
+        <img src="character/knight_art_master_hero.png" alt="A1 · 骑士原创角色英雄母版" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A1 · 正面 / 侧面 / 背面 / 固定游戏镜头（3/4）四视图</span><span class="dim">1672×941 px · <code>character/knight_turnaround_4views.png</code></span></div>
+      <p class="desc">基于英雄母版严格锁图生成四视图：正面/侧面/背面/固定镜头战斗视角完全统一，披风后摆不干涉右持剑臂，全关节活动槽位清晰。</p>
+      <a href="character/knight_turnaround_4views.png" target="_blank" class="img-box" onclick="openLB(event, 'character/knight_turnaround_4views.png', `A1 · 正面 / 侧面 / 背面 / 固定游戏镜头（3/4）四视图`)">
+        <img src="character/knight_turnaround_4views.png" alt="A1 · 正面 / 侧面 / 背面 / 固定游戏镜头（3/4）四视图" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A1 · 关节活动度（ROM）专项工程标注</span><span class="dim">1672×1258 px · <code>character/knight_joint_rom_annotations.png</code></span></div>
+      <p class="desc">逐项核验肩甲（右肩 4 片缩进叠层防穿盔）、肘甲（内肘暗锁甲）、腕甲（锥形护腕留屈伸间隙）、腰甲（分片裙甲+开衩布裙）与腿甲（膝后锁甲+尖头甲靴）的实战活动范围。</p>
+      <a href="character/knight_joint_rom_annotations.png" target="_blank" class="img-box" onclick="openLB(event, 'character/knight_joint_rom_annotations.png', `A1 · 关节活动度（ROM）专项工程标注`)">
+        <img src="character/knight_joint_rom_annotations.png" alt="A1 · 关节活动度（ROM）专项工程标注" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A2 · 64px / 80px / 96px 独立像素绘制对照总板</span><span class="dim">1920×1520 px · <code>pixel_scale_study/pixel_scale_comparison_64_80_96.png</code></span></div>
+      <p class="desc">三档分别独立绘制像素簇并锁定 17 色暗黑哥特 HD-2D 调色板（零单图机械缩放、零统一纯黑描边）。初选推荐 80px（96px 高精备选）；Cathedral V7 实机验证阻塞项已明确标注，绝不伪造实机截图。</p>
+      <a href="pixel_scale_study/pixel_scale_comparison_64_80_96.png" target="_blank" class="img-box" onclick="openLB(event, 'pixel_scale_study/pixel_scale_comparison_64_80_96.png', `A2 · 64px / 80px / 96px 独立像素绘制对照总板`)">
+        <img src="pixel_scale_study/pixel_scale_comparison_64_80_96.png" alt="A2 · 64px / 80px / 96px 独立像素绘制对照总板" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A3 · Sword A（忏悔十字骑士直剑）工程技术母版</span><span class="dim">1920×1080 px · <code>weapons/sword_a_penitent_arming_master.png</code></span></div>
+      <p class="desc">对称双开刃直剑 + 中央深血槽 + 微下弯对称十字护手 + 严格单手暗红缠皮握柄 + 八角配重球。附可编辑 .svg 源码与截面/厚度侧视。</p>
+      <a href="weapons/sword_a_penitent_arming_master.png" target="_blank" class="img-box" onclick="openLB(event, 'weapons/sword_a_penitent_arming_master.png', `A3 · Sword A（忏悔十字骑士直剑）工程技术母版`)">
+        <img src="weapons/sword_a_penitent_arming_master.png" alt="A3 · Sword A（忏悔十字骑士直剑）工程技术母版" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A3 · Sword B（修长微弧不对称护弓教会战剑）工程技术母版</span><span class="dim">1920×1080 px · <code>weapons/sword_b_ecclesiastical_warsword_master.png</code></span></div>
+      <p class="desc">修长微弧单侧主切削刃 + 强化厚背与贴背窄血槽 + 独立不对称哥特护弓与短后护刺 + 严格单手握柄 + 水滴配重球（+12%–18% 刃长仅作候选）。附可编辑 .svg 源码。</p>
+      <a href="weapons/sword_b_ecclesiastical_warsword_master.png" target="_blank" class="img-box" onclick="openLB(event, 'weapons/sword_b_ecclesiastical_warsword_master.png', `A3 · Sword B（修长微弧不对称护弓教会战剑）工程技术母版`)">
+        <img src="weapons/sword_b_ecclesiastical_warsword_master.png" alt="A3 · Sword B（修长微弧不对称护弓教会战剑）工程技术母版" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A3 · 双剑写实概念同框材质母版</span><span class="dim">1672×941 px · <code>weapons/dual_weapons_painted_concept.png</code></span></div>
+      <p class="desc">基于双剑工程蓝图锁图渲染的写实锻铁质感同框对照，单手握柄中心垂直对齐，古旧冷钢、微损与暗酒红缠柄语言高度统一。</p>
+      <a href="weapons/dual_weapons_painted_concept.png" target="_blank" class="img-box" onclick="openLB(event, 'weapons/dual_weapons_painted_concept.png', `A3 · 双剑写实概念同框材质母版`)">
+        <img src="weapons/dual_weapons_painted_concept.png" alt="A3 · 双剑写实概念同框材质母版" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A3 · 双武器 1:1 握持对齐结构、动态格挡区与血液/锻造分析图</span><span class="dim">1920×1080 px · <code>weapons/dual_weapons_structure_and_grip_analysis.png</code></span></div>
+      <p class="desc">对齐 WeaponSocket 掌心握持原点，明确标出合法动态格挡接触区间（严禁写死剑刃中部）、非对称 vs 对称血液附着区及锻造热传导允许区。</p>
+      <a href="weapons/dual_weapons_structure_and_grip_analysis.png" target="_blank" class="img-box" onclick="openLB(event, 'weapons/dual_weapons_structure_and_grip_analysis.png', `A3 · 双武器 1:1 握持对齐结构、动态格挡区与血液/锻造分析图`)">
+        <img src="weapons/dual_weapons_structure_and_grip_analysis.png" alt="A3 · 双武器 1:1 握持对齐结构、动态格挡区与血液/锻造分析图" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">A3 / Gate A · 双武器与骑士实际持握组合图（含手套特写）</span><span class="dim">1672×941 px · <code>combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png</code></span></div>
+      <p class="desc">1:1 同姿态对照骑士单手持握 Sword A 与 Sword B，左上/右上特写清晰检验右板甲手套握持十字护手与嵌套进不对称护弓时的单手间隙与零穿模表现。</p>
+      <a href="combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png" target="_blank" class="img-box" onclick="openLB(event, 'combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png', `A3 / Gate A · 双武器与骑士实际持握组合图（含手套特写）`)">
+        <img src="combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png" alt="A3 / Gate A · 双武器与骑士实际持握组合图（含手套特写）" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">Gate A · 待机 / 蓄力 / 斜下挥砍 / 格挡 四关键姿态对比</span><span class="dim">1672×941 px · <code>combinations_and_poses/combat_key_poses_4state_comparison.png</code></span></div>
+      <p class="desc">固定斜视角 4 态 × 双剑同框验证（无剑气、无 Bloom、无光穹），同时如实检出 Sword B 在高位蓄力概念图中的单刃朝向待 Stage B Blender Rig 严格锁定。</p>
+      <a href="combinations_and_poses/combat_key_poses_4state_comparison.png" target="_blank" class="img-box" onclick="openLB(event, 'combinations_and_poses/combat_key_poses_4state_comparison.png', `Gate A · 待机 / 蓄力 / 斜下挥砍 / 格挡 四关键姿态对比`)">
+        <img src="combinations_and_poses/combat_key_poses_4state_comparison.png" alt="Gate A · 待机 / 蓄力 / 斜下挥砍 / 格挡 四关键姿态对比" loading="lazy"/>
+      </a>
+    </article>
+    
+    <article class="card">
+      <div class="chead"><span class="badge">Gate A · 四关键姿态纯剪影可读性检验</span><span class="dim">1672×1177 px · <code>combinations_and_poses/combat_key_poses_silhouette_check.png</code></span></div>
+      <p class="desc">去除一切光照与材质信息后的纯剪影对比，证实头盔双翼、不对称披风、弓步重心及 Sword A vs Sword B 轮廓在固定镜头下瞬时可辨。</p>
+      <a href="combinations_and_poses/combat_key_poses_silhouette_check.png" target="_blank" class="img-box" onclick="openLB(event, 'combinations_and_poses/combat_key_poses_silhouette_check.png', `Gate A · 四关键姿态纯剪影可读性检验`)">
+        <img src="combinations_and_poses/combat_key_poses_silhouette_check.png" alt="Gate A · 四关键姿态纯剪影可读性检验" loading="lazy"/>
+      </a>
+    </article>
+    
+</div>
+<div class="lb" id="lb" onclick="closeLB()">
+  <button class="x" onclick="closeLB()">&times;</button>
+  <img id="lb-img" src="" alt="" onclick="event.stopPropagation()"/>
+  <div class="cap" id="lb-cap"></div>
+</div>
+<script>
+function openLB(e, src, cap) { e.preventDefault(); document.getElementById('lb-img').src=src; document.getElementById('lb-cap').textContent=cap; document.getElementById('lb').classList.add('open'); }
+function closeLB() { document.getElementById('lb').classList.remove('open'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLB(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+Use your built-in image_gen tool (NOT scripts, NOT vector/SVG) to generate ONE clean, production-grade 4-view character orthographic turnaround & fixed-camera reference sheet strictly preserving the EXACT character design from the attached reference image (knight_art_master_hero.png), then copy the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/stage_a/character/knight_turnaround_4views.png
+
+IMPORTANT: Reply with the exact saved file path once copied. Do not modify any other files.
+
+IMAGE GENERATION BRIEF (16:9 WIDE HORIZONTAL SHEET, 4 FULL-BODY VIEWS SIDE BY SIDE AT IDENTICAL GROUND LINE):
+- STRICT IDENTITY LOCK TO ATTACHED IMAGE: Keep the EXACT same weathered dark gunmetal overlapping fluted rib-lame plate armor, the EXACT same swept-back twin-finned razor-faceted gothic war helm with dark horizontal visor slit and chevron jaw-bevor, the EXACT same tall asymmetrical sweeping multi-lame left shoulder pauldron with dark-iron trefoil clasp and tattered muted deep burgundy cloak, the EXACT same sleeker telescoping lamellar right sword arm, flexible dark chainmail gussets at armpits/elbows/wrists/hips/knees, split muted burgundy waist tabard, angular knee poleyns, and pointed sabatons. Empty hands (no weapon) in all 4 views so silhouette & joint mobility are 100% unobstructed.
+- LAYOUT (4 EQUAL COLUMNS, LEFT TO RIGHT, SAME HEAD & BOOT ALIGNMENT):
+  1. FRONT VIEW: Neutral grounded standing orthographic view facing directly forward, arms relaxed slightly away from sides showing articulated gauntlets and clear asymmetrical left vs. right shoulders.
+  2. SIDE PROFILE VIEW: Full right-side profile (facing right) showing the swept-back winged helm profile, dorsal spine plate articulation, flexible elbow/knee chainmail gussets, and how the tattered burgundy cloak sweeps cleanly behind without obstructing the right sword arm.
+  3. BACK VIEW: Full rear orthographic view with the tattered muted burgundy cloak swept/parted slightly toward the left side to expose the overlapping gothic back-plates, lumbar lames, leather harness straps, and behind-the-knee articulation.
+  4. FIXED GAME CAMERA VIEW (OBLIQUE 3/4): Viewed from an elevated ~25-degree oblique 3/4 side-front action-RPG camera angle, knight crouched slightly into a grounded combat-ready stance (knees bent, right arm poised, cloak billowing lightly behind) demonstrating monumental combat silhouette readability.
+- STYLE & BACKDROP: Clean dark charcoal-slate neutral concept-art studio background, subtle ground contact shadow under each pair of boots, consistent matte weathered gunmetal + selective cold silver bevels + muted burgundy fabric. Subtle crisp minimal English captions below boots: "FRONT", "SIDE", "BACK", "FIXED CAM (3/4)". No watermarks or gibberish text.

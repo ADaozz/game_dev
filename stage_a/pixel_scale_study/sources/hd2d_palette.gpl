@@ -1,0 +1,23 @@
+GIMP Palette
+Name: CombatArtBenchmark01_DarkGothic_HD2D_18
+Columns: 6
+# Original Dark Gothic Wandering Knight (Berserker-Armor Inspired) — 18-Color Hue-Shifted HD-2D Pixel Palette
+# Strictly NO uniform pure-black (#000000) outline; internal darks use cold gunmetal void & deep oxblood shadow.
+ 16  18  24	Iron_Void_Internal
+ 26  30  39	Iron_Shadow_Deep
+ 40  46  58	Iron_Gunmetal_Dark
+ 58  66  81	Iron_Gunmetal_Mid
+ 84  95 114	Iron_Bevel_Lit
+124 138 159	Silver_Edge_Muted
+172 186 205	Silver_Edge_Bright
+216 226 240	Silver_Glint_Peak
+ 23  20  24	Mail_Gusset_Dark
+ 44  39  44	Mail_Gusset_Mid
+ 68  60  58	Tarnish_Clasp_Shadow
+106  95  83	Tarnish_Clasp_Lit
+ 30  12  18	Burgundy_Void
+ 52  20  30	Burgundy_Shadow
+ 78  29  43	Burgundy_Mid
+108  42  58	Burgundy_Lit
+138  60  76	Burgundy_Fray_Edge
+ 92  18  28	Blood_Accent_Mask

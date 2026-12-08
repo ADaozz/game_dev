@@ -1,0 +1,15 @@
+Use your built-in image_gen tool (NOT scripts, NOT vector/SVG) to generate ONE crisp 4-column x 2-row combat key-pose study sheet viewed from a fixed oblique 3/4 action-RPG camera, strictly matching the attached Knight (Image 1), Sword A (Image 2), and Sword B (Image 3), then copy the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/stage_a/combinations_and_poses/combat_key_poses_4state_comparison.png
+
+IMPORTANT: Reply with the exact saved file path once copied. Do not modify any other files.
+
+IMAGE GENERATION BRIEF (16:9 WIDE 4-COLUMN x 2-ROW SHEET ON CLEAN DARK CHARCOAL-SLATE STUDIO BACKGROUND):
+- STRICT CONSISTENCY: Every figure is the EXACT same original dark gothic knight from Image 1 (weathered gunmetal fluted plate armor, swept-back twin-finned gothic helm, tall asymmetric left pauldron with tattered muted burgundy cloak, sleek right sword arm, empty left counterbalance arm), viewed from a consistent elevated oblique 3/4 fixed side-front game camera (facing right across the frame).
+- TOP ROW (4 POSE FRAMES): KNIGHT WIELDING SWORD A (straight symmetrical double-edged cruciform arming sword from Image 2, strictly one-handed in right hand).
+- BOTTOM ROW (4 POSE FRAMES): KNIGHT WIELDING SWORD B (slightly longer slender subtly-curved single-edged asymmetrical knuckle-bow war sword from Image 3, strictly one-handed in right hand).
+- THE 4 KEY POSES (LEFT TO RIGHT COLUMNS, IDENTICAL BODY MECHANICS ACROSS BOTH ROWS):
+  1. COLUMN 1 — "IDLE / READY": Grounded low-center combat stance, feet planted shoulder-width, sword held relaxed pointing down-forward at ~35 degrees, left hand poised for balance, monumental readable silhouette.
+  2. COLUMN 2 — "HIGH WINDUP (ANTICIPATION)": High-to-low diagonal forehand anticipation coil — weight loaded onto rear right foot, torso coiled away, right sword arm raised high above/behind right shoulder with telescoping shoulder lames clearing the helm cleanly, blade angled up-back showing clear negative space, left hand extended forward for counterbalance.
+  3. COLUMN 3 — "DIAGONAL SLASH (ACTIVE)": Explosive grounded forward lunge — front left knee bent firm on ground, rear leg extended straight, torso rotated open toward camera, right arm sweeping sword diagonally from upper-right to lower-left across centerline with primary cutting edge strictly aligned to the slash plane, blade tip safely clearing the stone ground, tattered burgundy cloak trailing dynamically behind. NO oversized glowing magic slash waves!
+  4. COLUMN 4 — "GUARD / PARRY": Grounded braced stance, knees lowered, right arm raising sword diagonally ~50 degrees across the chest with crossguard/knuckle-bow protecting the right wrist and outer blade edge facing forward-right to meet incoming attacks, left arm tucked close stabilizing the torso. NO blinding glowing magic dome!
+- Clean minimal column headers: "1. IDLE", "2. WINDUP", "3. DIAGONAL SLASH", "4. GUARD / PARRY" and row labels "SWORD A" / "SWORD B". Pure dark-fantasy concept craft, crisp readable silhouettes, zero flashy VFX clutter, zero watermarks.

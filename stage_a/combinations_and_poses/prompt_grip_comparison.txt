@@ -1,0 +1,14 @@
+Use your built-in image_gen tool (NOT scripts, NOT vector/SVG) to generate ONE crisp side-by-side character + dual-weapon wielding & grip comparison concept sheet strictly matching the attached Knight (Image 1), Sword A (Image 2), and Sword B (Image 3), then copy the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/stage_a/combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png
+
+IMPORTANT: Reply with the exact saved file path once copied. Do not modify any other files.
+
+IMAGE GENERATION BRIEF (16:9 WIDE TWO-PANEL COMPARISON SHEET ON DARK CHARCOAL-SLATE STUDIO BACKDROP):
+- STRICT IDENTITY LOCK: Both panels feature the EXACT same dark-gothic wandering knight from Image 1 (weathered gunmetal fluted plate armor, swept twin-finned gothic helm, tall asymmetric left pauldron + tattered muted deep burgundy cloak, sleek right sword arm, empty left counterbalance hand).
+- LEFT HALF — KNIGHT WIELDING SWORD A (Ecclesiastical Cruciform Arming Sword from Image 2):
+  - Full-body grounded 3/4 oblique combat-ready stance holding SWORD A strictly ONE-HANDED in his right articulated steel gauntlet (sword angled cleanly down-forward in clear silhouette against the dark background). Left hand free in natural counterbalance.
+  - Upper-left circular or framed close-up inset showing the right articulated steel gauntlet gripping Sword A's dark burgundy corded 1-handed grip cleanly below the symmetrical dark-iron cruciform crossguard (verifying realistic 1H hand fit, wrist alignment, and zero clipping).
+- RIGHT HALF — KNIGHT WIELDING SWORD B (Ecclesiastical Asymmetrical Knuckle-Bow War Sword from Image 3):
+  - Identical grounded 3/4 oblique combat-ready stance (same camera angle, same knight height and footing so sword length and silhouette difference are directly comparable) holding SWORD B strictly ONE-HANDED in his right gauntlet — clearly displaying Sword B's slightly longer (~15%) slender subtly-curved single-edged blade and asymmetrical swept gothic knuckle-bow guard! Left hand free in identical counterbalance.
+  - Upper-right framed close-up inset showing the right articulated steel gauntlet cleanly nested INSIDE Sword B's asymmetrical forged-iron knuckle-bow guard with realistic clearance around the armored fingers and wrist (zero interpenetration, strictly single-hand grip).
+- MATERIAL & CRAFT: Masterpiece dark-fantasy concept art matching Image 1's weathered matte dark gunmetal iron, selective razor silver edges, and muted burgundy cloth. Clean minimal labels: "KNIGHT + SWORD A (Cruciform Arming Sword)" on left, "KNIGHT + SWORD B (Knuckle-Bow War Sword)" on right. No magic glow, no watermarks.

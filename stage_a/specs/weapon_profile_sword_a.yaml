@@ -1,0 +1,103 @@
+# Candidate Weapon Profile — Sword A (Stage A Art Concept Phase)
+# STRICT POLICY: All unmodeled physical & geometric measurements remain strictly `null`
+# until Stage B 3D modeling, volume/density estimation, and continuous motion validation.
+
+weapon:
+  id: sword_a_penitent_arming
+  display_name: "忏悔十字骑士直剑 (Ecclesiastical Cruciform Arming Sword)"
+  profile_status: CANDIDATE_CONCEPT_ONLY
+  category: sword
+  grip_mode: one_handed
+
+  geometry:
+    total_length_m: null
+    blade_length_m: null
+    blade_width_m: null
+    blade_thickness_m: null
+    usable_grip_length_m: null
+    distal_taper_profile: "candidate_straight_diamond_with_central_fuller"
+    blade_curvature_type: "straight_symmetric"
+    primary_cutting_edge_direction: "bilateral_symmetric (+X_local primary forehand, -X_local backhand)"
+    guard_morphology: "symmetrical_cruciform_slightly_downturned_faceted_terminals"
+    pommel_morphology: "faceted_octagonal_wheel_counterweight"
+
+  handling:
+    estimated_mass_kg: null
+    center_of_mass_local: null
+    mass_distribution_ref_grip_point:
+      reference_origin: "weapon_grip_palm_center"
+      center_of_mass_offset_from_grip_m: null
+      qualitative_candidate_profile: "balanced_near_guard_forte (agile wrist recovery, symmetric cut-and-thrust balance; unverified until Stage B)"
+    moment_of_inertia_by_axis:
+      reference_frame: "weapon_grip_local_axes (X=edge_plane, Y=blade_axis, Z=blade_flat_normal)"
+      pitch_slash_axis_Iz_kg_m2: null
+      yaw_sweep_axis_Ix_kg_m2: null
+      roll_edge_align_axis_Iy_kg_m2: null
+      estimation_basis: null
+      estimation_limitations: "Pending Stage B 3D mesh volume & assumed steel/leather density computation."
+    handling_class: "candidate_one_handed_balanced"
+    dominant_hand: right
+    secondary_hand_required: false
+    grip_constraints:
+      dominant_hand_grip_mode: "hammer_or_handshake_1h_wrapped_around_straight_corded_grip"
+      secondary_hand_role: "free_counterbalance_and_torso_torque_stabilization"
+      guard_gauntlet_clearance_note: "Symmetrical cruciform quillons require wrist-dorsiflexion clearance check on F02-F03 overhead coil and P01 guard raise."
+      forbidden_grip_behaviors:
+        - "two_handed_pommel_crowding_without_grip_space"
+        - "floating_or_interpenetrating_gauntlet_fingers"
+        - "wrist_hyperextension_hiding_length_or_guard_collision"
+
+  combat:
+    supported_attack_types:
+      - "candidate_high_to_low_diagonal_forehand_cleave"
+      - "candidate_horizontal_cut"
+      - "candidate_axial_thrust"
+    supported_guard_types:
+      - "standard_active_guard"
+      - "perfect_parry_finite_window"
+    effective_striking_regions:
+      - region_id: "primary_forehand_edge_sweet_spot"
+        normalized_blade_span: [null, null]
+        candidate_intent: "distal_60pct_to_90pct_of_symmetric_front_edge"
+      - region_id: "acute_thrust_point"
+        normalized_blade_span: [null, null]
+        candidate_intent: "distal_tip_taper"
+    legal_parry_contact_regions:
+      - region_id: "forte_and_mid_strong_blade"
+        normalized_blade_span_candidate: [0.08, 0.72]
+        status: "CANDIDATE_ESTIMATE_PENDING_STAGE_B"
+        dynamic_contact_rule: "Runtime collision event supplies exact world/local contact coordinate along this span; NEVER hardcoded to mid-blade."
+      - region_id: "cruciform_guard_ricasso_root"
+        normalized_blade_span_candidate: [0.00, 0.08]
+        status: "CANDIDATE_ESTIMATE_PENDING_STAGE_B"
+    compatible_animation_families:
+      attack_family_candidate: "sword_1h_balanced"
+      parry_animation_family_candidate: "sword_1h_balanced_guard"
+    animation_reuse_tier:
+      target_tier: "A"
+      verified_tier: null
+      verification_status: "UNVERIFIED_PENDING_STAGE_B_BLENDER_TESTS"
+      honest_downgrade_rule: "If Stage B continuous trajectory/grip/inertia validation exposes any unresolved issue, honestly downgrade to Tier B with root-cause report."
+
+  forging:
+    blood_attachment_regions:
+      - "bilateral_honed_bevels"
+      - "central_fuller_groove"
+      - "ricasso_and_cruciform_guard_seam"
+    forging_permitted_contact_regions:
+      - region_id: "forging_active_blade_zone"
+        normalized_blade_span_candidate: [0.05, 0.85]
+        propagation_rule: "Thermal forging VFX and material state change MUST originate from the actual dynamic parry collision point and propagate bidirectionally along blade UV + blood mask."
+    surface_roughness_level: null
+    surface_roughness_note: "Gameplay 3-tier weapon roughness (distinct from PBR Roughness) deferred to formal gameplay balance spec."
+    permitted_geometry_variants:
+      - "micro_notched_weathered_edge_variation"
+      - "localized_forged_heat_scale_and_slag_patina"
+      - "restrained_blade_width_or_edge_bevel_reforging_within_tier_A_clearance_envelope"
+    animation_revalidation_required: false
+    forging_morphology_revalidation_triggers:
+      - "total_length_change_affecting_continuous_trajectory_ground_clearance"
+      - "center_of_mass_shift_exceeding_1h_balanced_wrist_torque_band"
+      - "blade_curvature_or_edge_orientation_mutation_breaking_cut_plane_alignment"
+      - "guard_or_grip_deformation_causing_gauntlet_clipping_or_forced_2h_grip"
+      - "mass_or_inertia_increase_requiring_altered_anticipation_or_follow_through"

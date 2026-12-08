@@ -1,0 +1,30 @@
+{
+  "palette_name": "CombatArtBenchmark01_DarkGothic_HD2D_18",
+  "design_rules": [
+    "Hue-shifted cold gunmetal ramp (blue-slate darks to crisp silver specular peaks)",
+    "Warm umber-charcoal flexible joint mail ramp so armpit/elbow/wrist/knee gussets read cleanly against cold armor",
+    "Desaturated deep oxblood-burgundy cloth ramp (never saturated superhero red)",
+    "Restrained tarnished iron-bronze accent strictly for ecclesiastical clasp & ricasso",
+    "NO uniform pure-black #000000 cartoon outline"
+  ],
+  "colors": [
+    { "name": "Iron_Void_Internal", "hex": "#101218", "rgb": [16, 18, 24], "group": "gunmetal" },
+    { "name": "Iron_Shadow_Deep", "hex": "#1a1e27", "rgb": [26, 30, 39], "group": "gunmetal" },
+    { "name": "Iron_Gunmetal_Dark", "hex": "#282e3a", "rgb": [40, 46, 58], "group": "gunmetal" },
+    { "name": "Iron_Gunmetal_Mid", "hex": "#3a4251", "rgb": [58, 66, 81], "group": "gunmetal" },
+    { "name": "Iron_Bevel_Lit", "hex": "#545f72", "rgb": [84, 95, 114], "group": "gunmetal" },
+    { "name": "Silver_Edge_Muted", "hex": "#7c8a9f", "rgb": [124, 138, 159], "group": "silver" },
+    { "name": "Silver_Edge_Bright", "hex": "#acbacd", "rgb": [172, 186, 205], "group": "silver" },
+    { "name": "Silver_Glint_Peak", "hex": "#d8e2f0", "rgb": [216, 226, 240], "group": "silver" },
+    { "name": "Mail_Gusset_Dark", "hex": "#171418", "rgb": [23, 20, 24], "group": "gusset" },
+    { "name": "Mail_Gusset_Mid", "hex": "#2c272c", "rgb": [44, 39, 44], "group": "gusset" },
+    { "name": "Tarnish_Clasp_Shadow", "hex": "#443c3a", "rgb": [68, 60, 58], "group": "tarnish" },
+    { "name": "Tarnish_Clasp_Lit", "hex": "#6a5f53", "rgb": [106, 95, 83], "group": "tarnish" },
+    { "name": "Burgundy_Void", "hex": "#1e0c12", "rgb": [30, 12, 18], "group": "burgundy" },
+    { "name": "Burgundy_Shadow", "hex": "#34141e", "rgb": [52, 20, 30], "group": "burgundy" },
+    { "name": "Burgundy_Mid", "hex": "#4e1d2b", "rgb": [78, 29, 43], "group": "burgundy" },
+    { "name": "Burgundy_Lit", "hex": "#6c2a3a", "rgb": [108, 42, 58], "group": "burgundy" },
+    { "name": "Burgundy_Fray_Edge", "hex": "#8a3c4c", "rgb": [138, 60, 76], "group": "burgundy" },
+    { "name": "Blood_Accent_Mask", "hex": "#5c121c", "rgb": [92, 18, 28], "group": "blood_only" }
+  ]
+}

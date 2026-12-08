@@ -1,0 +1,64 @@
+{
+  "study": "Stage A2 — Independent 64px / 80px / 96px Effective Standing Height Pixel Art Comparison",
+  "palette_file": "sources/hd2d_palette.gpl",
+  "cathedral_v7_live_test_status": "BLOCKED_NOT_MOUNTED (Simulated dark-gothic lighting preview ONLY; real Cathedral V7 / CAM B / Mode C testing deferred until workspace mounted)",
+  "candidates": [
+    {
+      "target_standing_height_px": 64,
+      "verified_effective_height_px": 64,
+      "verified_effective_width_px": 56,
+      "canvas_size_px": [
+        88,
+        76
+      ],
+      "ground_pivot_px": [
+        44,
+        72
+      ],
+      "file_1x": "knight_64px_1x.png",
+      "file_4x": "knight_64px_4x.png",
+      "independent_source_artwork": "sources/raw_knight_64px_independent.png",
+      "mechanically_scaled_from_single_hd": false,
+      "palette_colors_used": 12,
+      "contains_pure_black_000000": false
+    },
+    {
+      "target_standing_height_px": 80,
+      "verified_effective_height_px": 80,
+      "verified_effective_width_px": 71,
+      "canvas_size_px": [
+        104,
+        92
+      ],
+      "ground_pivot_px": [
+        52,
+        88
+      ],
+      "file_1x": "knight_80px_1x.png",
+      "file_4x": "knight_80px_4x.png",
+      "independent_source_artwork": "sources/raw_knight_80px_independent.png",
+      "mechanically_scaled_from_single_hd": false,
+      "palette_colors_used": 12,
+      "contains_pure_black_000000": false
+    },
+    {
+      "target_standing_height_px": 96,
+      "verified_effective_height_px": 96,
+      "verified_effective_width_px": 81,
+      "canvas_size_px": [
+        120,
+        108
+      ],
+      "ground_pivot_px": [
+        60,
+        104
+      ],
+      "file_1x": "knight_96px_1x.png",
+      "file_4x": "knight_96px_4x.png",
+      "independent_source_artwork": "sources/raw_knight_96px_independent.png",
+      "mechanically_scaled_from_single_hd": false,
+      "palette_colors_used": 12,
+      "contains_pure_black_000000": false
+    }
+  ]
+}

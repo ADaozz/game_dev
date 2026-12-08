@@ -1,0 +1,109 @@
+# Candidate Weapon Profile — Sword B (Stage A Art Concept Phase)
+# STRICT POLICY: All unmodeled physical & geometric measurements remain strictly `null`
+# until Stage B 3D modeling, volume/density estimation, and continuous motion validation.
+# NOTE: "+12%–18% blade length vs. Sword A" is a CANDIDATE concept hypothesis ONLY;
+# it MUST NEVER override realistic one-handed handling, balance, or clearance!
+
+weapon:
+  id: sword_b_ecclesiastical_warsword
+  display_name: "修长微弧不对称护弓教会战剑 (Slender Subtly-Curved Asymmetric Knuckle-Bow War Sword)"
+  profile_status: CANDIDATE_CONCEPT_ONLY
+  category: sword
+  grip_mode: one_handed
+
+  geometry:
+    total_length_m: null
+    blade_length_m: null
+    blade_length_delta_vs_sword_a_pct_candidate: "candidate_plus_12_to_18_pct (NOT locked; subject to Stage B handling & full-trajectory clearance test)"
+    blade_width_m: null
+    blade_thickness_m: null
+    usable_grip_length_m: null
+    distal_taper_profile: "candidate_slender_reinforced_spine_with_offset_narrow_fuller_and_clipped_false_edge"
+    blade_curvature_type: "subtly_curved_asymmetric"
+    primary_cutting_edge_direction: "unilateral_convex_front (+X_local primary cutting edge, reinforced spine -X_local, clipped distal false edge near tip)"
+    guard_morphology: "asymmetrical_swept_gothic_knuckle_bow_with_rear_quillon_spur_and_side_flange"
+    pommel_morphology: "elongated_faceted_teardrop_counterweight"
+
+  handling:
+    estimated_mass_kg: null
+    center_of_mass_local: null
+    mass_distribution_ref_grip_point:
+      reference_origin: "weapon_grip_palm_center"
+      center_of_mass_offset_from_grip_m: null
+      qualitative_candidate_profile: "slightly_more_forward_and_slender_than_sword_a, counterbalanced_by_elongated_teardrop_pommel_and_knuckle_bow_mass (unverified until Stage B)"
+    moment_of_inertia_by_axis:
+      reference_frame: "weapon_grip_local_axes (X=edge_plane, Y=blade_axis, Z=blade_flat_normal)"
+      pitch_slash_axis_Iz_kg_m2: null
+      yaw_sweep_axis_Ix_kg_m2: null
+      roll_edge_align_axis_Iy_kg_m2: null
+      estimation_basis: null
+      estimation_limitations: "Pending Stage B 3D mesh volume & assumed steel/leather density computation."
+    handling_class: "candidate_one_handed_balanced_slender_reach"
+    dominant_hand: right
+    secondary_hand_required: false
+    grip_constraints:
+      dominant_hand_grip_mode: "contoured_1h_handshake_grip_nested_inside_asymmetrical_knuckle_bow"
+      secondary_hand_role: "free_counterbalance_and_torso_torque_stabilization"
+      knuckle_bow_clearance_critical_check: "Asymmetrical knuckle-bow MUST enclose right gauntlet knuckles cleanly without clipping fingers or forearm cuff across Idle, F02-F03 overhead coil, F06 slash peak, F09 brake, and P01-P05 parry."
+      strict_edge_alignment_rule: "Single convex cutting edge MUST strictly track the tangent of the diagonal slash plane (cannot flip arbitrarily like a bilateral straight blade)."
+      forbidden_grip_behaviors:
+        - "scaling_down_weapon_or_stretching_grip_to_fake_compatibility"
+        - "gauntlet_clipping_through_knuckle_bow"
+        - "back_spine_leading_primary_slash_arc"
+        - "forcing_12_to_18_pct_length_if_it_destroys_1h_handling_credibility"
+
+  combat:
+    supported_attack_types:
+      - "candidate_high_to_low_diagonal_forehand_cleave"
+      - "candidate_sweeping_draw_cut"
+      - "candidate_curved_axial_thrust"
+    supported_guard_types:
+      - "standard_active_guard"
+      - "perfect_parry_finite_window"
+    effective_striking_regions:
+      - region_id: "convex_primary_cutting_arc"
+        normalized_blade_span: [null, null]
+        candidate_intent: "outer_convex_edge_mid_to_distal_sweet_spot"
+      - region_id: "clipped_false_edge_and_acute_point"
+        normalized_blade_span: [null, null]
+        candidate_intent: "distal_15pct_tip_zone"
+    legal_parry_contact_regions:
+      - region_id: "reinforced_forte_and_mid_blade"
+        normalized_blade_span_candidate: [0.08, 0.70]
+        status: "CANDIDATE_ESTIMATE_PENDING_STAGE_B"
+        dynamic_contact_rule: "Runtime collision event supplies exact world/local contact coordinate; NEVER hardcoded to mid-blade."
+      - region_id: "asymmetrical_knuckle_bow_and_ricasso_shield"
+        normalized_blade_span_candidate: [0.00, 0.08]
+        status: "CANDIDATE_ESTIMATE_PENDING_STAGE_B"
+        note: "Knuckle-bow provides superior lateral hand protection silhouette on 50-degree chest guard."
+    compatible_animation_families:
+      attack_family_candidate: "sword_1h_balanced"
+      parry_animation_family_candidate: "sword_1h_balanced_guard"
+    animation_reuse_tier:
+      target_tier: "A"
+      verified_tier: null
+      verification_status: "UNVERIFIED_PENDING_STAGE_B_BLENDER_TESTS"
+      honest_downgrade_rule: "Primary stress-test candidate for Tier A vs. Tier B boundary. If longer reach, subtle curvature, or knuckle-bow ergonomics require local wrist/timing/body adaptation in Stage B, MUST honestly classify as Tier B without covering up flaws."
+
+  forging:
+    blood_attachment_regions:
+      - "convex_primary_cutting_bevel"
+      - "offset_narrow_spine_fuller"
+      - "clipped_false_edge_tip_and_knuckle_bow_recesses"
+    forging_permitted_contact_regions:
+      - region_id: "forging_active_curved_blade_zone"
+        normalized_blade_span_candidate: [0.05, 0.85]
+        propagation_rule: "Thermal forging VFX and material state change MUST originate from the actual dynamic parry collision point and propagate bidirectionally along curved blade UV + blood mask."
+    surface_roughness_level: null
+    surface_roughness_note: "Gameplay 3-tier weapon roughness (distinct from PBR Roughness) deferred to formal gameplay balance spec."
+    permitted_geometry_variants:
+      - "serrated_or_notched_convex_edge_reforging"
+      - "localized_forged_heat_scale_along_spine_and_edge"
+      - "restrained_false_edge_or_knuckle_bow_barb_reforging_within_tier_A_or_B_envelope"
+    animation_revalidation_required: false
+    forging_morphology_revalidation_triggers:
+      - "blade_extension_violating_continuous_trajectory_ground_clearance"
+      - "curvature_increase_shifting_effective_edge_angle_outside_socket_tolerance"
+      - "center_of_mass_shift_exceeding_1h_balanced_wrist_torque_band"
+      - "knuckle_bow_reforging_causing_gauntlet_or_forearm_collision"
+      - "mass_or_inertia_increase_requiring_altered_anticipation_or_follow_through"

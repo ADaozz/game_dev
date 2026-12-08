@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Combat Art Benchmark 01 — Gate R (v2.1) &amp; Gate A 全量图文交付总览</title>
+<style>
+  :root { --bg:#0d1117; --p1:#161b22; --bd:#2f394a; --tx:#e6edf3; --mt:#9aa8bc; --gold:#f0b429; --acc:#58a6ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--tx); line-height:1.65; }
+  .wrap { max-width:1180px; margin:0 auto; padding:36px 24px 64px; }
+  h1 { margin:0 0 8px; font-size:28px; }
+  .sub { color:var(--mt); margin:0 0 28px; font-size:14.5px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(460px, 1fr)); gap:22px; }
+  .card { background:var(--p1); border:1px solid var(--bd); border-radius:14px; padding:22px 24px; display:flex; flex-direction:column; gap:12px; }
+  .tag { align-self:flex-start; background:rgba(240,180,41,.14); border:1px solid rgba(240,180,41,.42); color:var(--gold); font-size:12.5px; font-weight:700; padding:3px 10px; border-radius:999px; }
+  h2 { margin:0; font-size:21px; }
+  .thumb { width:100%; height:250px; object-fit:cover; border-radius:8px; border:1px solid var(--bd); background:#090c10; }
+  .btn { display:inline-block; background:#238636; color:#fff; text-decoration:none; font-weight:700; padding:9px 16px; border-radius:8px; font-size:14px; text-align:center; }
+  .btn:hover { background:#2ea043; }
+  .links { display:flex; flex-wrap:wrap; gap:8px; }
+  .links a { color:var(--acc); text-decoration:none; background:rgba(88,166,255,.1); border:1px solid rgba(88,166,255,.3); padding:4px 10px; border-radius:6px; font-size:12.5px; }
+  .links a:hover { background:rgba(88,166,255,.22); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Combat Art Benchmark 01 — 全量图文交付总门户</h1>
+  <p class="sub">包含 P0 强制前置调研（Gate R v2.1 审批修订版 · 7 组原生 1080p60 FFmpeg Contact Sheets）与 Stage A（Gate A 原创哥特骑士与双单手剑母版、64/80/96px 独立像素选型及全套规范）。所有链接均为便携相对路径，解压后离线即开。</p>
+  <div class="grid">
+    <section class="card">
+      <span class="tag">STAGE A · GATE A 验收交付（最新）</span>
+      <h2>原创暗黑哥特骑士、双单手剑母版与 64/80/96px 像素选型</h2>
+      <img class="thumb" src="stage_a/combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png" alt="Stage A Preview"/>
+      <a class="btn" href="stage_a/Gate_A_Visual_Report.html">打开 Stage A / Gate A 图文总览 (11 张母版全览)</a>
+      <div class="links">
+        <a href="stage_a/STAGE_A_GATE_A_REPORT.md">Gate A 验收报告</a>
+        <a href="stage_a/ASSET_PROVENANCE_AND_PROMPTS.md">来源与提示词清册</a>
+        <a href="stage_a/specs/weapon_profile_sword_a.yaml">Sword A Profile</a>
+        <a href="stage_a/specs/weapon_profile_sword_b.yaml">Sword B Profile</a>
+        <a href="stage_a/specs/WEAPON_ANIMATION_FAMILY_SPEC.md">三级兼容规范</a>
+        <a href="stage_a/specs/STAGE_B_MOTION_EXPERIMENT_PLAN.md">Stage B 实验预案</a>
+        <a href="stage_a/specs/PARRY_AND_FORGING_MECHANICS_SPEC.md">格挡与锻造解耦规范</a>
+      </div>
+    </section>
+    <section class="card">
+      <span class="tag">P0 · GATE R v2.1（已完成 7 项审批修订）</span>
+      <h2>跨游戏 1080p60 FFmpeg 动作调研与非均匀时序研究</h2>
+      <img class="thumb" src="research/combat/contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png" alt="Gate R Preview"/>
+      <a class="btn" href="research/combat/Gate_R_Visual_Report.html">打开 P0 / Gate R v2.1 图文总览 (7 组 74 帧)</a>
+      <div class="links">
+        <a href="research/combat/REVISION_LOG.md">7 项修订日志</a>
+        <a href="research/combat/COMBAT_REFERENCE_STUDY.md">调研总报告</a>
+        <a href="research/combat/weapon_motion_comparison.md">跨武器 16 维度对比</a>
+        <a href="research/combat/motion_annotations/KINEMATIC_ANNOTATIONS.md">逐帧运动学标注</a>
+        <a href="research/combat/timing_analysis/TIMING_AND_CADENCE_ANALYSIS.md">时序分析</a>
+        <a href="research/combat/references_manifest.json">Manifest (JSON)</a>
+      </div>
+    </section>
+  </div>
+</div>
+</body>
+</html>
