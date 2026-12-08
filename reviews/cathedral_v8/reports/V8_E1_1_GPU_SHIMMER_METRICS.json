@@ -1,0 +1,188 @@
+{
+  "24": {
+    "nearest": {
+      "oblique_floor": {
+        "temporal_l1": 12.082,
+        "temporal_rms": 18.476,
+        "spatial_edge_energy": 8.617,
+        "shimmer_ratio": 1.386
+      },
+      "rear_wall": {
+        "temporal_l1": 12.942,
+        "temporal_rms": 28.062,
+        "spatial_edge_energy": 14.969,
+        "shimmer_ratio": 0.859
+      },
+      "side_pier": {
+        "temporal_l1": 7.565,
+        "temporal_rms": 16.582,
+        "spatial_edge_energy": 7.142,
+        "shimmer_ratio": 1.045
+      }
+    },
+    "nearest_mipmap": {
+      "oblique_floor": {
+        "temporal_l1": 9.824,
+        "temporal_rms": 15.85,
+        "spatial_edge_energy": 6.763,
+        "shimmer_ratio": 1.431
+      },
+      "rear_wall": {
+        "temporal_l1": 10.615,
+        "temporal_rms": 21.853,
+        "spatial_edge_energy": 12.342,
+        "shimmer_ratio": 0.853
+      },
+      "side_pier": {
+        "temporal_l1": 7.111,
+        "temporal_rms": 16.005,
+        "spatial_edge_energy": 6.678,
+        "shimmer_ratio": 1.049
+      }
+    },
+    "nearest_mipmap_aniso": {
+      "oblique_floor": {
+        "temporal_l1": 10.738,
+        "temporal_rms": 16.609,
+        "spatial_edge_energy": 7.515,
+        "shimmer_ratio": 1.41
+      },
+      "rear_wall": {
+        "temporal_l1": 10.781,
+        "temporal_rms": 21.658,
+        "spatial_edge_energy": 12.644,
+        "shimmer_ratio": 0.846
+      },
+      "side_pier": {
+        "temporal_l1": 7.158,
+        "temporal_rms": 15.986,
+        "spatial_edge_energy": 6.746,
+        "shimmer_ratio": 1.046
+      }
+    }
+  },
+  "32": {
+    "nearest": {
+      "oblique_floor": {
+        "temporal_l1": 12.392,
+        "temporal_rms": 18.555,
+        "spatial_edge_energy": 8.819,
+        "shimmer_ratio": 1.389
+      },
+      "rear_wall": {
+        "temporal_l1": 13.015,
+        "temporal_rms": 28.106,
+        "spatial_edge_energy": 14.943,
+        "shimmer_ratio": 0.865
+      },
+      "side_pier": {
+        "temporal_l1": 7.76,
+        "temporal_rms": 16.799,
+        "spatial_edge_energy": 7.366,
+        "shimmer_ratio": 1.039
+      }
+    },
+    "nearest_mipmap": {
+      "oblique_floor": {
+        "temporal_l1": 9.085,
+        "temporal_rms": 14.242,
+        "spatial_edge_energy": 6.112,
+        "shimmer_ratio": 1.462
+      },
+      "rear_wall": {
+        "temporal_l1": 10.63,
+        "temporal_rms": 21.814,
+        "spatial_edge_energy": 12.271,
+        "shimmer_ratio": 0.859
+      },
+      "side_pier": {
+        "temporal_l1": 6.864,
+        "temporal_rms": 15.403,
+        "spatial_edge_energy": 6.386,
+        "shimmer_ratio": 1.058
+      }
+    },
+    "nearest_mipmap_aniso": {
+      "oblique_floor": {
+        "temporal_l1": 10.57,
+        "temporal_rms": 15.731,
+        "spatial_edge_energy": 7.264,
+        "shimmer_ratio": 1.435
+      },
+      "rear_wall": {
+        "temporal_l1": 10.728,
+        "temporal_rms": 21.565,
+        "spatial_edge_energy": 12.457,
+        "shimmer_ratio": 0.854
+      },
+      "side_pier": {
+        "temporal_l1": 6.971,
+        "temporal_rms": 15.486,
+        "spatial_edge_energy": 6.535,
+        "shimmer_ratio": 1.051
+      }
+    }
+  },
+  "48": {
+    "nearest": {
+      "oblique_floor": {
+        "temporal_l1": 12.581,
+        "temporal_rms": 18.802,
+        "spatial_edge_energy": 9.23,
+        "shimmer_ratio": 1.348
+      },
+      "rear_wall": {
+        "temporal_l1": 12.971,
+        "temporal_rms": 28.063,
+        "spatial_edge_energy": 14.982,
+        "shimmer_ratio": 0.86
+      },
+      "side_pier": {
+        "temporal_l1": 7.73,
+        "temporal_rms": 16.773,
+        "spatial_edge_energy": 7.381,
+        "shimmer_ratio": 1.033
+      }
+    },
+    "nearest_mipmap": {
+      "oblique_floor": {
+        "temporal_l1": 9.119,
+        "temporal_rms": 14.168,
+        "spatial_edge_energy": 6.299,
+        "shimmer_ratio": 1.425
+      },
+      "rear_wall": {
+        "temporal_l1": 10.169,
+        "temporal_rms": 21.085,
+        "spatial_edge_energy": 11.773,
+        "shimmer_ratio": 0.856
+      },
+      "side_pier": {
+        "temporal_l1": 6.747,
+        "temporal_rms": 15.052,
+        "spatial_edge_energy": 6.32,
+        "shimmer_ratio": 1.051
+      }
+    },
+    "nearest_mipmap_aniso": {
+      "oblique_floor": {
+        "temporal_l1": 10.289,
+        "temporal_rms": 15.427,
+        "spatial_edge_energy": 7.154,
+        "shimmer_ratio": 1.418
+      },
+      "rear_wall": {
+        "temporal_l1": 10.259,
+        "temporal_rms": 20.769,
+        "spatial_edge_energy": 11.982,
+        "shimmer_ratio": 0.849
+      },
+      "side_pier": {
+        "temporal_l1": 6.802,
+        "temporal_rms": 15.001,
+        "spatial_edge_energy": 6.397,
+        "shimmer_ratio": 1.047
+      }
+    }
+  }
+}

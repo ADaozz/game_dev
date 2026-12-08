@@ -1,0 +1,10 @@
+已使用内置 `image_gen` 生成一张全新像素艺术纹理，并原样复制到项目中，未进行重编码、缩放或后处理。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a25628-d908-7ef0-9906-8e6959f87458/exec-cc6f0911-b4a5-46e9-ab51-9a6dc5a31919.png`
+- 项目文件：[e1_1_altar_honed_cand_a_bold_clusters_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_honed_cand_a_bold_clusters_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非隔行
+- SHA-256：`583e2d990aba565abe0700e409eccd9f3a932cba8774339fbe0a7cc0fddd98ff`
+- 字节比较：`cmp` 返回 `0`，源文件与项目副本完全一致
+
+生成提示完整保留了所给四张参考图的角色划分、原生像素簇要求、圣坛石灰岩材质规范、无光照正交 Albedo、四边无缝及全部禁止项。工作区副本也已重新读取确认可正常解码。

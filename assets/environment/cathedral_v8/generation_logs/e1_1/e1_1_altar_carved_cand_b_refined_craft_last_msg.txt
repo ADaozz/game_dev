@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成且仅生成一张全新纹理，并完成原始字节复制。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2563c-b475-7ae0-a051-bde7af9c496e/exec-2ea7aa08-4303-4a9d-8123-8baf030b0df3.png`
+- 工程文件：[e1_1_altar_carved_cand_b_refined_craft_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_carved_cand_b_refined_craft_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非交错
+- 文件大小：`1,692,769 bytes`
+- SHA-256：`8f493d25b50d4ac133117dc002952c0e34252e8034d039674969bd275e6c486b`
+- `cmp`：通过，源文件与工程文件逐字节一致
+
+未进行缩放、重编码、后处理或程序化绘制。最终提示词按用户提供的四张参考图角色、约 144×144 显式像素网格、正交无光照祭坛石雕及无缝纹理约束结构化提交。

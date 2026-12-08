@@ -1,0 +1,10 @@
+已使用内置 `image_gen` 生成一张全新像素艺术环境纹理，并原封不动复制到目标位置，未进行重编码、缩放或后处理。
+
+- 原始文件：[exec-25663229-4bad-41dd-a017-c873c5ed6e02.png](/home/neo/.codex/generated_images/01a25624-ad93-7ab0-a842-c9d49909ffbd/exec-25663229-4bad-41dd-a017-c873c5ed6e02.png)
+- 项目文件：[e1_1_column_cand_a_bold_clusters_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_column_cand_a_bold_clusters_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非隔行
+- SHA-256：`0a333c37c31aeda1515ce5b756310012fc0f24d18e88710edf53158cd11eaa81`
+- 字节校验：`BYTE_FOR_BYTE_MATCH=YES`
+
+最终提示词保留了用户完整规格，并结构化明确了四张参考图职责、原生低分辨率像素网格、5–6 色 limestone 色阶、2–3 条 drum seams、无光照纯 albedo 及全部 P0 禁止项。

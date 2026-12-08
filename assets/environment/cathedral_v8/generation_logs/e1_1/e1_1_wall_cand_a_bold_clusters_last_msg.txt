@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 按完整像素艺术规格生成 1 张全新 PNG，并原样复制到工作区，未进行重采样、重编码或后处理。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a25622-61b3-7791-9a36-06a4c06918c5/exec-73897a2a-5ae4-4e1a-9291-6bc12b898493.png`
+- 工作区文件：[e1_1_wall_cand_a_bold_clusters_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_a_bold_clusters_raw.png)
+- 格式：PNG，RGB 8-bit，非交错
+- 尺寸：`1254 × 1254`
+- 文件大小：`1,533,298 bytes`
+- SHA-256：`9f9c98ed5bd1293e6d29a43bdfdc9673def3b5aba03ccb1db2863ecebcd82f7a`
+- `cmp`：通过，源文件与目标文件逐字节一致
+
+最终提示词保留了用户提供的完整视觉规范，并明确了四张参考图各自的角色、原生粗像素网格、五层哥特石灰岩砌体、四边无缝、平面 albedo 及全部禁止项。

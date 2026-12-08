@@ -1,0 +1,10 @@
+已生成并保存唯一一张全新像素艺术地砖母版，未进行重编码、缩放或后处理。
+
+- 原始文件：[生成器原图](/home/neo/.codex/generated_images/01a25626-a470-71a3-b1a0-d79c9f231b50/exec-3f08cc7c-51ba-4976-aa35-016f3d73bbc8.png)
+- 工作区文件：[e1_1_floor_cand_a_bold_clusters_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_cand_a_bold_clusters_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非交错
+- SHA-256：`cbf944f160ef20eda32411450818ed5ada822576c77e21b60519fce7e722af13`
+- `cmp`：字节完全一致
+
+最终提示词使用了你给出的完整规格，并按技能要求结构化为：四图参考角色、4×4 错缝石板、四边无缝、正交平面 albedo、5–7 档离散色阶、大型互锁像素簇及全部 P0 禁止项。使用的是内置 `image_gen`，仅生成一次、一个成品。

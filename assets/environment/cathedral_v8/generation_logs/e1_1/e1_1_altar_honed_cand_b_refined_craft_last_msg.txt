@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成并原样复制完成，未进行重编码、缩放或后处理。
+
+- 原始文件：[生成 PNG](/home/neo/.codex/generated_images/01a2562a-dd5c-7e00-8752-ab2d8bacce84/exec-60bcc7e2-f253-4b7f-84fc-cc50b38bb9b6.png)
+- 工程文件：[e1_1_altar_honed_cand_b_refined_craft_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_honed_cand_b_refined_craft_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：8-bit RGB PNG，非隔行
+- 文件大小：`1,414,604 bytes`
+- SHA-256：`a1e2d62716eff8490873c8c35e9722ea4dc7229816a55cc0359fb48de239924c`
+- `cmp`：源文件与目标文件逐字节一致
+
+最终提示词采用了你提供的完整规格，并按 imagegen 生产结构整理，锁定：四图参考角色、约 136–156 原生像素网格观感、手工暗黑幻想像素簇、5–7 阶冷暖石灰岩色阶、正交平面 albedo、四边无缝及所有禁止项。

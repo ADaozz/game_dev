@@ -25,6 +25,7 @@ assets/blender/**/*.tmp
 *.avi
 reviews/screenshots/*/raw/
 reviews/cathedral_history/final_render/shots/
+reviews/cathedral_v8/runtime/e1_1_art_lab/shimmer_frames/
 assets/environment/cathedral_v8/references/official_ot2/
 
 # ---- Python / Node / 本地大模型工具链 ----

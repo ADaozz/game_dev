@@ -1,0 +1,12 @@
+已完成。使用内置 `image_gen` 生成了唯一一张全新像素艺术纹理，并原样复制，未缩放、重编码或后处理。
+
+- 原始文件：[生成 PNG](/home/neo/.codex/generated_images/01a2561c-8d80-7b61-899e-930b1f345922/exec-a659b5ea-a3c0-4634-aea4-10a102bb9371.png)
+- 工程文件：[e1_1_wall_cand_a_bold_clusters_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_a_bold_clusters_raw.png)
+- 格式：PNG，8-bit RGB，non-interlaced
+- 尺寸：`1254 × 1254`
+- SHA-256：`8983b762e06ba8ec39f836786a7495c8bf8939e0e45801f33ecb911280caea74`
+- 字节校验：`cmp` 返回 `0`，源文件与工程文件完全一致
+
+目视检查确认：五层错缝石灰岩砌体、硬边方形像素、离散色阶、阶梯状层理与安静的大色块均成立，没有角色、文字、透视或写实石材噪点。
+
+最终提示词以你提供的完整规范为主体，并明确了四张参考图的独立角色、原生约 `112–128px` 放大像素网格、无抗锯齿、4–6 级石灰岩色阶、四边无缝及禁止平滑写实处理。

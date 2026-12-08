@@ -67,13 +67,14 @@ fixed_camera_baseline_from_v7_1_source:
 
 texel_density_candidates:
   status: "experimental_candidates_not_locked"
-  architecture_stone: [48, 64, 96]
-  floor_stone: [48, 64, 96]
-  carved_stone: [64, 96, 128]
-  hero_props: [96, 128, 192]
-  furniture: [64, 96, 128]
-  fabric: [64, 96, 128]
-  foliage: [64, 96, 128]
+  architecture_stone: [16, 24, 32, 48, 64, 96]
+  floor_stone: [16, 24, 32, 48, 64, 96]
+  priority_evaluation_band: [24, 32, 48]
+  carved_stone: [24, 32, 48, 64]
+  hero_props: [32, 48, 64, 96]
+  furniture: [32, 48, 64]
+  fabric: [32, 48, 64]
+  foliage: [32, 48, 64]
 
 review_modes_v8:
   A: "Pure Albedo / Unlit (all lighting & post OFF)"
@@ -93,8 +94,9 @@ v7_1_performance_reference:
 
 gate_tracking:
   phase_0_reference_and_smoke: "done"
-  gate_e1_four_pilot_masters: "submitted_for_human_approval"
-  gate_e2_stone_and_architecture: "blocked_awaiting_e1_human_approval"
+  gate_e1_four_pilot_masters: "rejected_p0_pixel_art_identity_override_to_e1_1"
+  gate_e1_1_character_driven_pixel_alignment: "submitted_for_human_approval"
+  gate_e2_stone_and_architecture: "blocked_awaiting_e1_1_human_approval"
   gate_e3_e4_hero_props_foliage_glass: "blocked_awaiting_e2"
   gate_e5_e6_full_sanctuary_lighting_perf: "blocked_awaiting_e3_e4"
   phase_5_final_human_signoff: "pending"

@@ -1,0 +1,10 @@
+已使用内置 `image_gen` 生成且仅生成一张全新 PNG，并完成原始文件的无修改复制。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2562c-c1a1-7240-a931-883a5224336a/exec-84a74e0a-61e4-4c4f-aff1-985cf7c9d9ee.png`
+- 工程文件：[e1_1_altar_carved_cand_a_bold_clusters_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_carved_cand_a_bold_clusters_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：8-bit RGB PNG，非隔行
+- SHA-256：`c22d1f3323664ac7224055e3db51e56ea7ec23a74f6274b3a1d464b5497e05b7`
+- 字节校验：`BYTE_IDENTICAL=yes`
+
+最终提示词采用了你提供的四参考图角色定义与 Gate E1.1 Candidate A 完整规格，仅整理为 `imagegen` 的生产型结构化提示；未增加题材或改变视觉要求。没有进行重编码、缩放或后处理。

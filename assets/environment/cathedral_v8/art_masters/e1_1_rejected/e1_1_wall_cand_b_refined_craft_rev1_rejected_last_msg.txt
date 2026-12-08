@@ -1,0 +1,11 @@
+已生成并保存 ONE 张全新像素艺术墙面纹理，使用内置 `image_gen`，未进行缩放、重编码或后处理。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a25624-a20e-7fd1-bc30-169276cca894/exec-14f52524-9d68-424f-a607-2784d4a2877d.png`
+- 工作区文件：[e1_1_wall_cand_b_refined_craft_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_b_refined_craft_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非交错
+- 文件大小：`1,711,348 bytes`
+- SHA-256：`2cc231a541cdffa0a15c0230bc188ca27bc0ccd8c11c40a49f15e5e8c7455b7e`
+- `cmp`：返回 `0`，确认源文件与工作区副本逐字节一致
+
+最终生成提示完整保留了四张参考图的指定角色、六层错缝 Gothic ashlar、精细原生像素网格、5–7 阶冷灰石灰岩色调、四边无缝平铺以及全部 P0 禁止项。落盘副本已再次读取确认。此次只新增原始美术母版，未修改 Godot 场景或运行时资源引用。

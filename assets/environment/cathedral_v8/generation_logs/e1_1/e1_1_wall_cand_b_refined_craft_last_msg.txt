@@ -1,0 +1,11 @@
+Generated one new texture using the built-in `image_gen` tool and copied it without modification.
+
+- Original: `/home/neo/.codex/generated_images/01a2563c-66a9-75a2-8d41-0aee4c8c3174/exec-ba4631ce-2e70-442e-aab7-8a2747801690.png`
+- Workspace: [e1_1_wall_cand_b_refined_craft_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_b_refined_craft_raw.png)
+- Dimensions: `1254 × 1254`
+- Format: 8-bit RGB PNG, non-interlaced
+- Size: `1,396,789 bytes`
+- SHA-256: `b0fa0ba26464787b29b3612b07da5136052050b4e1e1a44c8cbfe84036ea7dc5`
+- Byte comparison: passed (`cmp` exit code 0)
+
+No resizing, post-processing, or re-encoding was performed. The final prompt preserved the complete Gate E1.1 specification, with Images 1–2 used for pixel craftsmanship, Image 3 for Gothic atmosphere, and Image 4 solely as structural reference and negative-quality guidance.

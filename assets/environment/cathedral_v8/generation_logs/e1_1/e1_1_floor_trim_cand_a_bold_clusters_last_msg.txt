@@ -1,0 +1,10 @@
+Generated one new PNG using the built-in `image_gen` tool and copied it without modification.
+
+- Original: `/home/neo/.codex/generated_images/01a2562a-7603-75b2-8fd0-71b1aed584ea/exec-a3c415a1-2d03-499e-ba5a-3e61f560e487.png`
+- Workspace: [e1_1_floor_trim_cand_a_bold_clusters_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_trim_cand_a_bold_clusters_raw.png)
+- Dimensions: `1254 × 1254`
+- Format: 8-bit RGB PNG, non-interlaced
+- SHA-256: `324ae68ccdb921b32ac7273d7abb9f6028be77eecd4ad7039474897206bfa0c9`
+- Byte comparison: `cmp` passed with exit code `0`
+
+No resizing, re-encoding, post-processing, or procedural image tools were used. The final prompt was the supplied four-reference production brief, normalized around native crisp pixel clusters, four equal ecclesiastical trim bands, horizontal tiling, restrained limestone tones, and flat orthographic albedo.

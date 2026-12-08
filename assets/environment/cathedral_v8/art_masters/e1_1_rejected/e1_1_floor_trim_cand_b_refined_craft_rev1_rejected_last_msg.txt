@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成，并完成原始 PNG 的无修改复制。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2562c-98de-71c2-ae08-c1971cdcd407/exec-62b0438a-e245-4fe7-951f-b288f71c8a2c.png`
+- 工作区文件：[e1_1_floor_trim_cand_b_refined_craft_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_trim_cand_b_refined_craft_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非交错
+- SHA-256：`16a79b36bad1b861339c65f1a84d665a404bd73b6d2572c0e82ea298f68b16d3`
+- 字节验证：`cmp` 确认源文件与工作区文件完全一致
+- 后处理：无缩放、无重编码、无图像编辑
+
+最终提示词完整保留了四张参考图的职责、四层 Gothic trim 布局、正交 albedo、横向平铺、离散石灰岩色阶及严格的零抗锯齿像素工艺约束。

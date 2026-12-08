@@ -1,0 +1,11 @@
+已生成并完成原始 PNG 的字节级复制，未进行重编码、缩放或后处理。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2563a-333c-7ff3-831c-edb84d349e4f/exec-4d454f96-62f2-48bf-8bad-73fdc87c1345.png`
+- 项目文件：[e1_1_floor_trim_cand_b_refined_craft_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_trim_cand_b_refined_craft_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非隔行
+- 文件大小：`1,746,808 bytes`
+- SHA-256：`3d3f400a78572de1d7f078b69508b75e3fef01bd094a9dc205136eebd0fc584e`
+- `cmp`：源文件与项目文件完全一致
+
+最终提示词采用了用户提供的完整规格，并结构化强调：四条水平哥特石材饰带、约 136–152 像素显式母网格、水平无缝、5–7 档离散石灰岩色阶、严格正交平面 albedo，以及零抗锯齿、零平滑渐变、零场景光照。使用的是内置 `image_gen`。

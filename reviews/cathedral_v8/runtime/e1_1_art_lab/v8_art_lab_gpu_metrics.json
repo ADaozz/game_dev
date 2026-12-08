@@ -1,0 +1,69 @@
+{
+	"cam_b_live_projections": {
+		"combat_floor_z84": {
+			"screen_pos": [
+				800.0,
+				746.7
+			],
+			"screen_px_per_m_u": 57.2,
+			"screen_px_per_m_v": 11.2
+		},
+		"fore_floor_z15": {
+			"screen_pos": [
+				800.0,
+				856.0
+			],
+			"screen_px_per_m_u": 82.4,
+			"screen_px_per_m_v": 23.0
+		},
+		"hero_altar_z_22": {
+			"screen_pos": [
+				800.0,
+				595.4
+			],
+			"screen_px_per_m_u": 38.4,
+			"screen_px_per_m_v": 38.4
+		},
+		"knight_2_24m_reference": {
+			"foot_screen_xy": [
+				800.0,
+				746.7
+			],
+			"screen_height_px": 128.7,
+			"screen_px_per_128px_art_pixel": 1.005
+		},
+		"knight_plane_z84": {
+			"screen_pos": [
+				800.0,
+				683.4
+			],
+			"screen_px_per_m_u": 57.0,
+			"screen_px_per_m_v": 57.4
+		},
+		"mid_pier_z87": {
+			"screen_pos": [
+				-17.7,
+				517.9
+			],
+			"screen_px_per_m_u": 37.2,
+			"screen_px_per_m_v": 57.6
+		},
+		"rear_apse_z_140": {
+			"screen_pos": [
+				800.0,
+				451.5
+			],
+			"screen_px_per_m_u": 28.0,
+			"screen_px_per_m_v": 28.0
+		}
+	},
+	"godot_version": "4.7.2-stable (official)",
+	"gpu": "NVIDIA GeForce RTX 4060 Ti",
+	"post_processing": "ALL_OFF (Linear tonemap, zero fog/bloom/SSAO/SSIL/DOF/grading)",
+	"pure_albedo_only": true,
+	"renderer": "Forward+ (Vulkan)",
+	"viewport": [
+		1600,
+		900
+	]
+}

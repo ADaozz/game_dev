@@ -1,0 +1,1597 @@
+{
+  "gate": "Cathedral HD-2D V8 — Gate E1.1 (P0 Character-Driven Pixel Art Style Alignment)",
+  "policy": "100% genuine local WSL Codex CLI (`gpt-5.6-sol` + built-in `image_gen`) with immutable Knight 4x sprites attached. Zero Gemini/APIYI fallback, zero procedural drawing substitute.",
+  "total_e1_1_assets": 12,
+  "stable_native_grid_recovered_count": 10,
+  "legacy_e1_grid_audit_summary": {
+    "total_legacy_e1_raws": 9,
+    "unsuitable_count": 6,
+    "details": [
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_altar_cand_a_honed_calcite_raw.png",
+        "sha256": "c72b9633f68cc74c40ef101f727fb33fc312310242e2f70603efb20d95aa4547",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 6.147,
+            "origin": -0.797,
+            "cell_count": 201,
+            "fft_snr": 22.64,
+            "rigid_contrast": 0.3055,
+            "viterbi_contrast": 0.5746,
+            "boundary_energy": 2.7734,
+            "interior_mean_energy": 0.7493,
+            "bicr": 3.0839
+          },
+          "axis_y": {
+            "pitch": 5.9125,
+            "origin": 0.25,
+            "cell_count": 214,
+            "fft_snr": 16.8,
+            "rigid_contrast": 0.3051,
+            "viterbi_contrast": 0.6286,
+            "boundary_energy": 3.0373,
+            "interior_mean_energy": 0.6927,
+            "bicr": 3.6042
+          },
+          "flat_interior_fraction": 0.7884,
+          "pitch_normalized_flatness": 0.9451,
+          "confidence": 0.6226,
+          "intra_cell_rgb_std": 0.8514,
+          "suitable": true,
+          "status": "RECOVERED_STABLE_GRID",
+          "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+          "recovered_width": 201,
+          "recovered_height": 214
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_altar_cand_b_aged_carved_patina_raw.png",
+        "sha256": "98340142989c00b74b82fcb5ffa123e649e982d2db5fdfb067167da9b7806a0d",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 6.213,
+            "origin": -1.013,
+            "cell_count": 201,
+            "fft_snr": 24.42,
+            "rigid_contrast": 0.1661,
+            "viterbi_contrast": 0.3416,
+            "boundary_energy": 3.7749,
+            "interior_mean_energy": 1.8526,
+            "bicr": 1.885
+          },
+          "axis_y": {
+            "pitch": 6.1745,
+            "origin": 0.5,
+            "cell_count": 204,
+            "fft_snr": 18.87,
+            "rigid_contrast": 0.1476,
+            "viterbi_contrast": 0.3695,
+            "boundary_energy": 4.0011,
+            "interior_mean_energy": 1.8422,
+            "bicr": 2.0084
+          },
+          "flat_interior_fraction": 0.4455,
+          "pitch_normalized_flatness": 0.5312,
+          "confidence": 0.3915,
+          "intra_cell_rgb_std": 2.3888,
+          "suitable": false,
+          "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+          "reason": "weak_global_periodicity(rigid=0.166,0.148); weak_tracked_seams(vit=0.342,0.369<0.45); insufficient_step_flatness(norm_flat=0.531<0.74); low_confidence(0.391<0.58)",
+          "recovered_width": 0,
+          "recovered_height": 0
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_column_cand_a_chiseled_monolith_raw.png",
+        "sha256": "5d06c1d7bf5e780c59cf9bff821d097d78fab0d87632098769fd33bc45c28a96",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 6.087,
+            "origin": 0.6,
+            "cell_count": 207,
+            "fft_snr": 59.88,
+            "rigid_contrast": 0.5382,
+            "viterbi_contrast": 0.8196,
+            "boundary_energy": 4.7781,
+            "interior_mean_energy": 0.4736,
+            "bicr": 7.6625
+          },
+          "axis_y": {
+            "pitch": 5.9405,
+            "origin": -0.9405,
+            "cell_count": 211,
+            "fft_snr": 41.14,
+            "rigid_contrast": 0.4685,
+            "viterbi_contrast": 0.8422,
+            "boundary_energy": 5.1778,
+            "interior_mean_energy": 0.4434,
+            "bicr": 8.7263
+          },
+          "flat_interior_fraction": 0.7305,
+          "pitch_normalized_flatness": 0.8762,
+          "confidence": 0.752,
+          "intra_cell_rgb_std": 0.8498,
+          "suitable": true,
+          "status": "RECOVERED_STABLE_GRID",
+          "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+          "recovered_width": 207,
+          "recovered_height": 211
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_column_cand_b_bold_sedimentary_pier_raw.png",
+        "sha256": "aff7b780e8ef17694e4c07df34cd96597d95fe0b2bd17c65e0371e6a320baa75",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 6.0895,
+            "origin": 0.15,
+            "cell_count": 206,
+            "fft_snr": 21.51,
+            "rigid_contrast": 0.3207,
+            "viterbi_contrast": 0.4919,
+            "boundary_energy": 2.6283,
+            "interior_mean_energy": 0.895,
+            "bicr": 2.515
+          },
+          "axis_y": {
+            "pitch": 6.014,
+            "origin": 0.85,
+            "cell_count": 209,
+            "fft_snr": 12.48,
+            "rigid_contrast": 0.3176,
+            "viterbi_contrast": 0.5581,
+            "boundary_energy": 4.1511,
+            "interior_mean_energy": 1.1773,
+            "bicr": 3.1275
+          },
+          "flat_interior_fraction": 0.7407,
+          "pitch_normalized_flatness": 0.8873,
+          "confidence": 0.5763,
+          "intra_cell_rgb_std": 1.452,
+          "suitable": false,
+          "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+          "reason": "low_confidence(0.576<0.58)",
+          "recovered_width": 0,
+          "recovered_height": 0
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_floor_cand_a_combat_flagstones_raw.png",
+        "sha256": "78cf550126ea945b1de0ca33f38b33dc1f04c0c83d11434d14a1f47b134a860f",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 12.1575,
+            "origin": 0.45,
+            "cell_count": 103,
+            "fft_snr": 9.7,
+            "rigid_contrast": 0.2313,
+            "viterbi_contrast": 0.3798,
+            "boundary_energy": 5.9472,
+            "interior_mean_energy": 2.673,
+            "bicr": 2.1067
+          },
+          "axis_y": {
+            "pitch": 12.3475,
+            "origin": -1.9475,
+            "cell_count": 104,
+            "fft_snr": 4.42,
+            "rigid_contrast": 0.2109,
+            "viterbi_contrast": 0.4762,
+            "boundary_energy": 6.9657,
+            "interior_mean_energy": 2.4716,
+            "bicr": 2.657
+          },
+          "flat_interior_fraction": 0.5713,
+          "pitch_normalized_flatness": 0.6221,
+          "confidence": 0.3893,
+          "intra_cell_rgb_std": 4.8039,
+          "suitable": false,
+          "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+          "reason": "weak_tracked_seams(vit=0.380,0.476<0.45); non_flat_cell_cores(std=4.80>4.2); insufficient_step_flatness(norm_flat=0.622<0.74); low_confidence(0.389<0.58)",
+          "recovered_width": 0,
+          "recovered_height": 0
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_floor_cand_b_ceremonial_border_raw.png",
+        "sha256": "aa0be12795b7e3ef1d5f0b467779ca919b21e71831c5ba44244fc9e4d08f0d7f",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 4.032,
+            "origin": 1.9,
+            "cell_count": 311,
+            "fft_snr": 6.07,
+            "rigid_contrast": 0.0804,
+            "viterbi_contrast": 0.0802,
+            "boundary_energy": 3.5614,
+            "interior_mean_energy": 3.0328,
+            "bicr": 1.1189
+          },
+          "axis_y": {
+            "pitch": 4.2535,
+            "origin": -1.8535,
+            "cell_count": 295,
+            "fft_snr": 4.07,
+            "rigid_contrast": 0.2317,
+            "viterbi_contrast": 0.2283,
+            "boundary_energy": 5.731,
+            "interior_mean_energy": 3.6007,
+            "bicr": 1.528
+          },
+          "flat_interior_fraction": 0.4139,
+          "pitch_normalized_flatness": 0.5455,
+          "confidence": 0.2996,
+          "intra_cell_rgb_std": 3.3211,
+          "suitable": false,
+          "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+          "reason": "weak_global_periodicity(rigid=0.080,0.232); weak_tracked_seams(vit=0.080,0.228<0.45); insufficient_step_flatness(norm_flat=0.546<0.74); low_confidence(0.300<0.58)",
+          "recovered_width": 0,
+          "recovered_height": 0
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_wall_cand_b_quiet_dressed_raw.png",
+        "sha256": "54f89c61aaac68e3658ecdba435cd6f8a66a81bd85249d4ad84e4021f28c8ddd",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 8.473,
+            "origin": 1.85,
+            "cell_count": 150,
+            "fft_snr": 6.05,
+            "rigid_contrast": 0.2226,
+            "viterbi_contrast": 0.6262,
+            "boundary_energy": 3.8513,
+            "interior_mean_energy": 0.8853,
+            "bicr": 3.7201
+          },
+          "axis_y": {
+            "pitch": 7.6905,
+            "origin": -0.0905,
+            "cell_count": 156,
+            "fft_snr": 4.16,
+            "rigid_contrast": 0.3139,
+            "viterbi_contrast": 0.7702,
+            "boundary_energy": 7.8483,
+            "interior_mean_energy": 1.0187,
+            "bicr": 6.7152
+          },
+          "flat_interior_fraction": 0.7164,
+          "pitch_normalized_flatness": 0.8176,
+          "confidence": 0.6159,
+          "intra_cell_rgb_std": 1.2652,
+          "suitable": true,
+          "status": "RECOVERED_STABLE_GRID",
+          "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+          "recovered_width": 150,
+          "recovered_height": 156
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/e1_wall_cand_c_monumental_2x_strata_raw.png",
+        "sha256": "2e6724ff0996857a9fdd2f7e005814b526d5b8cf591db3b6d1f15deb46eb3317",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 6.0895,
+            "origin": 0.1,
+            "cell_count": 208,
+            "fft_snr": 17.53,
+            "rigid_contrast": 0.3291,
+            "viterbi_contrast": 0.4749,
+            "boundary_energy": 4.4804,
+            "interior_mean_energy": 1.5949,
+            "bicr": 2.5676
+          },
+          "axis_y": {
+            "pitch": 5.882,
+            "origin": 0.118,
+            "cell_count": 216,
+            "fft_snr": 7.08,
+            "rigid_contrast": 0.285,
+            "viterbi_contrast": 0.6043,
+            "boundary_energy": 8.0417,
+            "interior_mean_energy": 1.9832,
+            "bicr": 3.7699
+          },
+          "flat_interior_fraction": 0.5404,
+          "pitch_normalized_flatness": 0.6488,
+          "confidence": 0.5126,
+          "intra_cell_rgb_std": 2.6295,
+          "suitable": false,
+          "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+          "reason": "insufficient_step_flatness(norm_flat=0.649<0.74); low_confidence(0.513<0.58)",
+          "recovered_width": 0,
+          "recovered_height": 0
+        }
+      },
+      {
+        "raw_path": "assets/environment/cathedral_v8/art_masters/smoke_test_wall_limestone_raw.png",
+        "sha256": "687040434f5532d645fea7e62209d6c93de38cf6e5a09e6efb00b188b0224a51",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "grid_recovery": {
+          "raw_width": 1254,
+          "raw_height": 1254,
+          "axis_x": {
+            "pitch": 6.2105,
+            "origin": -0.4105,
+            "cell_count": 198,
+            "fft_snr": 16.5,
+            "rigid_contrast": 0.292,
+            "viterbi_contrast": 0.7258,
+            "boundary_energy": 6.1118,
+            "interior_mean_energy": 0.9711,
+            "bicr": 5.4517
+          },
+          "axis_y": {
+            "pitch": 6.2675,
+            "origin": -2.4675,
+            "cell_count": 202,
+            "fft_snr": 6.25,
+            "rigid_contrast": 0.2925,
+            "viterbi_contrast": 0.772,
+            "boundary_energy": 11.6327,
+            "interior_mean_energy": 1.497,
+            "bicr": 7.0629
+          },
+          "flat_interior_fraction": 0.6063,
+          "pitch_normalized_flatness": 0.722,
+          "confidence": 0.6101,
+          "intra_cell_rgb_std": 1.9174,
+          "suitable": false,
+          "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+          "reason": "insufficient_step_flatness(norm_flat=0.722<0.74)",
+          "recovered_width": 0,
+          "recovered_height": 0
+        }
+      }
+    ]
+  },
+  "cross_material_independence_check": {
+    "max_abs_cross_category_r": 0.1849,
+    "max_cross_pair": "e1_1_wall_cand_a_bold_clusters vs e1_1_floor_cand_b_refined_craft (r=0.1849)",
+    "max_abs_within_category_r": 0.0921,
+    "max_within_pair": "e1_1_floor_trim_cand_a_bold_clusters vs e1_1_floor_trim_cand_b_refined_craft (r=0.0921)",
+    "matrix": {
+      "e1_1_wall_cand_a_bold_clusters": {
+        "e1_1_wall_cand_a_bold_clusters": 1.0,
+        "e1_1_wall_cand_b_refined_craft": 0.0768,
+        "e1_1_floor_cand_a_bold_clusters": 0.0234,
+        "e1_1_floor_cand_b_refined_craft": 0.1849,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.0755,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.1031,
+        "e1_1_column_cand_a_bold_clusters": 0.0093,
+        "e1_1_column_cand_b_refined_craft": 0.0384,
+        "e1_1_altar_honed_cand_a_bold_clusters": 0.022,
+        "e1_1_altar_honed_cand_b_refined_craft": 0.025,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0793,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0198
+      },
+      "e1_1_wall_cand_b_refined_craft": {
+        "e1_1_wall_cand_a_bold_clusters": 0.0768,
+        "e1_1_wall_cand_b_refined_craft": 1.0,
+        "e1_1_floor_cand_a_bold_clusters": 0.0932,
+        "e1_1_floor_cand_b_refined_craft": 0.1509,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.0828,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.0967,
+        "e1_1_column_cand_a_bold_clusters": 0.0457,
+        "e1_1_column_cand_b_refined_craft": 0.0185,
+        "e1_1_altar_honed_cand_a_bold_clusters": 0.0389,
+        "e1_1_altar_honed_cand_b_refined_craft": -0.0094,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0802,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0406
+      },
+      "e1_1_floor_cand_a_bold_clusters": {
+        "e1_1_wall_cand_a_bold_clusters": 0.0234,
+        "e1_1_wall_cand_b_refined_craft": 0.0932,
+        "e1_1_floor_cand_a_bold_clusters": 1.0,
+        "e1_1_floor_cand_b_refined_craft": 0.048,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.0495,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.0144,
+        "e1_1_column_cand_a_bold_clusters": 0.0352,
+        "e1_1_column_cand_b_refined_craft": 0.0145,
+        "e1_1_altar_honed_cand_a_bold_clusters": 0.054,
+        "e1_1_altar_honed_cand_b_refined_craft": -0.0025,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0375,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0176
+      },
+      "e1_1_floor_cand_b_refined_craft": {
+        "e1_1_wall_cand_a_bold_clusters": 0.1849,
+        "e1_1_wall_cand_b_refined_craft": 0.1509,
+        "e1_1_floor_cand_a_bold_clusters": 0.048,
+        "e1_1_floor_cand_b_refined_craft": 1.0,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.0757,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.029,
+        "e1_1_column_cand_a_bold_clusters": 0.0083,
+        "e1_1_column_cand_b_refined_craft": 0.0153,
+        "e1_1_altar_honed_cand_a_bold_clusters": -0.0013,
+        "e1_1_altar_honed_cand_b_refined_craft": 0.0293,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0324,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0081
+      },
+      "e1_1_floor_trim_cand_a_bold_clusters": {
+        "e1_1_wall_cand_a_bold_clusters": 0.0755,
+        "e1_1_wall_cand_b_refined_craft": 0.0828,
+        "e1_1_floor_cand_a_bold_clusters": 0.0495,
+        "e1_1_floor_cand_b_refined_craft": 0.0757,
+        "e1_1_floor_trim_cand_a_bold_clusters": 1.0,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.0921,
+        "e1_1_column_cand_a_bold_clusters": 0.02,
+        "e1_1_column_cand_b_refined_craft": -0.0059,
+        "e1_1_altar_honed_cand_a_bold_clusters": -0.0059,
+        "e1_1_altar_honed_cand_b_refined_craft": 0.0196,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.1274,
+        "e1_1_altar_carved_cand_b_refined_craft": -0.0006
+      },
+      "e1_1_floor_trim_cand_b_refined_craft": {
+        "e1_1_wall_cand_a_bold_clusters": 0.1031,
+        "e1_1_wall_cand_b_refined_craft": 0.0967,
+        "e1_1_floor_cand_a_bold_clusters": 0.0144,
+        "e1_1_floor_cand_b_refined_craft": 0.029,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.0921,
+        "e1_1_floor_trim_cand_b_refined_craft": 1.0,
+        "e1_1_column_cand_a_bold_clusters": 0.0363,
+        "e1_1_column_cand_b_refined_craft": 0.0326,
+        "e1_1_altar_honed_cand_a_bold_clusters": -0.015,
+        "e1_1_altar_honed_cand_b_refined_craft": 0.0218,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0643,
+        "e1_1_altar_carved_cand_b_refined_craft": -0.0251
+      },
+      "e1_1_column_cand_a_bold_clusters": {
+        "e1_1_wall_cand_a_bold_clusters": 0.0093,
+        "e1_1_wall_cand_b_refined_craft": 0.0457,
+        "e1_1_floor_cand_a_bold_clusters": 0.0352,
+        "e1_1_floor_cand_b_refined_craft": 0.0083,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.02,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.0363,
+        "e1_1_column_cand_a_bold_clusters": 1.0,
+        "e1_1_column_cand_b_refined_craft": -0.014,
+        "e1_1_altar_honed_cand_a_bold_clusters": -0.001,
+        "e1_1_altar_honed_cand_b_refined_craft": 0.0017,
+        "e1_1_altar_carved_cand_a_bold_clusters": -0.0273,
+        "e1_1_altar_carved_cand_b_refined_craft": -0.0376
+      },
+      "e1_1_column_cand_b_refined_craft": {
+        "e1_1_wall_cand_a_bold_clusters": 0.0384,
+        "e1_1_wall_cand_b_refined_craft": 0.0185,
+        "e1_1_floor_cand_a_bold_clusters": 0.0145,
+        "e1_1_floor_cand_b_refined_craft": 0.0153,
+        "e1_1_floor_trim_cand_a_bold_clusters": -0.0059,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.0326,
+        "e1_1_column_cand_a_bold_clusters": -0.014,
+        "e1_1_column_cand_b_refined_craft": 1.0,
+        "e1_1_altar_honed_cand_a_bold_clusters": -0.0049,
+        "e1_1_altar_honed_cand_b_refined_craft": -0.0106,
+        "e1_1_altar_carved_cand_a_bold_clusters": -0.0267,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0143
+      },
+      "e1_1_altar_honed_cand_a_bold_clusters": {
+        "e1_1_wall_cand_a_bold_clusters": 0.022,
+        "e1_1_wall_cand_b_refined_craft": 0.0389,
+        "e1_1_floor_cand_a_bold_clusters": 0.054,
+        "e1_1_floor_cand_b_refined_craft": -0.0013,
+        "e1_1_floor_trim_cand_a_bold_clusters": -0.0059,
+        "e1_1_floor_trim_cand_b_refined_craft": -0.015,
+        "e1_1_column_cand_a_bold_clusters": -0.001,
+        "e1_1_column_cand_b_refined_craft": -0.0049,
+        "e1_1_altar_honed_cand_a_bold_clusters": 1.0,
+        "e1_1_altar_honed_cand_b_refined_craft": -0.0258,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0219,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0244
+      },
+      "e1_1_altar_honed_cand_b_refined_craft": {
+        "e1_1_wall_cand_a_bold_clusters": 0.025,
+        "e1_1_wall_cand_b_refined_craft": -0.0094,
+        "e1_1_floor_cand_a_bold_clusters": -0.0025,
+        "e1_1_floor_cand_b_refined_craft": 0.0293,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.0196,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.0218,
+        "e1_1_column_cand_a_bold_clusters": 0.0017,
+        "e1_1_column_cand_b_refined_craft": -0.0106,
+        "e1_1_altar_honed_cand_a_bold_clusters": -0.0258,
+        "e1_1_altar_honed_cand_b_refined_craft": 1.0,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0074,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0062
+      },
+      "e1_1_altar_carved_cand_a_bold_clusters": {
+        "e1_1_wall_cand_a_bold_clusters": 0.0793,
+        "e1_1_wall_cand_b_refined_craft": 0.0802,
+        "e1_1_floor_cand_a_bold_clusters": 0.0375,
+        "e1_1_floor_cand_b_refined_craft": 0.0324,
+        "e1_1_floor_trim_cand_a_bold_clusters": 0.1274,
+        "e1_1_floor_trim_cand_b_refined_craft": 0.0643,
+        "e1_1_column_cand_a_bold_clusters": -0.0273,
+        "e1_1_column_cand_b_refined_craft": -0.0267,
+        "e1_1_altar_honed_cand_a_bold_clusters": 0.0219,
+        "e1_1_altar_honed_cand_b_refined_craft": 0.0074,
+        "e1_1_altar_carved_cand_a_bold_clusters": 1.0,
+        "e1_1_altar_carved_cand_b_refined_craft": 0.0686
+      },
+      "e1_1_altar_carved_cand_b_refined_craft": {
+        "e1_1_wall_cand_a_bold_clusters": 0.0198,
+        "e1_1_wall_cand_b_refined_craft": 0.0406,
+        "e1_1_floor_cand_a_bold_clusters": 0.0176,
+        "e1_1_floor_cand_b_refined_craft": 0.0081,
+        "e1_1_floor_trim_cand_a_bold_clusters": -0.0006,
+        "e1_1_floor_trim_cand_b_refined_craft": -0.0251,
+        "e1_1_column_cand_a_bold_clusters": -0.0376,
+        "e1_1_column_cand_b_refined_craft": 0.0143,
+        "e1_1_altar_honed_cand_a_bold_clusters": 0.0244,
+        "e1_1_altar_honed_cand_b_refined_craft": 0.0062,
+        "e1_1_altar_carved_cand_a_bold_clusters": 0.0686,
+        "e1_1_altar_carved_cand_b_refined_craft": 1.0
+      }
+    }
+  },
+  "assets": [
+    {
+      "asset_id": "e1_1_wall_cand_a_bold_clusters",
+      "board_group": "wall",
+      "short_title": "WALL CAND A: Bold Explicit Dark-Fantasy Pixel Clusters",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_wall_cand_a_bold_clusters.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_05_undercroft_masonry_flagstones.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_wall_cand_b_quiet_dressed_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a25622-61b3-7791-9a36-06a4c06918c5",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_wall_cand_a_bold_clusters.jsonl",
+      "generation_timestamp": "2026-12-08T14:51:51.814189+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a25622-61b3-7791-9a36-06a4c06918c5/exec-73897a2a-5ae4-4e1a-9291-6bc12b898493.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_a_bold_clusters_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "9f9c98ed5bd1293e6d29a43bdfdc9673def3b5aba03ccb1db2863ecebcd82f7a",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 10.9015,
+          "origin": -1.7015,
+          "cell_count": 114,
+          "fft_snr": 12.48,
+          "rigid_contrast": 0.463,
+          "viterbi_contrast": 0.8225,
+          "boundary_energy": 5.4043,
+          "interior_mean_energy": 0.5264,
+          "bicr": 7.9901
+        },
+        "axis_y": {
+          "pitch": 11.0025,
+          "origin": -1.1525,
+          "cell_count": 116,
+          "fft_snr": 9.24,
+          "rigid_contrast": 0.5135,
+          "viterbi_contrast": 0.85,
+          "boundary_energy": 9.6119,
+          "interior_mean_energy": 0.7796,
+          "bicr": 10.3401
+        },
+        "flat_interior_fraction": 0.8295,
+        "pitch_normalized_flatness": 0.9129,
+        "confidence": 0.7479,
+        "intra_cell_rgb_std": 1.1285,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 114,
+        "recovered_height": 116
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_a_bold_clusters_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_a_bold_clusters_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate A — Bold Explicit Pixel Clusters",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_wall_cand_b_refined_craft",
+      "board_group": "wall",
+      "short_title": "WALL CAND B: High-Fidelity Refined Gothic Pixel Craft",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_wall_cand_b_refined_craft.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_wall_cand_c_monumental_2x_strata_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a2563c-66a9-75a2-8d41-0aee4c8c3174",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_wall_cand_b_refined_craft.jsonl",
+      "generation_timestamp": "2026-12-08T15:20:17.972806+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a2563c-66a9-75a2-8d41-0aee4c8c3174/exec-ba4631ce-2e70-442e-aab7-8a2747801690.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_b_refined_craft_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "b0fa0ba26464787b29b3612b07da5136052050b4e1e1a44c8cbfe84036ea7dc5",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 10.9875,
+          "origin": -0.7375,
+          "cell_count": 113,
+          "fft_snr": 15.15,
+          "rigid_contrast": 0.4688,
+          "viterbi_contrast": 0.7559,
+          "boundary_energy": 4.3153,
+          "interior_mean_energy": 0.5998,
+          "bicr": 5.7552
+        },
+        "axis_y": {
+          "pitch": 11.38,
+          "origin": -0.83,
+          "cell_count": 111,
+          "fft_snr": 5.24,
+          "rigid_contrast": 0.4523,
+          "viterbi_contrast": 0.6889,
+          "boundary_energy": 9.1778,
+          "interior_mean_energy": 1.6903,
+          "bicr": 4.9871
+        },
+        "flat_interior_fraction": 0.8777,
+        "pitch_normalized_flatness": 0.9638,
+        "confidence": 0.6874,
+        "intra_cell_rgb_std": 1.929,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 113,
+        "recovered_height": 111
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_wall_cand_b_refined_craft_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_wall_cand_b_refined_craft_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate B — High-Fidelity Fine Pixel Craft",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_floor_cand_a_bold_clusters",
+      "board_group": "floor",
+      "short_title": "FLOOR CAND A: Broad Flattened Combat Flagstones (Quiet Centers)",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_floor_cand_a_bold_clusters.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_floor_cand_a_combat_flagstones_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a2563a-2833-7a61-b3ee-3d43433a83fb",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_floor_cand_a_bold_clusters.jsonl",
+      "generation_timestamp": "2026-12-08T15:18:32.211099+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a2563a-2833-7a61-b3ee-3d43433a83fb/exec-c2875f93-b2c1-40a2-934d-40fb3d44c70f.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_cand_a_bold_clusters_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "7c47cdd4cd79787e6600dc4eae4efdc93183e4676498cb6ff5d06759af449221",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 5.9075,
+          "origin": 1.0,
+          "cell_count": 217,
+          "fft_snr": 8.47,
+          "rigid_contrast": 0.1917,
+          "viterbi_contrast": 0.4217,
+          "boundary_energy": 2.8415,
+          "interior_mean_energy": 1.1558,
+          "bicr": 2.1761
+        },
+        "axis_y": {
+          "pitch": 5.882,
+          "origin": -0.232,
+          "cell_count": 214,
+          "fft_snr": 14.42,
+          "rigid_contrast": 0.3489,
+          "viterbi_contrast": 0.4782,
+          "boundary_energy": 3.4442,
+          "interior_mean_energy": 1.2156,
+          "bicr": 2.5221
+        },
+        "flat_interior_fraction": 0.7783,
+        "pitch_normalized_flatness": 0.9373,
+        "confidence": 0.5382,
+        "intra_cell_rgb_std": 1.6376,
+        "suitable": false,
+        "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+        "reason": "weak_tracked_seams(vit=0.422,0.478<0.45); low_confidence(0.538<0.58)",
+        "recovered_width": 0,
+        "recovered_height": 0
+      },
+      "recovered_native_grid_path": null,
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_cand_a_bold_clusters_raw.png",
+        "2_recovered_native_grid": "UNSUITABLE_NOT_RECOVERED",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_a_bold_clusters_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate A — Bold Explicit Pixel Clusters",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "rejected_unsuitable_grid"
+    },
+    {
+      "asset_id": "e1_1_floor_cand_b_refined_craft",
+      "board_group": "floor",
+      "short_title": "FLOOR CAND B: Refined Sanctuary Paving Flagstones (Discrete Wear)",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_floor_cand_b_refined_craft.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_01_flamechurch_chapel_interior.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_floor_cand_a_combat_flagstones_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a25628-d5f6-7b43-998b-11621dfe953f",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_floor_cand_b_refined_craft.jsonl",
+      "generation_timestamp": "2026-12-08T14:58:45.432737+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a25628-d5f6-7b43-998b-11621dfe953f/exec-42ddb316-bd76-4405-bd24-fbe9f3cdab21.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_cand_b_refined_craft_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "ebfe5b109620dd63d04e75e6dc8341f9303020046fb2f77d3e3415e36fe407c1",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 8.282,
+          "origin": -2.132,
+          "cell_count": 151,
+          "fft_snr": 10.03,
+          "rigid_contrast": 0.5898,
+          "viterbi_contrast": 0.7466,
+          "boundary_energy": 5.3874,
+          "interior_mean_energy": 0.7816,
+          "bicr": 5.7829
+        },
+        "axis_y": {
+          "pitch": 8.27,
+          "origin": -2.72,
+          "cell_count": 150,
+          "fft_snr": 6.82,
+          "rigid_contrast": 0.4583,
+          "viterbi_contrast": 0.7698,
+          "boundary_energy": 5.8576,
+          "interior_mean_energy": 0.7617,
+          "bicr": 6.4249
+        },
+        "flat_interior_fraction": 0.7929,
+        "pitch_normalized_flatness": 0.9019,
+        "confidence": 0.7322,
+        "intra_cell_rgb_std": 1.027,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 151,
+        "recovered_height": 150
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_cand_b_refined_craft_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_cand_b_refined_craft_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate B — High-Fidelity Fine Pixel Craft",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_floor_trim_cand_a_bold_clusters",
+      "board_group": "floor_trim",
+      "short_title": "FLOOR TRIM SHEET CAND A: Bold Ceremonial Carved Stone Borders",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_floor_trim_cand_a_bold_clusters.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_01_flamechurch_chapel_interior.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_floor_cand_b_ceremonial_border_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a2562a-7603-75b2-8fd0-71b1aed584ea",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_floor_trim_cand_a_bold_clusters.jsonl",
+      "generation_timestamp": "2026-12-08T15:00:58.383724+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a2562a-7603-75b2-8fd0-71b1aed584ea/exec-a3c415a1-2d03-499e-ba5a-3e61f560e487.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_trim_cand_a_bold_clusters_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "324ae68ccdb921b32ac7273d7abb9f6028be77eecd4ad7039474897206bfa0c9",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 8.0355,
+          "origin": 0.1,
+          "cell_count": 158,
+          "fft_snr": 29.86,
+          "rigid_contrast": 0.627,
+          "viterbi_contrast": 0.7139,
+          "boundary_energy": 6.5593,
+          "interior_mean_energy": 1.0949,
+          "bicr": 5.2689
+        },
+        "axis_y": {
+          "pitch": 8.25,
+          "origin": -0.75,
+          "cell_count": 150,
+          "fft_snr": 3.04,
+          "rigid_contrast": 0.3443,
+          "viterbi_contrast": 0.8214,
+          "boundary_energy": 14.6121,
+          "interior_mean_energy": 1.4328,
+          "bicr": 9.232
+        },
+        "flat_interior_fraction": 0.7287,
+        "pitch_normalized_flatness": 0.8307,
+        "confidence": 0.6841,
+        "intra_cell_rgb_std": 2.1933,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 158,
+        "recovered_height": 150
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_trim_cand_a_bold_clusters_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_a_bold_clusters_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate A — Bold Explicit Pixel Clusters (Independent Trim Sheet)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_floor_trim_cand_b_refined_craft",
+      "board_group": "floor_trim",
+      "short_title": "FLOOR TRIM SHEET CAND B: Refined Gothic Inlay & Step Trim Bands",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_floor_trim_cand_b_refined_craft.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_floor_cand_b_ceremonial_border_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a2563a-333c-7ff3-831c-edb84d349e4f",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_floor_trim_cand_b_refined_craft.jsonl",
+      "generation_timestamp": "2026-12-08T15:18:48.323984+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a2563a-333c-7ff3-831c-edb84d349e4f/exec-4d454f96-62f2-48bf-8bad-73fdc87c1345.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_trim_cand_b_refined_craft_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "3d3f400a78572de1d7f078b69508b75e3fef01bd094a9dc205136eebd0fc584e",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 6.0315,
+          "origin": -0.5815,
+          "cell_count": 212,
+          "fft_snr": 13.22,
+          "rigid_contrast": 0.302,
+          "viterbi_contrast": 0.51,
+          "boundary_energy": 4.9496,
+          "interior_mean_energy": 1.6062,
+          "bicr": 2.8183
+        },
+        "axis_y": {
+          "pitch": 6.0605,
+          "origin": 1.25,
+          "cell_count": 222,
+          "fft_snr": 2.76,
+          "rigid_contrast": 0.2546,
+          "viterbi_contrast": 0.7703,
+          "boundary_energy": 13.4936,
+          "interior_mean_energy": 1.7508,
+          "bicr": 7.0987
+        },
+        "flat_interior_fraction": 0.6617,
+        "pitch_normalized_flatness": 0.7928,
+        "confidence": 0.5618,
+        "intra_cell_rgb_std": 2.587,
+        "suitable": false,
+        "status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+        "reason": "low_confidence(0.562<0.58)",
+        "recovered_width": 0,
+        "recovered_height": 0
+      },
+      "recovered_native_grid_path": null,
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_floor_trim_cand_b_refined_craft_raw.png",
+        "2_recovered_native_grid": "UNSUITABLE_NOT_RECOVERED",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_floor_trim_cand_b_refined_craft_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate B — High-Fidelity Fine Pixel Craft (Independent Trim Sheet)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "rejected_unsuitable_grid"
+    },
+    {
+      "asset_id": "e1_1_column_cand_a_bold_clusters",
+      "board_group": "column",
+      "short_title": "COLUMN CAND A: Bold Monolithic Limestone (Real 3D Fluting Geometry)",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_column_cand_a_bold_clusters.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_06_columns_bronze_cobble_foliage.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_column_cand_b_bold_sedimentary_pier_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a25624-ad93-7ab0-a842-c9d49909ffbd",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_column_cand_a_bold_clusters.jsonl",
+      "generation_timestamp": "2026-12-08T14:54:50.292087+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a25624-ad93-7ab0-a842-c9d49909ffbd/exec-25663229-4bad-41dd-a017-c873c5ed6e02.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_column_cand_a_bold_clusters_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "0a333c37c31aeda1515ce5b756310012fc0f24d18e88710edf53158cd11eaa81",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 12.015,
+          "origin": 2.35,
+          "cell_count": 104,
+          "fft_snr": 12.23,
+          "rigid_contrast": 0.4805,
+          "viterbi_contrast": 0.7624,
+          "boundary_energy": 2.9455,
+          "interior_mean_energy": 0.397,
+          "bicr": 5.3844
+        },
+        "axis_y": {
+          "pitch": 11.0225,
+          "origin": -0.1725,
+          "cell_count": 112,
+          "fft_snr": 5.3,
+          "rigid_contrast": 0.3564,
+          "viterbi_contrast": 0.7389,
+          "boundary_energy": 5.1836,
+          "interior_mean_energy": 0.7783,
+          "bicr": 5.5841
+        },
+        "flat_interior_fraction": 0.9098,
+        "pitch_normalized_flatness": 0.9963,
+        "confidence": 0.7067,
+        "intra_cell_rgb_std": 1.241,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 104,
+        "recovered_height": 112
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_column_cand_a_bold_clusters_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_a_bold_clusters_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate A — Bold Explicit Pixel Clusters (0 Painted Flutes)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_column_cand_b_refined_craft",
+      "board_group": "column",
+      "short_title": "COLUMN CAND B: Refined Chiseled Monolithic Pier Limestone",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_column_cand_b_refined_craft.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_column_cand_a_chiseled_monolith_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a25626-c18f-76b2-bd75-941348eca87a",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_column_cand_b_refined_craft.jsonl",
+      "generation_timestamp": "2026-12-08T14:57:05.233135+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a25626-c18f-76b2-bd75-941348eca87a/exec-14bd878c-0e95-4835-8430-36c6f904f04d.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_column_cand_b_refined_craft_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "275cdffa8467419affc3f022f50b1ea1248f275250e0ff30f6cb215aa24f2fac",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 12.314,
+          "origin": -0.564,
+          "cell_count": 103,
+          "fft_snr": 22.28,
+          "rigid_contrast": 0.4187,
+          "viterbi_contrast": 0.6172,
+          "boundary_energy": 2.6427,
+          "interior_mean_energy": 0.6256,
+          "bicr": 3.4073
+        },
+        "axis_y": {
+          "pitch": 12.5,
+          "origin": -0.5,
+          "cell_count": 101,
+          "fft_snr": 6.24,
+          "rigid_contrast": 0.2481,
+          "viterbi_contrast": 0.4779,
+          "boundary_energy": 3.0823,
+          "interior_mean_energy": 1.0888,
+          "bicr": 2.4881
+        },
+        "flat_interior_fraction": 0.9084,
+        "pitch_normalized_flatness": 0.9881,
+        "confidence": 0.6063,
+        "intra_cell_rgb_std": 1.3444,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 103,
+        "recovered_height": 101
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_column_cand_b_refined_craft_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_column_cand_b_refined_craft_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate B — High-Fidelity Fine Pixel Craft (0 Painted Flutes)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_altar_honed_cand_a_bold_clusters",
+      "board_group": "altar",
+      "short_title": "ALTAR HONED TABLETOP A: Bold Sacred Honed Limestone Mensa",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_altar_honed_cand_a_bold_clusters.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_altar_cand_a_honed_calcite_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a25628-d908-7ef0-9906-8e6959f87458",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_altar_honed_cand_a_bold_clusters.jsonl",
+      "generation_timestamp": "2026-12-08T14:59:15.959081+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a25628-d908-7ef0-9906-8e6959f87458/exec-cc6f0911-b4a5-46e9-ab51-9a6dc5a31919.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_honed_cand_a_bold_clusters_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "583e2d990aba565abe0700e409eccd9f3a932cba8774339fbe0a7cc0fddd98ff",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 11.66,
+          "origin": -4.56,
+          "cell_count": 109,
+          "fft_snr": 6.82,
+          "rigid_contrast": 0.3187,
+          "viterbi_contrast": 0.5317,
+          "boundary_energy": 1.6674,
+          "interior_mean_energy": 0.5098,
+          "bicr": 2.5272
+        },
+        "axis_y": {
+          "pitch": 11.3825,
+          "origin": 0.4,
+          "cell_count": 112,
+          "fft_snr": 6.62,
+          "rigid_contrast": 0.299,
+          "viterbi_contrast": 0.6041,
+          "boundary_energy": 2.1889,
+          "interior_mean_energy": 0.5403,
+          "bicr": 3.1711
+        },
+        "flat_interior_fraction": 0.9297,
+        "pitch_normalized_flatness": 1.0,
+        "confidence": 0.6147,
+        "intra_cell_rgb_std": 1.0672,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 109,
+        "recovered_height": 112
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_honed_cand_a_bold_clusters_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_a_bold_clusters_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate A — Altar Honed Tabletop (Bold Pixel Clusters)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_altar_honed_cand_b_refined_craft",
+      "board_group": "altar",
+      "short_title": "ALTAR HONED TABLETOP B: Refined Honed Mensa + Calcite Clusters",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_altar_honed_cand_b_refined_craft.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_01_flamechurch_chapel_interior.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_altar_cand_a_honed_calcite_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a2562a-dd5c-7e00-8752-ab2d8bacce84",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_altar_honed_cand_b_refined_craft.jsonl",
+      "generation_timestamp": "2026-12-08T15:01:13.471203+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a2562a-dd5c-7e00-8752-ab2d8bacce84/exec-60bcc7e2-f253-4b7f-84fc-cc50b38bb9b6.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_honed_cand_b_refined_craft_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "a1e2d62716eff8490873c8c35e9722ea4dc7229816a55cc0359fb48de239924c",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 6.2255,
+          "origin": -2.3755,
+          "cell_count": 200,
+          "fft_snr": 21.88,
+          "rigid_contrast": 0.3265,
+          "viterbi_contrast": 0.6814,
+          "boundary_energy": 2.2441,
+          "interior_mean_energy": 0.4251,
+          "bicr": 3.902
+        },
+        "axis_y": {
+          "pitch": 6.092,
+          "origin": -0.592,
+          "cell_count": 198,
+          "fft_snr": 6.62,
+          "rigid_contrast": 0.1992,
+          "viterbi_contrast": 0.7661,
+          "boundary_energy": 3.2326,
+          "interior_mean_energy": 0.4281,
+          "bicr": 5.5915
+        },
+        "flat_interior_fraction": 0.8782,
+        "pitch_normalized_flatness": 1.0,
+        "confidence": 0.667,
+        "intra_cell_rgb_std": 0.6063,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 200,
+        "recovered_height": 198
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_honed_cand_b_refined_craft_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_honed_cand_b_refined_craft_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate B — Altar Honed Tabletop (Fine Pixel Craft)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_altar_carved_cand_a_bold_clusters",
+      "board_group": "altar",
+      "short_title": "ALTAR CARVED BASE A: Bold Carved Structural Sanctuary Limestone",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_altar_carved_cand_a_bold_clusters.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_altar_cand_b_aged_carved_patina_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a2562c-c1a1-7240-a931-883a5224336a",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_altar_carved_cand_a_bold_clusters.jsonl",
+      "generation_timestamp": "2026-12-08T15:03:11.634893+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a2562c-c1a1-7240-a931-883a5224336a/exec-84a74e0a-61e4-4c4f-aff1-985cf7c9d9ee.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_carved_cand_a_bold_clusters_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "c22d1f3323664ac7224055e3db51e56ea7ec23a74f6274b3a1d464b5497e05b7",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 11.4535,
+          "origin": -2.8035,
+          "cell_count": 110,
+          "fft_snr": 10.65,
+          "rigid_contrast": 0.3845,
+          "viterbi_contrast": 0.7603,
+          "boundary_energy": 7.7875,
+          "interior_mean_energy": 1.0606,
+          "bicr": 6.4329
+        },
+        "axis_y": {
+          "pitch": 12.145,
+          "origin": 1.45,
+          "cell_count": 103,
+          "fft_snr": 8.31,
+          "rigid_contrast": 0.5496,
+          "viterbi_contrast": 0.8691,
+          "boundary_energy": 13.9856,
+          "interior_mean_energy": 0.9793,
+          "bicr": 12.3841
+        },
+        "flat_interior_fraction": 0.7414,
+        "pitch_normalized_flatness": 0.81,
+        "confidence": 0.6853,
+        "intra_cell_rgb_std": 2.4589,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 110,
+        "recovered_height": 103
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_carved_cand_a_bold_clusters_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_a_bold_clusters_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate A — Altar Carved Structural Limestone (Bold Clusters)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    },
+    {
+      "asset_id": "e1_1_altar_carved_cand_b_refined_craft",
+      "board_group": "altar",
+      "short_title": "ALTAR CARVED BASE B: Refined Carved Structural Gothic Limestone",
+      "prompt_path": "assets/environment/cathedral_v8/prompts/e1_1/e1_1_altar_carved_cand_b_refined_craft.md",
+      "reference_images": [
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png",
+        "assets/environment/cathedral_v8/references/ot2_ref_01_flamechurch_chapel_interior.jpg",
+        "assets/environment/cathedral_v8/art_masters/e1_altar_cand_b_aged_carved_patina_raw.png"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill)",
+      "codex_thread_id": "01a2563c-b475-7ae0-a051-bde7af9c496e",
+      "generation_jsonl_log": "assets/environment/cathedral_v8/generation_logs/e1_1/e1_1_altar_carved_cand_b_refined_craft.jsonl",
+      "generation_timestamp": "2026-12-08T15:20:40.962331+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a2563c-b475-7ae0-a051-bde7af9c496e/exec-2ea7aa08-4303-4a9d-8123-8baf030b0df3.png",
+      "untouched_generated_path": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_carved_cand_b_refined_craft_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "8f493d25b50d4ac133117dc002952c0e34252e8034d039674969bd275e6c486b",
+      "grid_recovery": {
+        "raw_width": 1254,
+        "raw_height": 1254,
+        "axis_x": {
+          "pitch": 9.947,
+          "origin": 0.3,
+          "cell_count": 127,
+          "fft_snr": 14.69,
+          "rigid_contrast": 0.3993,
+          "viterbi_contrast": 0.7512,
+          "boundary_energy": 8.7958,
+          "interior_mean_energy": 1.2498,
+          "bicr": 6.2835
+        },
+        "axis_y": {
+          "pitch": 10.5075,
+          "origin": 1.2,
+          "cell_count": 122,
+          "fft_snr": 6.47,
+          "rigid_contrast": 0.3499,
+          "viterbi_contrast": 0.8503,
+          "boundary_energy": 16.0894,
+          "interior_mean_energy": 1.3018,
+          "bicr": 11.0824
+        },
+        "flat_interior_fraction": 0.6769,
+        "pitch_normalized_flatness": 0.7503,
+        "confidence": 0.632,
+        "intra_cell_rgb_std": 2.9263,
+        "suitable": true,
+        "status": "RECOVERED_STABLE_GRID",
+        "reason": "Stable square authored pixel grid verified (global periodicity + pitch-bounded seam lock)",
+        "recovered_width": 127,
+        "recovered_height": 122
+      },
+      "recovered_native_grid_path": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_recovered_native.png",
+      "mechanically_resampled_densities": {
+        "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_16pxm_64.png",
+        "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_24pxm_96.png",
+        "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_32pxm_128.png",
+        "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_48pxm_192.png",
+        "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_64pxm_256.png",
+        "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_96pxm_384.png"
+      },
+      "artistically_refined_native_path": null,
+      "asset_taxonomy": {
+        "1_untouched_generated": "assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_carved_cand_b_refined_craft_raw.png",
+        "2_recovered_native_grid": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_recovered_native.png",
+        "3_mechanically_resampled_density": {
+          "16_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_16pxm_64.png",
+          "24_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_24pxm_96.png",
+          "32_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_32pxm_128.png",
+          "48_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_48pxm_192.png",
+          "64_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_64pxm_256.png",
+          "96_px_m": "assets/environment/cathedral_v8/native_pixel_sources/e1_1/e1_1_altar_carved_cand_b_refined_craft_dens_96pxm_384.png"
+        },
+        "4_independent_artistic_candidate": "Candidate B — Altar Carved Structural Limestone (Fine Craft)",
+        "5_artistically_refined_native": "NONE (using unmodified recovered_native_grid)"
+      },
+      "art_status": "candidate_pending_human_approval"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成并保存一张全新像素艺术纹理母版，未进行重采样、重编码或后处理。
+
+- 原始文件：[生成目录 PNG](/home/neo/.codex/generated_images/01a2562e-7923-75e3-bab2-ebc163f59637/exec-572791f4-1c83-4639-9357-92f31f7d9a91.png)
+- 工作区文件：[e1_1_altar_carved_cand_b_refined_craft_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v8/art_masters/e1_1/e1_1_altar_carved_cand_b_refined_craft_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非隔行
+- 文件大小：`1,814,565 bytes`
+- SHA-256：`eba20db6fd08c9eb85d59075fa8d6e822e68afceeb2a2e890fdc4f38445aa972`
+- `cmp` 字节比较：通过，返回值 `0`
+
+最终提示词采用了用户规格的结构化版本，明确四张参考图各自角色，并锁定手工粗网格像素工艺、哥特祭坛雕刻石灰岩、正交平面 albedo、四边无缝目标以及禁止写实渲染、抗锯齿、渐变、锈色和重复高光等约束。
