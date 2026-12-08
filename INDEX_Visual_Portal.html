@@ -3,19 +3,22 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Combat Art Benchmark 01 — Gate R / Gate A1 / Gate A2 / Gate A3 全量图文交付总览</title>
+<title>The Heretical Sanctuary (Cathedral HD-2D) — 全项目图文交付总门户</title>
 <style>
-  :root { --bg:#0d1117; --p1:#161b22; --bd:#2f394a; --tx:#e6edf3; --mt:#9aa8bc; --gold:#f0b429; --acc:#58a6ff; }
+  :root { --bg:#0d1117; --p1:#161b22; --bd:#2f394a; --tx:#e6edf3; --mt:#9aa8bc; --gold:#f0b429; --acc:#58a6ff; --mint:#3fb950; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--tx); line-height:1.65; }
-  .wrap { max-width:1180px; margin:0 auto; padding:36px 24px 64px; }
+  .wrap { max-width:1200px; margin:0 auto; padding:36px 24px 64px; }
   h1 { margin:0 0 8px; font-size:28px; }
-  .sub { color:var(--mt); margin:0 0 28px; font-size:14.5px; }
+  h2.section-title { margin:34px 0 14px; font-size:20px; color:var(--gold); border-bottom:1px solid var(--bd); padding-bottom:6px; }
+  .sub { color:var(--mt); margin:0 0 24px; font-size:14.5px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(460px, 1fr)); gap:22px; }
   .card { background:var(--p1); border:1px solid var(--bd); border-radius:14px; padding:22px 24px; display:flex; flex-direction:column; gap:12px; }
   .tag { align-self:flex-start; background:rgba(240,180,41,.14); border:1px solid rgba(240,180,41,.42); color:var(--gold); font-size:12.5px; font-weight:700; padding:3px 10px; border-radius:999px; }
-  h2 { margin:0; font-size:21px; }
-  .thumb { width:100%; height:250px; object-fit:cover; border-radius:8px; border:1px solid var(--bd); background:#090c10; }
+  .tag.blue { background:rgba(88,166,255,.16); border-color:rgba(88,166,255,.5); color:#58a6ff; }
+  .tag.mint { background:rgba(63,185,80,.16); border-color:rgba(63,185,80,.5); color:#56d364; }
+  h2 { margin:0; font-size:20px; }
+  .thumb { width:100%; height:245px; object-fit:cover; border-radius:8px; border:1px solid var(--bd); background:#090c10; }
   .btn { display:inline-block; background:#238636; color:#fff; text-decoration:none; font-weight:700; padding:9px 16px; border-radius:8px; font-size:14px; text-align:center; }
   .btn:hover { background:#2ea043; }
   .links { display:flex; flex-wrap:wrap; gap:8px; }
@@ -25,20 +28,58 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>Combat Art Benchmark 01 — 全量图文交付总门户</h1>
-  <p class="sub">包含 Gate A3 武器 3D 母版 / 2× 像素密度 / 战斗持剑站姿与手指遮挡纠偏交付（最新）、Gate A2 原生像素留存基线、Stage A / Gate A1 概念母版，以及 P0 前置调研（Gate R v2.1 · 7 组原生 1080p60 Contact Sheets）。所有链接均为便携相对路径，克隆或解压后离线即开。</p>
+  <h1>The Heretical Sanctuary (Cathedral HD-2D) — 全项目图文交付总门户</h1>
+  <p class="sub">统一涵盖 <strong>场景环境美术（Cathedral HD-2D V8 Gate E1 &amp; V7.1 场景基线）</strong> 与 <strong>人物及武器美术（Combat Art Benchmark 01 · Gate R / A1 / A2 / A3）</strong>。所有链接均为相对路径，克隆仓库后离线即开。</p>
+
+  <h2 class="section-title">一、场景环境美术（Cathedral Environment Art · V8 &amp; V7.1）</h2>
+  <div class="grid">
+    <section class="card" style="border-color: rgba(63,185,80,.68); box-shadow: 0 0 0 1px rgba(63,185,80,.22);">
+      <span class="tag mint">CATHEDRAL V8 · GATE E1 试点艺术母版（最新 · 待人工评审）</span>
+      <h2>官方 OT2 像素调研 · WSL Codex CLI 9 张手绘像素母版 · 4 份 Pure Albedo 评审图版</h2>
+      <img class="thumb" src="reviews/cathedral_v8/material_review/gate_e1_wall_candidates_board.png" alt="Cathedral V8 Gate E1 Wall Board"/>
+      <div class="links">
+        <a href="reviews/cathedral_v8/material_review/gate_e1_wall_candidates_board.png">石墙 Wall 评审图版</a>
+        <a href="reviews/cathedral_v8/material_review/gate_e1_floor_candidates_board.png">地面 Floor 评审图版</a>
+        <a href="reviews/cathedral_v8/material_review/gate_e1_column_candidates_board.png">石柱 Column 评审图版</a>
+        <a href="reviews/cathedral_v8/material_review/gate_e1_altar_candidates_board.png">祭坛 Altar 评审图版</a>
+        <a href="assets/environment/cathedral_v8/references/OT2_vs_V7_1_4x_pixel_dissection_board.png">OT2 vs V7.1 4× 解剖对照</a>
+        <a href="reviews/cathedral_v8/reports/CATHEDRAL_V8_IMPLEMENTATION_PLAN.md">V8 实施计划</a>
+        <a href="reviews/cathedral_v8/reports/HD2D_ENVIRONMENT_REFERENCE_STUDY.md">OT2 参考调研报告</a>
+        <a href="reviews/cathedral_v8/reports/V7_1_ART_DEFECT_ANALYSIS.md">V7.1 根因缺陷分析</a>
+        <a href="reviews/cathedral_v8/reports/CODEX_IMAGE_GENERATION_MANIFEST.json">Codex 出图溯源清单</a>
+        <a href="docs/art/pixel_art_spec_v8_candidate.yaml">V8 候选规范 (未锁定)</a>
+      </div>
+    </section>
+    <section class="card">
+      <span class="tag">CATHEDRAL V7.1 · 场景与固定镜头战斗整合冻结基线</span>
+      <h2>CAM B 固定战斗镜头 · Mode C 艺术光影 · 实时可玩 Forward+ 场景验收</h2>
+      <img class="thumb" src="reviews/screenshots/v7_1_acceptance/02_v7_1_final_cam_b_and_three_defensive_vfx.png" alt="Cathedral V7.1 Baseline"/>
+      <div class="links">
+        <a href="reviews/cathedral_history/V7_1_ACCEPTANCE_REPORT.md">V7.1 验收报告</a>
+        <a href="reviews/screenshots/v7_1_acceptance/01_v7_1_before_vs_after_polish.png">V7.1 前后对比图</a>
+        <a href="reviews/screenshots/v7_1_acceptance/04_v7_1_60s_real_combat_performance_board.png">60s 性能展板</a>
+        <a href="reviews/cathedral_history/V7_ACCEPTANCE_REPORT.md">V7 验收报告</a>
+        <a href="docs/art/FINAL_ACCEPTANCE_REPORT.md">V4 基准验收报告</a>
+        <a href="docs/architecture_and_art_bible.md">架构与美术圣经</a>
+        <a href="docs/environment.md">开发环境与工具链</a>
+        <a href="docs/ART_ACCEPTANCE.md">全局美术验收规范</a>
+      </div>
+    </section>
+  </div>
+
+  <h2 class="section-title">二、人物与武器美术（Combat Art Benchmark 01 · Gate R / A1 / A2 / A3）</h2>
   <div class="grid">
     <section class="card" style="border-color: rgba(88,166,255,.78); box-shadow: 0 0 0 1px rgba(88,166,255,.22);">
-      <span class="tag" style="background:rgba(88,166,255,.16); border-color:rgba(88,166,255,.5); color:#58a6ff;">GATE A3 · 武器 3D 母版、2× 密度与持剑站姿定向纠偏（最新 · 待人工评审）</span>
+      <span class="tag blue">GATE A3 · 武器 3D 母版、2× 密度与持剑站姿定向纠偏（最新 · 待人工评审）</span>
       <h2>Blender 5.3 静态 3D 武器母版 · 1×/2×/4× 解耦密度 · 战斗持剑站姿与曲线手指遮挡 · 5 张精简验收展板</h2>
       <img class="thumb" src="reviews/combat_benchmark_01/gate_a3/acceptance_boards/board_D_hand_and_weapon_attachment.png" alt="Gate A3 Preview"/>
       <a class="btn" href="reviews/combat_benchmark_01/gate_a3/Gate_A3_Visual_Portal.html">打开 Gate A3 图文审核总览 (5 张定向验收展板 + 3D 母版 + 挂点详图)</a>
       <div class="links">
         <a href="reviews/combat_benchmark_01/gate_a3/reports/GATE_A3_CORRECTION_REPORT.md">Gate A3 纠偏总报告</a>
         <a href="reviews/combat_benchmark_01/gate_a3/audits/gate_a3_technical_audit_report.json">技术审计报告</a>
-        <a href="art/combat_benchmark_01/gate_a3/attachment/CHARACTER_WEAPON_ATTACHMENT_A3.json">姿态派生挂点契约</a>
-        <a href="art/combat_benchmark_01/gate_a3/specs/WEAPON_PROFILE_A_A3.yaml">Sword A Profile (A3)</a>
-        <a href="art/combat_benchmark_01/gate_a3/specs/WEAPON_PROFILE_B_A3.yaml">Sword B Profile (A3)</a>
+        <a href="assets/characters_and_weapons/combat_benchmark_01/gate_a3/attachment/CHARACTER_WEAPON_ATTACHMENT_A3.json">姿态派生挂点契约</a>
+        <a href="assets/characters_and_weapons/combat_benchmark_01/gate_a3/specs/WEAPON_PROFILE_A_A3.yaml">Sword A Profile (A3)</a>
+        <a href="assets/characters_and_weapons/combat_benchmark_01/gate_a3/specs/WEAPON_PROFILE_B_A3.yaml">Sword B Profile (A3)</a>
       </div>
     </section>
     <section class="card">
@@ -50,39 +91,39 @@
         <a href="reviews/combat_benchmark_01/gate_a2/reports/GATE_A2_ACCEPTANCE_REPORT.md">Gate A2 验收报告</a>
         <a href="reviews/combat_benchmark_01/gate_a2/reports/GATE_A2_ART_REVIEW.md">艺术总监评估</a>
         <a href="reviews/combat_benchmark_01/gate_a2/audits/gate_a2_technical_audit_report.json">15 项技术审计</a>
-        <a href="art/combat_benchmark_01/gate_a2/references/REFERENCE_ART_STUDY.md">5 游戏工艺研究</a>
-        <a href="art/combat_benchmark_01/gate_a2/attachment/CHARACTER_WEAPON_ATTACHMENT.json">挂点坐标契约</a>
-        <a href="art/combat_benchmark_01/gate_a2/specs/WEAPON_FULLER_DESIGN.md">功能槽设计规范</a>
-        <a href="art/combat_benchmark_01/gate_a2/specs/PIXEL_ART_REFINEMENT_LOG.md">像素精修日志</a>
+        <a href="assets/characters_and_weapons/combat_benchmark_01/gate_a2/references/REFERENCE_ART_STUDY.md">5 游戏工艺研究</a>
+        <a href="assets/characters_and_weapons/combat_benchmark_01/gate_a2/attachment/CHARACTER_WEAPON_ATTACHMENT.json">挂点坐标契约</a>
+        <a href="assets/characters_and_weapons/combat_benchmark_01/gate_a2/specs/WEAPON_FULLER_DESIGN.md">功能槽设计规范</a>
+        <a href="assets/characters_and_weapons/combat_benchmark_01/gate_a2/specs/PIXEL_ART_REFINEMENT_LOG.md">像素精修日志</a>
       </div>
     </section>
     <section class="card">
       <span class="tag">STAGE A · GATE A1 基线留存（未改动）</span>
       <h2>原创暗黑哥特骑士、双单手剑母版与 64/80/96px 像素选型</h2>
-      <img class="thumb" src="stage_a/combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png" alt="Stage A Preview"/>
-      <a class="btn" href="stage_a/Gate_A_Visual_Report.html">打开 Stage A / Gate A 图文总览 (11 张母版全览)</a>
+      <img class="thumb" src="assets/characters_and_weapons/stage_a/combinations_and_poses/knight_sword_a_vs_b_grip_comparison.png" alt="Stage A Preview"/>
+      <a class="btn" href="assets/characters_and_weapons/stage_a/Gate_A_Visual_Report.html">打开 Stage A / Gate A 图文总览 (11 张母版全览)</a>
       <div class="links">
-        <a href="stage_a/STAGE_A_GATE_A_REPORT.md">Gate A 验收报告</a>
-        <a href="stage_a/ASSET_PROVENANCE_AND_PROMPTS.md">来源与提示词清册</a>
-        <a href="stage_a/specs/weapon_profile_sword_a.yaml">Sword A Profile</a>
-        <a href="stage_a/specs/weapon_profile_sword_b.yaml">Sword B Profile</a>
-        <a href="stage_a/specs/WEAPON_ANIMATION_FAMILY_SPEC.md">三级兼容规范</a>
-        <a href="stage_a/specs/STAGE_B_MOTION_EXPERIMENT_PLAN.md">Stage B 实验预案</a>
-        <a href="stage_a/specs/PARRY_AND_FORGING_MECHANICS_SPEC.md">格挡与锻造解耦规范</a>
+        <a href="assets/characters_and_weapons/stage_a/STAGE_A_GATE_A_REPORT.md">Gate A 验收报告</a>
+        <a href="assets/characters_and_weapons/stage_a/ASSET_PROVENANCE_AND_PROMPTS.md">来源与提示词清册</a>
+        <a href="assets/characters_and_weapons/stage_a/specs/weapon_profile_sword_a.yaml">Sword A Profile</a>
+        <a href="assets/characters_and_weapons/stage_a/specs/weapon_profile_sword_b.yaml">Sword B Profile</a>
+        <a href="assets/characters_and_weapons/stage_a/specs/WEAPON_ANIMATION_FAMILY_SPEC.md">三级兼容规范</a>
+        <a href="assets/characters_and_weapons/stage_a/specs/STAGE_B_MOTION_EXPERIMENT_PLAN.md">Stage B 实验预案</a>
+        <a href="assets/characters_and_weapons/stage_a/specs/PARRY_AND_FORGING_MECHANICS_SPEC.md">格挡与锻造解耦规范</a>
       </div>
     </section>
     <section class="card">
       <span class="tag">P0 · GATE R v2.1（已完成 7 项审批修订）</span>
       <h2>跨游戏 1080p60 FFmpeg 动作调研与非均匀时序研究</h2>
-      <img class="thumb" src="research/combat/contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png" alt="Gate R Preview"/>
-      <a class="btn" href="research/combat/Gate_R_Visual_Report.html">打开 P0 / Gate R v2.1 图文总览 (7 组 74 帧)</a>
+      <img class="thumb" src="assets/characters_and_weapons/research_gate_r/contact_sheets/cs_07_parry_and_clash_gold_standard_1080p60.png" alt="Gate R Preview"/>
+      <a class="btn" href="assets/characters_and_weapons/research_gate_r/Gate_R_Visual_Report.html">打开 P0 / Gate R v2.1 图文总览 (7 组 74 帧)</a>
       <div class="links">
-        <a href="research/combat/REVISION_LOG.md">7 项修订日志</a>
-        <a href="research/combat/COMBAT_REFERENCE_STUDY.md">调研总报告</a>
-        <a href="research/combat/weapon_motion_comparison.md">跨武器 16 维度对比</a>
-        <a href="research/combat/motion_annotations/KINEMATIC_ANNOTATIONS.md">逐帧运动学标注</a>
-        <a href="research/combat/timing_analysis/TIMING_AND_CADENCE_ANALYSIS.md">时序分析</a>
-        <a href="research/combat/references_manifest.json">Manifest (JSON)</a>
+        <a href="assets/characters_and_weapons/research_gate_r/REVISION_LOG.md">7 项修订日志</a>
+        <a href="assets/characters_and_weapons/research_gate_r/COMBAT_REFERENCE_STUDY.md">调研总报告</a>
+        <a href="assets/characters_and_weapons/research_gate_r/weapon_motion_comparison.md">跨武器 16 维度对比</a>
+        <a href="assets/characters_and_weapons/research_gate_r/motion_annotations/KINEMATIC_ANNOTATIONS.md">逐帧运动学标注</a>
+        <a href="assets/characters_and_weapons/research_gate_r/timing_analysis/TIMING_AND_CADENCE_ANALYSIS.md">时序分析</a>
+        <a href="assets/characters_and_weapons/research_gate_r/references_manifest.json">Manifest (JSON)</a>
       </div>
     </section>
   </div>

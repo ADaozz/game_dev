@@ -1,4 +1,43 @@
-﻿*.zip
-*.tmp
-__pycache__/
+﻿# ---- Godot 缓存与本地凭证 ----
+game/.godot/
+game/.import/
+game/*.translation
+game/export_credentials.cfg
+game/.vscode/
 
+# ---- 构建导出与大压缩包 ----
+builds/
+*.exe
+*.pck
+*.zip
+*.rar
+*.7z
+
+# ---- Blender 备份与临时缓存 ----
+*.blend1
+*.blend2
+assets/blender/**/cache/
+assets/blender/**/*.tmp
+
+# ---- 大体积中间抓帧、录像与未筛选原图（保留最终验收拼图与精选参考） ----
+*.mp4
+*.mov
+*.avi
+reviews/screenshots/*/raw/
+reviews/cathedral_history/final_render/shots/
+assets/environment/cathedral_v8/references/official_ot2/
+
+# ---- Python / Node / 本地大模型工具链 ----
+tools/.local/
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+
+# ---- 系统与临时日志 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log
