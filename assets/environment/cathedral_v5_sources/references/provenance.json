@@ -1,0 +1,94 @@
+{
+  "strict_policy": "Three reference classes are strictly isolated and MUST NEVER be confused in review boards.",
+  "ot2_actual_game_screenshots": [
+    {
+      "file": "art_sources/benchmark_v5/references/ot2_game_screenshots/ot2_flamechurch_cathedral.jpg",
+      "category": "ot2_actual_game_screenshot",
+      "source": "User-provided Octopath Traveler II real gameplay screenshot (Flamechurch Cathedral)"
+    },
+    {
+      "file": "art_sources/benchmark_v5/references/ot2_game_screenshots/ot2_grand_hall_dof.jpg",
+      "category": "ot2_actual_game_screenshot",
+      "source": "User-provided Octopath Traveler II real gameplay screenshot (Grand Interior Hall DOF & Floor Reflection)"
+    }
+  ],
+  "real_physical_material_photos_cc0": [
+    {
+      "file": "art_sources/benchmark_v5/references/real_physical_photos/real_wall_gothic_ashlar_medieval_blocks_05.jpg",
+      "category": "real_physical_material_photo_cc0",
+      "polyhaven_id": "medieval_blocks_05",
+      "name": "Medieval Blocks 05",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0 1.0 Universal",
+      "source_url": "https://polyhaven.com/a/medieval_blocks_05",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_05/medieval_blocks_05_diff_1k.jpg"
+    },
+    {
+      "file": "art_sources/benchmark_v5/references/real_physical_photos/real_floor_cathedral_flagstone_pavement_02.jpg",
+      "category": "real_physical_material_photo_cc0",
+      "polyhaven_id": "pavement_02",
+      "name": "Pavement 02 (Real Interlocking Stone Slabs)",
+      "authors": [
+        "Dimitrios Savva"
+      ],
+      "license": "CC0 1.0 Universal",
+      "source_url": "https://polyhaven.com/a/pavement_02",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pavement_02/pavement_02_diff_1k.jpg"
+    },
+    {
+      "file": "art_sources/benchmark_v5/references/real_physical_photos/real_column_carved_limestone_white_sandstone_blocks_02.jpg",
+      "category": "real_physical_material_photo_cc0",
+      "polyhaven_id": "white_sandstone_blocks_02",
+      "name": "White Sandstone Blocks 02",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0 1.0 Universal",
+      "source_url": "https://polyhaven.com/a/white_sandstone_blocks_02",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_sandstone_blocks_02/white_sandstone_blocks_02_diff_1k.jpg"
+    },
+    {
+      "file": "art_sources/benchmark_v5/references/real_physical_photos/real_altar_dressed_stone_large_sandstone_blocks_01.jpg",
+      "category": "real_physical_material_photo_cc0",
+      "polyhaven_id": "large_sandstone_blocks_01",
+      "name": "Large Sandstone Blocks 01",
+      "authors": [
+        "Rob Tuytel"
+      ],
+      "license": "CC0 1.0 Universal",
+      "source_url": "https://polyhaven.com/a/large_sandstone_blocks_01",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks_01/large_sandstone_blocks_01_diff_1k.jpg"
+    }
+  ],
+  "project_concept_art": [
+    {
+      "file": "art_sources/benchmark_v5/references/project_concept_art/concept_03_01_scene.png",
+      "category": "project_concept_art",
+      "source": "design/assets/03/01_scene.png"
+    },
+    {
+      "file": "art_sources/benchmark_v5/references/project_concept_art/concept_03_02_detail.png",
+      "category": "project_concept_art",
+      "source": "design/assets/03/02_detail.png"
+    }
+  ],
+  "ai_generated_art_references": [
+    {
+      "file": "art_sources/benchmark_v5/references/ai_art_references/ai_ref_v5_texture_benchmark.jpg",
+      "category": "ai_generated_art_reference",
+      "source": "User-uploaded AI-generated V5 material benchmark concept sheet (NOT a real photo, NOT an OT2 game screenshot)"
+    },
+    {
+      "file": "art_sources/benchmark_v5/references/ai_art_references/ai_ref_gothic_wall_tile_01.jpg",
+      "category": "ai_generated_art_reference",
+      "source": "User-uploaded AI-generated Gothic pixel wall style reference"
+    },
+    {
+      "file": "art_sources/benchmark_v5/references/ai_art_references/ai_ref_gothic_trim_wall_02.jpg",
+      "category": "ai_generated_art_reference",
+      "source": "User-uploaded AI-generated Gothic blind-tracery wall trim reference"
+    }
+  ]
+}

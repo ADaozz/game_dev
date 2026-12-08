@@ -1,0 +1,20 @@
+Create a production-quality, hand-painted pixel-art architectural material master for a Gothic cathedral in an HD-2D role-playing game, using Octopath Traveler II as the primary artistic quality benchmark.
+
+SUBJECT:
+Seamless 4m x 4m dressed Gothic cathedral limestone masonry specifically crafted for carved compound piers, moulded archivolts, blind-arcade stonework and sculpted stone architecture.
+
+COLOR PALETTE:
+- Authentic weathered cool neutral limestone: pale ash-grey, cool slate-grey, muted mineral pewter, subtle warm dust in fine chisel crevices.
+- Strictly neutral cool architectural stone matching calm medieval cathedral masonry.
+- NO purple tint, NO lavender wash, NO metallic shine, NO glossy vertical chrome stripes.
+
+STRUCTURE & CRAFTSMANSHIP:
+- Tightly fitted, finely dressed tall rectangular Gothic ashlar pier blocks with narrow aged mortar joints and subtle horizontal masonry bed courses.
+- Handcrafted carved stone tooling: delicate diagonal chisel marks, subtle sedimentary mineral bands, quiet matte dressed faces alternating with localized worn corners and hairline age fractures.
+- Clean flat matte limestone appearance with zero specular glare or plastic bevel outlines.
+
+PIXEL ART LANGUAGE:
+- Crisp deliberate handcrafted pixel clusters on a native 384x384 pixel grid (96 px/m), stepped edges, selective anti-aliasing.
+- Completely flat, orthographic front-facing, even diffuse ambient illumination with ZERO directional shadows or baked gradients.
+- Perfectly seamlessly tileable horizontally and vertically.
+- Avoid vertical metallic pipe stripes, shiny reflections, thick black cartoon outlines, photographic noise, or repeating stamped blobs.

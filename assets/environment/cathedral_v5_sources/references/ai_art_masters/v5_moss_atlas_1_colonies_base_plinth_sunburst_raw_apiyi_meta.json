@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_moss_atlas_1_colonies_base_plinth",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Prioritize artistic authorship over physical realism.\nCreate a clean 2x2 organized production pixel-art decal sprite atlas on a 100% PURE TRANSPARENT ALPHA BACKGROUND (NO stone background, NO grey backdrop, NO boxes, NO grid lines, NO text, NO labels) containing 4 large, generously separated, non-overlapping handcrafted HD-2D moss overlay colonies for a Gothic cathedral (Octopath Traveler II pixel-art benchmark):\n\n1. TOP-LEFT QUADRANT — LARGE CLUMP MOSS COLONY (1-2m scale): A bold, asymmetrical multi-lobed organic pillowy moss colony spanning several imaginary stone blocks, with thick dark olive-green core massing, muted forest-green midtone clusters, selective subtle yellow-green living growth tips, and small localized brown dormant moss edges.\n2. TOP-RIGHT QUADRANT — MEDIUM BRANCHING MOSS CLUSTER (40-80cm scale): An irregular handcrafted medium moss patch with organic creeping outer lobes and rich stepped pixel-art foliage clusters, clearly readable at normal HD-2D gameplay distance.\n3. BOTTOM-LEFT QUADRANT — WIDE WALL-BASE / DADO MOSS MOUND (1-2m scale): A grounded horizontal damp moss bank hugging a floor-to-wall junction, thicker and darker olive at its flat bottom edge with asymmetrical organic moss tufts creeping upward.\n4. BOTTOM-RIGHT QUADRANT — PIER-PLINTH CORNER MOSS CUSHION (60-120cm scale): A stepped curved organic moss blanket shaped to settle naturally over an octagonal stone column base and chamfered plinth ledge.\n\nMOSS AND ENVIRONMENTAL STORYTELLING:\n- Large-scale handcrafted pixel-art moss colonies for a premium Gothic HD-2D cathedral environment.\n- Strong readable organic silhouettes at normal gameplay distance.\n- Layered dark olive-green foundations, muted forest-green growth clusters, subtle yellow-green living tips, and localized brown dormant moss.\n- Painterly pixel clusters with selective highlights, irregular organic edges and coherent color relationships.\n- Independent moss overlay assets, with clean crisp pixel-art alpha silhouettes and ZERO baked stone background.\n- STRICT NEGATIVES: No stone bricks behind the moss, no drop shadows onto a backdrop, no scattered green speckles, no tiny repetitive dots, no neon green, no blurry soft airbrush edges, no procedural noise, no borders, no grid lines, no text.",
+  "prompt_sha256": "da32839bcbaba1383e669bd04833d658c3c1f6d729768e153668f54a01fd4c44",
+  "reference_images": [],
+  "elapsed_sec": 59.625,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T17:13:23.280532+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "transparent"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_moss_atlas_1_colonies_base_plinth_sunburst_raw.png",
+  "saved_png_sha256": "66506ebdee724ba61469f34d21760d3211d33bcce84fcf6b1066a22453971ac2",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "total_tokens": 2256,
+    "input_tokens": 500,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 500,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    }
+  }
+}

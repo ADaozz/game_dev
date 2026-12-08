@@ -1,0 +1,87 @@
+{
+  "task_id": "v5_wall_A_v2_sedimentary_sunburst",
+  "title": "WALL A v2 \u2014 CALMED COOL-SLATE SEDIMENTARY MASONRY (4x4m @ 96 px/m)",
+  "verified_provenance": {
+    "provider": "APIYI",
+    "model": "gpt-image-2.6-sunburst",
+    "endpoint": "https://api.apiyi.com/v1/images/generations",
+    "actual_resolution": [
+      1024,
+      1024
+    ],
+    "elapsed_sec": 62.453,
+    "saved_png_sha256": "7bf2df73f8cf1d44ea3dd63e4e8d7074b9b0aa87e034cf705a37817384c564d0",
+    "meta_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_A_v2_sedimentary_sunburst_raw_apiyi_meta.json"
+  },
+  "raw_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_A_v2_sedimentary_sunburst_raw.png",
+  "native_384_unquantized_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_A_v2_sedimentary_sunburst_384_native_unquantized.png",
+  "native_384_refined_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_A_v2_sedimentary_sunburst_384_native_refined.png",
+  "zoom_4x_nearest_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_A_v2_sedimentary_sunburst_4x_nearest_1536.png",
+  "tiling_5x5_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_A_v2_sedimentary_sunburst_5x5_tiling.png",
+  "detail_crops": [
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_A_v2_sedimentary_sunburst_crop_1.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_A_v2_sedimentary_sunburst_crop_2.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_A_v2_sedimentary_sunburst_crop_3.png"
+  ],
+  "gate_board_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_A_v2_sedimentary_sunburst_art_master_gate_board.png",
+  "metrics_raw": {
+    "res": [
+      1024,
+      1024
+    ],
+    "unique_rgb": 16864,
+    "orphan_1px_pct": 85.41,
+    "seam_x_l1": 0.0155,
+    "seam_y_l1": 0.0465,
+    "lum_p05_p50_p95": [
+      97.5,
+      135.0,
+      156.4
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      0.16,
+      -3.22
+    ]
+  },
+  "metrics_384_unquantized": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 6993,
+    "orphan_1px_pct": 71.72,
+    "seam_x_l1": 0.0141,
+    "seam_y_l1": 0.0512,
+    "lum_p05_p50_p95": [
+      96.4,
+      134.8,
+      154.4
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      0.15,
+      -3.24
+    ]
+  },
+  "metrics_384_refined": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 32,
+    "orphan_1px_pct": 0.96,
+    "seam_x_l1": 0.0123,
+    "seam_y_l1": 0.0495,
+    "lum_p05_p50_p95": [
+      99.1,
+      133.6,
+      154.9
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      -0.36,
+      -3.74
+    ]
+  }
+}

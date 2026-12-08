@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成唯一一张全新 PNG，并按要求原样复制，未重编码或修改。
+
+- 原始文件：[exec-f4b7c96d…png](/home/neo/.codex/generated_images/01a255ca-7294-7ca3-b304-a3362bf5541a/exec-f4b7c96d-0660-4063-b98b-cff4aa4b8ae6.png)
+- 项目文件：[e1_wall_cand_b_quiet_dressed_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/e1_wall_cand_b_quiet_dressed_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：8-bit RGB PNG，非交错
+- 大小：`1,733,569 bytes`
+- SHA-256：`54f89c61aaac68e3658ecdba435cd6f8a66a81bd85249d4ad84e4021f28c8ddd`
+- `cmp`：字节级完全一致
+
+最终生成提示以用户提供的完整美术规范为主体，仅结构化强调参考图只用于像素簇与材质工艺，禁止复制其布局、UI 和角色。

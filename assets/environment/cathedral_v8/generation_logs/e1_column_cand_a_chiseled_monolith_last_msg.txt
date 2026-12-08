@@ -1,0 +1,10 @@
+已完成。使用内置 `image_gen` 生成了一张全新 PNG，并原样复制，未重编码。
+
+- 原始文件：[生成源 PNG](/home/neo/.codex/generated_images/01a255ca-78e1-7790-a85a-9fe1d784d0cd/exec-897b2edc-5def-4de4-94fc-7f031eb214f3.png)
+- 项目文件：[e1_column_cand_a_chiseled_monolith_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/e1_column_cand_a_chiseled_monolith_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非交错
+- SHA-256：`5d06c1d7bf5e780c59cf9bff821d097d78fab0d87632098769fd33bc45c28a96`
+- 字节校验：两端 `sha256sum` 一致，`cmp` 成功
+
+最终提示词严格限定为：正交、无透视、可平铺的手工像素簇石灰岩漫反射材质；参考图仅用于 HD-2D 像素簇与材质工艺，不复制其布局、建筑、角色或 UI；排除了砖墙网格、假凹槽、金属高光、程序噪声、阴影和文字。

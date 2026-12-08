@@ -1,0 +1,75 @@
+{
+  "task_id": "v5_wall_cand_C_dressed_sunburst",
+  "title": "PILOT 1B (GPT-IMAGE-2.6-SUNBURST): WALL C \u2014 FINELY DRESSED LIMESTONE (4x4m @ 96 px/m)",
+  "raw_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_C_dressed_sunburst_raw.png",
+  "native_384_unquantized_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_C_dressed_sunburst_384_native_unquantized.png",
+  "native_384_refined_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_C_dressed_sunburst_384_native_refined.png",
+  "zoom_4x_nearest_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_sunburst_4x_nearest_1536.png",
+  "tiling_5x5_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_sunburst_5x5_tiling.png",
+  "detail_crops": [
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_sunburst_crop_1.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_sunburst_crop_2.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_sunburst_crop_3.png"
+  ],
+  "gate_board_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_sunburst_art_master_gate_board.png",
+  "metrics_raw": {
+    "res": [
+      1024,
+      1024
+    ],
+    "unique_rgb": 50075,
+    "orphan_1px_pct": 98.69,
+    "seam_x_l1": 0.0464,
+    "seam_y_l1": 0.0958,
+    "lum_p05_p50_p95": [
+      127.3,
+      178.0,
+      207.1
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      3.13,
+      10.32
+    ]
+  },
+  "metrics_384_unquantized": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 21230,
+    "orphan_1px_pct": 88.56,
+    "seam_x_l1": 0.0478,
+    "seam_y_l1": 0.0354,
+    "lum_p05_p50_p95": [
+      127.4,
+      178.3,
+      204.6
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      3.15,
+      10.28
+    ]
+  },
+  "metrics_384_refined": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 36,
+    "orphan_1px_pct": 11.72,
+    "seam_x_l1": 0.0431,
+    "seam_y_l1": 0.0282,
+    "lum_p05_p50_p95": [
+      125.9,
+      179.0,
+      202.6
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      1.97,
+      9.71
+    ]
+  }
+}

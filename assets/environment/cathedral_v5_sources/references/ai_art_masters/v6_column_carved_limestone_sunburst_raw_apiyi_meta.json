@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v6_column_carved_limestone",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art architectural material master for a Gothic cathedral in an HD-2D role-playing game, using Octopath Traveler II as the primary artistic quality benchmark.\n\nSUBJECT:\nSeamless 4m x 4m dressed Gothic cathedral limestone masonry specifically crafted for carved compound piers, moulded archivolts, blind-arcade stonework and sculpted stone architecture.\n\nCOLOR PALETTE:\n- Authentic weathered cool neutral limestone: pale ash-grey, cool slate-grey, muted mineral pewter, subtle warm dust in fine chisel crevices.\n- Strictly neutral cool architectural stone matching calm medieval cathedral masonry.\n- NO purple tint, NO lavender wash, NO metallic shine, NO glossy vertical chrome stripes.\n\nSTRUCTURE & CRAFTSMANSHIP:\n- Tightly fitted, finely dressed tall rectangular Gothic ashlar pier blocks with narrow aged mortar joints and subtle horizontal masonry bed courses.\n- Handcrafted carved stone tooling: delicate diagonal chisel marks, subtle sedimentary mineral bands, quiet matte dressed faces alternating with localized worn corners and hairline age fractures.\n- Clean flat matte limestone appearance with zero specular glare or plastic bevel outlines.\n\nPIXEL ART LANGUAGE:\n- Crisp deliberate handcrafted pixel clusters on a native 384x384 pixel grid (96 px/m), stepped edges, selective anti-aliasing.\n- Completely flat, orthographic front-facing, even diffuse ambient illumination with ZERO directional shadows or baked gradients.\n- Perfectly seamlessly tileable horizontally and vertically.\n- Avoid vertical metallic pipe stripes, shiny reflections, thick black cartoon outlines, photographic noise, or repeating stamped blobs.",
+  "prompt_sha256": "2cc813b3900f791f50f4ba8c36b31051b5d1656194e48b3c702239966eaf51e5",
+  "reference_images": [],
+  "elapsed_sec": 44.828,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T17:32:40.416811+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v6_column_carved_limestone_sunburst_raw.png",
+  "saved_png_sha256": "baacfb776b081e2aa08d7e4a1dcd02118c135096d5f44e3a961a946b638bf762",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 330,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 330
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2086
+  }
+}

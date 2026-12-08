@@ -1,0 +1,16 @@
+Create a production-quality, hand-painted pixel-art surface material swatch for a sacred Hero Gothic altar in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.
+
+MATERIAL:
+Precious, finely honed sacred Gothic cathedral altar limestone (dense pale dove-grey and faint warm pearl-limestone marble-limestone hybrid with centuries of quiet liturgical patina).
+
+SURFACE STRUCTURE (CRITICAL):
+- STRICTLY continuous monolithic honed sacred stone surface — ABSOLUTELY NO wall bricks, NO masonry block grid, NO painted altar furniture or icons!
+- Refined velvety-matte honed limestone finish featuring delicate flowing calcite mineral veining, subtle fine hand-dressed chisel polish, whisper-thin ancient hairline stress cracks, and restrained warm-grey age patina.
+- Clearly higher craftsmanship and cleaner monumental dignity than rough nave wall masonry, yet solemn, ancient, and grounded (never glossy modern bathroom marble!).
+- Restrained pale cool-neutral limestone with whisper-subtle warm ivory mineral highlights — NO purple wash, NO high-contrast busy veins, NO specular glare.
+
+PIXEL ART & OUTPUT CONSTRAINTS:
+- Master-grade handcrafted HD-2D pixel clusters with refined stepped mineral veining and gentle selective anti-aliasing.
+- Completely flat orthographic diffuse Albedo swatch with completely even shadowless lighting.
+- Perfectly seamlessly tileable horizontally and vertically.
+- Avoid brick mortar lines, 3D perspective objects, bright gold streaks, or photographic noise.

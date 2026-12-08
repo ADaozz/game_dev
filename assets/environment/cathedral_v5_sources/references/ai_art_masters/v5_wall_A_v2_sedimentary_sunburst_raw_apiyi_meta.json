@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_wall_A_v2_sedimentary",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Prioritize artistic authorship over physical realism.\nThe objective is not to reproduce a photograph of medieval stone, but to deliberately reinterpret medieval stone through the refined pixel-art visual language of a premium Japanese HD-2D RPG.\nThe material must retain its artistic identity at both normal gameplay distance and close inspection. Visual hierarchy, intentional pixel clusters, material identity, architectural craftsmanship and coherent color relationships are the primary quality criteria.\n\nART DIRECTION — PREMIUM HD-2D ENVIRONMENT:\n- Octopath Traveler II environment art direction, Japanese HD-2D RPG craftsmanship.\n- Deliberately authored pixel-art surfaces, not downsampled photorealistic PBR textures.\n- Broad, confident pixel clusters describing flat, heavy dressed Gothic cathedral limestone.\n- Subtle hue-shifting across cool slate-grey, cool blue-grey mineral stone, neutral limestone grey and restrained warm-stone undertones (NO purple overcast, NO muddy warm brown).\n- Strong macro readability, handcrafted meso details, restrained micro texture; preserve generous quiet flat stone surfaces.\n\nWALL A TARGETED REFINEMENT (CALMING REPETITIVE WAVY STRATA):\n- Classic staggered running bond of 7-8 coherent horizontal masonry courses across 4m x 4m (96 px/m, 384x384 native grid), moderately sized rectangular dressed blocks with varied widths.\n- KEEP Wall A's solemn cool-slate sedimentary stone identity, but REDUCE repetitive horizontal wavy bands across every block: leave roughly half of the dressed blocks calmly planar and intact with subtle quiet tonal grain, while other blocks show restrained straight-to-gentle natural sedimentary bedding streaks, tiny shallow weathering pits, or localized chipped corners.\n- Broken, discontinuous selective edge accents instead of continuous bright bevel outlines; natural muted grey-brown recessed mortar integrated into the masonry rather than dark grid outlines.\n\nLIGHTING AND OUTPUT:\n- Pure base-color orthographic front-facing vertical wall texture.\n- Uniform neutral diffuse exposure across all four quadrants.\n- Seamless periodic tiling across all four boundaries, square full-bleed texture only.\n- No wavy palette-knife smears, no repetitive wave lines on every brick, no checkerboard alternation, no moss colonies baked in, no text, borders, baked lighting or 3D previews.",
+  "prompt_sha256": "a26fa3a713c5990125ba7a3d0c3fdd893691e3fb4c75cf4081c9b26f1e692963",
+  "reference_images": [],
+  "elapsed_sec": 62.453,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T17:11:23.635435+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_A_v2_sedimentary_sunburst_raw.png",
+  "saved_png_sha256": "7bf2df73f8cf1d44ea3dd63e4e8d7074b9b0aa87e034cf705a37817384c564d0",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens_details": {
+      "text_tokens": 469,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2225,
+    "input_tokens": 469,
+    "output_tokens": 1756
+  }
+}

@@ -1,0 +1,11 @@
+已生成并原样复制完成。
+
+- 源文件：`/home/neo/.codex/generated_images/01a255c2-9535-7302-a897-a42d33d92658/exec-7f45a3e3-6a7d-43d9-b95c-a1badfbc59cb.png`
+- 工作区文件：[smoke_test_wall_limestone_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/smoke_test_wall_limestone_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB
+- SHA-256：`687040434f5532d645fea7e62209d6c93de38cf6e5a09e6efb00b188b0224a51`
+- 生成方式：内置 `image_gen`
+- 后端/模型元数据：`image_gen` 未报告具体模型或后端标识
+
+源文件与目标文件哈希完全一致，未进行重编码或后处理。生成提示采用了用户提供的完整石灰岩墙规范，并将附图限定为像素簇与材质工艺参考。

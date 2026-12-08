@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_moss_atlas_2_seams_vertical",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Prioritize artistic authorship over physical realism.\nCreate a clean 2x2 organized production pixel-art decal sprite atlas on a 100% PURE TRANSPARENT ALPHA BACKGROUND (NO stone background, NO grey backdrop, NO boxes, NO grid lines, NO text, NO labels) containing 4 large, generously separated, non-overlapping handcrafted HD-2D moss overlay assets for a Gothic cathedral (Octopath Traveler II pixel-art benchmark):\n\n1. TOP-LEFT QUADRANT — HORIZONTAL MORTAR-SEAM CREEPING MOSS (30-80cm scale): An irregular horizontal organic moss runner wedged into recessed masonry bed joints, expanding asymmetrically into thicker organic mossy cushions along eroded stone edges.\n2. TOP-RIGHT QUADRANT — L-JUNCTION & CHIPPED-CORNER MOSS RUNNER (20-60cm scale): An angular branching L-shaped / T-junction organic moss colony creeping along vertical and horizontal stone mortar seams and weathered corner pockets.\n3. BOTTOM-LEFT QUADRANT — VERTICAL MOISTURE-TRAIL MOSS BAND A (2-3m scale): A tall, dramatic hanging vertical moss colony growing downward from a damp cathedral window sill along a moisture trail — wider dark olive-green crown at top tapering organically into asymmetrical damp mossy streamers with localized dormant brown patches.\n4. BOTTOM-RIGHT QUADRANT — VERTICAL DAMP CORNER MOSS BAND B (2-3m scale): A second distinct tall vertical architectural corner moss cascade with multi-scale branching olive and muted forest-green clusters and subtle restrained yellow-green growth tips.\n\nMOSS AND ENVIRONMENTAL STORYTELLING:\n- Large-scale handcrafted pixel-art moss colonies for a premium Gothic HD-2D cathedral environment.\n- Strong readable organic silhouettes at normal gameplay distance and 20m far distance.\n- Layered dark olive-green foundations, muted forest-green growth clusters, subtle yellow-green living tips, and localized brown dormant moss.\n- Painterly pixel clusters with selective highlights, irregular organic edges and coherent color relationships.\n- Independent moss overlay assets, with clean crisp pixel-art alpha silhouettes and ZERO baked stone background.\n- STRICT NEGATIVES: No stone bricks behind the moss, no drop shadows onto a backdrop, no scattered green speckles, no tiny repetitive dots, no neon green, no blurry soft airbrush edges, no procedural noise, no borders, no grid lines, no text.",
+  "prompt_sha256": "59adb91b76e6cb3d8c16599edb73358e73f385dabb4867b923aea606816fec7e",
+  "reference_images": [],
+  "elapsed_sec": 57.016,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T17:14:23.578536+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "transparent"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_moss_atlas_2_seams_vertical_sunburst_raw.png",
+  "saved_png_sha256": "03cd86675acf5be114e14a7ae5b06ff9aa41dd55783e93974724ed0c78e3667d",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 501,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 501
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2257
+  }
+}

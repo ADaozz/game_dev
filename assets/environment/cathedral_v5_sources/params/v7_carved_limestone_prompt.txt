@@ -1,0 +1,16 @@
+Create a production-quality, hand-painted pixel-art surface material swatch for carved Gothic cathedral stonework in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.
+
+MATERIAL:
+Continuous finely dressed sculptural limestone surface designed to wrap 3D Gothic capitals, moulded archivolts, vaulted stone ribs and carved reliefs.
+
+SURFACE STRUCTURE (CRITICAL):
+- STRICTLY continuous monolithic carved stone surface — ABSOLUTELY NO wall bricks, NO rectangular masonry mortar grid, NO painted pillars, NO painted arches or figures!
+- Pale weathered cool-silver limestone with delicate fine stone-carver claw-chisel striations, subtle creamy-cool calcite mineral variations, faint organic hairline age fractures, and quiet powdery recess dust.
+- Slightly brighter, finer-grained, and more refined than rough wall masonry, reading immediately as hand-dressed sculptural cathedral limestone.
+- Pure neutral cool-ivory-grey stone — NO purple wash, NO plastic sheen, NO thick black outlines.
+
+PIXEL ART & OUTPUT CONSTRAINTS:
+- Authentic Octopath Traveler II hand-painted pixel clusters with organic stepped brushwork and restrained cool-warm mineral hue shifts.
+- Completely flat, orthographic, shadowless, uniformly lit diffuse Albedo surface swatch.
+- Perfectly seamlessly tileable horizontally and vertically.
+- Avoid brick grids, masonry seams, 3D relief objects, directional shadows, or photographic grain.

@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v6_sun_eye_floor_medallion",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art monumental Gothic cathedral floor inlay medallion master for an HD-2D role-playing game, using Octopath Traveler II as the primary artistic quality benchmark.\n\nSUBJECT:\nTop-down orthographic 8m x 8m monumental carved stone floor centerpiece inlaid into the central combat nave of an ancient Sun-Eye Gothic sanctuary.\n\nCOMPOSITION & SYMBOLISM:\n- Strictly centered, symmetrical circular and octagonal Gothic stone mosaic inlaid seamlessly into broad, calm worn grey limestone flagstones.\n- Outer ring: dark weathered iron-slate framing stones with subtle stepped Gothic corner spandrels fading cleanly into neutral cool-grey limestone square flagstones at all four outer borders.\n- Middle ring: restrained celestial sun-ray geometric stone inlays and eight pointed compass segments in muted weathered pale sandstone and cool pewter stone.\n- Center motif: solemn, iconic carved medieval stone Sun-Eye emblem (an austere geometric radiant solar eye inlaid in muted pale warm limestone and dark slate outlines — sacred, weathered, centuries old, walked upon by pilgrims).\n\nGAMEPLAY READABILITY & COLOR DISCIPLINE:\n- Calm, low-to-moderate value contrast so 2D combat characters and attack telegraphs read effortlessly over the medallion!\n- Authentic worn stone palette: neutral cool ash-grey limestone base, dark charcoal-slate framing bands, restrained muted warm pale-sandstone religious inlay.\n- Strictly matte aged stone — NO glowing neon magic, NO bright golden metallic glare, NO purple lighting wash, NO busy high-frequency visual clutter.\n\nPIXEL ART LANGUAGE:\n- Crisp handcrafted pixel clusters, stepped geometric masonry seams, worn rounded stone slab edges, subtle accumulated floor dust and foot-traffic polish.\n- Strictly flat top-down orthographic diffuse Albedo with completely even illumination and zero directional shadows.\n- All four outer corners and edges are calm neutral worn limestone paving slabs so it blends cleanly into surrounding cathedral stone flooring.",
+  "prompt_sha256": "11318d9c1d00bd8a5c7c87a836c0f2fbaa8c6820e2b741891de554bb7bc92942",
+  "reference_images": [],
+  "elapsed_sec": 57.578,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T17:33:40.216873+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v6_sun_eye_floor_medallion_sunburst_raw.png",
+  "saved_png_sha256": "e84feb95895827a7e802d13e83dc07acc98ecbec0a8ed770cfb8c94990bb5dec",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 403,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2159,
+    "input_tokens": 403
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v7_worn_stair_stone",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art surface material swatch for ancient Gothic cathedral stair stone in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.\n\nMATERIAL:\nCenturies-old worn limestone cathedral stair tread stone shaped by generations of footsteps.\n\nSURFACE STRUCTURE (CRITICAL):\n- STRICTLY a continuous flat top-down worn stone slab surface — ABSOLUTELY NO brick wall pattern, NO running-bond wall masonry, NO 3D staircase perspective!\n- Broad, softly smoothed foot-traffic polished stone plane running horizontally across the center, subtly worn slightly smoother and lighter in neutral silver-grey limestone.\n- Fine organic abrasion scuffs, soft rounded chipped limestone edges along the horizontal stone slab grain, faint accumulated ochre-grey dust settled in shallow weathered depressions, and delicate organic age fissures.\n- Distinct horizontal wear orientation that immediately reads as trodden horizontal stone treads rather than vertical wall bricks.\n- Neutral weathered cool limestone palette — NO purple cast, NO neon highlights, NO harsh dark outlines.\n\nPIXEL ART & OUTPUT CONSTRAINTS:\n- Deliberate hand-painted HD-2D pixel clusters with crisp stepped wear transitions and natural tonal breadth.\n- Completely flat top-down orthographic diffuse Albedo swatch with uniform shadowless ambient illumination.\n- Perfectly seamlessly tileable horizontally and vertically.\n- Avoid brick walls, mortar grids, perspective steps, directional shadows, or uniform noise.",
+  "prompt_sha256": "3665e650ea3ba87bf49c59b559a0332d8ccbdf56f5f77a6c61a1231108780fa3",
+  "reference_images": [],
+  "elapsed_sec": 63.422,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T18:30:46.964018+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v7_worn_stair_stone_sunburst_raw.png",
+  "saved_png_sha256": "90fdccff0f2ba1a967d4e77cfe288ce1b720f585822a783532199495aef1a725",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "total_tokens": 2055,
+    "input_tokens": 299,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 299,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    }
+  }
+}

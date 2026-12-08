@@ -1,0 +1,10 @@
+Generated with the built-in `image_gen` tool and visually inspected.
+
+- Source: [generated PNG](/home/neo/.codex/generated_images/01a255cf-61f5-7551-8884-18ce9885f0bf/exec-24674e70-6c6b-4c18-8858-73241dceb5de.png)
+- Destination: [e1_floor_cand_b_ceremonial_border_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/e1_floor_cand_b_ceremonial_border_raw.png)
+- Dimensions: `1254 × 1254`
+- Format: PNG, 8-bit RGB, non-interlaced
+- SHA-256: `aa0be12795b7e3ef1d5f0b467779ca919b21e71831c5ba44244fc9e4d08f0d7f`
+- Verification: `cmp` confirms both files are byte-for-byte identical; no re-encoding occurred.
+
+Final prompt used the supplied production specification, normalized as a strict orthographic, square, seamless HD-2D pixel-art limestone floor with restrained slate ceremonial border and diamond stone inlays. The screenshot was explicitly limited to pixel-cluster and material-craftsmanship reference; copying its layout, characters, props, UI, or symbols was prohibited.

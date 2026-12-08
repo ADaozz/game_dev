@@ -1,0 +1,87 @@
+{
+  "task_id": "v5_wall_cand_A_sedimentary_sunburst",
+  "title": "WALL A \u2014 FLAT HEAVY SEDIMENTARY LIMESTONE ASHLAR (4x4m @ 96 px/m)",
+  "verified_provenance": {
+    "provider": "APIYI",
+    "model": "gpt-image-2.6-sunburst",
+    "endpoint": "https://api.apiyi.com/v1/images/generations",
+    "actual_resolution": [
+      1024,
+      1024
+    ],
+    "elapsed_sec": 54.406,
+    "saved_png_sha256": "7c07276779b12adb884aa2b0eddb97c81ae32990e57c39d337a0dd0708ac7a4f",
+    "meta_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_A_sedimentary_sunburst_raw_apiyi_meta.json"
+  },
+  "raw_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_A_sedimentary_sunburst_raw.png",
+  "native_384_unquantized_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_A_sedimentary_sunburst_384_native_unquantized.png",
+  "native_384_refined_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_A_sedimentary_sunburst_384_native_refined.png",
+  "zoom_4x_nearest_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_A_sedimentary_sunburst_4x_nearest_1536.png",
+  "tiling_5x5_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_A_sedimentary_sunburst_5x5_tiling.png",
+  "detail_crops": [
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_A_sedimentary_sunburst_crop_1.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_A_sedimentary_sunburst_crop_2.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_A_sedimentary_sunburst_crop_3.png"
+  ],
+  "gate_board_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_A_sedimentary_sunburst_art_master_gate_board.png",
+  "metrics_raw": {
+    "res": [
+      1024,
+      1024
+    ],
+    "unique_rgb": 20053,
+    "orphan_1px_pct": 90.23,
+    "seam_x_l1": 0.0364,
+    "seam_y_l1": 0.0442,
+    "lum_p05_p50_p95": [
+      73.6,
+      107.3,
+      138.9
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      0.85,
+      -1.35
+    ]
+  },
+  "metrics_384_unquantized": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 7912,
+    "orphan_1px_pct": 77.27,
+    "seam_x_l1": 0.0336,
+    "seam_y_l1": 0.0233,
+    "lum_p05_p50_p95": [
+      72.0,
+      107.0,
+      136.5
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      0.84,
+      -1.33
+    ]
+  },
+  "metrics_384_refined": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 32,
+    "orphan_1px_pct": 1.09,
+    "seam_x_l1": 0.0301,
+    "seam_y_l1": 0.0242,
+    "lum_p05_p50_p95": [
+      70.0,
+      105.7,
+      134.6
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      0.41,
+      -1.88
+    ]
+  }
+}

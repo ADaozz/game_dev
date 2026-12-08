@@ -1,0 +1,100 @@
+{
+  "study_title": "Octopath Traveler II Official Environment Reference Study (Cathedral V8 Phase 0)",
+  "policy": "100% genuine Square Enix official press screenshots & developer documentary sources ONLY. Zero AI imitations. Zero commercial asset copying.",
+  "official_documentary_sources": [
+    "https://www.youtube.com/watch?v=r7_sWDIJOUo (Inside SQUARE ENIX: The Birth and Evolution of HD-2D \u2014 Masashi Takahashi & Keisuke Miyauchi)",
+    "https://press.uk.square-enix.com/Octopath-Traveller-II/Focus/Octopath-Traveller-II-screenshots",
+    "https://www.square-enix-games.com/es_ES/news/octopath-traveler-ii-throne-temenos",
+    "https://www.gematsu.com/gallery/octopath-traveler-ii/december-14-2022 (Official Square Enix Temenos/Throne Press Batch)"
+  ],
+  "references": [
+    {
+      "id": "ot2_ref_01_flamechurch_chapel_interior",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_01_flamechurch_chapel_interior.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_001.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "8383fa808fd30ec67191d1024ca5bdf8b7b940a640736da38a0b705a0de6e120",
+      "focus": "Flamechurch Chapel Interior (triptych stained glass, altar, carved wood, tile floor, chiaroscuro)"
+    },
+    {
+      "id": "ot2_ref_02_flamechurch_sanctuary_altar",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_047.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "aab3f75bfff9c32784beb8e4f191219be8d6c007ea593de9c23ead8f4879bf1a",
+      "focus": "Flamechurch Cathedral Sanctum Altar & Stone Dais (carved gothic stone, steps, inlaid floor, arches)"
+    },
+    {
+      "id": "ot2_ref_03_flamechurch_chapel_moss_stone",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_03_flamechurch_chapel_moss_stone.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_050.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "b2db8e5901c08fbb119b4508959e580f0b0f909c88303694c24e7325d0852e20",
+      "focus": "Flamechurch Stone Chapel Exterior (limestone ashlar masonry, stone-hugging moss/ivy, warm doorway)"
+    },
+    {
+      "id": "ot2_ref_04_flamechurch_cathedral_facade",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_04_flamechurch_cathedral_facade.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_056.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "3ddb55743889a4037d09a253368d931cb7566383c9c6a03464542c24b6915122",
+      "focus": "Flamechurch Cathedral Entrance Facade (monumental stone steps, rose window, cool-night/warm-light)"
+    },
+    {
+      "id": "ot2_ref_05_undercroft_masonry_flagstones",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_05_undercroft_masonry_flagstones.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_035.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "363b9af893230e53ee3597e10dcf684d5176c206c1082c3cdcfa3c42234dd5ec",
+      "focus": "Ancient Stone Undercroft (staggered ashlar wall bricks, stone archivolts, damp moss, large flagstones)"
+    },
+    {
+      "id": "ot2_ref_06_columns_bronze_cobble_foliage",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_06_columns_bronze_cobble_foliage.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_025.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "a29d52e19ced074512ae905248f9ad8dda027ac2e0c0e4f0b6d63a519e854a5b",
+      "focus": "Monumental Stone Columns, Pedestals, Verdigris Bronze Emblems, Cobbles & Pixel Foliage"
+    },
+    {
+      "id": "ot2_ref_07_wood_furniture_interior",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_07_wood_furniture_interior.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_084.jpg",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "945659e0a9386067b20f4b3a12310230af8c5d23bb418bd8901fcf62b459c2b6",
+      "focus": "Warm Wooden Ecclesiastical/Tavern Interior (aged oak tables, bookshelves, wainscot, warm candlelight)"
+    },
+    {
+      "id": "ot2_ref_08_grand_hall_4k_wood_floor",
+      "local_path": "art/environment/cathedral_v8/references/ot2_ref_08_grand_hall_4k_wood_floor.jpg",
+      "source_url": "https://www.gematsu.com/wp-content/uploads/2022/12/Octopath-Traveler-II_2022_12-14-22_016.jpg",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "bc858897e75a5d4bd57316112108fd768d04c907721e87732b21bc97bb5659cf",
+      "focus": "4K Official Grand Hall Interior (marble/stone floor perspective, carved wood balustrades, chandeliers)"
+    }
+  ]
+}

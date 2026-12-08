@@ -1,0 +1,20 @@
+{
+  "gate": "Wave-1 Pure Albedo 6-Candidate Selection Gate",
+  "status": "CANDIDATE_SELECTED_SPEC_UNLOCKED",
+  "spec_locked": false,
+  "formal_scene_modified": false,
+  "model_used": "APIYI / gpt-image-2.6-sunburst (priority candidate, not permanently locked)",
+  "rulings": {
+    "Wall A": {"id": "v5_wall_cand_A_sedimentary", "verdict": "SELECTED", "role": "Primary cathedral sanctuary walls", "next_action": "Targeted refinement (Wall A v2): keep cool-slate sedimentary language, calm excessive repetitive horizontal wavy bands"},
+    "Wall B": {"id": "v5_wall_cand_B_abbey_chiseled", "verdict": "SELECTED", "role": "Side aisles, aged stonework, localized weathered zones", "next_action": "Retain as-is; restrict to localized aged/side-aisle architecture rather than full hall"},
+    "Wall C v2": {"id": "v5_wall_cand_C_v2", "verdict": "RETAINED_RESERVE", "role": "Secondary architecture / warmer stonework", "next_action": "Keep preserved"},
+    "Floor A v2": {"id": "v5_floor_cand_A_v2", "verdict": "DEFERRED", "role": "Non-main ruins / crypt reserve", "next_action": "Not used for main cathedral"},
+    "Floor B": {"id": "v5_floor_cand_B_ceremonial", "verdict": "SELECTED_PRIORITY", "role": "Main nave walkway, altar & ceremonial zones", "next_action": "Priority refinement (Floor B v2): enlarge ecclesiastical motifs, sharpen central slab / dark frame / pale inlay contrast, cut dense parallel outlines"},
+    "Floor C": {"id": "v5_floor_cand_C_blue_slate", "verdict": "CONDITIONALLY_RETAINED", "role": "Side aisles / general paving / cool zones", "next_action": "Targeted refinement (Floor C v2): lower blue saturation, change brick-wall staggered proportions to broad cathedral floor flagstones"}
+  },
+  "new_signature_element": {
+    "asset": "Independent Multi-Scale Moss Colony Atlas + Clean Alpha Masks",
+    "archetypes": ["clump_colonies", "wall_base_moss", "mortar_seam_creeping", "vertical_moisture_bands", "pier_plinth_moss"],
+    "engineering_rule": "Overlay via independent decals / world-space masks; NEVER bake large signature moss colonies into repeating 4x4m base wall tiles."
+  }
+}

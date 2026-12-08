@@ -1,0 +1,17 @@
+Create a production-quality, hand-painted pixel-art surface material swatch for ancient Gothic cathedral stair stone in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.
+
+MATERIAL:
+Centuries-old worn limestone cathedral stair tread stone shaped by generations of footsteps.
+
+SURFACE STRUCTURE (CRITICAL):
+- STRICTLY a continuous flat top-down worn stone slab surface — ABSOLUTELY NO brick wall pattern, NO running-bond wall masonry, NO 3D staircase perspective!
+- Broad, softly smoothed foot-traffic polished stone plane running horizontally across the center, subtly worn slightly smoother and lighter in neutral silver-grey limestone.
+- Fine organic abrasion scuffs, soft rounded chipped limestone edges along the horizontal stone slab grain, faint accumulated ochre-grey dust settled in shallow weathered depressions, and delicate organic age fissures.
+- Distinct horizontal wear orientation that immediately reads as trodden horizontal stone treads rather than vertical wall bricks.
+- Neutral weathered cool limestone palette — NO purple cast, NO neon highlights, NO harsh dark outlines.
+
+PIXEL ART & OUTPUT CONSTRAINTS:
+- Deliberate hand-painted HD-2D pixel clusters with crisp stepped wear transitions and natural tonal breadth.
+- Completely flat top-down orthographic diffuse Albedo swatch with uniform shadowless ambient illumination.
+- Perfectly seamlessly tileable horizontally and vertically.
+- Avoid brick walls, mortar grids, perspective steps, directional shadows, or uniform noise.

@@ -1,0 +1,45 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_wall_cand_C_v2",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art material master for a Gothic cathedral environment in an HD-2D role-playing game, using Octopath Traveler II as the primary artistic quality benchmark.\n\nMATERIAL:\nAncient finely dressed, weathered Gothic cathedral limestone ashlar masonry. Solemn, heavy, believable medieval stone construction.\n\nMASONRY STRUCTURE:\n- Classic staggered running bond with staggered vertical joints between adjacent courses.\n- Vary individual stone widths naturally while maintaining coherent horizontal masonry courses.\n- Approximately 4 meters by 4 meters of physical wall coverage.\n- Use moderately sized rectangular dressed limestone blocks, with occasional larger architectural stones.\n- Never use vertically aligned stacked grid joints.\n- Narrow, aged, muted grey-brown mortar with subtle erosion.\n- Avoid thick black outlines and exaggerated rounded brick edges.\n\nARTISTIC TEXTURE LANGUAGE:\n- Deliberate, coherent pixel clusters rather than photographic noise or mechanical posterization.\n- Distinct macro, meso and micro detail hierarchy.\n- Large quiet stone surfaces balanced with localized handcrafted erosion.\n- Natural sedimentary mineral bands, subtle chisel marks, shallow pitting, localized chipped edges and layered surface exfoliation.\n- Different stones must exhibit different weathering characteristics.\n- Some stones should remain relatively smooth and intact.\n- Concentrate severe surface damage in selected areas instead of covering every stone with identical exfoliation patterns.\n- Avoid uniformly distributed decorative cracks and repetitive diagonal erosion motifs.\n\nCOLOR AND VALUE:\n- Solemn medium-dark Gothic limestone.\n- Natural cool slate-grey, neutral mineral grey, muted warm stone and restrained earthy undertones.\n- Organic, non-repeating mineral hue distribution across blocks.\n- Never alternate warm and cool stones in a checkerboard pattern.\n- Keep adjacent stones within a coherent value family.\n- Preserve subtle lighter exposed mineral surfaces and darker weathered recesses.\n- No dominant purple tint.\n- No pale ivory, alabaster-white or bright sandstone appearance.\n\nPIXEL-ART CRAFT:\n- Target visual readability at a 384×384 native texel grid.\n- Build intentional large, medium and small pixel clusters.\n- Selective broken edge accents rather than continuous bright outlines.\n- Preserve meaningful structural detail while avoiding excessive isolated pixels.\n- No photographic dithering, camouflage blobs, random noise, artificial sharpening or generic pixelation filters.\n\nLIGHTING AND OUTPUT:\n- Pure base-color material reference.\n- Orthographic, perfectly front-facing, flat surface.\n- Uniform neutral diffuse exposure.\n- No directional cast shadows, baked specular reflections, dramatic lighting, ambient occlusion gradients or perspective.\n- No objects, text, borders, labels or presentation boards.\n- Seamless periodic tiling across all four boundaries.\n- Square texture only.\n\nThe final texture must look like a deliberately crafted commercial HD-2D environment asset, not a realistic stone photograph converted into pixel art, not a procedural PBR texture, and not a plastic miniature.",
+  "prompt_sha256": "3304c12db671ad63308a0e6b1a59462e9f50f61d91cae6042df033d06db91b9a",
+  "reference_images": [],
+  "elapsed_sec": 54.562,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T16:26:10.448842+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_C_v2_sunburst_raw.png",
+  "saved_png_sha256": "66fa36e45cad145f976b8a3842653ab9eaf3737376d3fcfc40c0aeb2f84cfb78",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens_details": {
+      "text_tokens": 586,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2342,
+    "input_tokens": 586,
+    "output_tokens": 1756
+  }
+}

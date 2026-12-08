@@ -1,0 +1,9 @@
+已使用内置 `image_gen` 生成一张全新 PNG，并原样复制到指定位置。
+
+- 原始文件：[generated PNG](/home/neo/.codex/generated_images/01a255cd-ce6d-7bb1-9465-26189e59a3af/exec-128cc812-5fae-4da4-a99f-b2495ecbb286.png)
+- 项目文件：[e1_floor_cand_a_combat_flagstones_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/e1_floor_cand_a_combat_flagstones_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，non-interlaced
+- SHA-256：`78cf550126ea945b1de0ca33f38b33dc1f04c0c83d11434d14a1f47b134a860f`
+- 一致性：源文件与目标文件的 `sha256sum` 相同，且 `cmp` 验证为字节级完全一致
+- 最终提示词：以用户提供的完整 Cathedral HD-2D V8 地面规范为主体，明确附图仅作像素簇工艺参考；要求正交顶视、1:1、四边无缝、4×4 至 5×5 大型磨损石灰岩/板岩铺地，并排除原图布局、UI、角色、文字、摄影降采样和烘焙光影。

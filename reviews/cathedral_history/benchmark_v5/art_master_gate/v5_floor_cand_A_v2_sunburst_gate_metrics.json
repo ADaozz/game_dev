@@ -1,0 +1,87 @@
+{
+  "task_id": "v5_floor_cand_A_v2_sunburst",
+  "title": "FLOOR A v2 \u2014 CATHEDRAL LIMESTONE FLAGSTONES (4x4m @ 96 px/m)",
+  "verified_provenance": {
+    "provider": "APIYI",
+    "model": "gpt-image-2.6-sunburst",
+    "endpoint": "https://api.apiyi.com/v1/images/generations",
+    "actual_resolution": [
+      1024,
+      1024
+    ],
+    "elapsed_sec": 74.578,
+    "saved_png_sha256": "2a050d44fdfa0a0b9a8b381a872fb0878ba59edd4197f5d1d53e2211a256160a",
+    "meta_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_cand_A_v2_sunburst_raw_apiyi_meta.json"
+  },
+  "raw_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_cand_A_v2_sunburst_raw.png",
+  "native_384_unquantized_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_floor_cand_A_v2_sunburst_384_native_unquantized.png",
+  "native_384_refined_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_floor_cand_A_v2_sunburst_384_native_refined.png",
+  "zoom_4x_nearest_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_A_v2_sunburst_4x_nearest_1536.png",
+  "tiling_5x5_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_A_v2_sunburst_5x5_tiling.png",
+  "detail_crops": [
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_A_v2_sunburst_crop_1.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_A_v2_sunburst_crop_2.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_A_v2_sunburst_crop_3.png"
+  ],
+  "gate_board_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_A_v2_sunburst_art_master_gate_board.png",
+  "metrics_raw": {
+    "res": [
+      1024,
+      1024
+    ],
+    "unique_rgb": 9128,
+    "orphan_1px_pct": 88.14,
+    "seam_x_l1": 0.0204,
+    "seam_y_l1": 0.0649,
+    "lum_p05_p50_p95": [
+      71.9,
+      102.9,
+      118.8
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      2.23,
+      5.97
+    ]
+  },
+  "metrics_384_unquantized": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 3441,
+    "orphan_1px_pct": 71.48,
+    "seam_x_l1": 0.0155,
+    "seam_y_l1": 0.0205,
+    "lum_p05_p50_p95": [
+      72.0,
+      103.4,
+      117.3
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      2.23,
+      5.98
+    ]
+  },
+  "metrics_384_refined": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 32,
+    "orphan_1px_pct": 1.42,
+    "seam_x_l1": 0.0121,
+    "seam_y_l1": 0.019,
+    "lum_p05_p50_p95": [
+      73.5,
+      103.0,
+      116.8
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      1.95,
+      5.56
+    ]
+  }
+}

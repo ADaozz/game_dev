@@ -1,0 +1,10 @@
+已生成并完成字节级复制验证。
+
+- 原始 PNG：`/home/neo/.codex/generated_images/01a255ce-1f4d-7b90-ae98-f609727b7da5/exec-8ee4bcdb-815b-4c2c-8ed1-12159f605fc1.png`
+- 项目文件：[e1_altar_cand_a_honed_calcite_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/e1_altar_cand_a_honed_calcite_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非交错
+- SHA-256：`c72b9633f68cc74c40ef101f727fb33fc312310242e2f70603efb20d95aa4547`
+- `cmp` 结果：`0`，源文件与目标文件逐字节一致
+
+使用内置 `image_gen` 生成。最终提示词保留了用户提供的完整美术要求，并明确限定参考图仅用于 HD-2D 像素簇、材质分面、色阶及高光工艺参考；禁止复刻其布局、建筑、祭坛、UI、人物和灯光构图。

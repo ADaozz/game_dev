@@ -1,0 +1,20 @@
+Create a production-quality, hand-painted pixel-art monumental Gothic cathedral floor inlay medallion master for an HD-2D role-playing game, using Octopath Traveler II as the primary artistic quality benchmark.
+
+SUBJECT:
+Top-down orthographic 8m x 8m monumental carved stone floor centerpiece inlaid into the central combat nave of an ancient Sun-Eye Gothic sanctuary.
+
+COMPOSITION & SYMBOLISM:
+- Strictly centered, symmetrical circular and octagonal Gothic stone mosaic inlaid seamlessly into broad, calm worn grey limestone flagstones.
+- Outer ring: dark weathered iron-slate framing stones with subtle stepped Gothic corner spandrels fading cleanly into neutral cool-grey limestone square flagstones at all four outer borders.
+- Middle ring: restrained celestial sun-ray geometric stone inlays and eight pointed compass segments in muted weathered pale sandstone and cool pewter stone.
+- Center motif: solemn, iconic carved medieval stone Sun-Eye emblem (an austere geometric radiant solar eye inlaid in muted pale warm limestone and dark slate outlines — sacred, weathered, centuries old, walked upon by pilgrims).
+
+GAMEPLAY READABILITY & COLOR DISCIPLINE:
+- Calm, low-to-moderate value contrast so 2D combat characters and attack telegraphs read effortlessly over the medallion!
+- Authentic worn stone palette: neutral cool ash-grey limestone base, dark charcoal-slate framing bands, restrained muted warm pale-sandstone religious inlay.
+- Strictly matte aged stone — NO glowing neon magic, NO bright golden metallic glare, NO purple lighting wash, NO busy high-frequency visual clutter.
+
+PIXEL ART LANGUAGE:
+- Crisp handcrafted pixel clusters, stepped geometric masonry seams, worn rounded stone slab edges, subtle accumulated floor dust and foot-traffic polish.
+- Strictly flat top-down orthographic diffuse Albedo with completely even illumination and zero directional shadows.
+- All four outer corners and edges are calm neutral worn limestone paving slabs so it blends cleanly into surrounding cathedral stone flooring.

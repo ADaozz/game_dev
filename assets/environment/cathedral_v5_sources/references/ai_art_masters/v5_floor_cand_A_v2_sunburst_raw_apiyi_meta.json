@@ -1,0 +1,45 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_floor_cand_A_v2",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art floor material master for a Gothic cathedral nave in an HD-2D role-playing game, using Octopath Traveler II as the primary artistic quality benchmark.\n\nMATERIAL:\nAncient cathedral limestone paving flagstones worn down by centuries of foot traffic. Heavy, grounded, authentic medieval floor masonry — fundamentally distinct from wall masonry in layout, seam settlement, and horizontal surface wear.\n\nPAVING STRUCTURE:\n- Broad, substantial interlocking rectangular cathedral flagstones arranged in staggered architectural floor courses covering approximately 4 meters by 4 meters of physical floor area.\n- Combine wide monumental paving slabs with slightly smaller rectangular infill slabs in a natural medieval cathedral paving order.\n- Never use vertically aligned stacked grid joints, never look like a rotated brick wall, and never look like tiny square puzzle tiles.\n- Recessed, dusty dark grey-brown earthy mortar and settled floor-joint grit with organic width variation from centuries of sweeping and wear.\n- Avoid thick black outlines and artificial cartoon tile bevels.\n\nARTISTIC TEXTURE LANGUAGE:\n- Deliberate, coherent hand-painted pixel clusters rather than photographic noise or mechanical posterization.\n- Distinct macro, meso and micro detail hierarchy with broad, calm worn stone surfaces so foreground characters and floor lighting read cleanly.\n- Meso details specific to horizontal stone flooring: gently smoothed footfall wear zones across slab centers, subtle horizontal sedimentary mineral bedding, shallow worn depressions, softly abraded slab edges along traffic zones, localized corner spalling on only a few slabs, and rare organic tapering hairline fissures that branch and fade naturally.\n- Different flagstones must show different degrees of wear: several slabs remain mostly intact and smoothly trodden, while only selected slabs show corner chips or deeper surface pitting.\n- Never place a giant harsh zigzag crack across the texture, and never repeat wall-style diagonal chisel exfoliation across every slab.\n\nCOLOR AND VALUE:\n- Solemn medium-dark cathedral limestone and weathered grey stone.\n- Natural neutral mineral grey, cool slate-grey crevices, muted dusty taupe-stone and restrained earthy brown undertones in recessed joints.\n- Organic, non-repeating subtle hue variation across flagstones with LOW luminance jump between neighboring slabs (never a high-contrast checkerboard or multicolored puzzle floor).\n- Keep all slabs inside one cohesive, grounded tonal family.\n- No dominant purple tint.\n- No pale white, chalky cream, or bright sandy floor appearance.\n\nPIXEL-ART CRAFT:\n- Target visual readability at a 384×384 native texel grid (96 px/m).\n- Build intentional large, medium and small pixel clusters with clean stepped pixel silhouettes.\n- Selective, restrained broken edge accents rather than continuous bright sawtooth rim highlights.\n- Preserve meaningful geological and wear details while avoiding fragmented isolated 1px speckles.\n- No photographic dithering, camouflage blotches, random noise, artificial sharpening or generic pixelation filters.\n\nLIGHTING AND OUTPUT:\n- Pure base-color material reference.\n- Orthographic, perfectly top-down, flat horizontal floor surface.\n- Uniform neutral diffuse exposure across all four quadrants.\n- No directional cast shadows, baked mirror reflections, specular highlights, ambient occlusion gradients, vignette or perspective.\n- No objects, debris props, text, borders, labels or presentation boards.\n- Seamless periodic tiling across all four boundaries.\n- Square texture only.\n\nThe final texture must look like a deliberately crafted commercial HD-2D cathedral floor asset, not a realistic pavement photograph converted into pixel art, not a procedural PBR texture, and not a rotated stone wall.",
+  "prompt_sha256": "3631f310fc3241ba424f45c8279efc408b2e3368716b1d4bca44cc872eef4500",
+  "reference_images": [],
+  "elapsed_sec": 74.578,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T16:27:28.321821+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_cand_A_v2_sunburst_raw.png",
+  "saved_png_sha256": "2a050d44fdfa0a0b9a8b381a872fb0878ba59edd4197f5d1d53e2211a256160a",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "total_tokens": 2498,
+    "input_tokens": 742,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 742,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    }
+  }
+}

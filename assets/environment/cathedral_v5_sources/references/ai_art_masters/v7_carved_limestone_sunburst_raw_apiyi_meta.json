@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v7_carved_limestone",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art surface material swatch for carved Gothic cathedral stonework in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.\n\nMATERIAL:\nContinuous finely dressed sculptural limestone surface designed to wrap 3D Gothic capitals, moulded archivolts, vaulted stone ribs and carved reliefs.\n\nSURFACE STRUCTURE (CRITICAL):\n- STRICTLY continuous monolithic carved stone surface — ABSOLUTELY NO wall bricks, NO rectangular masonry mortar grid, NO painted pillars, NO painted arches or figures!\n- Pale weathered cool-silver limestone with delicate fine stone-carver claw-chisel striations, subtle creamy-cool calcite mineral variations, faint organic hairline age fractures, and quiet powdery recess dust.\n- Slightly brighter, finer-grained, and more refined than rough wall masonry, reading immediately as hand-dressed sculptural cathedral limestone.\n- Pure neutral cool-ivory-grey stone — NO purple wash, NO plastic sheen, NO thick black outlines.\n\nPIXEL ART & OUTPUT CONSTRAINTS:\n- Authentic Octopath Traveler II hand-painted pixel clusters with organic stepped brushwork and restrained cool-warm mineral hue shifts.\n- Completely flat, orthographic, shadowless, uniformly lit diffuse Albedo surface swatch.\n- Perfectly seamlessly tileable horizontally and vertically.\n- Avoid brick grids, masonry seams, 3D relief objects, directional shadows, or photographic grain.",
+  "prompt_sha256": "695e0057c8ea4cf92e5e2ed1c1ffb0287cb8df3dab6babdf431b903254430c89",
+  "reference_images": [],
+  "elapsed_sec": 71.922,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T18:29:41.297727+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v7_carved_limestone_sunburst_raw.png",
+  "saved_png_sha256": "c7d9a25099847ffd26b56da3ed934061afd79a300528dfaf181b15107bb0f876",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "total_tokens": 2054,
+    "input_tokens": 298,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 298,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_floor_C_v2_slate",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Prioritize artistic authorship over physical realism.\nThe objective is not to reproduce a photograph of medieval stone, but to deliberately reinterpret medieval stone through the refined pixel-art visual language of a premium Japanese HD-2D RPG.\nThe material must retain its artistic identity at both normal gameplay distance and close inspection. Visual hierarchy, intentional pixel clusters, material identity, architectural craftsmanship and coherent color relationships are the primary quality criteria.\n\nFLOOR C TARGETED REFINEMENT (LOWER BLUE SATURATION & TRUE FLOOR SLAB PROPORTIONS):\n- Centuries-old Gothic cathedral side-aisle and secondary-hall pavement crafted from restrained, desaturated cool iron-slate and dark mineral grey flagstones (MUCH LESS saturated teal/blue than bright blue slate — solemn cool iron-grey, dark pewter-slate, neutral cool charcoal and faint dusty mineral veins; NO vivid cyan-blue, NO purple tint).\n- CRITICAL LAYOUT CHANGE: Eliminate narrow elongated brick-wall staggering! Use BROAD, SUBSTANTIAL SQUARE AND WIDE RECTANGULAR cathedral paving flagstones (3-4 grand floor bays across 4m x 4m @ 96 px/m, combining large square flags with broad interlocking rectangular slabs) so it reads 100% unmistakably as a horizontal stone floor and NEVER as a brick wall.\n- Smooth, broad, flattened foot-worn slate surfaces with delicate subtle planar cleavage steps smoothed down by centuries of footsteps, softly abraded edges, and dusty charcoal-brown recessed floor joints.\n- Calm low luminance contrast between adjacent slabs with rich internal quiet pixel clusters.\n\nLIGHTING AND OUTPUT:\n- Pure base-color orthographic top-down horizontal floor texture.\n- Uniform neutral diffuse exposure across all four quadrants.\n- Seamless periodic tiling across all four boundaries, square full-bleed texture only.\n- No brick-wall pattern, no vivid blue saturation, no baked specular glare, no directional shadows, no text, borders or 3D previews.",
+  "prompt_sha256": "b42b8822822e5fd23267690902bdb15b007788ba4d228f1d0de9b10267aaca5f",
+  "reference_images": [],
+  "elapsed_sec": 53.453,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T17:12:20.340788+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_C_v2_slate_sunburst_raw.png",
+  "saved_png_sha256": "24551af7c898ebb9a1cf3c710bff7a8d1873bde15be3d2e46e251791ec2692ba",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 405
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2161,
+    "input_tokens": 405
+  }
+}

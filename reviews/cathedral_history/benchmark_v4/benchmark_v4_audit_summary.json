@@ -1,0 +1,110 @@
+{
+  "perf": {
+    "draw_calls": 198,
+    "primitives": 252572,
+    "vram_mb": 438.7
+  },
+  "temporal_nearest_mipmap": {
+    "frames": 36,
+    "raw_frame_delta_pct": 4.107,
+    "mc_laplacian_shimmer_mean_pct": 22.358,
+    "mc_laplacian_shimmer_p95_pct": 88.669,
+    "mc_pixel_jump_gt4p5_pct": 15.41,
+    "hf_energy_jitter_pct": 0.4,
+    "note": "Motion-compensated Farneback flow subtracts camera pan + global lighting shift; lower mc_laplacian_shimmer = less pixel crawl/flicker.",
+    "visual_approval": "MANUAL_VISUAL_REVIEW_REQUIRED"
+  },
+  "temporal_sharp_aniso": {
+    "frames": 36,
+    "raw_frame_delta_pct": 4.039,
+    "mc_laplacian_shimmer_mean_pct": 20.329,
+    "mc_laplacian_shimmer_p95_pct": 82.692,
+    "mc_pixel_jump_gt4p5_pct": 13.301,
+    "hf_energy_jitter_pct": 0.391,
+    "note": "Motion-compensated Farneback flow subtracts camera pan + global lighting shift; lower mc_laplacian_shimmer = less pixel crawl/flicker.",
+    "visual_approval": "MANUAL_VISUAL_REVIEW_REQUIRED"
+  },
+  "textures": {
+    "stone_wall": {
+      "res": [
+        192,
+        192
+      ],
+      "unique_rgb": 23,
+      "orphan_1px_pct": 3.85,
+      "seam_x_l1": 0.0268,
+      "seam_y_l1": 0.0247
+    },
+    "stone_floor": {
+      "res": [
+        192,
+        192
+      ],
+      "unique_rgb": 22,
+      "orphan_1px_pct": 1.09,
+      "seam_x_l1": 0.0104,
+      "seam_y_l1": 0.0425
+    },
+    "stone_trim": {
+      "res": [
+        256,
+        256
+      ],
+      "unique_rgb": 21,
+      "orphan_1px_pct": 7.14,
+      "seam_x_l1": 0.0333,
+      "seam_y_l1": null
+    },
+    "column_shaft": {
+      "res": [
+        192,
+        192
+      ],
+      "unique_rgb": 20,
+      "orphan_1px_pct": 1.3,
+      "seam_x_l1": 0.0316,
+      "seam_y_l1": 0.0049
+    },
+    "antique_brass": {
+      "res": [
+        256,
+        256
+      ],
+      "unique_rgb": 24,
+      "orphan_1px_pct": 4.72,
+      "seam_x_l1": 0.0219,
+      "seam_y_l1": null
+    },
+    "armillary_atlas": {
+      "res": [
+        512,
+        512
+      ],
+      "unique_rgb": 25,
+      "orphan_1px_pct": 4.42,
+      "seam_x_l1": 0.0277,
+      "seam_y_l1": null
+    },
+    "sacred_fabric": {
+      "res": [
+        256,
+        256
+      ],
+      "unique_rgb": 14,
+      "orphan_1px_pct": 1.21,
+      "seam_x_l1": 0.02,
+      "seam_y_l1": 0.0212
+    },
+    "sacred_banner": {
+      "res": [
+        132,
+        332
+      ],
+      "unique_rgb": 22,
+      "orphan_1px_pct": 6.14,
+      "seam_x_l1": null,
+      "seam_y_l1": null
+    }
+  },
+  "global_unique_rgb": 80
+}

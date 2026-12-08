@@ -1,0 +1,87 @@
+{
+  "task_id": "v5_floor_cand_B_ceremonial_sunburst",
+  "title": "FLOOR B \u2014 CEREMONIAL CATHEDRAL PAVEMENT & GEOMETRIC FRAMING (4x4m @ 96 px/m)",
+  "verified_provenance": {
+    "provider": "APIYI",
+    "model": "gpt-image-2.6-sunburst",
+    "endpoint": "https://api.apiyi.com/v1/images/generations",
+    "actual_resolution": [
+      1024,
+      1024
+    ],
+    "elapsed_sec": 52.563,
+    "saved_png_sha256": "0da0d744acde6a3c0b3246ce119f1128da9572d19371f50e481d274a7ff0d8af",
+    "meta_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_cand_B_ceremonial_sunburst_raw_apiyi_meta.json"
+  },
+  "raw_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_cand_B_ceremonial_sunburst_raw.png",
+  "native_384_unquantized_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_floor_cand_B_ceremonial_sunburst_384_native_unquantized.png",
+  "native_384_refined_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_floor_cand_B_ceremonial_sunburst_384_native_refined.png",
+  "zoom_4x_nearest_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_B_ceremonial_sunburst_4x_nearest_1536.png",
+  "tiling_5x5_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_B_ceremonial_sunburst_5x5_tiling.png",
+  "detail_crops": [
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_B_ceremonial_sunburst_crop_1.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_B_ceremonial_sunburst_crop_2.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_B_ceremonial_sunburst_crop_3.png"
+  ],
+  "gate_board_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_floor_cand_B_ceremonial_sunburst_art_master_gate_board.png",
+  "metrics_raw": {
+    "res": [
+      1024,
+      1024
+    ],
+    "unique_rgb": 22895,
+    "orphan_1px_pct": 95.5,
+    "seam_x_l1": 0.0221,
+    "seam_y_l1": 0.0236,
+    "lum_p05_p50_p95": [
+      82.0,
+      112.8,
+      136.0
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      1.55,
+      3.09
+    ]
+  },
+  "metrics_384_unquantized": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 6963,
+    "orphan_1px_pct": 82.25,
+    "seam_x_l1": 0.0186,
+    "seam_y_l1": 0.0231,
+    "lum_p05_p50_p95": [
+      82.2,
+      112.5,
+      132.3
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      1.54,
+      3.01
+    ]
+  },
+  "metrics_384_refined": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 32,
+    "orphan_1px_pct": 2.39,
+    "seam_x_l1": 0.0151,
+    "seam_y_l1": 0.02,
+    "lum_p05_p50_p95": [
+      80.6,
+      111.9,
+      130.8
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      1.04,
+      2.59
+    ]
+  }
+}

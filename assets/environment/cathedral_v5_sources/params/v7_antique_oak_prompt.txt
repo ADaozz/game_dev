@@ -1,0 +1,15 @@
+Create a production-quality, hand-painted pixel-art surface material swatch for ancient Gothic ecclesiastical oak woodwork in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.
+
+MATERIAL:
+Centuries-old hand-planed dark antique cathedral oak timber used for Gothic scripture lecterns, carved prie-dieu kneelers and choir stalls.
+
+SURFACE STRUCTURE (CRITICAL):
+- Seamless orthographic hand-crafted aged oak wood surface with rich dark walnut-umber, smoked chestnut and muted bronze-brown timber tones.
+- Authentic organic oak craftsmanship: flowing natural wood grain fibers, subtle cathedrals of annual growth rings, occasional dark weathered wood knots, fine vertical joinery plank seams with hand-chamfered worn edges, and soft hand-rubbed satin patina along raised grain.
+- Deeply solemn, antique medieval timber — NOT bright orange modern lumber, NOT flat brown plastic, NOT procedural noise stripes!
+
+PIXEL ART & OUTPUT CONSTRAINTS:
+- Crisp deliberate Octopath Traveler II handcrafted pixel clusters capturing stepped organic oak grain, subtle cool-warm wood hue shifts, and clean joinery craft.
+- Strictly flat orthographic front-facing diffuse Albedo swatch with even shadowless ambient illumination.
+- Perfectly seamlessly tileable horizontally and vertically.
+- Avoid 3D furniture illustrations, perspective views, glossy varnish glare, or uniform digital noise.

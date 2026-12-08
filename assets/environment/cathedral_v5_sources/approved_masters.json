@@ -1,0 +1,5 @@
+{
+  "note": "Human-approved Art Master Gate assets. apiyi_image_adapter.py strictly refuses to overwrite any task_id or path listed here.",
+  "approved_task_ids": [],
+  "approved_paths": []
+}

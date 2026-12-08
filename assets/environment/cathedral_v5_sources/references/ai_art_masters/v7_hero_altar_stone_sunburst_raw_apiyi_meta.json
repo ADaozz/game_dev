@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v7_hero_altar_stone",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art surface material swatch for a sacred Hero Gothic altar in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.\n\nMATERIAL:\nPrecious, finely honed sacred Gothic cathedral altar limestone (dense pale dove-grey and faint warm pearl-limestone marble-limestone hybrid with centuries of quiet liturgical patina).\n\nSURFACE STRUCTURE (CRITICAL):\n- STRICTLY continuous monolithic honed sacred stone surface — ABSOLUTELY NO wall bricks, NO masonry block grid, NO painted altar furniture or icons!\n- Refined velvety-matte honed limestone finish featuring delicate flowing calcite mineral veining, subtle fine hand-dressed chisel polish, whisper-thin ancient hairline stress cracks, and restrained warm-grey age patina.\n- Clearly higher craftsmanship and cleaner monumental dignity than rough nave wall masonry, yet solemn, ancient, and grounded (never glossy modern bathroom marble!).\n- Restrained pale cool-neutral limestone with whisper-subtle warm ivory mineral highlights — NO purple wash, NO high-contrast busy veins, NO specular glare.\n\nPIXEL ART & OUTPUT CONSTRAINTS:\n- Master-grade handcrafted HD-2D pixel clusters with refined stepped mineral veining and gentle selective anti-aliasing.\n- Completely flat orthographic diffuse Albedo swatch with completely even shadowless lighting.\n- Perfectly seamlessly tileable horizontally and vertically.\n- Avoid brick mortar lines, 3D perspective objects, bright gold streaks, or photographic noise.",
+  "prompt_sha256": "c224c99a414387c234561b4826283d59b28ad82093e797c1d3e171785bfc7730",
+  "reference_images": [],
+  "elapsed_sec": 67.875,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T18:31:57.104404+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v7_hero_altar_stone_sunburst_raw.png",
+  "saved_png_sha256": "7fbd24527b9b53635f7c05df66b214aaa871f2ef5b2602b1a214dd7fb6b98d0c",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 312,
+      "image_tokens": 0
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2068,
+    "input_tokens": 312
+  }
+}

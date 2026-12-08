@@ -1,0 +1,12 @@
+母图已生成并原样复制，未重编码。
+
+- 原始 PNG：`/home/neo/.codex/generated_images/01a255cf-d9d1-7e60-970c-f0e650744cf8/exec-d7f7f1b7-a477-4cd8-b5ae-c8d9c8be35f2.png`
+- 项目文件：[e1_altar_cand_b_aged_carved_patina_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/e1_altar_cand_b_aged_carved_patina_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：8-bit RGB PNG，non-interlaced
+- SHA-256：`98340142989c00b74b82fcb5ffa123e649e982d2db5fdfb067167da9b7806a0d`
+- 字节校验：两端哈希一致，`cmp_exit=0`
+
+使用了内置 `image_gen`。最终修正提示要求保留暖灰古石材、HD-2D 手工像素簇和宽尺度凿刻面，同时移除所有拱券、柱式、符号、浮雕、砖缝、透视及方向性光影，形成连续平坦的可平铺石材 swatch。
+
+补充：已用图像读取能力检查最终文件。尝试执行仓库要求的真实 GPU 截图时，WSL→Windows 桥接报 `UtilBindVsockAnyPort: socket failed 1`，因此未生成 GPU 验收截图；临时预览文件已清理，未改动 Godot 工程。

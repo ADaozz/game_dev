@@ -1,0 +1,45 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_wall_cand_C_dressed",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "aspect_ratio": "1:1",
+  "requested_image_size": "4K",
+  "response_modalities": [
+    "IMAGE"
+  ],
+  "read_timeout_sec": 600,
+  "prompt": "Full-bleed single seamless tileable 1:1 orthographic front-view hand-crafted pixel-art game texture designed for a native 384x384 pixel grid (4m x 4m physical wall at 96 px/m), in refined 16-bit/32-bit Japanese HD-2D master pixel art craftsmanship. STRICT PIXEL ART PAINTING LANGUAGE: composed entirely of deliberate hand-painted pixel clusters, crisp stepped pixel edges, minimal hand-placed selective anti-aliasing only at curved stone chips, rich warm-cool hue shifting across every color ramp, and intentional pixel-level form sculpting on a single uniform pixel grid (ZERO mixed pixel sizes, ZERO photographic downsampling, ZERO procedural noise, ZERO mechanical checkerboard dithering, ZERO fullscreen pixel filter look). MANDATORY 3-SCALE STRUCTURE: (1) MACRO: 5 horizontal courses of 3 broad finely dressed Gothic cathedral limestone ashlar blocks with tight crisp architectural mortar seams wrapping seamlessly on all 4 edges, maintaining calm LOW overall luminance contrast between adjacent blocks; (2) MESO (primary artistic richness): inside every individual stone block, craft rich multi-step structured pixel clusters showing fine mason diagonal and vertical chisel-tooling bands, subtle mineral veining, layered lime patina, delicate localized surface flaking, and natural weathering pits — never uniform grain noise; (3) MICRO: crisp 1-2 pixel stepped edge bevel catches, tiny weathered pinholes, and tight muted grey-brown mortar joints (ZERO harsh pure-black ink outlines). CORRECTED FLAT DIFFUSE ALBEDO: zero baked directional sunlight, zero specular glare, zero cast shadows, zero vignette, and NO purple/violet overcast — using natural pale-to-mid European limestone hues (cool pewter-slate shadows shifting to neutral limestone midtones and warm alabaster-buff mineral highlights) with rich intrinsic material color variation and restrained artistic surface sculpting. Clean of moss. Pure full-bleed flat texture ONLY: NO text, NO borders, NO material spheres, NO UI frames, NO 3D preview.",
+  "prompt_sha256": "5daead12b81f214902893b464084af5e36bf6f19587f16a4e7051d70d45a70d2",
+  "reference_images": [],
+  "elapsed_sec": 77.391,
+  "estimated_cost_usd_ref": 0.24,
+  "cost_note": "Reference estimate based on official Gemini 3 Pro Image tier pricing; check APIYI dashboard for exact billing.",
+  "timestamp_utc": "2026-12-07T16:08:44.878925+00:00",
+  "protocol": "openai_images",
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_C_dressed_sunburst_raw.png",
+  "saved_png_sha256": "151abded66d9d24e50eeb6d3f29708e4d76bb9a0fdbb8909451e4d492b80fcc1",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2188,
+    "input_tokens": 432,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 432
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v7_column_limestone",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art surface material swatch for a Gothic cathedral in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.\n\nMATERIAL:\nContinuous, seamless carved Gothic column limestone surface (monolithic dressed limestone shaft material). Authentic weathered cool neutral ash-grey and pale slate-grey cathedral limestone.\n\nSURFACE STRUCTURE (CRITICAL):\n- STRICTLY continuous monolithic stone surface — ABSOLUTELY NO brick wall grid, NO mortar joints, NO staggered rectangular masonry blocks, NO painted columns or arches!\n- Subtle vertical stone fluting-compatible fine mineral strata, delicate hand-tooled diagonal chisel marks, scattered shallow natural limestone pitting, and organic sedimentary fossil/mineral veins.\n- Restrained matte carved stone finish with quiet large calm areas balanced against localized fine weathered stone erosion.\n- Cool neutral architectural grey-slate stone with faint warm mineral dust in shallow micro-pits — NO purple tint, NO metallic sheen, NO glossy specular stripes.\n\nPIXEL ART & OUTPUT CONSTRAINTS:\n- Crisp deliberate hand-painted pixel clusters, stepped organic stone transitions, selective anti-aliasing, rich controlled tonal nuances.\n- Strictly flat orthographic front-facing diffuse Albedo swatch with completely uniform shadowless illumination.\n- Perfectly seamlessly tileable horizontally and vertically.\n- Avoid brick mortar lines, rectangular masonry seams, 3D objects, perspective views, photographic noise, or repeating blotches.",
+  "prompt_sha256": "a8c2bacc23d2d196e1ead7aa36dea096e3ba75693276d5e2c219eea63fa89529",
+  "reference_images": [],
+  "elapsed_sec": 60.516,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T18:28:27.139911+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v7_column_limestone_sunburst_raw.png",
+  "saved_png_sha256": "ba791f439d65ea5d3e78caa55c2173ec6bb573917683a7d65085b443a36e57a3",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 299
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2055,
+    "input_tokens": 299,
+    "output_tokens": 1756
+  }
+}

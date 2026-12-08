@@ -1,0 +1,1044 @@
+{
+  "label": "group_A",
+  "spec_path": "d:\\GameDev\\cathedral-demo\\docs\\art\\pixel_art_spec.yaml",
+  "spec_status": "experimental",
+  "texel_density": [
+    {
+      "glb": "v3_apse_and_aisles.glb",
+      "material": "Mat_Wall_Ashlar",
+      "category": "architecture",
+      "texture": "wall_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 14552,
+      "world_area_m2": 9844.58,
+      "uv_cov_area": 615.022,
+      "target_px_m": 32.0,
+      "actual_px_m": 16.0,
+      "median_px_m": 16.0,
+      "p10_px_m": 16.0,
+      "p90_px_m": 16.0,
+      "deviation_pct": -50.0,
+      "uv_stretch_p90": 1.0,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_apse_and_aisles.glb",
+      "material": "Mat_Carved_Stone",
+      "category": "stone_carvings",
+      "texture": "carved_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 98172,
+      "world_area_m2": 13094.85,
+      "uv_cov_area": 752.549,
+      "target_px_m": 48.0,
+      "actual_px_m": 15.34,
+      "median_px_m": 14.42,
+      "p10_px_m": 12.98,
+      "p90_px_m": 16.0,
+      "deviation_pct": -68.0,
+      "uv_stretch_p90": 1.27,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_apse_and_aisles.glb",
+      "material": "Mat_Antique_Gold",
+      "category": "metal_props",
+      "texture": "gold_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 2604,
+      "world_area_m2": 133.71,
+      "uv_cov_area": 7.453,
+      "target_px_m": 48.0,
+      "actual_px_m": 15.11,
+      "median_px_m": 15.24,
+      "p10_px_m": 13.42,
+      "p90_px_m": 16.0,
+      "deviation_pct": -68.5,
+      "uv_stretch_p90": 1.23,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_apse_and_aisles.glb",
+      "material": "Mat_Glass_Center",
+      "category": "stained_glass",
+      "texture": "glass_center_albedo.png",
+      "tex_res": [
+        180,
+        392
+      ],
+      "tris": 2,
+      "world_area_m2": 151.56,
+      "uv_cov_area": 1.0,
+      "target_px_m": 64.0,
+      "actual_px_m": 21.58,
+      "median_px_m": 21.58,
+      "p10_px_m": 21.58,
+      "p90_px_m": 21.58,
+      "deviation_pct": -66.3,
+      "uv_stretch_p90": 1.01,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_apse_and_aisles.glb",
+      "material": "Mat_Glass_Left",
+      "category": "stained_glass",
+      "texture": "glass_left_albedo.png",
+      "tex_res": [
+        112,
+        229
+      ],
+      "tris": 2,
+      "world_area_m2": 55.07,
+      "uv_cov_area": 1.0,
+      "target_px_m": 64.0,
+      "actual_px_m": 21.58,
+      "median_px_m": 21.58,
+      "p10_px_m": 21.58,
+      "p90_px_m": 21.58,
+      "deviation_pct": -66.3,
+      "uv_stretch_p90": 1.01,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_apse_and_aisles.glb",
+      "material": "Mat_Glass_Right",
+      "category": "stained_glass",
+      "texture": "glass_right_albedo.png",
+      "tex_res": [
+        112,
+        229
+      ],
+      "tris": 2,
+      "world_area_m2": 55.07,
+      "uv_cov_area": 1.0,
+      "target_px_m": 64.0,
+      "actual_px_m": 21.58,
+      "median_px_m": 21.58,
+      "p10_px_m": 21.58,
+      "p90_px_m": 21.58,
+      "deviation_pct": -66.3,
+      "uv_stretch_p90": 1.01,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_apse_and_aisles.glb",
+      "material": "Mat_Pier_Stone",
+      "category": "architecture",
+      "texture": "pier_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 3248,
+      "world_area_m2": 1720.47,
+      "uv_cov_area": 97.695,
+      "target_px_m": 32.0,
+      "actual_px_m": 15.25,
+      "median_px_m": 16.0,
+      "p10_px_m": 15.38,
+      "p90_px_m": 16.0,
+      "deviation_pct": -52.3,
+      "uv_stretch_p90": 1.08,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_floor_dais_altar.glb",
+      "material": "Mat_Wall_Ashlar",
+      "category": "architecture",
+      "texture": "wall_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 44,
+      "world_area_m2": 38.38,
+      "uv_cov_area": 2.382,
+      "target_px_m": 32.0,
+      "actual_px_m": 15.95,
+      "median_px_m": 13.45,
+      "p10_px_m": 12.16,
+      "p90_px_m": 16.0,
+      "deviation_pct": -50.2,
+      "uv_stretch_p90": 1.41,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_floor_dais_altar.glb",
+      "material": "Mat_Carved_Stone",
+      "category": "stone_carvings",
+      "texture": "carved_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 3164,
+      "world_area_m2": 1580.1,
+      "uv_cov_area": 98.146,
+      "target_px_m": 48.0,
+      "actual_px_m": 15.95,
+      "median_px_m": 14.43,
+      "p10_px_m": 13.45,
+      "p90_px_m": 16.0,
+      "deviation_pct": -66.8,
+      "uv_stretch_p90": 1.4,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_floor_dais_altar.glb",
+      "material": "Mat_Antique_Gold",
+      "category": "metal_props",
+      "texture": "gold_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 1316,
+      "world_area_m2": 32.62,
+      "uv_cov_area": 2.0,
+      "target_px_m": 48.0,
+      "actual_px_m": 15.85,
+      "median_px_m": 14.89,
+      "p10_px_m": 13.45,
+      "p90_px_m": 16.0,
+      "deviation_pct": -67.0,
+      "uv_stretch_p90": 1.3,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_floor_dais_altar.glb",
+      "material": "Mat_Floor_Stone",
+      "category": "stone_floor",
+      "texture": "floor_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 56,
+      "world_area_m2": 14012.67,
+      "uv_cov_area": 875.721,
+      "target_px_m": 32.0,
+      "actual_px_m": 16.0,
+      "median_px_m": 13.45,
+      "p10_px_m": 12.16,
+      "p90_px_m": 16.0,
+      "deviation_pct": -50.0,
+      "uv_stretch_p90": 1.41,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_floor_dais_altar.glb",
+      "material": "Mat_Altar_Cloth",
+      "category": "banners",
+      "texture": "altar_cloth_px_albedo.png",
+      "tex_res": [
+        16,
+        32
+      ],
+      "tris": 120,
+      "world_area_m2": 2.6,
+      "uv_cov_area": 2.0,
+      "target_px_m": 48.0,
+      "actual_px_m": 19.85,
+      "median_px_m": 19.89,
+      "p10_px_m": 19.71,
+      "p90_px_m": 19.93,
+      "deviation_pct": -58.6,
+      "uv_stretch_p90": 1.04,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_pier_slender.glb",
+      "material": "Mat_Carved_Stone",
+      "category": "stone_carvings",
+      "texture": "carved_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 3280,
+      "world_area_m2": 163.81,
+      "uv_cov_area": 9.631,
+      "target_px_m": 48.0,
+      "actual_px_m": 15.52,
+      "median_px_m": 14.87,
+      "p10_px_m": 13.43,
+      "p90_px_m": 16.0,
+      "deviation_pct": -67.7,
+      "uv_stretch_p90": 1.2,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_pier_slender.glb",
+      "material": "Mat_Antique_Gold",
+      "category": "metal_props",
+      "texture": "gold_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 2144,
+      "world_area_m2": 30.62,
+      "uv_cov_area": 1.57,
+      "target_px_m": 48.0,
+      "actual_px_m": 14.49,
+      "median_px_m": 14.78,
+      "p10_px_m": 13.43,
+      "p90_px_m": 16.0,
+      "deviation_pct": -69.8,
+      "uv_stretch_p90": 1.3,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_pier_slender.glb",
+      "material": "Mat_Pier_Stone",
+      "category": "architecture",
+      "texture": "pier_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 416,
+      "world_area_m2": 221.15,
+      "uv_cov_area": 12.37,
+      "target_px_m": 32.0,
+      "actual_px_m": 15.14,
+      "median_px_m": 16.0,
+      "p10_px_m": 14.39,
+      "p90_px_m": 16.0,
+      "deviation_pct": -52.7,
+      "uv_stretch_p90": 1.05,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_prop_armillary.glb",
+      "material": "Mat_Antique_Gold",
+      "category": "metal_props",
+      "texture": "gold_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 6016,
+      "world_area_m2": 37.99,
+      "uv_cov_area": 16.773,
+      "target_px_m": 48.0,
+      "actual_px_m": 42.53,
+      "median_px_m": 42.44,
+      "p10_px_m": 38.44,
+      "p90_px_m": 45.64,
+      "deviation_pct": -11.4,
+      "uv_stretch_p90": 1.2,
+      "status": "WARN"
+    },
+    {
+      "glb": "v3_prop_banner.glb",
+      "material": "Mat_Antique_Gold",
+      "category": "metal_props",
+      "texture": "gold_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 96,
+      "world_area_m2": 0.93,
+      "uv_cov_area": 0.859,
+      "target_px_m": 48.0,
+      "actual_px_m": 61.49,
+      "median_px_m": 62.76,
+      "p10_px_m": 60.3,
+      "p90_px_m": 64.0,
+      "deviation_pct": 28.1,
+      "uv_stretch_p90": 1.06,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_prop_banner.glb",
+      "material": "Mat_Banner_Cloth",
+      "category": "banners",
+      "texture": "banner_px_albedo.png",
+      "tex_res": [
+        33,
+        83
+      ],
+      "tris": 320,
+      "world_area_m2": 10.84,
+      "uv_cov_area": 1.0,
+      "target_px_m": 48.0,
+      "actual_px_m": 15.89,
+      "median_px_m": 15.95,
+      "p10_px_m": 15.68,
+      "p90_px_m": 16.02,
+      "deviation_pct": -66.9,
+      "uv_stretch_p90": 1.02,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_prop_candelabra.glb",
+      "material": "Mat_Antique_Gold",
+      "category": "metal_props",
+      "texture": "gold_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 1120,
+      "world_area_m2": 2.35,
+      "uv_cov_area": 2.04,
+      "target_px_m": 48.0,
+      "actual_px_m": 59.65,
+      "median_px_m": 59.37,
+      "p10_px_m": 54.7,
+      "p90_px_m": 64.0,
+      "deviation_pct": 24.3,
+      "uv_stretch_p90": 1.15,
+      "status": "WARN"
+    },
+    {
+      "glb": "v3_prop_candelabra.glb",
+      "material": "Mat_Wrought_Iron",
+      "category": "metal_props",
+      "texture": "iron_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 136,
+      "world_area_m2": 1.07,
+      "uv_cov_area": 0.926,
+      "target_px_m": 48.0,
+      "actual_px_m": 59.58,
+      "median_px_m": 57.56,
+      "p10_px_m": 53.31,
+      "p90_px_m": 64.0,
+      "deviation_pct": 24.1,
+      "uv_stretch_p90": 1.25,
+      "status": "WARN"
+    },
+    {
+      "glb": "v3_ribbed_vault.glb",
+      "material": "Mat_Wall_Ashlar",
+      "category": "architecture",
+      "texture": "wall_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 2060,
+      "world_area_m2": 7516.11,
+      "uv_cov_area": 406.679,
+      "target_px_m": 32.0,
+      "actual_px_m": 14.89,
+      "median_px_m": 14.01,
+      "p10_px_m": 13.27,
+      "p90_px_m": 15.64,
+      "deviation_pct": -53.5,
+      "uv_stretch_p90": 1.27,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_ribbed_vault.glb",
+      "material": "Mat_Carved_Stone",
+      "category": "stone_carvings",
+      "texture": "carved_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 14728,
+      "world_area_m2": 4002.44,
+      "uv_cov_area": 192.952,
+      "target_px_m": 48.0,
+      "actual_px_m": 14.05,
+      "median_px_m": 13.97,
+      "p10_px_m": 13.28,
+      "p90_px_m": 15.09,
+      "deviation_pct": -70.7,
+      "uv_stretch_p90": 1.3,
+      "status": "FAIL"
+    },
+    {
+      "glb": "v3_ribbed_vault.glb",
+      "material": "Mat_Antique_Gold",
+      "category": "metal_props",
+      "texture": "gold_px_albedo.png",
+      "tex_res": [
+        64,
+        64
+      ],
+      "tris": 588,
+      "world_area_m2": 41.97,
+      "uv_cov_area": 2.338,
+      "target_px_m": 48.0,
+      "actual_px_m": 15.11,
+      "median_px_m": 14.46,
+      "p10_px_m": 13.45,
+      "p90_px_m": 16.0,
+      "deviation_pct": -68.5,
+      "uv_stretch_p90": 1.39,
+      "status": "FAIL"
+    }
+  ],
+  "raw_textures": {
+    "items": [
+      {
+        "file": "altar_cloth_px_albedo.png",
+        "res": [
+          16,
+          32
+        ],
+        "opaque_pct": 88.3,
+        "unique_rgb": 5,
+        "target_ramp": [
+          4,
+          7
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.88,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "banner_px_albedo.png",
+        "res": [
+          33,
+          83
+        ],
+        "opaque_pct": 78.5,
+        "unique_rgb": 7,
+        "target_ramp": [
+          4,
+          7
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.84,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "carved_px_albedo.png",
+        "res": [
+          64,
+          64
+        ],
+        "opaque_pct": 100.0,
+        "unique_rgb": 4,
+        "target_ramp": [
+          5,
+          8
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.17,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": 0.0269,
+        "cutout_dark_halo_pct": null,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "floor_px_albedo.png",
+        "res": [
+          64,
+          64
+        ],
+        "opaque_pct": 100.0,
+        "unique_rgb": 6,
+        "target_ramp": [
+          5,
+          8
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.24,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": 0.0897,
+        "cutout_dark_halo_pct": null,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "flora_px_grass.png",
+        "res": [
+          24,
+          20
+        ],
+        "opaque_pct": 15.0,
+        "unique_rgb": 4,
+        "target_ramp": [
+          4,
+          6
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 4.17,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "flora_px_iris.png",
+        "res": [
+          24,
+          20
+        ],
+        "opaque_pct": 21.7,
+        "unique_rgb": 8,
+        "target_ramp": [
+          4,
+          6
+        ],
+        "ramp_status": "WARN",
+        "orphan_1px_pct": 8.65,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "glass_center_albedo.png",
+        "res": [
+          180,
+          392
+        ],
+        "opaque_pct": 89.5,
+        "unique_rgb": 40,
+        "target_ramp": null,
+        "ramp_status": "EXEMPT_NARRATIVE",
+        "orphan_1px_pct": 5.35,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "glass_left_albedo.png",
+        "res": [
+          112,
+          229
+        ],
+        "opaque_pct": 87.3,
+        "unique_rgb": 39,
+        "target_ramp": null,
+        "ramp_status": "EXEMPT_NARRATIVE",
+        "orphan_1px_pct": 7.62,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "glass_right_albedo.png",
+        "res": [
+          112,
+          229
+        ],
+        "opaque_pct": 89.3,
+        "unique_rgb": 36,
+        "target_ramp": null,
+        "ramp_status": "EXEMPT_NARRATIVE",
+        "orphan_1px_pct": 5.66,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "gold_px_albedo.png",
+        "res": [
+          64,
+          64
+        ],
+        "opaque_pct": 100.0,
+        "unique_rgb": 3,
+        "target_ramp": [
+          5,
+          8
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.0,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": 0.0113,
+        "cutout_dark_halo_pct": null,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "iron_px_albedo.png",
+        "res": [
+          64,
+          64
+        ],
+        "opaque_pct": 100.0,
+        "unique_rgb": 3,
+        "target_ramp": [
+          5,
+          8
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.0,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": 0.0019,
+        "cutout_dark_halo_pct": null,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "ivy_px_a.png",
+        "res": [
+          38,
+          93
+        ],
+        "opaque_pct": 64.0,
+        "unique_rgb": 4,
+        "target_ramp": [
+          4,
+          6
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 37.22,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "ivy_px_b.png",
+        "res": [
+          38,
+          93
+        ],
+        "opaque_pct": 66.9,
+        "unique_rgb": 4,
+        "target_ramp": [
+          4,
+          6
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 37.96,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": null,
+        "cutout_dark_halo_pct": 0.0,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "pier_px_albedo.png",
+        "res": [
+          64,
+          64
+        ],
+        "opaque_pct": 100.0,
+        "unique_rgb": 4,
+        "target_ramp": [
+          5,
+          8
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.0,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": 0.1351,
+        "cutout_dark_halo_pct": null,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      },
+      {
+        "file": "wall_px_albedo.png",
+        "res": [
+          64,
+          64
+        ],
+        "opaque_pct": 100.0,
+        "unique_rgb": 6,
+        "target_ramp": [
+          5,
+          8
+        ],
+        "ramp_status": "PASS",
+        "orphan_1px_pct": 0.27,
+        "photo_or_continuous_risk": "LOW",
+        "seam_max_l1": 0.0379,
+        "cutout_dark_halo_pct": null,
+        "import_compression": "lossless",
+        "import_mipmaps": "true",
+        "art_quality": "MANUAL_VISUAL_REVIEW_REQUIRED"
+      }
+    ],
+    "global_unique_rgb_non_glass": 22,
+    "global_color_budget": 128,
+    "global_budget_status": "PASS"
+  },
+  "shaders": [
+    {
+      "shader": "astral_portal.gdshader",
+      "filters": [],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "astral_void.gdshader",
+      "filters": [],
+      "uses_normal_map": false,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "banner_sway.gdshader",
+      "filters": [
+        "filter_nearest"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "gothic_stone.gdshader",
+      "filters": [
+        "filter_nearest"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_distant_spire.gdshader",
+      "filters": [],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_foliage_cloth.gdshader",
+      "filters": [
+        "filter_linear_mipmap_anisotropic"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_glow_particle.gdshader",
+      "filters": [],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_cutout.gdshader",
+      "filters": [
+        "filter_nearest_mipmap_anisotropic"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_glass.gdshader",
+      "filters": [
+        "filter_nearest_mipmap_anisotropic"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_metal_stepped.gdshader",
+      "filters": [
+        "filter_nearest_mipmap_anisotropic"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_stone_nm.gdshader",
+      "filters": [
+        "filter_linear_mipmap",
+        "filter_nearest_mipmap"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_stone_nma.gdshader",
+      "filters": [
+        "filter_linear_mipmap",
+        "filter_nearest_mipmap_anisotropic"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_stone_nn.gdshader",
+      "filters": [
+        "filter_linear_mipmap",
+        "filter_nearest"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_stone_sharp.gdshader",
+      "filters": [
+        "filter_linear_mipmap",
+        "filter_linear_mipmap_anisotropic"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_lab_unlit.gdshader",
+      "filters": [
+        "filter_nearest_mipmap_anisotropic"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_sprite_lit.gdshader",
+      "filters": [
+        "filter_nearest"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_stained_glass.gdshader",
+      "filters": [
+        "filter_nearest"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_stained_glass_v2.gdshader",
+      "filters": [
+        "filter_linear_mipmap",
+        "filter_linear_mipmap_anisotropic"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_stone_pixel.gdshader",
+      "filters": [
+        "filter_linear_mipmap",
+        "filter_linear_mipmap_anisotropic"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_stone_slice.gdshader",
+      "filters": [
+        "filter_linear",
+        "filter_nearest"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_sun_beam_v2.gdshader",
+      "filters": [
+        "filter_linear_mipmap"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "hd2d_sun_shaft.gdshader",
+      "filters": [],
+      "uses_normal_map": false,
+      "uses_roughness": false,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "pixel_character.gdshader",
+      "filters": [
+        "filter_nearest"
+      ],
+      "uses_normal_map": true,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    },
+    {
+      "shader": "stained_glass.gdshader",
+      "filters": [
+        "filter_nearest"
+      ],
+      "uses_normal_map": false,
+      "uses_roughness": true,
+      "forbidden_fullscreen_pixelation": false,
+      "status": "PASS"
+    }
+  ],
+  "temporal_stability": null,
+  "subjective_gate": "MANUAL_VISUAL_REVIEW_REQUIRED (automation verifies objective constraints only)"
+}

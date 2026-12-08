@@ -1,0 +1,87 @@
+{
+  "task_id": "v5_wall_cand_C_v2_sunburst",
+  "title": "WALL C v2 \u2014 DRESSED GOTHIC LIMESTONE ASHLAR (4x4m @ 96 px/m)",
+  "verified_provenance": {
+    "provider": "APIYI",
+    "model": "gpt-image-2.6-sunburst",
+    "endpoint": "https://api.apiyi.com/v1/images/generations",
+    "actual_resolution": [
+      1024,
+      1024
+    ],
+    "elapsed_sec": 54.562,
+    "saved_png_sha256": "66fa36e45cad145f976b8a3842653ab9eaf3737376d3fcfc40c0aeb2f84cfb78",
+    "meta_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_C_v2_sunburst_raw_apiyi_meta.json"
+  },
+  "raw_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_C_v2_sunburst_raw.png",
+  "native_384_unquantized_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_C_v2_sunburst_384_native_unquantized.png",
+  "native_384_refined_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_C_v2_sunburst_384_native_refined.png",
+  "zoom_4x_nearest_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_v2_sunburst_4x_nearest_1536.png",
+  "tiling_5x5_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_v2_sunburst_5x5_tiling.png",
+  "detail_crops": [
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_v2_sunburst_crop_1.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_v2_sunburst_crop_2.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_v2_sunburst_crop_3.png"
+  ],
+  "gate_board_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_v2_sunburst_art_master_gate_board.png",
+  "metrics_raw": {
+    "res": [
+      1024,
+      1024
+    ],
+    "unique_rgb": 19932,
+    "orphan_1px_pct": 94.16,
+    "seam_x_l1": 0.0266,
+    "seam_y_l1": 0.0497,
+    "lum_p05_p50_p95": [
+      68.3,
+      101.0,
+      125.3
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      2.4,
+      5.61
+    ]
+  },
+  "metrics_384_unquantized": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 7336,
+    "orphan_1px_pct": 81.35,
+    "seam_x_l1": 0.0228,
+    "seam_y_l1": 0.019,
+    "lum_p05_p50_p95": [
+      69.0,
+      100.9,
+      122.4
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      2.41,
+      5.61
+    ]
+  },
+  "metrics_384_refined": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 32,
+    "orphan_1px_pct": 2.32,
+    "seam_x_l1": 0.0165,
+    "seam_y_l1": 0.0168,
+    "lum_p05_p50_p95": [
+      68.7,
+      101.0,
+      122.8
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      2.04,
+      5.18
+    ]
+  }
+}

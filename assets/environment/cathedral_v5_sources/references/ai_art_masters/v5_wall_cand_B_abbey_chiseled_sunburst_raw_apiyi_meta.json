@@ -1,0 +1,45 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_wall_cand_B_abbey_chiseled",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Prioritize artistic authorship over physical realism.\nThe objective is not to reproduce a photograph of medieval stone, but to deliberately reinterpret medieval stone through the refined pixel-art visual language of a premium Japanese HD-2D RPG.\nThe material must retain its artistic identity at both normal gameplay distance and close inspection. Detail density alone is not quality. Visual hierarchy, intentional pixel clusters, material identity, architectural craftsmanship and coherent color relationships are the primary quality criteria.\n\nART DIRECTION — PREMIUM HD-2D ENVIRONMENT:\n- Octopath Traveler II environment art direction, Japanese HD-2D RPG craftsmanship.\n- Deliberately authored pixel-art surfaces, not downsampled photorealistic PBR textures.\n- Painterly stylization with controlled realism and architectural believability.\n- Intentional pixel clusters with clean silhouettes and meaningful color transitions.\n- Selective pixel-level highlights and carefully placed shadow accents.\n- Subtle hue-shifting between mineral colors, rather than monochromatic brightness variation.\n- Strong macro readability, handcrafted meso details, restrained micro texture.\n- Visually rich but not visually noisy.\n- Preserve quiet surface areas to establish contrast with detailed weathered regions.\n- Every pixel cluster should communicate material, structure, age or craftsmanship.\n- Designed for an elevated three-quarter-view HD-2D gameplay camera, not merely for close-up texture inspection.\n- Premium handcrafted JRPG environment asset quality, with a coherent visual language across architecture and props.\n\nMATERIAL & WALL SPECIALIZATION:\n- Monumental medieval abbey masonry with tangible medieval hand-craftsmanship and centuries of weathered character.\n- Broad, confident pixel clusters capturing hand-hewn chiseled stone facets, dressed margin borders, and localized stone erosion.\n- Selective stepped mineral contours and concentrated localized weathering (chipped corners, weathered spalling ledges, tiny erosion hollows on selected aged blocks) contrasted deliberately against calmer intact blocks.\n- Natural stone structure interrupted by restrained hand-chisel tool marks rather than wavy smears.\n- Broken, discontinuous selective edge highlights instead of continuous bright outlines.\n- Subtle cool slate-grey, cool-neutral mineral grey, muted warm weathered taupe-stone and restrained earthy mortar undertones.\n- Mortar integrated organically into weathered masonry joints with subtle recessed pockets rather than a dark uniform grid.\n- Large-scale architectural rhythm with understated organic variation in course height and stone width.\n\nMASONRY STRUCTURE (4m x 4m physical coverage @ 96 px/m, 384x384 native grid):\n- Classic staggered running bond of 6-7 hand-dressed abbey stone courses with moderate organic variation in block width and subtle course height variation.\n- Never use vertically aligned stacked grid joints.\n- Clean chiseled stone profiles (NOT cartoonish rounded pillows) with selective localized corner damage.\n- No prominent repeating landmark stone that betrays 5x5 tiling.\n\nCOLOR AND VALUE:\n- Solemn medium-dark medieval abbey limestone.\n- Crisp cool-grey and mineral slate tones balanced organically with subtle weathered warm limestone pockets (NO muddy brown wash, NO dominant purple cast, NO bright pastel tones).\n- Coherent value range across neighboring blocks with non-repeating organic mineral color shifts.\n\nLIGHTING AND OUTPUT:\n- Pure base-color orthographic front-facing vertical wall material reference.\n- Uniform neutral diffuse exposure across all four quadrants.\n- Seamless periodic tiling across all four boundaries, square full-bleed texture only.\n\nSTRICT NEGATIVE CONSTRAINTS:\nNo photorealistic texture downsampling, generic realistic PBR appearance, plastic surfaces, ceramic tiles, rubber-like edges, muddy oil painting, palette-knife smears, repetitive wavy erosion, camouflage patches, random procedural noise, excessive dithering, artificial sharpening, uniform micro-details, continuous bright bevel outlines, thick black mortar lines, exaggerated cracks, checkerboard color distribution, repetitive signature stones, monochromatic muddy grey, excessive purple tint, mobile-game texture appearance, generic procedural dungeon assets, Minecraft-like blocks, or simplistic retro 16-bit tilesets.\nNo baked directional lighting, baked specular reflections, exaggerated ambient occlusion, perspective distortion, cinematic effects, or post-processing.\nNo objects, text, borders, labels or presentation boards.",
+  "prompt_sha256": "4dce6d4f654a1f05561413f6be0947d716a677f08d893561b275e6dd2fa6a92d",
+  "reference_images": [],
+  "elapsed_sec": 67.156,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T16:46:25.054470+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_B_abbey_chiseled_sunburst_raw.png",
+  "saved_png_sha256": "574eb7cc663bb3a4f23ae6defd6d87cdefaaa8063bf37934d31b2aae12de8913",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2610,
+    "input_tokens": 854,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 854,
+      "image_tokens": 0
+    }
+  }
+}

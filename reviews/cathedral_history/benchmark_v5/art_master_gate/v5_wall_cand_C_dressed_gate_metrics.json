@@ -1,0 +1,75 @@
+{
+  "task_id": "v5_wall_cand_C_dressed",
+  "title": "PILOT 1: WALL C \u2014 FINELY DRESSED CATHEDRAL LIMESTONE (4x4m @ 96 px/m)",
+  "raw_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_wall_cand_C_dressed_raw.png",
+  "native_384_unquantized_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_C_dressed_384_native_unquantized.png",
+  "native_384_refined_png": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/editable_masters/v5_wall_cand_C_dressed_384_native_refined.png",
+  "zoom_4x_nearest_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_4x_nearest_1536.png",
+  "tiling_5x5_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_5x5_tiling.png",
+  "detail_crops": [
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_crop_1.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_crop_2.png",
+    "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_crop_3.png"
+  ],
+  "gate_board_png": "d:/GameDev/cathedral-demo/reviews/benchmark_v5/art_master_gate/v5_wall_cand_C_dressed_art_master_gate_board.png",
+  "metrics_raw": {
+    "res": [
+      4096,
+      4096
+    ],
+    "unique_rgb": 62048,
+    "orphan_1px_pct": 84.96,
+    "seam_x_l1": 0.0778,
+    "seam_y_l1": 0.1072,
+    "lum_p05_p50_p95": [
+      101.6,
+      182.6,
+      218.3
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      2.56,
+      5.95
+    ]
+  },
+  "metrics_384_unquantized": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 16400,
+    "orphan_1px_pct": 83.19,
+    "seam_x_l1": 0.0326,
+    "seam_y_l1": 0.0209,
+    "lum_p05_p50_p95": [
+      102.8,
+      185.2,
+      220.0
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      2.59,
+      6.67
+    ]
+  },
+  "metrics_384_refined": {
+    "res": [
+      384,
+      384
+    ],
+    "unique_rgb": 36,
+    "orphan_1px_pct": 1.01,
+    "seam_x_l1": 0.0297,
+    "seam_y_l1": 0.0184,
+    "lum_p05_p50_p95": [
+      102.9,
+      185.4,
+      217.3
+    ],
+    "near_black_pct_lt20": 0.0,
+    "mean_lab_ab_offset": [
+      1.6,
+      6.1
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v7_antique_oak",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Create a production-quality, hand-painted pixel-art surface material swatch for ancient Gothic ecclesiastical oak woodwork in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.\n\nMATERIAL:\nCenturies-old hand-planed dark antique cathedral oak timber used for Gothic scripture lecterns, carved prie-dieu kneelers and choir stalls.\n\nSURFACE STRUCTURE (CRITICAL):\n- Seamless orthographic hand-crafted aged oak wood surface with rich dark walnut-umber, smoked chestnut and muted bronze-brown timber tones.\n- Authentic organic oak craftsmanship: flowing natural wood grain fibers, subtle cathedrals of annual growth rings, occasional dark weathered wood knots, fine vertical joinery plank seams with hand-chamfered worn edges, and soft hand-rubbed satin patina along raised grain.\n- Deeply solemn, antique medieval timber — NOT bright orange modern lumber, NOT flat brown plastic, NOT procedural noise stripes!\n\nPIXEL ART & OUTPUT CONSTRAINTS:\n- Crisp deliberate Octopath Traveler II handcrafted pixel clusters capturing stepped organic oak grain, subtle cool-warm wood hue shifts, and clean joinery craft.\n- Strictly flat orthographic front-facing diffuse Albedo swatch with even shadowless ambient illumination.\n- Perfectly seamlessly tileable horizontally and vertically.\n- Avoid 3D furniture illustrations, perspective views, glossy varnish glare, or uniform digital noise.",
+  "prompt_sha256": "ac5059078c79096cc4b0ecb5913f1f1f8c065372b565f6901fcf64a5dc8f88ee",
+  "reference_images": [],
+  "elapsed_sec": 69.407,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T18:33:08.773446+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v7_antique_oak_sunburst_raw.png",
+  "saved_png_sha256": "d71b209071355c40e32fc5e2d22d46e713310eb93f13b2bd2b4c1309879e5337",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "total_tokens": 2045,
+    "input_tokens": 289,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 289
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    }
+  }
+}

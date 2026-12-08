@@ -1,0 +1,400 @@
+{
+  "gate": "Phase 0 Smoke Test + Phase 1 Gate E1 (4 Pilot Environment Art Masters)",
+  "policy": "100% genuine local WSL Codex CLI built-in `image_gen` outputs. Zero Gemini/APIYI fallback, zero Python/Pillow fake drawing.",
+  "total_assets_generated": 9,
+  "cross_material_independence_check": {
+    "max_abs_cross_category_r": 0.181,
+    "max_pair": "e1_wall_cand_c_monumental_2x_strata vs e1_floor_cand_a_combat_flagstones (r=0.1810)",
+    "matrix": {
+      "e1_wall_cand_a_bold_1_5x_strata": {
+        "e1_wall_cand_a_bold_1_5x_strata": 1.0,
+        "e1_wall_cand_b_quiet_dressed": 0.1456,
+        "e1_wall_cand_c_monumental_2x_strata": 0.148,
+        "e1_floor_cand_a_combat_flagstones": 0.0768,
+        "e1_floor_cand_b_ceremonial_border": 0.0346,
+        "e1_column_cand_a_chiseled_monolith": -0.0059,
+        "e1_column_cand_b_bold_sedimentary_pier": -0.0366,
+        "e1_altar_cand_a_honed_calcite": 0.0005,
+        "e1_altar_cand_b_aged_carved_patina": 0.0536
+      },
+      "e1_wall_cand_b_quiet_dressed": {
+        "e1_wall_cand_a_bold_1_5x_strata": 0.1456,
+        "e1_wall_cand_b_quiet_dressed": 1.0,
+        "e1_wall_cand_c_monumental_2x_strata": 0.1846,
+        "e1_floor_cand_a_combat_flagstones": 0.0811,
+        "e1_floor_cand_b_ceremonial_border": 0.0279,
+        "e1_column_cand_a_chiseled_monolith": 0.0204,
+        "e1_column_cand_b_bold_sedimentary_pier": 0.1065,
+        "e1_altar_cand_a_honed_calcite": 0.0019,
+        "e1_altar_cand_b_aged_carved_patina": -0.0029
+      },
+      "e1_wall_cand_c_monumental_2x_strata": {
+        "e1_wall_cand_a_bold_1_5x_strata": 0.148,
+        "e1_wall_cand_b_quiet_dressed": 0.1846,
+        "e1_wall_cand_c_monumental_2x_strata": 1.0,
+        "e1_floor_cand_a_combat_flagstones": 0.181,
+        "e1_floor_cand_b_ceremonial_border": 0.0585,
+        "e1_column_cand_a_chiseled_monolith": 0.0162,
+        "e1_column_cand_b_bold_sedimentary_pier": 0.0238,
+        "e1_altar_cand_a_honed_calcite": 0.0218,
+        "e1_altar_cand_b_aged_carved_patina": -0.0303
+      },
+      "e1_floor_cand_a_combat_flagstones": {
+        "e1_wall_cand_a_bold_1_5x_strata": 0.0768,
+        "e1_wall_cand_b_quiet_dressed": 0.0811,
+        "e1_wall_cand_c_monumental_2x_strata": 0.181,
+        "e1_floor_cand_a_combat_flagstones": 1.0,
+        "e1_floor_cand_b_ceremonial_border": 0.0365,
+        "e1_column_cand_a_chiseled_monolith": -0.0407,
+        "e1_column_cand_b_bold_sedimentary_pier": -0.0093,
+        "e1_altar_cand_a_honed_calcite": -0.0161,
+        "e1_altar_cand_b_aged_carved_patina": -0.0423
+      },
+      "e1_floor_cand_b_ceremonial_border": {
+        "e1_wall_cand_a_bold_1_5x_strata": 0.0346,
+        "e1_wall_cand_b_quiet_dressed": 0.0279,
+        "e1_wall_cand_c_monumental_2x_strata": 0.0585,
+        "e1_floor_cand_a_combat_flagstones": 0.0365,
+        "e1_floor_cand_b_ceremonial_border": 1.0,
+        "e1_column_cand_a_chiseled_monolith": 0.0211,
+        "e1_column_cand_b_bold_sedimentary_pier": 0.029,
+        "e1_altar_cand_a_honed_calcite": -0.0113,
+        "e1_altar_cand_b_aged_carved_patina": 0.0126
+      },
+      "e1_column_cand_a_chiseled_monolith": {
+        "e1_wall_cand_a_bold_1_5x_strata": -0.0059,
+        "e1_wall_cand_b_quiet_dressed": 0.0204,
+        "e1_wall_cand_c_monumental_2x_strata": 0.0162,
+        "e1_floor_cand_a_combat_flagstones": -0.0407,
+        "e1_floor_cand_b_ceremonial_border": 0.0211,
+        "e1_column_cand_a_chiseled_monolith": 1.0,
+        "e1_column_cand_b_bold_sedimentary_pier": 0.0078,
+        "e1_altar_cand_a_honed_calcite": 0.0508,
+        "e1_altar_cand_b_aged_carved_patina": 0.0168
+      },
+      "e1_column_cand_b_bold_sedimentary_pier": {
+        "e1_wall_cand_a_bold_1_5x_strata": -0.0366,
+        "e1_wall_cand_b_quiet_dressed": 0.1065,
+        "e1_wall_cand_c_monumental_2x_strata": 0.0238,
+        "e1_floor_cand_a_combat_flagstones": -0.0093,
+        "e1_floor_cand_b_ceremonial_border": 0.029,
+        "e1_column_cand_a_chiseled_monolith": 0.0078,
+        "e1_column_cand_b_bold_sedimentary_pier": 1.0,
+        "e1_altar_cand_a_honed_calcite": -0.0458,
+        "e1_altar_cand_b_aged_carved_patina": -0.0136
+      },
+      "e1_altar_cand_a_honed_calcite": {
+        "e1_wall_cand_a_bold_1_5x_strata": 0.0005,
+        "e1_wall_cand_b_quiet_dressed": 0.0019,
+        "e1_wall_cand_c_monumental_2x_strata": 0.0218,
+        "e1_floor_cand_a_combat_flagstones": -0.0161,
+        "e1_floor_cand_b_ceremonial_border": -0.0113,
+        "e1_column_cand_a_chiseled_monolith": 0.0508,
+        "e1_column_cand_b_bold_sedimentary_pier": -0.0458,
+        "e1_altar_cand_a_honed_calcite": 1.0,
+        "e1_altar_cand_b_aged_carved_patina": 0.0328
+      },
+      "e1_altar_cand_b_aged_carved_patina": {
+        "e1_wall_cand_a_bold_1_5x_strata": 0.0536,
+        "e1_wall_cand_b_quiet_dressed": -0.0029,
+        "e1_wall_cand_c_monumental_2x_strata": -0.0303,
+        "e1_floor_cand_a_combat_flagstones": -0.0423,
+        "e1_floor_cand_b_ceremonial_border": 0.0126,
+        "e1_column_cand_a_chiseled_monolith": 0.0168,
+        "e1_column_cand_b_bold_sedimentary_pier": -0.0136,
+        "e1_altar_cand_a_honed_calcite": 0.0328,
+        "e1_altar_cand_b_aged_carved_patina": 1.0
+      }
+    }
+  },
+  "assets": [
+    {
+      "asset_id": "e1_wall_cand_a_bold_1_5x_strata",
+      "category": "wall",
+      "short_title": "WALL A (Smoke Test): Bold 1.5x Sedimentary Strata",
+      "prompt_path": "art/environment/cathedral_v8/prompts/smoke_test_wall_limestone.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_05_undercroft_masonry_flagstones.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255c2-9535-7302-a897-a42d33d92658",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/smoke_test_wall_limestone.jsonl",
+      "generation_timestamp": "2026-12-08T13:07:14.731642+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255c2-9535-7302-a897-a42d33d92658/exec-7f45a3e3-6a7d-43d9-b95c-a1badfbc59cb.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/smoke_test_wall_limestone_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "687040434f5532d645fea7e62209d6c93de38cf6e5a09e6efb00b188b0224a51",
+      "detected_pitch": 7.0,
+      "detected_grid": 179,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_a_bold_1_5x_strata_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_a_bold_1_5x_strata_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_a_bold_1_5x_strata_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_wall_cand_b_quiet_dressed",
+      "category": "wall",
+      "short_title": "WALL B: Quiet Dressed Ashlar + Selective 1.0x Strata",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_wall_cand_b_quiet_dressed.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_05_undercroft_masonry_flagstones.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255ca-7294-7ca3-b304-a3362bf5541a",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_wall_cand_b_quiet_dressed.jsonl",
+      "generation_timestamp": "2026-12-08T13:15:55.678107+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255ca-7294-7ca3-b304-a3362bf5541a/exec-f4b7c96d-0660-4063-b98b-cff4aa4b8ae6.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_wall_cand_b_quiet_dressed_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "54f89c61aaac68e3658ecdba435cd6f8a66a81bd85249d4ad84e4021f28c8ddd",
+      "detected_pitch": 8.0,
+      "detected_grid": 157,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_b_quiet_dressed_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_b_quiet_dressed_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_b_quiet_dressed_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_wall_cand_c_monumental_2x_strata",
+      "category": "wall",
+      "short_title": "WALL C: Monumental Large-Block 2.0x Strata",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_wall_cand_c_monumental_2x_strata.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255cc-2ac5-7d63-b509-211f673821e5",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_wall_cand_c_monumental_2x_strata.jsonl",
+      "generation_timestamp": "2026-12-08T13:17:41.268412+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255cc-2ac5-7d63-b509-211f673821e5/exec-310c1c43-0da8-4e75-9bdf-be814fdb207c.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_wall_cand_c_monumental_2x_strata_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "2e6724ff0996857a9fdd2f7e005814b526d5b8cf591db3b6d1f15deb46eb3317",
+      "detected_pitch": 6.0,
+      "detected_grid": 209,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_c_monumental_2x_strata_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_c_monumental_2x_strata_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_wall_cand_c_monumental_2x_strata_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_floor_cand_a_combat_flagstones",
+      "category": "floor",
+      "short_title": "FLOOR A: Combat Arena Worn Limestone & Slate Flagstones",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_floor_cand_a_combat_flagstones.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255cd-ce6d-7bb1-9465-26189e59a3af",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_floor_cand_a_combat_flagstones.jsonl",
+      "generation_timestamp": "2026-12-08T13:19:26.009616+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255cd-ce6d-7bb1-9465-26189e59a3af/exec-128cc812-5fae-4da4-a99f-b2495ecbb286.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_floor_cand_a_combat_flagstones_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "78cf550126ea945b1de0ca33f38b33dc1f04c0c83d11434d14a1f47b134a860f",
+      "detected_pitch": 12.0,
+      "detected_grid": 104,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_floor_cand_a_combat_flagstones_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_floor_cand_a_combat_flagstones_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_floor_cand_a_combat_flagstones_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_floor_cand_b_ceremonial_border",
+      "category": "floor",
+      "short_title": "FLOOR B: Ceremonial Flagstones + Inlaid Carved Stone Border",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_floor_cand_b_ceremonial_border.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_01_flamechurch_chapel_interior.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255cf-61f5-7551-8884-18ce9885f0bf",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_floor_cand_b_ceremonial_border.jsonl",
+      "generation_timestamp": "2026-12-08T13:21:32.338499+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255cf-61f5-7551-8884-18ce9885f0bf/exec-24674e70-6c6b-4c18-8858-73241dceb5de.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_floor_cand_b_ceremonial_border_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "aa0be12795b7e3ef1d5f0b467779ca919b21e71831c5ba44244fc9e4d08f0d7f",
+      "detected_pitch": 4.0,
+      "detected_grid": 314,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_floor_cand_b_ceremonial_border_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_floor_cand_b_ceremonial_border_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_floor_cand_b_ceremonial_border_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_column_cand_a_chiseled_monolith",
+      "category": "column",
+      "short_title": "COLUMN A: Monolithic Hand-Chiseled Limestone (0 Bricks)",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_column_cand_a_chiseled_monolith.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_06_columns_bronze_cobble_foliage.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255ca-78e1-7790-a85a-9fe1d784d0cd",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_column_cand_a_chiseled_monolith.jsonl",
+      "generation_timestamp": "2026-12-08T13:16:02.412166+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255ca-78e1-7790-a85a-9fe1d784d0cd/exec-897b2edc-5def-4de4-94fc-7f031eb214f3.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_column_cand_a_chiseled_monolith_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "5d06c1d7bf5e780c59cf9bff821d097d78fab0d87632098769fd33bc45c28a96",
+      "detected_pitch": 6.0,
+      "detected_grid": 209,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_column_cand_a_chiseled_monolith_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_column_cand_a_chiseled_monolith_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_column_cand_a_chiseled_monolith_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_column_cand_b_bold_sedimentary_pier",
+      "category": "column",
+      "short_title": "COLUMN B: Bold Pixel-Cluster Stratified Pier Limestone",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_column_cand_b_bold_sedimentary_pier.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255cc-482a-7f30-87c6-1cbb243e4eab",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_column_cand_b_bold_sedimentary_pier.jsonl",
+      "generation_timestamp": "2026-12-08T13:17:51.337971+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255cc-482a-7f30-87c6-1cbb243e4eab/exec-60b514a9-5af8-420a-ba8c-e81607f9ca59.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_column_cand_b_bold_sedimentary_pier_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "aff7b780e8ef17694e4c07df34cd96597d95fe0b2bd17c65e0371e6a320baa75",
+      "detected_pitch": 12.0,
+      "detected_grid": 104,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_column_cand_b_bold_sedimentary_pier_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_column_cand_b_bold_sedimentary_pier_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_column_cand_b_bold_sedimentary_pier_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_altar_cand_a_honed_calcite",
+      "category": "altar",
+      "short_title": "ALTAR A: Honed Sacred Limestone + Restrained Calcite Veins",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_altar_cand_a_honed_calcite.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_02_flamechurch_sanctuary_altar.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255ce-1f4d-7b90-ae98-f609727b7da5",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_altar_cand_a_honed_calcite.jsonl",
+      "generation_timestamp": "2026-12-08T13:19:55.714676+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255ce-1f4d-7b90-ae98-f609727b7da5/exec-8ee4bcdb-815b-4c2c-8ed1-12159f605fc1.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_altar_cand_a_honed_calcite_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "c72b9633f68cc74c40ef101f727fb33fc312310242e2f70603efb20d95aa4547",
+      "detected_pitch": 12.0,
+      "detected_grid": 104,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_altar_cand_a_honed_calcite_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_altar_cand_a_honed_calcite_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_altar_cand_a_honed_calcite_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    },
+    {
+      "asset_id": "e1_altar_cand_b_aged_carved_patina",
+      "category": "altar",
+      "short_title": "ALTAR B: Venerable Aged Carved Sanctuary Stone",
+      "prompt_path": "art/environment/cathedral_v8/prompts/e1_altar_cand_b_aged_carved_patina.md",
+      "reference_images": [
+        "art/environment/cathedral_v8/references/ot2_ref_01_flamechurch_chapel_interior.jpg"
+      ],
+      "codex_version": "codex-cli 0.172.0",
+      "codex_model": "gpt-5.6-sol",
+      "image_generation_backend": "codex built-in image_gen (imagegen system skill; backend model ID undisclosed by CLI tool)",
+      "codex_thread_id": "01a255cf-d9d1-7e60-970c-f0e650744cf8",
+      "generation_jsonl_log": "art/environment/cathedral_v8/generation_logs/e1_altar_cand_b_aged_carved_patina.jsonl",
+      "generation_timestamp": "2026-12-08T13:23:44.828391+00:00",
+      "original_output_path": "/home/neo/.codex/generated_images/01a255cf-d9d1-7e60-970c-f0e650744cf8/exec-a8c5c809-24f1-408a-944d-53cd1df20296.png",
+      "workspace_raw_path": "art/environment/cathedral_v8/art_masters/e1_altar_cand_b_aged_carved_patina_raw.png",
+      "original_dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "98340142989c00b74b82fcb5ffa123e649e982d2db5fdfb067167da9b7806a0d",
+      "detected_pitch": 6.0,
+      "detected_grid": 209,
+      "native_192_path": "art/environment/cathedral_v8/native_pixel_sources/e1_altar_cand_b_aged_carved_patina_native_192.png",
+      "native_256_path": "art/environment/cathedral_v8/native_pixel_sources/e1_altar_cand_b_aged_carved_patina_native_256.png",
+      "native_384_path": "art/environment/cathedral_v8/native_pixel_sources/e1_altar_cand_b_aged_carved_patina_native_384.png",
+      "processing_history": [
+        "Byte-for-byte unmodified copy from $CODEX_HOME/generated_images/ (verified SHA-256)",
+        "Center-median native pixel grid alignment to experimental 192 (48px/m), 256 (64px/m), 384 (96px/m) — ZERO forced color quantization"
+      ],
+      "art_status": "candidate"
+    }
+  ]
+}

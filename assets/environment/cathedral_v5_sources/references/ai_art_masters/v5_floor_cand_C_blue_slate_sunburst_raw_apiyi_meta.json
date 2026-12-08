@@ -1,0 +1,45 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_floor_cand_C_blue_slate",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Prioritize artistic authorship over physical realism.\nThe objective is not to reproduce a photograph of medieval stone, but to deliberately reinterpret medieval stone through the refined pixel-art visual language of a premium Japanese HD-2D RPG.\nThe material must retain its artistic identity at both normal gameplay distance and close inspection. Detail density alone is not quality. Visual hierarchy, intentional pixel clusters, material identity, architectural craftsmanship and coherent color relationships are the primary quality criteria.\n\nART DIRECTION — PREMIUM HD-2D ENVIRONMENT:\n- Octopath Traveler II environment art direction, Japanese HD-2D RPG craftsmanship.\n- Deliberately authored pixel-art surfaces, not downsampled photorealistic PBR textures.\n- Painterly stylization with controlled realism and architectural believability.\n- Intentional pixel clusters with clean silhouettes and meaningful color transitions.\n- Selective pixel-level highlights and carefully placed shadow accents.\n- Subtle hue-shifting between mineral colors, rather than monochromatic brightness variation.\n- Strong macro readability, handcrafted meso details, restrained micro texture.\n- Visually rich but not visually noisy.\n- Preserve quiet surface areas to establish contrast with detailed weathered regions.\n- Every pixel cluster should communicate material, structure, age or craftsmanship.\n- Designed for an elevated three-quarter-view HD-2D gameplay camera, not merely for close-up texture inspection.\n- Premium handcrafted JRPG environment asset quality, with a coherent visual language across architecture and props.\n\nMATERIAL & FLOOR SPECIALIZATION:\n- Centuries-old sanctuary pavement crafted from genuine metamorphic blue-grey slate flagstones — geologically and visually distinct from limestone floors (NOT a recolor of Floor A).\n- Broad, flattened, smooth foot-worn slate surfaces featuring delicate laminated mineral cleavage layers, subtle planar stepped slate ledges smoothed down by generations of footsteps, and occasional fine pale mineral veins.\n- Smooth worn centers contrasted with localized finely splintered slate edges and dark compacted dust in recessed joints.\n- Subtle abrasion patterns and softened slate contours instead of chunky wall-like limestone exfoliation.\n- Deliberate medieval architectural paving rhythm with solemn, quiet tonal restraint.\n- Low-contrast neighboring slate slabs with rich internal cool-mineral pixel-cluster variation.\n- Readable large-scale paving structure under an elevated gameplay camera.\n- Clearly distinguishable from vertical masonry textures.\n- Solemn, ancient, cool-toned ecclesiastical stonework.\n\nPAVING STRUCTURE (4m x 4m physical coverage @ 96 px/m, 384x384 native grid):\n- Broad staggered rectangular metamorphic slate flagstones arranged in dignified cathedral paving courses (large architectural proportions with secondary rectangular slabs — never stacked grids, never tiny puzzle squares, never a rotated wall).\n- Tight recessed charcoal-slate dusty joints with subtle natural grit and softened worn edges.\n- Balanced slab variety without any overly distinctive single slab causing visible 5x5 tiling periodicity.\n\nCOLOR AND VALUE:\n- Solemn medium-dark cool blue-grey metamorphic slate.\n- Nuanced hue-shifting across deep cool blue-charcoal crevices, cool iron-slate midtones, muted pewter-cyan mineral strata, and rare restrained warm-olive or iron-rust mineral traces (STRICTLY NO dominant purple/violet tint, NO muddy brown wash, NO bright chalky grey).\n- Cohesive low-contrast tonal family across adjacent slabs so characters and stained-glass lighting pop cleanly on top.\n\nLIGHTING AND OUTPUT:\n- Pure base-color orthographic top-down horizontal floor material reference.\n- Uniform neutral diffuse exposure across all four quadrants.\n- Seamless periodic tiling across all four boundaries, square full-bleed texture only.\n\nSTRICT NEGATIVE CONSTRAINTS:\nNo photorealistic texture downsampling, generic realistic PBR appearance, plastic surfaces, ceramic tiles, rubber-like edges, muddy oil painting, palette-knife smears, repetitive wavy erosion, camouflage patches, random procedural noise, excessive dithering, artificial sharpening, uniform micro-details, continuous bright bevel outlines, thick black mortar lines, exaggerated cracks, checkerboard color distribution, repetitive signature stones, monochromatic muddy grey, excessive purple tint, mobile-game texture appearance, generic procedural dungeon assets, Minecraft-like blocks, or simplistic retro 16-bit tilesets.\nNo baked directional lighting, baked specular reflections, exaggerated ambient occlusion, perspective distortion, cinematic effects, or post-processing.\nNo objects, text, borders, labels or presentation boards.",
+  "prompt_sha256": "82f39e8a10a11d9d06ceb25e6ecc5f2fc6fbe4e1e1155cb91afcb59c89e7291e",
+  "reference_images": [],
+  "elapsed_sec": 73.234,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T16:47:41.530754+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_cand_C_blue_slate_sunburst_raw.png",
+  "saved_png_sha256": "dc6844fed1e4f11878d3b1dab3c3a0e340dbc7a324e3936401f60f6867519d36",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 898
+    },
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2654,
+    "input_tokens": 898,
+    "output_tokens": 1756
+  }
+}

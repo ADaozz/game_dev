@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v5_floor_B_v2_ceremonial",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 600,
+  "prompt": "Prioritize artistic authorship over physical realism.\nThe objective is not to reproduce a photograph of medieval stone, but to deliberately reinterpret medieval stone through the refined pixel-art visual language of a premium Japanese HD-2D RPG.\nThe material must retain its artistic identity at both normal gameplay distance and close inspection. Visual hierarchy, intentional pixel clusters, material identity, architectural craftsmanship and coherent color relationships are the primary quality criteria.\n\nFLOOR B REFINEMENT — MONUMENTAL CEREMONIAL PAVEMENT:\nMonumental medieval ceremonial stone pavement, designed for a grand Gothic cathedral.\nLarge readable ecclesiastical geometric motifs, restrained quatrefoil ornaments and contrasting natural stone inlays.\nClearly differentiated central flagstones, darker architectural framing stones and muted pale mineral inlays.\nBroader uninterrupted worn stone surfaces with softened edges and subtle centuries-old foot traffic abrasion.\nQuietly luxurious architectural craftsmanship, deliberate visual hierarchy and strong gameplay-distance readability.\nRefined Japanese HD-2D pixel-art material language.\nNo tiny unreadable ornamental details, excessive parallel outlines, wall-like exfoliation, deep decorative trenches, repetitive high-contrast grids or plastic tile appearance.\n\nART DIRECTION — PREMIUM HD-2D ENVIRONMENT:\n- Octopath Traveler II environment art direction, Japanese HD-2D RPG craftsmanship.\n- Deliberately authored pixel-art surfaces, not downsampled photorealistic PBR textures.\n- Intentional pixel clusters with clean silhouettes, selective pixel-level highlights and subtle hue-shifting between mineral colors.\n- Preserve broad quiet worn stone interiors so characters, combat cues and stained-glass light read cleanly.\n- Designed for an elevated three-quarter-view HD-2D gameplay camera and readable even at 20 meters distance.\n\nSTRUCTURE & COLOR (4m x 4m physical tile @ 96 px/m, 384x384 native grid):\n- A bold, spacious 2x2 architectural bay layout across the 4m tile: each 2m bay features ONE broad uninterrupted smooth foot-worn central cathedral limestone slab (cool-neutral mid stone grey) framed cleanly by slightly DARKER charcoal-slate dressed border strips, anchored at major intersections by LARGE, clearly readable carved Gothic quatrefoil stone medallions with MUTED PALE warm-limestone mineral inlays (simple bold silhouettes readable at 20m — NO cramped busy parallel trim lines!).\n- Softly settled dusty recessed floor seams with natural wear; NO thick black outline trenches, NO purple overcast, NO bright chalky white.\n\nLIGHTING AND OUTPUT:\n- Pure base-color orthographic top-down horizontal floor texture.\n- Uniform neutral diffuse exposure across all four quadrants.\n- Seamless periodic tiling across all four boundaries, square full-bleed texture only.\n- No directional shadows, baked reflections, text, borders, labels or 3D previews.",
+  "prompt_sha256": "d3f46b93e489ac9f6057a0773eecaa5a3318b68796b43c3ccafa1360ebf8af61",
+  "reference_images": [],
+  "elapsed_sec": 56.547,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-07T17:10:17.909513+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "d:/GameDev/cathedral-demo/art_sources/benchmark_v5/references/ai_art_masters/v5_floor_B_v2_ceremonial_sunburst_raw.png",
+  "saved_png_sha256": "fd40764a5b6c2e73123ef1aea043aef6267b37497e590a5feb77c0ece306cefe",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "output_tokens_details": {
+      "text_tokens": 0,
+      "image_tokens": 1756
+    },
+    "total_tokens": 2327,
+    "input_tokens": 571,
+    "output_tokens": 1756,
+    "input_tokens_details": {
+      "text_tokens": 571,
+      "image_tokens": 0
+    }
+  }
+}

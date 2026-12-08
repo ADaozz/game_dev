@@ -1,0 +1,12 @@
+Generated one new PNG using built-in `image_gen`, with the supplied screenshot used strictly as a style reference.
+
+- Source: `/home/neo/.codex/generated_images/01a255cc-2ac5-7d63-b509-211f673821e5/exec-310c1c43-0da8-4e75-9bdf-be814fdb207c.png`
+- Destination: [e1_wall_cand_c_monumental_2x_strata_raw.png](/mnt/d/GameDev/cathedral-demo/art/environment/cathedral_v8/art_masters/e1_wall_cand_c_monumental_2x_strata_raw.png)
+- Dimensions: `1254 × 1254`
+- Format: PNG, 8-bit RGB, non-interlaced
+- Size: `1,996,150 bytes`
+- SHA-256: `2e6724ff0996857a9fdd2f7e005814b526d5b8cf591db3b6d1f15deb46eb3317`
+
+`file`, `sha256sum`, and `cmp` confirm the source and destination are byte-for-byte identical. No re-encoding or image modification was performed.
+
+Final prompt preserved the requested monumental 4–5-course limestone ashlar composition, bold geological strata, handcrafted HD-2D pixel clusters, seamless orthographic presentation, and all specified exclusions.

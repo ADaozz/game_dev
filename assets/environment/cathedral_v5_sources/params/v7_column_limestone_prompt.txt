@@ -1,0 +1,16 @@
+Create a production-quality, hand-painted pixel-art surface material swatch for a Gothic cathedral in an HD-2D RPG, using Octopath Traveler II as the primary artistic quality benchmark.
+
+MATERIAL:
+Continuous, seamless carved Gothic column limestone surface (monolithic dressed limestone shaft material). Authentic weathered cool neutral ash-grey and pale slate-grey cathedral limestone.
+
+SURFACE STRUCTURE (CRITICAL):
+- STRICTLY continuous monolithic stone surface — ABSOLUTELY NO brick wall grid, NO mortar joints, NO staggered rectangular masonry blocks, NO painted columns or arches!
+- Subtle vertical stone fluting-compatible fine mineral strata, delicate hand-tooled diagonal chisel marks, scattered shallow natural limestone pitting, and organic sedimentary fossil/mineral veins.
+- Restrained matte carved stone finish with quiet large calm areas balanced against localized fine weathered stone erosion.
+- Cool neutral architectural grey-slate stone with faint warm mineral dust in shallow micro-pits — NO purple tint, NO metallic sheen, NO glossy specular stripes.
+
+PIXEL ART & OUTPUT CONSTRAINTS:
+- Crisp deliberate hand-painted pixel clusters, stepped organic stone transitions, selective anti-aliasing, rich controlled tonal nuances.
+- Strictly flat orthographic front-facing diffuse Albedo swatch with completely uniform shadowless illumination.
+- Perfectly seamlessly tileable horizontally and vertically.
+- Avoid brick mortar lines, rectangular masonry seams, 3D objects, perspective views, photographic noise, or repeating blotches.
