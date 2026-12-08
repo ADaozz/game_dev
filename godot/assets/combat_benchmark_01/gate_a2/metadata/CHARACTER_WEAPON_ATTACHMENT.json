@@ -1,0 +1,221 @@
+{
+  "schema_version": "gate_a2_attachment_contract_v1",
+  "purpose": "Static attachment coordinate contract proving genuine separation between the weapon-free Body Sprite, independent Sword A & Sword B sprites, and explicit Foreground Hand-Occlusion Layer (Section 14).",
+  "coordinate_system": "2D sprite pixel space, origin (0,0) top-left, +X right, +Y down.",
+  "resolutions": {
+    "112px": {
+      "body_sprite_path": "art/combat_benchmark_01/gate_a2/character_native/112px/knight_body_112px_1x.png",
+      "body_sprite_sha256": "bc86b8055e8d18570750a5a569493ed5640d7e950affc9f684edf4c3d676487c",
+      "hand_fg_occlusion_path": "art/combat_benchmark_01/gate_a2/attachment/knight_hand_fg_112px_1x.png",
+      "canvas_size_px": [
+        144,
+        144
+      ],
+      "effective_height_px": 112,
+      "ground_pivot_px": [
+        68,
+        130
+      ],
+      "primary_hand_socket_px": [
+        53,
+        73
+      ],
+      "secondary_hand_socket_px": [
+        87,
+        81
+      ],
+      "orientation_reference": {
+        "canonical_weapon_orientation": "vertical_upright_tip_up_0deg",
+        "combat_ready_attached_angle_deg_cw": 124.0,
+        "facing": "right_3q_oblique"
+      },
+      "weapons": {
+        "sword_a": {
+          "canonical_sprite_path": "art/combat_benchmark_01/gate_a2/weapon_native/sword_a_112px_scale_1x.png",
+          "canonical_sprite_sha256": "65c60c79694349d65c2130b4fb554e7d828a13190f9c53f52613b5fbaf48e287",
+          "held_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/sword_a_held_112px_1x.png",
+          "grip_origin_px": [
+            32,
+            86
+          ],
+          "blade_root_px": [
+            32,
+            76
+          ],
+          "blade_tip_px": [
+            32,
+            30
+          ],
+          "held_local_anchors_px": {
+            "blade_tip": [
+              61,
+              43
+            ],
+            "blade_root": [
+              22,
+              16
+            ],
+            "grip_origin": [
+              14,
+              11
+            ]
+          },
+          "composite_canvas_offset_px": [
+            16,
+            8
+          ],
+          "composite_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/composite_knight_112px_sword_a_1x.png"
+        },
+        "sword_b": {
+          "canonical_sprite_path": "art/combat_benchmark_01/gate_a2/weapon_native/sword_b_112px_scale_1x.png",
+          "canonical_sprite_sha256": "0326158dc6ce30db624b82ae2081048d3f8ea6f27b3ff2cae9f9e5b95340ca49",
+          "held_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/sword_b_held_112px_1x.png",
+          "grip_origin_px": [
+            31,
+            85
+          ],
+          "blade_root_px": [
+            31,
+            74
+          ],
+          "blade_tip_px": [
+            35,
+            20
+          ],
+          "held_local_anchors_px": {
+            "blade_tip": [
+              66,
+              50
+            ],
+            "blade_root": [
+              23,
+              16
+            ],
+            "grip_origin": [
+              14,
+              10
+            ]
+          },
+          "composite_canvas_offset_px": [
+            16,
+            8
+          ],
+          "composite_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/composite_knight_112px_sword_b_1x.png"
+        }
+      },
+      "composite_verification": {
+        "sword_a_body_sha256": "bc86b8055e8d18570750a5a569493ed5640d7e950affc9f684edf4c3d676487c",
+        "sword_a_uses_identical_body_sprite": true,
+        "sword_b_body_sha256": "bc86b8055e8d18570750a5a569493ed5640d7e950affc9f684edf4c3d676487c",
+        "sword_b_uses_identical_body_sprite": true
+      }
+    },
+    "128px": {
+      "body_sprite_path": "art/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_1x.png",
+      "body_sprite_sha256": "3a57aad5c3d14cd5ce10c641f517e4f583a9133f34101f409aa9a900404f8048",
+      "hand_fg_occlusion_path": "art/combat_benchmark_01/gate_a2/attachment/knight_hand_fg_128px_1x.png",
+      "canvas_size_px": [
+        160,
+        160
+      ],
+      "effective_height_px": 128,
+      "ground_pivot_px": [
+        77,
+        146
+      ],
+      "primary_hand_socket_px": [
+        61,
+        74
+      ],
+      "secondary_hand_socket_px": [
+        99,
+        86
+      ],
+      "orientation_reference": {
+        "canonical_weapon_orientation": "vertical_upright_tip_up_0deg",
+        "combat_ready_attached_angle_deg_cw": 124.0,
+        "facing": "right_3q_oblique"
+      },
+      "weapons": {
+        "sword_a": {
+          "canonical_sprite_path": "art/combat_benchmark_01/gate_a2/weapon_native/sword_a_128px_scale_1x.png",
+          "canonical_sprite_sha256": "1012ef689911789a7688f361784329781e90b06221fed4c23656ed4da5f573e4",
+          "held_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/sword_a_held_128px_1x.png",
+          "grip_origin_px": [
+            36,
+            100
+          ],
+          "blade_root_px": [
+            36,
+            89
+          ],
+          "blade_tip_px": [
+            36,
+            37
+          ],
+          "held_local_anchors_px": {
+            "blade_tip": [
+              70,
+              49
+            ],
+            "blade_root": [
+              25,
+              18
+            ],
+            "grip_origin": [
+              16,
+              12
+            ]
+          },
+          "composite_canvas_offset_px": [
+            16,
+            8
+          ],
+          "composite_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/composite_knight_128px_sword_a_1x.png"
+        },
+        "sword_b": {
+          "canonical_sprite_path": "art/combat_benchmark_01/gate_a2/weapon_native/sword_b_128px_scale_1x.png",
+          "canonical_sprite_sha256": "ce79964d05f0543203481e507b379cf1a968639b574977a2bf014149ed9d70eb",
+          "held_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/sword_b_held_128px_1x.png",
+          "grip_origin_px": [
+            34,
+            98
+          ],
+          "blade_root_px": [
+            34,
+            85
+          ],
+          "blade_tip_px": [
+            39,
+            23
+          ],
+          "held_local_anchors_px": {
+            "blade_tip": [
+              77,
+              58
+            ],
+            "blade_root": [
+              27,
+              19
+            ],
+            "grip_origin": [
+              17,
+              12
+            ]
+          },
+          "composite_canvas_offset_px": [
+            16,
+            8
+          ],
+          "composite_sprite_path": "art/combat_benchmark_01/gate_a2/attachment/composite_knight_128px_sword_b_1x.png"
+        }
+      },
+      "composite_verification": {
+        "sword_a_body_sha256": "3a57aad5c3d14cd5ce10c641f517e4f583a9133f34101f409aa9a900404f8048",
+        "sword_a_uses_identical_body_sprite": true,
+        "sword_b_body_sha256": "3a57aad5c3d14cd5ce10c641f517e4f583a9133f34101f409aa9a900404f8048",
+        "sword_b_uses_identical_body_sprite": true
+      }
+    }
+  }
+}

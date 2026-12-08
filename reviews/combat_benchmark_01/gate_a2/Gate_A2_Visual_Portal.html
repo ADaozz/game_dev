@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combat Art Benchmark 01 — Gate A2 Visual Review Portal</title>
+  <style>
+    :root {
+      --bg: #0f1014;
+      --panel: #171920;
+      --border: #343946;
+      --gold: #ccaa72;
+      --cyan: #60bae8;
+      --green: #6cc486;
+      --red: #d45b68;
+      --text: #ebedf2;
+      --dim: #a2a8b6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+    }
+    header {
+      background: linear-gradient(180deg, #1b1e28 0%, #13151c 100%);
+      border-bottom: 2px solid var(--gold);
+      padding: 28px 40px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: 0.5px; }
+    .sub { color: var(--gold); font-size: 15px; margin: 0 0 14px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+    .badge {
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: #1d202b;
+    }
+    .badge.pass { border-color: var(--green); color: var(--green); }
+    .badge.warn { border-color: var(--gold); color: var(--gold); }
+    .badge.stop { border-color: var(--red); color: #ffadb5; background: #2c191e; }
+    main { max-width: 1680px; margin: 0 auto; padding: 28px 36px 64px; }
+    .notice {
+      background: #28191d;
+      border: 1px solid var(--red);
+      border-left: 4px solid var(--red);
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin-bottom: 26px;
+      font-size: 14px;
+    }
+    h2 {
+      font-size: 20px;
+      color: var(--gold);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin: 32px 0 16px;
+    }
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 12px;
+    }
+    .doc-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 16px;
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.15s;
+    }
+    .doc-card:hover { border-color: var(--gold); }
+    .doc-card strong { display: block; color: var(--cyan); font-size: 14px; margin-bottom: 4px; }
+    .doc-card span { font-size: 12.5px; color: var(--dim); }
+    .board-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(490px, 1fr));
+      gap: 20px;
+    }
+    .board-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .board-card:hover { transform: translateY(-2px); border-color: var(--gold); }
+    .board-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: contain;
+      background: #0b0c10;
+      display: block;
+    }
+    .board-meta { padding: 12px 16px; }
+    .board-meta h3 { margin: 0 0 4px; font-size: 15px; color: var(--gold); }
+    .board-meta p { margin: 0; font-size: 13px; color: var(--dim); }
+    #lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(6, 7, 10, 0.94);
+      z-index: 9999;
+      padding: 24px;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    #lightbox.open { display: flex; }
+    #lightbox img {
+      max-width: 96vw;
+      max-height: 86vh;
+      object-fit: contain;
+      border: 1px solid var(--gold);
+      background: #0d0e12;
+    }
+    #lb-caption { margin-top: 12px; color: var(--gold); font-size: 15px; text-align: center; }
+    #lb-close {
+      position: fixed;
+      top: 18px;
+      right: 26px;
+      background: #222634;
+      color: var(--text);
+      border: 1px solid var(--gold);
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Combat Art Benchmark 01 — Gate A2 Human Art Review Portal</h1>
+    <p class="sub">High-Fidelity Native Character Sprites (96 / 112 / 128 / 160px) · Upgraded Functional-Fuller Dual Weapons · True Sprite Separation & Hand Occlusion</p>
+    <div class="badges">
+      <span class="badge pass">14 / 15 Automated Technical Checks PASS (0 FAIL)</span>
+      <span class="badge warn">Recommended Primary Candidate: 128px (Runner-Up: 112px)</span>
+      <span class="badge warn">Cathedral V7 Unmounted — Board 10 Labeled Offline Mock-Up</span>
+      <span class="badge stop">STOPPED AT GATE A2 — AWAITING HUMAN ART GATE APPROVAL</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice">
+      <strong>Human Art Gate Boundary Notice:</strong> All 11 Mandatory Visual Acceptance Boards, the 5-Game Pixel Craftsmanship Reference Board, all 9 specs/reports, and Godot-ready assets are ready for visual review. Click any board below to inspect full resolution. <strong>Stage B full animation production (12-frame attack / 8-frame parry) has NOT been started.</strong>
+    </div>
+
+    <h2>1. Mandatory Reference Study & Eleven Visual Acceptance Boards (Click to Zoom)</h2>
+    <div class="board-grid" id="boards"></div>
+
+    <h2>2. Specifications, Attachment Contract & Review Reports</h2>
+    <div class="docs-grid">
+      <a class="doc-card" href="reports/GATE_A2_ACCEPTANCE_REPORT.md" target="_blank">
+        <strong>GATE_A2_ACCEPTANCE_REPORT.md</strong>
+        <span>Executive delivery summary & Section 23 Human Art Gate Checklist</span>
+      </a>
+      <a class="doc-card" href="reports/GATE_A2_ART_REVIEW.md" target="_blank">
+        <strong>GATE_A2_ART_REVIEW.md</strong>
+        <span>Candid Art Director critique comparing 96/112/128/160px & honest Stage B risks</span>
+      </a>
+      <a class="doc-card" href="audits/gate_a2_technical_audit_report.json" target="_blank">
+        <strong>gate_a2_technical_audit_report.json</strong>
+        <span>15-item automated technical audit output (SHA-256, colors, alpha, null physics)</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/references/REFERENCE_ART_STUDY.md" target="_blank">
+        <strong>REFERENCE_ART_STUDY.md</strong>
+        <span>5-Game pixel craft analysis separating Direct Observations vs. Project Rules</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/specs/CHARACTER_ART_SPEC_A2.yaml" target="_blank">
+        <strong>CHARACTER_ART_SPEC_A2.yaml</strong>
+        <span>Candidate native character art specification (6 material families, awaiting lock)</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/attachment/CHARACTER_WEAPON_ATTACHMENT.json" target="_blank">
+        <strong>CHARACTER_WEAPON_ATTACHMENT.json</strong>
+        <span>Exact ground pivot, hand sockets, grip origin & identical SHA-256 Body verification</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/specs/WEAPON_PROFILE_A.yaml" target="_blank">
+        <strong>WEAPON_PROFILE_A.yaml</strong>
+        <span>Sword A Penitential Cross Arming Sword profile (unmodeled physics = null)</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/specs/WEAPON_PROFILE_B.yaml" target="_blank">
+        <strong>WEAPON_PROFILE_B.yaml</strong>
+        <span>Sword B Church War Blade profile (unmodeled physics = null)</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/specs/WEAPON_FULLER_DESIGN.md" target="_blank">
+        <strong>WEAPON_FULLER_DESIGN.md</strong>
+        <span>Metallurgical fuller specification & decoupled future shader mask contract</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/specs/WEAPON_ANIMATION_FAMILY.yaml" target="_blank">
+        <strong>WEAPON_ANIMATION_FAMILY.yaml</strong>
+        <span>Shared sword_1h_balanced family definition & Level A/B/C criteria</span>
+      </a>
+      <a class="doc-card" href="../../../art/combat_benchmark_01/gate_a2/specs/PIXEL_ART_REFINEMENT_LOG.md" target="_blank">
+        <strong>PIXEL_ART_REFINEMENT_LOG.md</strong>
+        <span>6-stage native refinement record (4,655/4,669 px authored) & visual audit fixes</span>
+      </a>
+    </div>
+  </main>
+
+  <div id="lightbox" onclick="closeLB()">
+    <button id="lb-close" onclick="closeLB()">Close (ESC)</button>
+    <img id="lb-img" src="" alt="" onclick="event.stopPropagation()" />
+    <div id="lb-caption"></div>
+  </div>
+
+  <script>
+    const boards = [
+      { title: "REF. Five-Game Pixel Craftsmanship Reference Board", src: "../../../art/combat_benchmark_01/gate_a2/references/REFERENCE_PIXEL_CRAFT_BOARD.png", desc: "Octopath II, Blasphemous II, The Last Faith, Castlevania SotN & OoE — Direct Observations vs. Gate A2 Rules." },
+      { title: "Board 01 — Character Evolution & Equal Screen-Height", src: "acceptance_boards/board_01_character_evolution.png", desc: "Hero master, Gate A1 80px baseline (12 colors) vs. revised Gate A2 96/112/128/160px weapon-free candidates." },
+      { title: "Board 02 — Native Pixel Craftsmanship (1x / 4x / 8x)", src: "acceptance_boards/board_02_native_pixel_craftsmanship.png", desc: "Macro helmet twin-wing gap, visor, blackened-steel planes, bronze trefoil clasp, gauntlet & 86-color ramp diagnostics." },
+      { title: "Board 03 — Six-Material Separation & Lighting Response", src: "acceptance_boards/board_03_material_separation.png", desc: "Blackened steel, cold silver, chainmail, warm leather, antique bronze & burgundy cloth under 4 lighting conditions." },
+      { title: "Board 04 — Sword A Craftsmanship (Arming Sword)", src: "acceptance_boards/board_04_sword_a_craftsmanship.png", desc: "Upgraded orthographic master, prominent central functional fuller, 1x/4x/10x clean pixel sprites & held preview." },
+      { title: "Board 05 — Sword B Craftsmanship (Church War Blade)", src: "acceptance_boards/board_05_sword_b_craftsmanship.png", desc: "Dual-broadside orthographic master, asymmetrical knuckle-bow, narrow spine-offset fuller & held preview." },
+      { title: "Board 06 — Functional Fuller & Decoupled Future Masks", src: "acceptance_boards/board_06_functional_fuller_comparison.png", desc: "Sword A central vs. Sword B offset fuller, strict metallurgical semantics & independent fuller vs. blood masks." },
+      { title: "Board 07 — Weapon Morphology, Scale & Handling", src: "acceptance_boards/board_07_weapon_morphology_and_handling.png", desc: "Uniform 5x relative scale (+14-17% Sword B), aligned 1H grip fit, guard clearance & honest null physics disclosure." },
+      { title: "Board 08 — Independent Sprite Composition & Hand Occlusion", src: "acceptance_boards/board_08_independent_sprite_composition.png", desc: "Exploded layers, identical SHA-256 weapon-free Body proof, knight_hand_fg mask & 8x hand/grip/guard junctions." },
+      { title: "Board 09 — Motion-Readiness Static Study (5 Poses)", src: "acceptance_boards/board_09_motion_readiness.png", desc: "Stance, Anticipation, Slash, Guard & new Pose 5 Recovery — explicitly marked static check ONLY (not final animation)." },
+      { title: "Board 10 — Cathedral V7 Gameplay Integration (Offline Mock-Up)", src: "acceptance_boards/board_10_cathedral_gameplay_integration.png", desc: "Explicitly labeled Offline Composition at 1600x900 (~135px CAM B scale) across all 5 mandatory lighting modes." },
+      { title: "Board 11 — Art Production Provenance (Stages 01 to 06)", src: "acceptance_boards/board_11_art_production_provenance.png", desc: "Full 6-stage provenance chain + 8x before-vs-after Stage 03 Raw Mechanical Snap vs. Stage 06 Final Craft proof." },
+    ];
+    const grid = document.getElementById("boards");
+    boards.forEach(b => {
+      const card = document.createElement("div");
+      card.className = "board-card";
+      card.onclick = () => openLB(b.src, b.title + " — " + b.desc);
+      card.innerHTML = `<img src="${b.src}" alt="${b.title}" loading="lazy" /><div class="board-meta"><h3>${b.title}</h3><p>${b.desc}</p></div>`;
+      grid.appendChild(card);
+    });
+    function openLB(src, cap) {
+      document.getElementById("lb-img").src = src;
+      document.getElementById("lb-caption").textContent = cap;
+      document.getElementById("lightbox").classList.add("open");
+    }
+    function closeLB() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeLB(); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+{
+  "octopath2": {
+    "selected": {
+      "id": "3ijqKCp7h-E",
+      "url": "https://www.youtube.com/watch?v=3ijqKCp7h-E",
+      "title": "Octopath Traveler 2 Playthrough Part 1 - Hikari Ku Chapter 1 (No Commentary)",
+      "uploader": "Normy",
+      "format_id": "312",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "vcodec": "avc1.64002A",
+      "section": "*00:02:10-00:02:13",
+      "frames": [
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\octopath2_f1.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\octopath2_f2.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\octopath2_f3.png"
+      ]
+    },
+    "rejected": []
+  },
+  "the_last_faith": {
+    "selected": {
+      "id": "Z0hP15mw9to",
+      "url": "https://www.youtube.com/watch?v=Z0hP15mw9to",
+      "title": "THE LAST FAITH Gameplay Walkthrough FULL GAME (4K 60FPS) No Commentary",
+      "uploader": "Shirrako",
+      "format_id": "312",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "vcodec": "avc1.64002A",
+      "section": "*00:03:20-00:03:23",
+      "frames": [
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\the_last_faith_f1.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\the_last_faith_f2.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\the_last_faith_f3.png"
+      ]
+    },
+    "rejected": []
+  },
+  "castlevania_sotn": {
+    "selected": {
+      "id": "Vke_g3-jgWU",
+      "url": "https://www.youtube.com/watch?v=Vke_g3-jgWU",
+      "title": "CASTLEVANIA SYMPHONY OF THE NIGHT Gameplay Walkthrough FULL GAME (4K 60FPS) No Commentary",
+      "uploader": "Shirrako",
+      "format_id": "312",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "vcodec": "avc1.64002A",
+      "section": "*00:04:10-00:04:13",
+      "frames": [
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\castlevania_sotn_f1.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\castlevania_sotn_f2.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\castlevania_sotn_f3.png"
+      ]
+    },
+    "rejected": [
+      {
+        "id": "I5fGavPsQa8",
+        "title": "Castlevania: Symphony of the Night - Succubus Battle/Alucard Nightmare",
+        "max_h": 480,
+        "max_fps": 25.0
+      }
+    ]
+  },
+  "castlevania_ooe": {
+    "selected": {
+      "id": "lFB_2Mrs9rM",
+      "url": "https://www.youtube.com/watch?v=lFB_2Mrs9rM",
+      "title": "Castlevania Order of Ecclesia FULL GAME Gameplay Walkthrough",
+      "uploader": "RabidRetrospectGames",
+      "format_id": "312",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60.0,
+      "vcodec": "avc1.64002A",
+      "section": "*00:02:30-00:02:33",
+      "frames": [
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\castlevania_ooe_f1.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\castlevania_ooe_f2.png",
+        "C:\\Users\\Administrator\\.gemini\\antigravity\\brain\\2ec40164-ad0a-45f2-bddf-c0ecae095777\\scratch\\a2_refs\\castlevania_ooe_f3.png"
+      ]
+    },
+    "rejected": [
+      {
+        "id": "-03op_-pmdo",
+        "title": "Castlevania: Order of Ecclesia 100% Complete Lv1 (Hard Mode) All Secrets",
+        "max_h": 1080,
+        "max_fps": 60.0
+      },
+      {
+        "id": "JhMm3ITS7EI",
+        "title": "Castlevania: Order of Ecclesia | THE BEST CASTLEVANIA!",
+        "max_h": 720,
+        "max_fps": 60.0
+      }
+    ]
+  }
+}

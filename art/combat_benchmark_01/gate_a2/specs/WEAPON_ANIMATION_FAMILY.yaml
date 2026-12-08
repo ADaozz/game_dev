@@ -1,0 +1,52 @@
+# Gate A2 Weapon Animation Family Specification (Machine-Readable YAML)
+schema_version: "2.0.0"
+phase: "Gate A2 — Pre-Stage-B Compatibility Contract"
+
+animation_families:
+  sword_1h_balanced:
+    status: APPROVED_CONCEPT_DIRECTION_PENDING_STAGE_B_DYNAMIC_VALIDATION
+    grip_mode: one_handed
+    dominant_hand: right
+    secondary_hand_required: false
+    intended_attack_direction_candidate: high_to_low_diagonal_forehand_cleave
+    formal_attack_art_frames_target: 12
+    formal_parry_art_frames_candidate: 8
+    member_weapons_candidate:
+      - id: sword_a_penitential_cross_arming
+        target_reuse_level: A
+        verified_reuse_level: pending_validation
+      - id: sword_b_church_war_blade
+        target_reuse_level: A
+        verified_reuse_level: pending_validation
+        stage_b_priority_checks:
+          - asymmetrical_knuckle_bow_gauntlet_clearance_all_poses
+          - unilateral_convex_cutting_edge_tangent_alignment_during_windup_and_slash
+          - continuous_trajectory_ground_clearance_with_elongated_tip
+          - inertia_difference_about_grip_axes
+
+reuse_levels:
+  A:
+    name: "Full Reuse"
+    shares: [character_body_frames, character_pose, grip_orientation, action_timing]
+    regenerates: [weapon_visual_layers, independent_weapon_masks, weapon_3d_trajectory, collision_hitbox]
+    prohibition: "NEVER force Level A by hiding broken wrist torque, gauntlet clipping, wrong cutting-edge alignment, or implausible inertia."
+  B:
+    name: "Parameterized Adaptation"
+    shares: [base_action_family_rig, core_kinematic_chain]
+    adapts: [wrist_orientation, weapon_posture, attack_timing_without_arbitrary_tick_cap, selected_character_frames, motion_parameters]
+    reporting_rule: "If Stage B continuous motion tests show only Level B is physically credible, report honestly with biomechanical root cause."
+  C:
+    name: "Separate Animation Family"
+    triggers: [grip_mode_change, mass_or_inertia_exceeding_1h_band, fundamental_attack_or_defensive_mechanic_divergence, forging_morphology_mutation_exceeding_envelope]
+    note: "Weapon morphology constrains how a weapon is handled; it does NOT automatically dictate every gameplay rule (e.g., heavy weapons are not universally banned from guarding)."
+
+functional_review_checklist:
+  - single_hand_grip_compatibility
+  - gauntlet_and_knuckle_bow_clearance
+  - wrist_orientation_and_ergonomics
+  - right_shoulder_telescoping_mobility
+  - expected_attack_silhouette
+  - blade_to_body_and_full_trajectory_ground_clearance
+  - guard_posture_compatibility
+  - weapon_to_character_scale
+  - movement_inertia_credibility

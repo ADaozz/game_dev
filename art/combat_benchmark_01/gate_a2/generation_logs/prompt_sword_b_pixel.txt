@@ -1,0 +1,17 @@
+Use your built-in image_gen tool to generate a crisp, authentic high-craft dark-fantasy 2D pixel-art weapon sprite of SWORD B (Church War Blade), matching the exact proportions, design, materials, asymmetrical knuckle-bow guard, and narrow offset spine fuller from the attached reference orthographic master.
+
+CRITICAL REQUIREMENTS:
+1. Subject: ONLY the isolated Sword B weapon, oriented vertically upright (blade tip pointing UP at top, pommel at bottom; slight graceful rearward/forward curvature matching the Church War Blade silhouette, cutting edge on the right side, straighter thick spine on the left side, knuckle-bow curving forward on the right side protecting the fingers). ZERO hands, ZERO character, ZERO text, ZERO labels, ZERO background scenery, ZERO shadows.
+2. Style: Authentic premium Japanese HD-2D / Blasphemous II / The Last Faith / Castlevania pixel art with deliberate crisp pixel clusters, sharp 1px cold-silver cutting-edge highlights, weathered blackened steel, warm antique dark-bronze rivets/guard collar, and worn dark-brown ribbed leather grip.
+3. Mandatory Functional Blade & Guard Details (MUST BE CRYSTAL CLEAR IN PIXEL CLUSTERS):
+   - Elongated, subtly curved single-edged forged steel blade with distinct clipped false-edge point near the tip.
+   - ONE narrow, elongated OFFSET SPINE FULLER running close and parallel to the straighter blade spine along ~55%-65% of blade length (clearly narrower and shifted off-center toward the spine compared to a central arming-sword fuller!). Render it with crisp recessed shadow and sharp cold-silver inner edge highlight.
+   - Distinctive ASYMMETRICAL Gothic knuckle-bow guard curving cleanly around the one-handed leather grip with generous open negative space (clearance for a gauntleted hand), antique bronze rivets on the guard plate, and a short curved rear quillon spur on the spine side.
+   - Faceted elongated Gothic darkened-steel pommel.
+4. Clean Base Asset Discipline: ABSOLUTELY ZERO blood, ZERO glowing runes, ZERO fire, ZERO magic aura. Pure clean forged metal and worn leather.
+5. Background: Flat solid pure bright green chroma-key background (#00FF00) filling the entire canvas cleanly with zero gradients, zero vignette, zero drop shadow.
+
+Save the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a2/weapon_native/raw_sword_b_pixel.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

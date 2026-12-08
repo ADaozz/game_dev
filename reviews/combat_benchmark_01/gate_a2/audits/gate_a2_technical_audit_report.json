@@ -1,0 +1,408 @@
+{
+  "gate": "Gate A2",
+  "disclaimer": "Technical diagnostic audit ONLY (Section 19). Passing technical checks verifies integrity, resolution accuracy, color richness, alpha hygiene, and true sprite separation. It DOES NOT replace human artistic evaluation at the Gate A2 Art Gate.",
+  "checks": {
+    "01_baseline_preserved": {
+      "status": "PASS",
+      "detail": "Previous Gate A1 80px preserved untouched (colors=12).",
+      "data": {
+        "file": "D:\\combat_art_benchmark_01\\stage_a\\pixel_scale_study\\knight_80px_1x.png",
+        "sha256": "83e79acef5f25e11168cc8e16df20d86b1a0ab6c2483f933cce8aeca6058eb10",
+        "canvas_size_px": [
+          104,
+          92
+        ],
+        "alpha_bbox": [
+          16,
+          8,
+          87,
+          88
+        ],
+        "effective_width_px": 71,
+        "effective_height_px": 80,
+        "opaque_pixel_count": 2345,
+        "unique_opaque_colors": 12,
+        "semi_transparent_pixels": 0,
+        "green_chroma_residual_pixels": 0,
+        "isolated_1px_specks": 0,
+        "touches_canvas_edge": false,
+        "perimeter_pure_black_ratio": 0.0,
+        "material_pixel_ratios": {
+          "blackened_steel_pct": 27.97,
+          "cold_silver_highlight_pct": 3.62,
+          "burgundy_cloth_pct": 41.28,
+          "warm_leather_bronze_pct": 0.04
+        }
+      }
+    },
+    "02_character_effective_heights": {
+      "status": "PASS",
+      "detail": "Verified exact effective standing pixel heights for 96px, 112px, 128px, 160px weapon-free character sprites.",
+      "data": {
+        "96px": 96,
+        "112px": 112,
+        "128px": 128,
+        "160px": 160
+      }
+    },
+    "03_color_richness_vs_gate_a1_clamp": {
+      "status": "PASS",
+      "detail": "Verified all Gate A2 native character sprites abandon Gate A1's 12-color clamp and retain >= 32 natural material colors.",
+      "data": {
+        "96px": 86,
+        "112px": 85,
+        "128px": 86,
+        "160px": 86
+      }
+    },
+    "04_alpha_and_chroma_hygiene": {
+      "status": "PASS",
+      "detail": "Verified crisp binary alpha (zero semi-transparent fog) and zero green chroma-key fringe residuals on character sprites.",
+      "data": {
+        "96px": {
+          "semi_transparent": 0,
+          "green_residual": 0
+        },
+        "112px": {
+          "semi_transparent": 0,
+          "green_residual": 0
+        },
+        "128px": {
+          "semi_transparent": 0,
+          "green_residual": 0
+        },
+        "160px": {
+          "semi_transparent": 0,
+          "green_residual": 0
+        }
+      }
+    },
+    "05_independent_weapon_sprites": {
+      "status": "PASS",
+      "detail": "Verified clean independent Sword A & Sword B pixel sprites at 112px and 128px character scales.",
+      "data": null
+    },
+    "06_weapons_free_of_baked_blood_or_glow": {
+      "status": "PASS",
+      "detail": "Verified clean base weapon sprites contain zero baked crimson blood or glowing effects.",
+      "data": null
+    },
+    "07_attachment_coordinate_contract": {
+      "status": "PASS",
+      "detail": "Attachment contract schema check (missing=[]).",
+      "data": null
+    },
+    "08_identical_base_body_and_fg_occlusion": {
+      "status": "PASS",
+      "detail": "Verified Sword A & Sword B composites share the exact SHA-256 weapon-free Body Sprite + explicit Foreground Hand-Occlusion Layer.",
+      "data": null
+    },
+    "09_eleven_visual_acceptance_boards": {
+      "status": "PASS",
+      "detail": "Expected 11 boards; missing=[]",
+      "data": null
+    },
+    "10_required_specs_and_reports": {
+      "status": "PASS",
+      "detail": "Missing required docs: []",
+      "data": null
+    },
+    "11_godot_export_directory_sync": {
+      "status": "PASS",
+      "detail": "Missing Godot assets: []",
+      "data": null
+    },
+    "12_decoupled_fuller_and_blood_masks": {
+      "status": "PASS",
+      "detail": "Verified fuller_region_mask and blood_capacity_mask exist as distinct, independent mask assets.",
+      "data": null
+    },
+    "13_unmodeled_physics_strictly_null": {
+      "status": "PASS",
+      "detail": "Verified unmodeled physical properties remain strictly null until Stage B Blender validation.",
+      "data": null
+    },
+    "14_art_provenance_stages_recorded": {
+      "status": "PASS",
+      "detail": "Provenance intermediate stages missing=[]",
+      "data": null
+    },
+    "15_cathedral_v7_honesty_disclosure": {
+      "status": "WARN",
+      "detail": "Cathedral V7 Godot project not mounted on local drives; Board 10 is explicitly labeled OFFLINE COMPOSITION / MOCK-UP.",
+      "data": null
+    }
+  },
+  "sprites": {
+    "prev_gate_a1_80px": {
+      "file": "D:\\combat_art_benchmark_01\\stage_a\\pixel_scale_study\\knight_80px_1x.png",
+      "sha256": "83e79acef5f25e11168cc8e16df20d86b1a0ab6c2483f933cce8aeca6058eb10",
+      "canvas_size_px": [
+        104,
+        92
+      ],
+      "alpha_bbox": [
+        16,
+        8,
+        87,
+        88
+      ],
+      "effective_width_px": 71,
+      "effective_height_px": 80,
+      "opaque_pixel_count": 2345,
+      "unique_opaque_colors": 12,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 27.97,
+        "cold_silver_highlight_pct": 3.62,
+        "burgundy_cloth_pct": 41.28,
+        "warm_leather_bronze_pct": 0.04
+      }
+    },
+    "knight_96px": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\96px\\knight_body_96px_1x.png",
+      "sha256": "f417eb37e265693e18cea4be857d4938b4ee0356cf0974700d64fc192ca4d69d",
+      "canvas_size_px": [
+        128,
+        128
+      ],
+      "alpha_bbox": [
+        36,
+        18,
+        91,
+        114
+      ],
+      "effective_width_px": 55,
+      "effective_height_px": 96,
+      "opaque_pixel_count": 2744,
+      "unique_opaque_colors": 86,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 66.33,
+        "cold_silver_highlight_pct": 4.05,
+        "burgundy_cloth_pct": 27.0,
+        "warm_leather_bronze_pct": 1.93
+      }
+    },
+    "knight_112px": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\112px\\knight_body_112px_1x.png",
+      "sha256": "bc86b8055e8d18570750a5a569493ed5640d7e950affc9f684edf4c3d676487c",
+      "canvas_size_px": [
+        144,
+        144
+      ],
+      "alpha_bbox": [
+        46,
+        18,
+        97,
+        130
+      ],
+      "effective_width_px": 51,
+      "effective_height_px": 112,
+      "opaque_pixel_count": 3378,
+      "unique_opaque_colors": 85,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 1,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 68.5,
+        "cold_silver_highlight_pct": 2.81,
+        "burgundy_cloth_pct": 26.58,
+        "warm_leather_bronze_pct": 1.51
+      }
+    },
+    "knight_128px": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\128px\\knight_body_128px_1x.png",
+      "sha256": "3a57aad5c3d14cd5ce10c641f517e4f583a9133f34101f409aa9a900404f8048",
+      "canvas_size_px": [
+        160,
+        160
+      ],
+      "alpha_bbox": [
+        48,
+        18,
+        111,
+        146
+      ],
+      "effective_width_px": 63,
+      "effective_height_px": 128,
+      "opaque_pixel_count": 4669,
+      "unique_opaque_colors": 86,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 61.98,
+        "cold_silver_highlight_pct": 0.84,
+        "burgundy_cloth_pct": 30.46,
+        "warm_leather_bronze_pct": 6.73
+      }
+    },
+    "knight_160px": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\160px_optional\\knight_body_160px_1x.png",
+      "sha256": "6f33b9f562525e9a2f9d98a945c9c78c68df5325eb8912cfa32c4de297ede411",
+      "canvas_size_px": [
+        192,
+        192
+      ],
+      "alpha_bbox": [
+        53,
+        18,
+        138,
+        178
+      ],
+      "effective_width_px": 85,
+      "effective_height_px": 160,
+      "opaque_pixel_count": 7085,
+      "unique_opaque_colors": 86,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 71.63,
+        "cold_silver_highlight_pct": 3.46,
+        "burgundy_cloth_pct": 23.32,
+        "warm_leather_bronze_pct": 1.59
+      }
+    },
+    "sword_a_112": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_a_112px_scale_1x.png",
+      "sha256": "65c60c79694349d65c2130b4fb554e7d828a13190f9c53f52613b5fbaf48e287",
+      "canvas_size_px": [
+        64,
+        112
+      ],
+      "alpha_bbox": [
+        21,
+        29,
+        42,
+        102
+      ],
+      "effective_width_px": 21,
+      "effective_height_px": 73,
+      "opaque_pixel_count": 359,
+      "unique_opaque_colors": 55,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 54.87,
+        "cold_silver_highlight_pct": 11.7,
+        "burgundy_cloth_pct": 6.41,
+        "warm_leather_bronze_pct": 25.63
+      },
+      "crimson_blood_or_red_glow_pixels": 0
+    },
+    "sword_b_112": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_b_112px_scale_1x.png",
+      "sha256": "0326158dc6ce30db624b82ae2081048d3f8ea6f27b3ff2cae9f9e5b95340ca49",
+      "canvas_size_px": [
+        64,
+        112
+      ],
+      "alpha_bbox": [
+        23,
+        19,
+        41,
+        102
+      ],
+      "effective_width_px": 18,
+      "effective_height_px": 83,
+      "opaque_pixel_count": 406,
+      "unique_opaque_colors": 56,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 79.06,
+        "cold_silver_highlight_pct": 10.34,
+        "burgundy_cloth_pct": 0.0,
+        "warm_leather_bronze_pct": 8.13
+      },
+      "crimson_blood_or_red_glow_pixels": 0
+    },
+    "sword_a_128": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_a_128px_scale_1x.png",
+      "sha256": "1012ef689911789a7688f361784329781e90b06221fed4c23656ed4da5f573e4",
+      "canvas_size_px": [
+        72,
+        128
+      ],
+      "alpha_bbox": [
+        24,
+        36,
+        48,
+        118
+      ],
+      "effective_width_px": 24,
+      "effective_height_px": 82,
+      "opaque_pixel_count": 458,
+      "unique_opaque_colors": 56,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 58.3,
+        "cold_silver_highlight_pct": 13.1,
+        "burgundy_cloth_pct": 3.06,
+        "warm_leather_bronze_pct": 25.55
+      },
+      "crimson_blood_or_red_glow_pixels": 0
+    },
+    "sword_b_128": {
+      "file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_b_128px_scale_1x.png",
+      "sha256": "ce79964d05f0543203481e507b379cf1a968639b574977a2bf014149ed9d70eb",
+      "canvas_size_px": [
+        72,
+        128
+      ],
+      "alpha_bbox": [
+        25,
+        22,
+        46,
+        118
+      ],
+      "effective_width_px": 21,
+      "effective_height_px": 96,
+      "opaque_pixel_count": 541,
+      "unique_opaque_colors": 55,
+      "semi_transparent_pixels": 0,
+      "green_chroma_residual_pixels": 0,
+      "isolated_1px_specks": 0,
+      "touches_canvas_edge": false,
+      "perimeter_pure_black_ratio": 0.0,
+      "material_pixel_ratios": {
+        "blackened_steel_pct": 75.05,
+        "cold_silver_highlight_pct": 12.2,
+        "burgundy_cloth_pct": 0.37,
+        "warm_leather_bronze_pct": 9.43
+      },
+      "crimson_blood_or_red_glow_pixels": 0
+    }
+  },
+  "summary": {
+    "passed": 14,
+    "failed": 0,
+    "warnings": 1
+  }
+}

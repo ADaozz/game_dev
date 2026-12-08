@@ -1,0 +1,15 @@
+Use your built-in image_gen tool to generate a clean dark-fantasy concept pose reference sheet showing ONLY Pose 5: ATTACK RECOVERY / FOLLOW-THROUGH for our original Gothic Wandering Knight (matching the exact character design, art style, lighting, and dark charcoal slate background of the attached reference sheet), displayed cleanly as TWO side-by-side static comparison poses:
+- LEFT pose: Knight in low diagonal slash follow-through / recovery stance holding SWORD A (Penitential Cross Arming Sword — straight symmetrical double-edged blade with prominent central functional fuller and Gothic crossguard).
+- RIGHT pose: The EXACT SAME recovery body silhouette holding SWORD B (Church War Blade — slightly curved elongated single-edged blade with narrow spine-offset fuller and asymmetrical knuckle-bow guard, convex cutting edge properly oriented leading the slash).
+
+POSE REQUIREMENTS (Pose 5 — Recovery / Follow-Through):
+- Weight shifted cleanly onto forward bent left leg, rear leg braced, torso twisted slightly forward-right after completing a high-to-low diagonal slash.
+- Right sword arm extended cleanly low-forward across the body at ~35 degrees below horizontal, showing natural wrist follow-through without unnatural elbow or pauldron clipping.
+- Left armored arm extended rearward for rotational counterbalance; heavy muted-burgundy cloak settling back naturally with restrained weight.
+- Match the EXACT visual style, dark matte slate background (#22232A), lighting, proportions, twin-winged helmet, blackened steel armor, and quiet tone of the attached 4-pose reference sheet.
+- ZERO text, ZERO labels, ZERO motion blur trails, ZERO glowing VFX, ZERO blood. Clean static pose readability check only.
+
+Save directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a2/motion_readiness/pose_05_recovery_sword_a_vs_b.png
+
+Do not modify any other files. Reply briefly with the saved file path and dimensions.

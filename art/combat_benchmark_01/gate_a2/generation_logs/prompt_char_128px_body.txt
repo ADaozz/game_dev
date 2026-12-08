@@ -1,0 +1,17 @@
+Use your built-in image_gen tool (NOT scripts, NOT vector/SVG) to craft ONE premium, ultra-refined handcrafted Gothic pixel-art character sprite tailored specifically to a 128-pixel standing height budget (combining the material sophistication of Blasphemous II, The Last Faith, and Castlevania: Symphony of the Night / Order of Ecclesia) based on the original wandering knight from Image 1, STRICTLY WEAPON-FREE (NO SWORD IN EITHER HAND!), then copy the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a2/character_native/128px/raw_knight_body_128px.png
+
+IMPORTANT: Reply with the exact saved file path once copied. Do not modify any other files.
+
+GATE A2 128PX WEAPON-FREE BODY SPRITE BRIEF (PRIORITY RESOLUTION — RICH MATERIAL SEPARATION & FINE ARTICULATION):
+- STRICTLY WEAPON-FREE BODY SPRITE: Do NOT draw ANY sword, blade, hilt, or weapon anywhere! The knight's right armored gauntlet is posed cleanly at hip-front in an ANATOMICALLY CLEAR ONE-HANDED GRIPPING POSTURE (clearly articulated gauntlet knuckles, curled fingers, separated thumb, wrist cuff gap, and empty palm channel ready for independent sword attachment). Left armored hand relaxed in counterbalance.
+- HELMET — PRIMARY HERO FEATURE (128PX DETAIL BUDGET): Preserve the exact twin-winged Gothic helmet from Image 1 with CRYSTAL-CLEAR NEGATIVE-SPACE SEPARATION between both swept-back Gothic wings, sharp faceted visor plates, readable narrow recessed dark visor opening, finely layered gorget/neck lames, and restrained selective cold-silver rim accents & subtle engraved crown line.
+- RICH SIX-MATERIAL SEPARATION UTILIZING 128PX BUDGET (NO GENERIC BLUE-GREY ARMOR, NO THICK BLACK CARTOON OUTLINE):
+  1. WEATHERED BLACKENED STEEL: Authentic neutral dark forged blackened steel with rich warm-charcoal & cool-slate ambient reflections, BROAD COHERENT breastplate and greave planes with subtle forged surface patina and restrained central ridge (explicitly avoid excessive repetitive V-stripes!).
+  2. SELECTIVE COLD SILVER EDGES: Sharp selective edge highlights strictly on key structural bevels (helm wings, breastplate center & lip, asymmetrical left pauldron crest, knee bevel, knuckle ridges).
+  3. CHAINMAIL: Clearly readable compact metallic chainmail clusters at armpits, inner elbows, hip gussets, and behind knees.
+  4. WARM GREY-BROWN LEATHER: Distinct warm grey-brown weathered leather straps, waist harness, and calf bindings with readable dark bronze buckles.
+  5. ANTIQUE BRONZE: Restrained dark tarnished bronze on the left-chest Gothic trefoil clasp, waist/leg buckles, and selective tiny rivets.
+  6. MUTED BURGUNDY CLOTH: Heavy, natural burgundy fabric sculpted into 2–3 COHERENT FLOWING DRAPED MASSES with soft broad folds, subtle seam lines, visible cloth thickness, and localized worn hem edges — NO fragmented sawtooth shreds, NO extreme wind pose baked into the neutral stance!
+- POSE & PROPORTIONS: Lean solemn heroic proportions (~6.7 heads, NEVER chibi), fixed elevated 3/4 oblique game-camera neutral combat stance facing right, grounded feet, compact telescoping right shoulder armor (high combat ROM) contrasting with the sculptural asymmetrical left pauldron.
+- PIXEL TECHNIQUE & BACKDROP: Crisp native square pixel clusters, rich material-specific color ramps (no artificial low-color cap), selective meaningful single-pixel details (rivets, visor glint, clasp filigree), zero blurry airbrushing, zero cast ground shadow, zero text, centered with generous margin on a 100% solid flat pure chroma-green (#00FF00) background.

@@ -1,0 +1,16 @@
+Use your built-in image_gen tool to generate a crisp, authentic high-craft dark-fantasy 2D pixel-art character sprite of our original Gothic Wandering Knight designed specifically for a compact 96px standing pixel budget, strictly WITHOUT any weapon.
+
+CRITICAL REQUIREMENTS:
+1. Subject & Identity: Match the attached hero concept master's exact original Gothic knight identity (inspired by dark Berserker-style articulated overlapping iron plate silhouettes, 100% original):
+   - Iconic TWIN-WINGED GOTHIC HELMET with an unmistakable open vertical negative-space gap between the two sculpted pointed wings, sharp cold-silver bevels, and a crisp narrow dark recessed visor opening.
+   - Broad, readable weathered BLACKENED STEEL articulated chest plate, asymmetrical pauldrons, gauntlets, faulds, and greaves (NOT muddy blue-grey; NOT noisy horizontal stripe clutter).
+   - Muted deep BURGUNDY heavy tattered cloak consolidated into 2-3 coherent heavy fabric masses hanging naturally (NO extreme gale-force wind, NO jagged sawtooth strips).
+   - Visible material separation across 6 materials: weathered blackened steel, selective cold-silver edges, dark iron chainmail at joints, warm grey-brown leather straps/belt, restrained antique dark-bronze clasps, and muted burgundy cloth.
+2. STRICTLY WEAPON-FREE POSE: Standing ready combat 3/4 view facing right. Right gauntleted hand held forward-low in a clear open gripping posture (thumb and fingers shaped to receive an independent sword hilt layer later). Left hand poised naturally at mid-hip/guard readiness. ABSOLUTELY ZERO sword, ZERO hilt, ZERO sheath, ZERO weapon-like shapes anywhere in the sprite.
+3. Style: Authentic premium Japanese HD-2D / Blasphemous II / Castlevania pixel art with crisp deliberate pixel clusters optimized for ~96px standing height readability, dark iron selective outlines (NOT thick uniform pure black outline).
+4. Background: Flat solid pure bright green chroma-key background (#00FF00) filling the entire canvas with zero gradients, zero ground shadow, zero text, zero labels.
+
+Save the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a2/character_native/96px/raw_knight_body_96px.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

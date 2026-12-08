@@ -1,0 +1,15 @@
+Use your built-in image_gen tool to generate a crisp, ultra-detailed high-craft dark-fantasy 2D pixel-art character sprite of our original Gothic Wandering Knight designed specifically for an expanded 160px standing pixel budget (high-detail experimental HD-2D sprite), strictly WITHOUT any weapon.
+
+CRITICAL REQUIREMENTS:
+1. Subject & Identity: Match the attached hero concept master's exact original Gothic knight identity (articulated overlapping dark iron plate silhouette, 100% original):
+   - Iconic TWIN-WINGED GOTHIC HELMET with razor-sharp open vertical negative-space gap between the two pointed wings, clean layered gorget plates, sculpted dark-steel visor planes with selective cold-silver bevel highlights, and a crisp narrow dark recessed visor slit.
+   - Articulated weathered BLACKENED STEEL armor with large coherent plate planes, beveled pauldrons (asymmetrical), detailed lamellar waist faulds, layered knee cops and greaves, articulated leather-lined gauntlets with readable knuckles and thumb.
+   - Clear high-craft 6-material separation: weathered blackened steel (neutral-cool dark iron, NOT muddy blue-grey), selective 1px cold-silver specular edges, fine dark chainmail links at armpit/gorget/hip gaps, warm grey-brown leather straps and belt, restrained antique dark-bronze clasps and rivets, and muted deep burgundy cloak organized into 2-3 heavy, richly shaded drapery masses (NO extreme wind, NO jagged sawtooth strips).
+2. STRICTLY WEAPON-FREE POSE: Grounded heroic 3/4 combat readiness stance facing right. Right gauntleted hand positioned forward-low in a clear gripping fist/cradle posture ready to receive an independent sword hilt later. Left gauntleted hand held in balanced combat readiness. ABSOLUTELY ZERO sword, ZERO dagger, ZERO hilt, ZERO scabbard, ZERO weapon shapes anywhere.
+3. Style: Museum-grade Castlevania / The Last Faith / Blasphemous II high-resolution pixel-art craftsmanship with deliberate pixel clusters, rich hue-shifted dark shading, selective dark-iron outlines (NOT uniform pure-black outline).
+4. Background: Flat solid pure bright green chroma-key background (#00FF00) filling the entire canvas with zero gradients, zero drop shadow, zero floor, zero text.
+
+Save the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a2/character_native/160px_optional/raw_knight_body_160px.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

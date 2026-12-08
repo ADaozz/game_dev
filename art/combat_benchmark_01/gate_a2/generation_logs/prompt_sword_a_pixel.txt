@@ -1,0 +1,18 @@
+Use your built-in image_gen tool to generate a crisp, authentic high-craft dark-fantasy 2D pixel-art weapon sprite of SWORD A (Penitential Cross Arming Sword), matching the exact proportions, design, materials, and functional central fuller from the attached reference orthographic master.
+
+CRITICAL REQUIREMENTS:
+1. Subject: ONLY the isolated Sword A weapon, oriented strictly VERTICALLY upright (blade tip pointing straight UP at top, pommel at bottom, perfectly straight vertical centerline). ZERO hands, ZERO character, ZERO text, ZERO labels, ZERO background scenery, ZERO shadows, ZERO floor.
+2. Style: Authentic premium Japanese HD-2D / Blasphemous II / Castlevania pixel art with deliberate crisp integer pixel clusters, clean dark iron outlines (NOT thick pure-black uniform outlines), sharp 1px cold-silver cutting-edge highlights, and rich weathered blackened-steel shading.
+3. Mandatory Functional Blade Details (MUST BE CRYSTAL CLEAR IN PIXEL CLUSTERS):
+   - Straight symmetrical double-edged forged blackened-steel blade tapering cleanly to an acute diamond-section tip.
+   - ONE prominent, deeply sculpted CENTRAL FUNCTIONAL FULLER running vertically down the blade's proximal 55%-65% (from just above the crossguard, tapering smoothly to a crisp closed termination before the diamond point). Render the fuller with unmistakable recessed shadow on one side and crisp cold-silver catching light on the opposite ridge.
+   - Restrained Gothic pointed steel crossguard with subtle antique dark-bronze collar accent.
+   - One-handed warm dark-brown ribbed leather grip (proportionally sized for a single gauntleted hand).
+   - Faceted octagonal blackened-steel & antique-bronze ecclesiastical cross pommel.
+4. Clean Base Asset Discipline: ABSOLUTELY ZERO blood, ZERO glowing runes, ZERO fire, ZERO magic aura, ZERO sparks. Pure clean forged steel, antique dark bronze, and worn brown leather.
+5. Background: Flat solid pure bright green chroma-key background (#00FF00) filling the entire canvas cleanly with zero gradients, zero vignette, zero drop shadow.
+
+Save the generated PNG directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a2/weapon_native/raw_sword_a_pixel.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

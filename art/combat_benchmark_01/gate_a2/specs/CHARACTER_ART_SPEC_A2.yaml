@@ -1,0 +1,109 @@
+# Combat Art Benchmark 01 — Gate A2 Character Art Specification (Candidate Awaiting Human Approval)
+# Status: CANDIDATE — DO NOT LOCK UNTIL HUMAN ART GATE REVIEW (Section 23)
+
+spec_version: "2.0-gate-a2-candidate"
+approval_status: "pending_human_art_gate"
+asset_id: "char_gothic_wandering_knight"
+previous_baseline_preserved: "stage_a/pixel_scale_study/knight_80px_1x.png"
+
+artistic_direction:
+  archetype: "Original Dark Gothic Wandering Knight"
+  silhouette_inspiration: "Articulated overlapping dark iron plate silhouette (Berserker Armor structural energy, 100% original design — no wolf-tooth helm, no oversized slab greatsword)"
+  hd2d_integration_benchmark: "Octopath Traveler II"
+  pixel_craft_benchmarks:
+    - "Blasphemous II"
+    - "The Last Faith"
+    - "Castlevania: Symphony of the Night"
+    - "Castlevania: Order of Ecclesia"
+  prohibited_traits:
+    - "Generic RPG fantasy paladin"
+    - "Muddy blue-grey single-ramp armor"
+    - "Global 12-color or 17-color palette clamping"
+    - "Uniform pure-black cartoon outline"
+    - "Mechanical BOX downsampling masquerading as final art"
+    - "Chibi head-to-body proportions"
+    - "Baked weapons inside character Body Sprite"
+    - "Jagged sawtooth cloak strips or baked gale-force wind"
+
+native_resolution_candidates:
+  cathedral_v7_reference:
+    viewport_px: [1600, 900]
+    camera_preset: "CAM B"
+    reference_screen_height_px: 134.5
+    screen_height_fraction: 0.1494
+    live_engine_verification: "BLOCKED — Cathedral V7 Godot project not mounted on local drives; Board 10 uses explicitly labeled offline composition."
+  candidates:
+    96px:
+      role: "lower_bound_control"
+      effective_standing_height_px: 96
+      body_sprite_path: "art/combat_benchmark_01/gate_a2/character_native/96px/knight_body_96px_1x.png"
+      weapon_free: true
+      scale_to_134_5px_ratio: 1.401
+    112px:
+      role: "priority_candidate_a"
+      effective_standing_height_px: 112
+      body_sprite_path: "art/combat_benchmark_01/gate_a2/character_native/112px/knight_body_112px_1x.png"
+      weapon_free: true
+      scale_to_134_5px_ratio: 1.201
+    128px:
+      role: "priority_candidate_b"
+      effective_standing_height_px: 128
+      body_sprite_path: "art/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_1x.png"
+      weapon_free: true
+      scale_to_134_5px_ratio: 1.051
+    160px:
+      role: "optional_high_detail_experiment"
+      effective_standing_height_px: 160
+      body_sprite_path: "art/combat_benchmark_01/gate_a2/character_native/160px_optional/knight_body_160px_1x.png"
+      weapon_free: true
+      scale_to_134_5px_ratio: 0.841
+
+hero_anatomical_and_silhouette_rules:
+  proportions: "Lean heroic dark-fantasy adult (~6.5 heads, grounded 3/4 oblique combat readiness stance)"
+  helmet_primary_hero_feature:
+    silhouette: "Twin-winged Gothic helm"
+    mandatory_negative_space: "Unmistakable open vertical gap separating the two pointed wings — NEVER fused into one crown."
+    visor_structure: "Beveled dark iron faceplate with sharp selective cold-silver ridge and crisp narrow dark recessed visor opening."
+    neck_protection: "Layered blackened-steel gorget overlapping dark chainmail."
+  armor_articulation:
+    chest_and_torso: "Broad, coherent blackened-steel breastplate and fauld planes; explicitly reduced repetitive horizontal V-stripe noise."
+    shoulders: "Asymmetrical silhouette — tall protective Gothic left pauldron, compact articulated lamellar right pauldron engineered for unrestricted 1H overhead/diagonal swing clearance."
+    primary_gripping_hand: "Right armored gauntlet posed forward-low in open gripping readiness with readable curled fingers + thumb separated to accept independent weapon hilt + Foreground Hand-Occlusion Layer."
+  cloak_and_fabric:
+    color: "Muted deep burgundy (zero neon red)"
+    massing: "Consolidated into 2-3 broad, heavy, grounded draped fabric masses."
+    motion_neutrality: "Natural idle gravity hang — no extreme baked wind sweep."
+
+six_material_palette_architecture:
+  philosophy: "Material-specific multi-step color ramps replacing Gate A1's destructive 12-color global clamp. Target >= 40-95 natural pixel colors across 6 distinct material families."
+  materials:
+    - id: "weathered_blackened_steel"
+      role: "Primary articulated plate armor planes"
+      hue_character: "Neutral-cool dark obsidian/forged charcoal iron (NOT muddy blue-grey)"
+      specular_behavior: "Controlled satin planes with sharp directional bevel breaks"
+    - id: "selective_cold_silver"
+      role: "Selective 1-2px edge highlights on helmet wings, visor bevel, chest ridge, shoulder rims, blade cutting bevels"
+      hue_character: "Crisp pale cool steel-silver"
+      specular_behavior: "High-contrast selective rim catch under Gothic directional lighting"
+    - id: "dark_chainmail"
+      role: "Joint articulation gaps (armpits, inner elbows, hip gussets, neck under-gorget)"
+      hue_character: "Compact dark iron-grey cluster texture"
+      specular_behavior: "Low-key broken metallic sparkle, avoiding noisy checkerboard static"
+    - id: "warm_grey_brown_leather"
+      role: "Waist belt, suspension straps, boot bindings, sword 1H ribbed grips"
+      hue_character: "Desaturated warm umber / worn grey-brown leather"
+      specular_behavior: "Soft matte warm diffuse reflection separating cleanly from cool steel"
+    - id: "antique_dark_bronze"
+      role: "Restrained ecclesiastical chest clasp, belt buckles, crossguard collar, Sword B guard rivets"
+      hue_character: "Muted weathered dark bronze/patinated brass (zero bright cartoon gold)"
+      specular_behavior: "Warm medium-sharp metallic point accents"
+    - id: "muted_burgundy_cloth"
+      role: "Heavy tattered wandering cloak and under-tabard"
+      hue_character: "Deep desaturated oxblood/burgundy shadow to dusty wine midtone"
+      specular_behavior: "Broad matte fold shading catching warm candlelight gently"
+
+independent_weapon_separation_contract:
+  body_sprite_must_be_weapon_free: true
+  attachment_spec_file: "art/combat_benchmark_01/gate_a2/attachment/CHARACTER_WEAPON_ATTACHMENT.json"
+  hand_occlusion_layer_required: true
+  shared_body_identity_invariant: "Sword A and Sword B static composites MUST programmatically reference the exact same SHA-256 weapon-free Body Sprite."

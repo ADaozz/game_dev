@@ -1,0 +1,83 @@
+# Gate A2 Candidate Weapon Profile — Sword A (Penitential Cross Arming Sword)
+# Schema conforms strictly to Gate A2 Specification Section 12.1.
+# POLICY: All physical & geometric measurements not yet obtained from Blender 3D modeling
+# remain strictly `null`. Do NOT fabricate numerical mass, length, CoM, or inertia!
+
+weapon:
+  id: sword_a_penitential_cross_arming
+  display_name: "Penitential Cross Arming Sword (忏悔十字骑士直剑 · Gate A2 Hero Upgrade)"
+  category: sword
+  grip_mode: one_handed
+
+  geometry:
+    total_length_m: null
+    blade_length_m: null
+    blade_width_m: null
+    blade_thickness_m: null
+    usable_grip_length_m: null
+    blade_curvature_class: straight_symmetric
+    primary_edge_type: double_edged_symmetric
+
+  blade_structure:
+    fuller_type: central_longitudinal_recessed_fuller
+    fuller_count: 1
+    fuller_layout: "single_prominent_central_symmetrical (candidate proximal ~50%-66% blade span, tapering cleanly ahead of distal diamond point)"
+    fuller_depth_class: moderate_structural_recess
+    fuller_structural_purpose: "Efficient blade mass distribution and stiffness-to-weight geometry; NOT a bloodletting groove or arbitrary decorative stripe."
+    fuller_readability_priority: high
+    fuller_geometry_validated: false
+
+  handling:
+    dominant_hand: right
+    secondary_hand_required: false
+    grip_orientation: inline_symmetric_1h_handshake_or_hammer
+    estimated_mass_kg: null
+    center_of_mass_local: null
+    inertia_tensor_about_grip: null
+    handling_class: candidate_one_handed_balanced
+
+  animation_compatibility:
+    family: sword_1h_balanced
+    reuse_level: pending_validation
+    target_reuse_level: A
+    body_frames_shared: null
+    timing_shared: null
+    grip_pose_shared: null
+    dynamic_validation_note: "Static concept and static attachment alone do NOT prove Level A compatibility; full dynamic verification deferred to Stage B Blender continuous motion tests."
+
+  defense:
+    allowed_contact_regions:
+      - region_id: forte_and_mid_strong_blade
+        normalized_span_candidate: [0.08, 0.72]
+        dynamic_contact_rule: "Runtime collision event supplies actual contact point along legal span; never hardcoded to mid-blade."
+      - region_id: cruciform_guard_ricasso_root
+        normalized_span_candidate: [0.00, 0.08]
+    guard_posture_family: sword_1h_balanced_guard
+    parry_motion_family: sword_1h_balanced_parry_event_driven
+
+  forging:
+    blood_attachment_regions:
+      - bilateral_cutting_bevels
+      - primary_blade_flats
+      - fuller_recess_and_boundary_as_one_secondary_surface_region
+      - ricasso_and_crossguard_junction
+    surface_roughness_level: null
+    surface_roughness_note: "Gameplay roughness tiers (distinct from PBR roughness) deferred to formal gameplay balance."
+    permitted_geometry_variants:
+      - localized_forged_surface_patina_and_color_shift
+      - micro_edge_wear_and_notching
+      - restrained_edge_bevel_or_crossguard_fitting_reforging_within_clearance_envelope
+    allowed_forging_contact_regions:
+      - region_id: blade_forging_active_zone
+        normalized_span_candidate: [0.05, 0.85]
+        propagation_rule: "Forging thermal transformation originates from actual dynamic parry collision coordinate, synced with weapon morphology and independent blood/forging masks."
+    future_independent_masks_required:
+      - blade_material_mask
+      - cutting_edge_mask
+      - fuller_region_mask
+      - blood_capacity_mask
+      - stable_blood_distribution_field
+      - forging_emissive_mask
+      - weapon_damage_and_wear_mask
+    fuller_mask_decoupled_from_blood_capacity: true
+    geometry_change_requires_revalidation: true

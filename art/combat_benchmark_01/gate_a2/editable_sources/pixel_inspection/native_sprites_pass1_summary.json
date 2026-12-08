@@ -1,0 +1,168 @@
+{
+  "characters": {
+    "96px": {
+      "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\96px\\knight_body_96px_1x.png",
+      "sha256": "f417eb37e265693e18cea4be857d4938b4ee0356cf0974700d64fc192ca4d69d",
+      "canvas_size_px": [
+        128,
+        128
+      ],
+      "effective_height_px": 96,
+      "alpha_bbox": [
+        36,
+        18,
+        91,
+        114
+      ],
+      "ground_pivot_px": [
+        62,
+        114
+      ]
+    },
+    "112px": {
+      "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\112px\\knight_body_112px_1x.png",
+      "sha256": "bc86b8055e8d18570750a5a569493ed5640d7e950affc9f684edf4c3d676487c",
+      "canvas_size_px": [
+        144,
+        144
+      ],
+      "effective_height_px": 112,
+      "alpha_bbox": [
+        46,
+        18,
+        97,
+        130
+      ],
+      "ground_pivot_px": [
+        68,
+        130
+      ]
+    },
+    "128px": {
+      "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\128px\\knight_body_128px_1x.png",
+      "sha256": "3a57aad5c3d14cd5ce10c641f517e4f583a9133f34101f409aa9a900404f8048",
+      "canvas_size_px": [
+        160,
+        160
+      ],
+      "effective_height_px": 128,
+      "alpha_bbox": [
+        48,
+        18,
+        111,
+        146
+      ],
+      "ground_pivot_px": [
+        77,
+        146
+      ]
+    },
+    "160px": {
+      "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\character_native\\160px_optional\\knight_body_160px_1x.png",
+      "sha256": "6f33b9f562525e9a2f9d98a945c9c78c68df5325eb8912cfa32c4de297ede411",
+      "canvas_size_px": [
+        192,
+        192
+      ],
+      "effective_height_px": 160,
+      "alpha_bbox": [
+        53,
+        18,
+        138,
+        178
+      ],
+      "ground_pivot_px": [
+        74,
+        178
+      ]
+    }
+  },
+  "weapons": {
+    "112px": {
+      "sword_a": {
+        "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_a_112px_scale_1x.png",
+        "sha256": "65c60c79694349d65c2130b4fb554e7d828a13190f9c53f52613b5fbaf48e287",
+        "canvas_size_px": [
+          64,
+          112
+        ],
+        "alpha_bbox": [
+          21,
+          29,
+          42,
+          102
+        ],
+        "effective_length_px": 73
+      },
+      "sword_b": {
+        "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_b_112px_scale_1x.png",
+        "sha256": "0326158dc6ce30db624b82ae2081048d3f8ea6f27b3ff2cae9f9e5b95340ca49",
+        "canvas_size_px": [
+          64,
+          112
+        ],
+        "alpha_bbox": [
+          23,
+          19,
+          41,
+          102
+        ],
+        "effective_length_px": 83
+      }
+    },
+    "128px": {
+      "sword_a": {
+        "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_a_128px_scale_1x.png",
+        "sha256": "1012ef689911789a7688f361784329781e90b06221fed4c23656ed4da5f573e4",
+        "canvas_size_px": [
+          72,
+          128
+        ],
+        "alpha_bbox": [
+          24,
+          36,
+          48,
+          118
+        ],
+        "effective_length_px": 82
+      },
+      "sword_b": {
+        "path": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a2\\weapon_native\\sword_b_128px_scale_1x.png",
+        "sha256": "ce79964d05f0543203481e507b379cf1a968639b574977a2bf014149ed9d70eb",
+        "canvas_size_px": [
+          72,
+          128
+        ],
+        "alpha_bbox": [
+          25,
+          22,
+          46,
+          118
+        ],
+        "effective_length_px": 96
+      }
+    }
+  },
+  "edits": [
+    "[96px] Helmet visor recessed shadow deepened (33px) + selective cold-silver brow bevel sharpened (5px).",
+    "[96px] Verified unmistakable twin-wing negative-space open gap across 6 vertical scanlines at crown.",
+    "[96px] Antique dark-bronze trefoil chest clasp refined for gameplay-distance readability (17px).",
+    "[96px] Primary gripping gauntlet knuckle ridges balanced to crisp cool steel (12px).",
+    "[112px] Helmet visor recessed shadow deepened (21px) + selective cold-silver brow bevel sharpened (7px).",
+    "[112px] Verified unmistakable twin-wing negative-space open gap across 8 vertical scanlines at crown.",
+    "[112px] Antique dark-bronze trefoil chest clasp refined for gameplay-distance readability (22px).",
+    "[112px] Primary gripping gauntlet knuckle ridges balanced to crisp cool steel (11px).",
+    "[128px] Helmet visor recessed shadow deepened (32px) + selective cold-silver brow bevel sharpened (6px).",
+    "[128px] Verified unmistakable twin-wing negative-space open gap across 5 vertical scanlines at crown.",
+    "[128px] Antique dark-bronze trefoil chest clasp refined for gameplay-distance readability (32px).",
+    "[128px] Primary gripping gauntlet knuckle ridges balanced to crisp cool steel (5px).",
+    "[160px] Helmet visor recessed shadow deepened (65px) + selective cold-silver brow bevel sharpened (7px).",
+    "[160px] Verified unmistakable twin-wing negative-space open gap across 10 vertical scanlines at crown.",
+    "[160px] Antique dark-bronze trefoil chest clasp refined for gameplay-distance readability (28px).",
+    "[160px] Primary gripping gauntlet knuckle ridges balanced to crisp cool steel (52px).",
+    "[sword_a @ 112px] Fuller trough deepened (33px), fuller ridge light sharpened (0px), cutting bevel polished (45px).",
+    "[sword_a @ 128px] Fuller trough deepened (34px), fuller ridge light sharpened (0px), cutting bevel polished (59px).",
+    "[sword_b @ 112px] Fuller trough deepened (10px), fuller ridge light sharpened (10px), cutting bevel polished (19px).",
+    "[sword_b @ 128px] Fuller trough deepened (45px), fuller ridge light sharpened (45px), cutting bevel polished (22px)."
+  ]
+}
