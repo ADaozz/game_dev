@@ -1,0 +1,16 @@
+Use your built-in image_gen tool to edit Image 1 (the exact Low Combat-Ready Guard knight pose) by replacing ONLY the sword held in the knight's right hand with SWORD B — Church War Blade (from Image 2).
+
+STRICT INVARIANTS — CHANGE ONLY THE WEAPON IN HAND:
+1. KEEP 100% UNCHANGED from Image 1: The exact knight body pose, head/twin-winged helmet angle, wide bent-knee athletic stance, torso lean, weathered blackened-steel armor planes, bronze trefoil chest clasp, raised active left off-hand, heavy burgundy cloak drape, lighting, camera angle, framing, and flat dark matte charcoal background (#1E2028).
+2. REPLACE ONLY THE SWORD with EXACT SWORD B morphology from Image 2:
+   - Elongated, subtly and CONTINUOUSLY curving single-edged blackened-steel blade (~13-15% longer than Sword A, smooth continuous upward sweep toward a clipped false-edge tip — NEVER a sudden hooked tip or extreme scimitar!).
+   - Narrow elongated OFFSET SPINE FULLER running tight along the upper blade spine (~60% span).
+   - Substantial ASYMMETRICAL BLACKENED-STEEL KNUCKLE-BOW GUARD with antique bronze rivets on the guard plate and curved rear spine spur: the thick steel knuckle-bow MUST loop cleanly AROUND AND OUTSIDE/UNDERNEATH the knight's curled armored fingers with genuine visible clearance (no clipping through the gauntlet!).
+   - Warm dark-brown ribbed 1H leather grip firmly wrapped by the knight's armored right fingers + faceted elongated Gothic steel pommel behind the wrist.
+   - Leading convex cutting edge oriented naturally downward-forward along the combat slash line; straight spine & offset fuller on top.
+3. Clean forged base metal ONLY — zero blood, zero glowing runes, zero magic aura, zero text, zero labels.
+
+Save directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a3/joint_pose_reference/stance_01_low_combat_guard_sword_b.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

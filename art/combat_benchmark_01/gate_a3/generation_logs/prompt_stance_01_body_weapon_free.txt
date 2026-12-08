@@ -1,0 +1,11 @@
+Use your built-in image_gen tool to edit Image 1 (the approved Low Combat-Ready Guard knight pose) by cleanly REMOVING ONLY the sword so that the exact same combat-ready knight body remains strictly WEAPON-FREE for modular 2D game sprite separation.
+
+STRICT INVARIANTS — REMOVE ONLY THE SWORD:
+1. KEEP 100% PIXEL-CONSISTENT from Image 1: The exact wide bent-knee combat stance, pelvis drop, forward torso lean, twin-winged Gothic helmet with open negative-space gap and dark visor slit, weathered blackened-steel armor planes, antique bronze trefoil clasp, raised active left off-hand, heavy burgundy cloak, right upper arm, right elbow, right forearm, right wrist angle, and the exact curled armored right gripping hand posture!
+2. REMOVE ONLY SWORD A completely (pommel, leather grip, crossguard, and entire steel blade): cleanly reconstruct the small occluded strip of leather/armor thigh, tasset, and knee armor behind where the blade and pommel passed, AND keep the knight's right armored gauntlet curled cleanly in its exact empty gripping posture (visible thumb seated at rear/top, four armored fingers curled naturally as if holding an invisible sword hilt).
+3. KEEP EXACTLY the same dark matte charcoal background (#1E2028), camera framing, scale, and lighting. Zero text, zero labels, zero weapon remnants anywhere.
+
+Save directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a3/joint_pose_reference/stance_01_body_weapon_free_hires.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

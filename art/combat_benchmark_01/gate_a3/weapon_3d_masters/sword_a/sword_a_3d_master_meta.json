@@ -1,0 +1,77 @@
+{
+  "weapon_id": "sword_a",
+  "blend_file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a3\\weapon_3d_masters\\sword_a\\sword_a_master.blend",
+  "glb_file": "D:\\combat_art_benchmark_01\\art\\combat_benchmark_01\\gate_a3\\weapon_3d_masters\\sword_a\\sword_a_master.glb",
+  "landmarks_m": {
+    "total_length_m": 1.04,
+    "grip_origin_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pommel_end_m": [
+      -0.1373,
+      0.0,
+      0.0
+    ],
+    "blade_root_m": [
+      0.0894,
+      0.0,
+      0.0
+    ],
+    "fuller_start_m": [
+      0.1165,
+      0.0,
+      0.0
+    ],
+    "fuller_end_m": [
+      0.6791,
+      0.0,
+      0.0
+    ],
+    "blade_tip_m": [
+      0.9027,
+      0.0,
+      0.0
+    ]
+  },
+  "physics_proxy": {
+    "proxy_mesh_volume_cm3": 354.06,
+    "proxy_estimated_mass_kg": 2.64,
+    "proxy_center_of_mass_from_grip_mm": [
+      181.3,
+      0.0,
+      -0.0
+    ],
+    "disclaimer": "Static 3D Blender art-master mesh volume/centroid estimate (solid carbon steel 7850 kg/m3, leather/wood grip 1150 kg/m3); full dynamic inertia tuning remains Stage B."
+  },
+  "combat_ready_projection": {
+    "render_res_px": [
+      1800,
+      900
+    ],
+    "ortho_scale_m": 1.2272,
+    "px_per_m": 1466.754,
+    "pose_derived_rotation_deg": {
+      "pitch_down_deg": 16.5,
+      "oblique_yaw_deg": 6.0,
+      "roll_deg": -5.0
+    },
+    "grip_origin_px": [
+      381.36,
+      282.2
+    ],
+    "pommel_end_px": [
+      189.32,
+      225.32
+    ],
+    "blade_root_px": [
+      506.4,
+      319.24
+    ],
+    "blade_tip_px": [
+      1643.92,
+      656.19
+    ]
+  }
+}

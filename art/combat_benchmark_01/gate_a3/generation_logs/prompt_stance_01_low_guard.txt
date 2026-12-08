@@ -1,0 +1,20 @@
+Use your built-in image_gen tool to generate ONE high-craft dark-fantasy HD-2D combat-ready character stance art master (STANCE CANDIDATE 1: LOW FORWARD-READY COMBAT GUARD) showing our EXACT original Gothic Wandering Knight (from Image 1) naturally holding our EXACT Penitential Cross Arming Sword — Sword A (from Image 2).
+
+CRITICAL DESIGN & BIOMECHANICS REQUIREMENTS:
+1. PRESERVE EXACT FROZEN IDENTITY:
+   - From Image 1: Original dark Gothic wandering knight with twin-winged sculpted Gothic helmet (unmistakable open negative-space gap between both swept-back wings + sharp narrow recessed dark visor slit + layered neck gorget), asymmetrical armor (compact lamellar right shoulder for unrestricted combat ROM, tall sculpted winged left pauldron), weathered blackened steel armor with BROAD, COHERENT forged plate planes (reduce busy noisy fragments), restrained antique dark-bronze Gothic trefoil chest clasp and belt buckles, warm grey-brown leather straps, dark chainmail at joints, and muted deep burgundy cloak organized into 2-3 heavy natural cloth masses.
+   - From Image 2: EXACT Sword A morphology — straight symmetrical double-edged blackened-steel blade with prominent central recessed functional fuller spanning ~60% proximal blade, acute diamond tip, restrained curved Gothic steel crossguard with antique dark-bronze collar, ribbed brown leather 1H grip, and faceted octagonal ecclesiastical cross pommel.
+2. ACTIVE COMBAT-READY STANCE — LOW FORWARD-READY GUARD (Inspired by The Last Faith & Castlevania: Order of Ecclesia; STRICTLY NO rigid upright character-display pose!):
+   - Wide grounded athletic base of support (~1.6x shoulder width): forward left knee distinctly flexed carrying balanced combat weight, rear right leg braced back ready to explode forward or step back.
+   - Pelvis lowered and coiled slightly 3/4 toward the enemy on the right; torso leaned slightly forward (~8-10 degrees) in alert combat readiness.
+   - PRIMARY SWORD ARM (RIGHT ARM — NATURAL GRIP, CLEAR OF HIP!): Right elbow slightly bent and held clearly AWAY from the ribs/hip; forearm angled naturally forward-low; right wrist STRAIGHT and biomechanically aligned with the sword grip axis; armored fingers wrapped firmly and visibly OVER the ribbed brown leather grip with thumb seated cleanly against the back of the grip. Sword A points cleanly FORWARD-DOWN-RIGHT (~28-35 degrees below horizontal) extending clearly into open space ahead of the knight's knees (NOT crossing passively across the torso!).
+   - ACTIVE OFF-HAND (LEFT ARM): Raised dynamically at mid-torso / forward-left in poised martial counterbalance and guard readiness (NOT hanging limp!).
+   - CLOAK CLEARANCE: Heavy draped burgundy cloak sweeps cleanly behind the rear leg and torso, keeping the right forearm, gripping hand, sword hilt, and forward blade silhouette 100% unobstructed and crystal-clear!
+3. PRESENTATION & STYLE:
+   - Fixed 3/4 oblique HD-2D game-camera side-view facing right, full body head-to-boots with generous padding on a clean flat dark matte charcoal background (#1E2028) with subtle grounded foot shadow ONLY.
+   - Premium dark-fantasy painted concept / HD-2D key-art finish (clean crisp silhouettes, zero motion blur, zero glowing magic, zero blood, zero text, zero labels).
+
+Save directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a3/combat_stance_candidates/stance_01_low_combat_guard.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

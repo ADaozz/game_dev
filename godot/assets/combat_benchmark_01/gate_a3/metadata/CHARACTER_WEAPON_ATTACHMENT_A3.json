@@ -1,0 +1,446 @@
+{
+  "schema_version": "gate_a3_pose_derived_attachment_contract_v2",
+  "selected_combat_stance": "stance_01_low_combat_guard",
+  "character_body_sprite": "art/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_1x.png",
+  "character_body_sha256": "ec59d4f785d10de7d7f70c8d0f9d1693f7a89f6905d91f44266fb917678bf965",
+  "canvas_size_px": [
+    224,
+    160
+  ],
+  "effective_height_px": 128,
+  "ground_pivot_px": [
+    112,
+    144
+  ],
+  "character_wrist_position_px": [
+    99.67,
+    79.08
+  ],
+  "primary_hand_socket_px": [
+    101.52,
+    87.52
+  ],
+  "secondary_hand_socket_px": [
+    153.78,
+    66.94
+  ],
+  "hand_grip_axis_vec": [
+    0.964,
+    0.267
+  ],
+  "palm_orientation": "inward_facing_rear_palm_curled_fingers_forward_facing_camera",
+  "thumb_region_poly_px": [
+    [
+      102.31,
+      81.45
+    ],
+    [
+      104.95,
+      82.24
+    ],
+    [
+      106.01,
+      84.62
+    ],
+    [
+      103.63,
+      84.62
+    ]
+  ],
+  "palm_region_poly_px": [
+    [
+      98.09,
+      84.62
+    ],
+    [
+      103.37,
+      84.35
+    ],
+    [
+      103.63,
+      89.11
+    ],
+    [
+      98.35,
+      89.37
+    ]
+  ],
+  "wrist_gauntlet_poly_px": [
+    [
+      94.92,
+      76.44
+    ],
+    [
+      101.26,
+      75.65
+    ],
+    [
+      102.84,
+      80.92
+    ],
+    [
+      96.51,
+      81.72
+    ]
+  ],
+  "foreground_finger_region_poly_px": [
+    [
+      97.3,
+      81.72
+    ],
+    [
+      99.94,
+      80.92
+    ],
+    [
+      102.58,
+      81.19
+    ],
+    [
+      104.82,
+      83.04
+    ],
+    [
+      106.01,
+      85.67
+    ],
+    [
+      105.88,
+      89.11
+    ],
+    [
+      104.42,
+      91.08
+    ],
+    [
+      102.05,
+      91.61
+    ],
+    [
+      99.67,
+      91.08
+    ],
+    [
+      98.09,
+      89.63
+    ],
+    [
+      97.17,
+      86.99
+    ],
+    [
+      96.9,
+      84.09
+    ]
+  ],
+  "occlusion_method": "anatomically_authored_finger_contour_polygon_no_rectangular_extraction",
+  "hand_fg_occlusion_1x_path": "art/combat_benchmark_01/gate_a3/attachment/knight_combat_hand_fg_128px_1x.png",
+  "hand_fg_occlusion_2x_path": "art/combat_benchmark_01/gate_a3/attachment/knight_combat_hand_fg_2x_space.png",
+  "weapons": {
+    "sword_a": {
+      "authoritative_3d_blend": "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_master.blend",
+      "authoritative_3d_glb": "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_master.glb",
+      "pose_derived_orientation_deg": {
+        "pitch_down_deg": 16.5,
+        "oblique_yaw_deg": 6.0,
+        "roll_deg": -5.0
+      },
+      "world_length_m": 1.04,
+      "intended_world_length_px_at_128_knight": 84,
+      "densities": {
+        "1x_baseline": {
+          "sampling_length_px": 84,
+          "density_multiplier": 1,
+          "broadside_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_a/sword_a_broadside_84px.png",
+          "broadside_size_px": [
+            84,
+            18
+          ],
+          "combat_ready_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_a/sword_a_combat_ready_84px.png",
+          "combat_ready_size_px": [
+            81,
+            27
+          ],
+          "unique_opaque_colors": 37,
+          "combat_ready_anchors_px": {
+            "render_res_px": [
+              89.62,
+              40.25
+            ],
+            "grip_origin_px": [
+              10.7,
+              6.42
+            ],
+            "pommel_end_px": [
+              0.02,
+              3.3
+            ],
+            "blade_root_px": [
+              17.66,
+              8.45
+            ],
+            "blade_tip_px": [
+              80.94,
+              26.9
+            ]
+          }
+        },
+        "2x_priority": {
+          "sampling_length_px": 168,
+          "density_multiplier": 2,
+          "broadside_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_a/sword_a_broadside_168px.png",
+          "broadside_size_px": [
+            168,
+            36
+          ],
+          "combat_ready_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_a/sword_a_combat_ready_168px.png",
+          "combat_ready_size_px": [
+            161,
+            55
+          ],
+          "unique_opaque_colors": 38,
+          "combat_ready_anchors_px": {
+            "render_res_px": [
+              178.14,
+              82.0
+            ],
+            "grip_origin_px": [
+              21.27,
+              13.08
+            ],
+            "pommel_end_px": [
+              0.04,
+              6.73
+            ],
+            "blade_root_px": [
+              35.1,
+              17.21
+            ],
+            "blade_tip_px": [
+              160.88,
+              54.8
+            ]
+          }
+        },
+        "4x_optional": {
+          "sampling_length_px": 336,
+          "density_multiplier": 4,
+          "broadside_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_a/sword_a_broadside_336px.png",
+          "broadside_size_px": [
+            336,
+            72
+          ],
+          "combat_ready_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_a/sword_a_combat_ready_336px.png",
+          "combat_ready_size_px": [
+            322,
+            109
+          ],
+          "unique_opaque_colors": 38,
+          "combat_ready_anchors_px": {
+            "render_res_px": [
+              356.28,
+              162.51
+            ],
+            "grip_origin_px": [
+              42.54,
+              25.91
+            ],
+            "pommel_end_px": [
+              0.07,
+              13.34
+            ],
+            "blade_root_px": [
+              70.19,
+              34.1
+            ],
+            "blade_tip_px": [
+              321.76,
+              108.6
+            ]
+          }
+        }
+      },
+      "weapon_grip_origin_2x_px": [
+        21.27,
+        13.08
+      ],
+      "weapon_grip_axis_vec": [
+        0.9581,
+        0.2864
+      ],
+      "weapon_blade_orientation_deg": 16.64,
+      "weapon_guard_clearance_note": "Symmetrical Gothic crossguard sits cleanly 2-3px ahead of index knuckle with zero wrist clipping.",
+      "occlusion_relationships": {
+        "behind_weapon": [
+          "body_thigh_armor",
+          "burgundy_tabard",
+          "inner_gauntlet_palm"
+        ],
+        "in_front_of_weapon": [
+          "anatomical_four_curled_armored_fingers"
+        ],
+        "unoccluded_weapon_features": [
+          "octagonal_cross_pommel",
+          "gothic_crossguard",
+          "full_blade_and_central_fuller"
+        ]
+      },
+      "static_compatibility_verdict": "Level A static baseline",
+      "composite_2x_priority_path": "art/combat_benchmark_01/gate_a3/attachment/composite_stance1_sword_a_2x_priority.png",
+      "composite_body_sha256_verified": "ec59d4f785d10de7d7f70c8d0f9d1693f7a89f6905d91f44266fb917678bf965"
+    },
+    "sword_b": {
+      "authoritative_3d_blend": "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_b/sword_b_master.blend",
+      "authoritative_3d_glb": "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_b/sword_b_master.glb",
+      "pose_derived_orientation_deg": {
+        "pitch_down_deg": 13.2,
+        "oblique_yaw_deg": 6.0,
+        "roll_deg": -5.0
+      },
+      "world_length_m": 1.18,
+      "intended_world_length_px_at_128_knight": 96,
+      "densities": {
+        "1x_baseline": {
+          "sampling_length_px": 96,
+          "density_multiplier": 1,
+          "broadside_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_b/sword_b_broadside_96px.png",
+          "broadside_size_px": [
+            96,
+            14
+          ],
+          "combat_ready_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_b/sword_b_combat_ready_96px.png",
+          "combat_ready_size_px": [
+            94,
+            21
+          ],
+          "unique_opaque_colors": 44,
+          "combat_ready_anchors_px": {
+            "render_res_px": [
+              102.4,
+              43.46
+            ],
+            "grip_origin_px": [
+              12.78,
+              4.15
+            ],
+            "pommel_end_px": [
+              0.09,
+              1.15
+            ],
+            "blade_root_px": [
+              20.81,
+              6.05
+            ],
+            "blade_tip_px": [
+              93.91,
+              20.88
+            ]
+          }
+        },
+        "2x_priority": {
+          "sampling_length_px": 192,
+          "density_multiplier": 2,
+          "broadside_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_b/sword_b_broadside_192px.png",
+          "broadside_size_px": [
+            192,
+            27
+          ],
+          "combat_ready_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_b/sword_b_combat_ready_192px.png",
+          "combat_ready_size_px": [
+            188,
+            42
+          ],
+          "unique_opaque_colors": 43,
+          "combat_ready_anchors_px": {
+            "render_res_px": [
+              204.8,
+              86.93
+            ],
+            "grip_origin_px": [
+              25.57,
+              8.3
+            ],
+            "pommel_end_px": [
+              0.18,
+              2.3
+            ],
+            "blade_root_px": [
+              41.62,
+              12.09
+            ],
+            "blade_tip_px": [
+              187.83,
+              41.75
+            ]
+          }
+        },
+        "4x_optional": {
+          "sampling_length_px": 384,
+          "density_multiplier": 4,
+          "broadside_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_b/sword_b_broadside_384px.png",
+          "broadside_size_px": [
+            384,
+            55
+          ],
+          "combat_ready_sprite": "art/combat_benchmark_01/gate_a3/weapon_density_study/sword_b/sword_b_combat_ready_384px.png",
+          "combat_ready_size_px": [
+            377,
+            84
+          ],
+          "unique_opaque_colors": 44,
+          "combat_ready_anchors_px": {
+            "render_res_px": [
+              410.7,
+              173.85
+            ],
+            "grip_origin_px": [
+              51.27,
+              16.6
+            ],
+            "pommel_end_px": [
+              0.37,
+              4.6
+            ],
+            "blade_root_px": [
+              83.46,
+              24.18
+            ],
+            "blade_tip_px": [
+              376.66,
+              83.51
+            ]
+          }
+        }
+      },
+      "weapon_grip_origin_2x_px": [
+        25.57,
+        8.3
+      ],
+      "weapon_grip_axis_vec": [
+        0.9786,
+        0.2057
+      ],
+      "weapon_blade_orientation_deg": 11.87,
+      "weapon_guard_clearance_note": "Substantial asymmetrical knuckle-bow arcs cleanly beneath curled fingertips with ~5-7px open gauntlet clearance in 2x space.",
+      "occlusion_relationships": {
+        "behind_weapon": [
+          "body_thigh_armor",
+          "burgundy_tabard",
+          "inner_gauntlet_palm"
+        ],
+        "in_front_of_weapon": [
+          "anatomical_four_curled_armored_fingers"
+        ],
+        "unoccluded_weapon_features": [
+          "faceted_pommel",
+          "asymmetrical_lower_knuckle_bow_below_fingertips",
+          "rear_spine_spur",
+          "full_curved_blade_and_offset_fuller"
+        ]
+      },
+      "static_compatibility_verdict": "Level A static compatibility confirmed (same 128px combat body & finger pose; 3.3 deg natural pitch delta well within wrist envelope — dynamic Level A/B still pending Stage B).",
+      "composite_2x_priority_path": "art/combat_benchmark_01/gate_a3/attachment/composite_stance1_sword_b_2x_priority.png",
+      "composite_body_sha256_verified": "ec59d4f785d10de7d7f70c8d0f9d1693f7a89f6905d91f44266fb917678bf965"
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "gate": "Gate A3 — Targeted Weapon & Combat Stance Correction",
+  "generated_at_utc": "2026-12-08T11:12:49.385556+00:00",
+  "audit_disclaimer": "Automated technical integrity check ONLY. Does not override human artistic acceptance; Gate A3 remains PENDING HUMAN ART REVIEW.",
+  "summary": {
+    "pass": 9,
+    "warn": 1,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "id": "A3-01",
+      "title": "Authoritative Blender 3D weapon masters (.blend/.glb) & 4 required views + Region-ID passes",
+      "status": "PASS",
+      "details": {
+        "expected_count": 18,
+        "missing": []
+      }
+    },
+    {
+      "id": "A3-02",
+      "title": "Three combat stance candidates + joint Sword B & weapon-free Stance 1 art references",
+      "status": "PASS",
+      "details": {
+        "expected_count": 5,
+        "missing": []
+      }
+    },
+    {
+      "id": "A3-03",
+      "title": "Decoupled weapon pixel density sprites (Sword A 84/168/336px, Sword B 96/192/384px) & clean pixels",
+      "status": "PASS",
+      "details": {
+        "sprite_count": 12,
+        "issues": [],
+        "stats": {
+          "sword_a_broadside_84px": {
+            "size_px": [
+              84,
+              18
+            ],
+            "opaque_pixels": 342,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 37,
+            "bbox_px": [
+              81,
+              18
+            ],
+            "bbox_fill_ratio": 0.2346,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_a_combat_ready_84px": {
+            "size_px": [
+              81,
+              27
+            ],
+            "opaque_pixels": 340,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 38,
+            "bbox_px": [
+              80,
+              27
+            ],
+            "bbox_fill_ratio": 0.1574,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_a_broadside_168px": {
+            "size_px": [
+              168,
+              36
+            ],
+            "opaque_pixels": 1328,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 38,
+            "bbox_px": [
+              166,
+              36
+            ],
+            "bbox_fill_ratio": 0.2222,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_a_combat_ready_168px": {
+            "size_px": [
+              161,
+              55
+            ],
+            "opaque_pixels": 1314,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 38,
+            "bbox_px": [
+              160,
+              55
+            ],
+            "bbox_fill_ratio": 0.1493,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_a_broadside_336px": {
+            "size_px": [
+              336,
+              72
+            ],
+            "opaque_pixels": 5102,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 38,
+            "bbox_px": [
+              335,
+              72
+            ],
+            "bbox_fill_ratio": 0.2115,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_a_combat_ready_336px": {
+            "size_px": [
+              322,
+              109
+            ],
+            "opaque_pixels": 5099,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 38,
+            "bbox_px": [
+              322,
+              109
+            ],
+            "bbox_fill_ratio": 0.1453,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_b_broadside_96px": {
+            "size_px": [
+              96,
+              14
+            ],
+            "opaque_pixels": 383,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 44,
+            "bbox_px": [
+              94,
+              14
+            ],
+            "bbox_fill_ratio": 0.291,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_b_combat_ready_96px": {
+            "size_px": [
+              94,
+              21
+            ],
+            "opaque_pixels": 376,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 44,
+            "bbox_px": [
+              93,
+              21
+            ],
+            "bbox_fill_ratio": 0.1925,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_b_broadside_192px": {
+            "size_px": [
+              192,
+              27
+            ],
+            "opaque_pixels": 1404,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 43,
+            "bbox_px": [
+              191,
+              27
+            ],
+            "bbox_fill_ratio": 0.2723,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_b_combat_ready_192px": {
+            "size_px": [
+              188,
+              42
+            ],
+            "opaque_pixels": 1440,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 44,
+            "bbox_px": [
+              187,
+              42
+            ],
+            "bbox_fill_ratio": 0.1833,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_b_broadside_384px": {
+            "size_px": [
+              384,
+              55
+            ],
+            "opaque_pixels": 5494,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 44,
+            "bbox_px": [
+              383,
+              55
+            ],
+            "bbox_fill_ratio": 0.2608,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          },
+          "sword_b_combat_ready_384px": {
+            "size_px": [
+              377,
+              84
+            ],
+            "opaque_pixels": 5628,
+            "semi_transparent_pixels": 0,
+            "unique_opaque_colors": 44,
+            "bbox_px": [
+              376,
+              84
+            ],
+            "bbox_fill_ratio": 0.1782,
+            "green_fringe_pixels": 0,
+            "magenta_fringe_pixels": 0,
+            "crimson_blood_pixels": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "A3-04",
+      "title": "Weapon-free 128px combat body SHA-256 identity across art/, godot/, and attachment contract",
+      "status": "PASS",
+      "details": {
+        "sha256_art": "ec59d4f785d10de7d7f70c8d0f9d1693f7a89f6905d91f44266fb917678bf965",
+        "sha256_godot": "ec59d4f785d10de7d7f70c8d0f9d1693f7a89f6905d91f44266fb917678bf965",
+        "sha256_contract": "ec59d4f785d10de7d7f70c8d0f9d1693f7a89f6905d91f44266fb917678bf965",
+        "pixel_stats": {
+          "size_px": [
+            224,
+            160
+          ],
+          "opaque_pixels": 7473,
+          "semi_transparent_pixels": 0,
+          "unique_opaque_colors": 64,
+          "bbox_px": [
+            140,
+            128
+          ],
+          "bbox_fill_ratio": 0.417,
+          "green_fringe_pixels": 0,
+          "magenta_fringe_pixels": 0,
+          "crimson_blood_pixels": 0
+        }
+      }
+    },
+    {
+      "id": "A3-05",
+      "title": "Pose-derived attachment contract (all 11 fields) & organic curved finger-contour occlusion",
+      "status": "PASS",
+      "details": {
+        "missing_keys": [],
+        "occlusion_method": "anatomically_authored_finger_contour_polygon_no_rectangular_extraction",
+        "finger_polygon_vertices": 12,
+        "fg_1x_stats": {
+          "size_px": [
+            224,
+            160
+          ],
+          "opaque_pixels": 90,
+          "semi_transparent_pixels": 0,
+          "unique_opaque_colors": 27,
+          "bbox_px": [
+            11,
+            12
+          ],
+          "bbox_fill_ratio": 0.6818,
+          "green_fringe_pixels": 0,
+          "magenta_fringe_pixels": 0,
+          "crimson_blood_pixels": 0
+        },
+        "fg_2x_stats": {
+          "size_px": [
+            448,
+            320
+          ],
+          "opaque_pixels": 337,
+          "semi_transparent_pixels": 0,
+          "unique_opaque_colors": 27,
+          "bbox_px": [
+            20,
+            23
+          ],
+          "bbox_fill_ratio": 0.7326,
+          "green_fringe_pixels": 0,
+          "magenta_fringe_pixels": 0,
+          "crimson_blood_pixels": 0
+        }
+      }
+    },
+    {
+      "id": "A3-06",
+      "title": "Decoupled Godot 2x weapon shader masks (20 files: fuller/edge/material/blood/forging)",
+      "status": "PASS",
+      "details": {
+        "expected_count": 20,
+        "missing": []
+      }
+    },
+    {
+      "id": "A3-07",
+      "title": "Targeted reduced visual acceptance package (exactly 5 boards: Board A through Board E)",
+      "status": "PASS",
+      "details": {
+        "actual_boards": [
+          "board_A_weapon_morphology_fidelity.png",
+          "board_B_weapon_pixel_density.png",
+          "board_C_combat_stance_selection.png",
+          "board_D_hand_and_weapon_attachment.png",
+          "board_E_actual_gameplay_readability.png"
+        ],
+        "board_sizes_px": {
+          "board_A_weapon_morphology_fidelity.png": [
+            2600,
+            1740
+          ],
+          "board_B_weapon_pixel_density.png": [
+            2600,
+            1740
+          ],
+          "board_C_combat_stance_selection.png": [
+            2600,
+            1740
+          ],
+          "board_D_hand_and_weapon_attachment.png": [
+            2600,
+            1740
+          ],
+          "board_E_actual_gameplay_readability.png": [
+            2600,
+            1740
+          ]
+        }
+      }
+    },
+    {
+      "id": "A3-08",
+      "title": "Updated Gate A3 weapon profiles, correction report, synced Godot metadata & visual portals",
+      "status": "PASS",
+      "details": {
+        "expected_count": 8,
+        "missing": []
+      }
+    },
+    {
+      "id": "A3-09",
+      "title": "Frozen baselines immutability (Gate R v2.1, Gate A1, Gate A2 100% untouched)",
+      "status": "PASS",
+      "details": {
+        "frozen_violations": []
+      }
+    },
+    {
+      "id": "A3-10",
+      "title": "Honest Cathedral V7 live-capture status (Board E labeled OFFLINE COMPOSITION / MOCK-UP)",
+      "status": "WARN",
+      "details": {
+        "cathedral_v7_project_mounted": false,
+        "board_e_disclosure": "Explicitly labeled OFFLINE COMPOSITION / MOCK-UP (not live Cathedral V7 capture)",
+        "stage_b_dynamic_compatibility": "Unverified pending Stage B 12-frame attack / 8-frame parry experiment"
+      }
+    }
+  ]
+}

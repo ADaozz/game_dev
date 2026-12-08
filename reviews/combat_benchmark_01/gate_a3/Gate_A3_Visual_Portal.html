@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combat Art Benchmark 01 — Gate A3 Targeted Correction Portal</title>
+  <style>
+    :root { --bg:#0f1014; --panel:#171920; --border:#343946; --gold:#ceac72; --cyan:#58bcee; --green:#68ca86; --red:#d45b68; --text:#eceef4; --dim:#a2a8b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:"Segoe UI",-apple-system,sans-serif; line-height:1.55; }
+    header { background:linear-gradient(180deg,#1c1f29 0%,#12141b 100%); border-bottom:2px solid var(--gold); padding:26px 40px; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    .sub { color:var(--gold); font-size:15px; margin:0 0 14px; }
+    .badges { display:flex; flex-wrap:wrap; gap:10px; }
+    .badge { padding:4px 12px; border-radius:999px; font-size:13px; font-weight:600; border:1px solid var(--border); background:#1d202b; }
+    .badge.pass { border-color:var(--green); color:var(--green); }
+    .badge.warn { border-color:var(--gold); color:var(--gold); }
+    .badge.stop { border-color:var(--red); color:#ffadb5; background:#2c191e; }
+    main { max-width:1680px; margin:0 auto; padding:26px 36px 64px; }
+    h2 { font-size:20px; color:var(--gold); border-bottom:1px solid var(--border); padding-bottom:8px; margin:28px 0 16px; }
+    .board-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(520px,1fr)); gap:22px; }
+    .board-card { background:var(--panel); border:1px solid var(--border); border-radius:8px; overflow:hidden; cursor:pointer; transition:transform .15s,border-color .15s; }
+    .board-card:hover { transform:translateY(-2px); border-color:var(--gold); }
+    .board-card img { width:100%; height:340px; object-fit:contain; background:#0b0c10; display:block; }
+    .board-meta { padding:14px 18px; }
+    .board-meta h3 { margin:0 0 6px; font-size:16px; color:var(--gold); }
+    .board-meta p { margin:0; font-size:13.5px; color:var(--dim); }
+    .docs { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:12px; }
+    .doc { background:var(--panel); border:1px solid var(--border); border-radius:6px; padding:12px 16px; text-decoration:none; color:var(--text); }
+    .doc:hover { border-color:var(--gold); }
+    .doc strong { display:block; color:var(--cyan); font-size:14px; margin-bottom:4px; }
+    .doc span { font-size:12.5px; color:var(--dim); }
+    #lb { display:none; position:fixed; inset:0; background:rgba(6,7,10,.95); z-index:9999; padding:22px; align-items:center; justify-content:center; flex-direction:column; }
+    #lb.open { display:flex; }
+    #lb img { max-width:96vw; max-height:86vh; object-fit:contain; border:1px solid var(--gold); }
+    #lb-cap { margin-top:12px; color:var(--gold); font-size:15px; text-align:center; }
+    #lb-close { position:fixed; top:18px; right:26px; background:#222634; color:var(--text); border:1px solid var(--gold); padding:6px 14px; border-radius:6px; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Combat Art Benchmark 01 — Gate A3 Targeted Weapon &amp; Combat Stance Correction</h1>
+    <p class="sub">Authoritative Blender 5.3 Static 3D Weapon Masters · Decoupled 2x Weapon Pixel Density (168/192px) · Active Low Combat Guard · Anatomical Finger Occlusion</p>
+    <div class="badges">
+      <span class="badge pass">Blender 5.3 .blend + .glb Static 3D Masters</span>
+      <span class="badge pass">Selected Stance: Candidate 1 (Low Combat-Ready Guard)</span>
+      <span class="badge pass">Selected Density: 2x Priority (168px Sword A / 192px Sword B)</span>
+      <span class="badge warn">Cathedral V7 Unmounted — Board E Labeled Offline Mock-Up</span>
+      <span class="badge stop">STOPPED AT GATE A3 — AWAITING HUMAN ART REVIEW</span>
+    </div>
+  </header>
+  <main>
+    <h2>1. Five Targeted Gate A3 Visual Acceptance Boards (Click Any Board to Inspect Full Resolution)</h2>
+    <div class="board-grid" id="grid"></div>
+    <h2>2. Reports, Updated Profiles, Pose-Derived Attachment Contract &amp; 3D Masters</h2>
+    <div class="docs">
+      <a class="doc" href="reports/GATE_A3_CORRECTION_REPORT.md" target="_blank"><strong>GATE_A3_CORRECTION_REPORT.md</strong><span>Point-by-point resolution of Gate A2 rejections &amp; Human Art Review checklist</span></a>
+      <a class="doc" href="audits/gate_a3_technical_audit_report.json" target="_blank"><strong>gate_a3_technical_audit_report.json</strong><span>10-point automated integrity &amp; baseline immutability audit (9 PASS / 1 WARN / 0 FAIL)</span></a>
+      <a class="doc" href="../../../art/combat_benchmark_01/gate_a3/attachment/CHARACTER_WEAPON_ATTACHMENT_A3.json" target="_blank"><strong>CHARACTER_WEAPON_ATTACHMENT_A3.json</strong><span>Complete 11-field pose-derived grip axis, anatomical polygons &amp; shared SHA-256 contract</span></a>
+      <a class="doc" href="../../../art/combat_benchmark_01/gate_a3/specs/WEAPON_PROFILE_A_A3.yaml" target="_blank"><strong>WEAPON_PROFILE_A_A3.yaml</strong><span>Updated Sword A profile with Blender 3D landmarks, 1x/2x/4x densities &amp; 5 clean masks</span></a>
+      <a class="doc" href="../../../art/combat_benchmark_01/gate_a3/specs/WEAPON_PROFILE_B_A3.yaml" target="_blank"><strong>WEAPON_PROFILE_B_A3.yaml</strong><span>Updated Sword B profile with continuous curvature, knuckle-bow clearance &amp; 5 clean masks</span></a>
+      <a class="doc" href="../../../art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_3d_master_meta.json" target="_blank"><strong>sword_a_3d_master_meta.json</strong><span>Blender 5.3 static 3D master metadata &amp; pose projection coordinates</span></a>
+      <a class="doc" href="../../../art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_b/sword_b_3d_master_meta.json" target="_blank"><strong>sword_b_3d_master_meta.json</strong><span>Blender 5.3 static 3D master metadata &amp; pose projection coordinates</span></a>
+    </div>
+  </main>
+  <div id="lb" onclick="closeLB()">
+    <button id="lb-close" onclick="closeLB()">Close (ESC)</button>
+    <img id="lb-img" src="" onclick="event.stopPropagation()" />
+    <div id="lb-cap"></div>
+  </div>
+  <script>
+    const items = [
+      { t: "Board A — Weapon Morphology Fidelity", s: "acceptance_boards/board_A_weapon_morphology_fidelity.png", d: "Frozen master -> Blender 5.3 3D model (all 4 views + Region-ID) -> direct silhouette overlay -> final 2x pixel sprite vs. rejected Gate A2." },
+      { t: "Board B — Weapon Pixel Density (1x / 2x / 4x)", s: "acceptance_boards/board_B_weapon_pixel_density.png", d: "Sword A (84/168/336px) & Sword B (96/192/384px) at native resolution, inspection zoom & identical CAM B gameplay screen size." },
+      { t: "Board C — Combat Stance Selection (3 Candidates)", s: "acceptance_boards/board_C_combat_stance_selection.png", d: "Gate A2 rejected upright pose vs. 3 research-driven active combat stances, dual-weapon Stance 1 verification & silhouette checks." },
+      { t: "Board D — Hand & Weapon Attachment", s: "acceptance_boards/board_D_hand_and_weapon_attachment.png", d: "Complete holding reference, exploded runtime layers, pose-derived grip-axis debug, anatomical finger occlusion & 5x hand-junction zooms." },
+      { t: "Board E — Actual Gameplay Readability (Offline Mock-Up)", s: "acceptance_boards/board_E_actual_gameplay_readability.png", d: "1600x900 true 1:1 CAM B scale (~135px) comparing Gate A2 rejected vs. Gate A3 Stance 1 + 2x weapons across 4 Gothic lighting modes." },
+    ];
+    const g = document.getElementById("grid");
+    items.forEach(it => {
+      const c = document.createElement("div");
+      c.className = "board-card";
+      c.onclick = () => { document.getElementById("lb-img").src = it.s; document.getElementById("lb-cap").textContent = it.t + " — " + it.d; document.getElementById("lb").classList.add("open"); };
+      c.innerHTML = `<img src="${it.s}" alt="${it.t}" /><div class="board-meta"><h3>${it.t}</h3><p>${it.d}</p></div>`;
+      g.appendChild(c);
+    });
+    function closeLB(){ document.getElementById("lb").classList.remove("open"); }
+    document.addEventListener("keydown", e => { if(e.key==="Escape") closeLB(); });
+  </script>
+</body>
+</html>

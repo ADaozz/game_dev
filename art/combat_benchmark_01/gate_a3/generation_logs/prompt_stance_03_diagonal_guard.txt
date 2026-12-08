@@ -1,0 +1,19 @@
+Use your built-in image_gen tool to generate ONE high-craft dark-fantasy HD-2D combat-ready character stance art master (STANCE CANDIDATE 3: ACTIVE DIAGONAL GUARD & PARRY-READY STANCE) showing our EXACT original Gothic Wandering Knight (from Image 1) naturally holding our EXACT Penitential Cross Arming Sword — Sword A (from Image 2).
+
+CRITICAL DESIGN & BIOMECHANICS REQUIREMENTS:
+1. PRESERVE EXACT FROZEN IDENTITY:
+   - From Image 1: Exact original Gothic wandering knight — unmistakable twin-winged Gothic helmet with open vertical negative-space gap & dark recessed visor slit, weathered blackened steel with broad coherent armor planes, compact lamellar right shoulder, tall winged left pauldron, antique dark-bronze trefoil chest clasp, warm brown leather straps, dark chainmail at joints, heavy muted burgundy cloak consolidated into 2-3 coherent draped masses.
+   - From Image 2: EXACT Sword A morphology — straight symmetrical double-edged forged steel blade with prominent central recessed functional fuller (~60% span), acute diamond point, sculpted Gothic crossguard with antique bronze collar, ribbed brown 1H leather grip, faceted octagonal cross pommel.
+2. ACTIVE COMBAT-READY STANCE — DIAGONAL DUELIST / PARRY-READY GUARD (Ecclesiastical Combat Mastery; STRICTLY NO passive display pose!):
+   - Balanced wide martial stance (~1.5x shoulder width), knees clearly bent, center of gravity low and centered, torso turned 3/4 right facing an opponent.
+   - PRIMARY SWORD ARM (RIGHT ARM — ELEVATED FORWARD GUARD): Right elbow bent cleanly outward in front of the right ribs (compact lamellar right shoulder unrestricted), forearm angled forward-upward, wrist naturally straight along the grip axis with armored fingers wrapped visibly around the ribbed leather grip. Sword A is held forward ahead of the knight's chest/shoulder at a crisp DIAGONAL FORWARD-UPWARD GUARD (~+45 to +52 degrees above horizontal) — completely clear of the twin-winged helmet and chest silhouette, immediately ready to either snap upward into a high-to-low diagonal slash OR intercept an incoming strike in a diagonal Perfect Parry!
+   - ACTIVE OFF-HAND (LEFT ARM): Poised dynamically at mid-torso/rear-guard balance (gauntleted fingers alert and semi-open, never limp).
+   - CLOAK CLEARANCE: Heavy burgundy cloak drapes naturally behind the back and trailing leg, keeping the entire weapon and arm silhouette completely unobstructed.
+3. PRESENTATION & STYLE:
+   - Fixed 3/4 oblique HD-2D game-camera side-view facing right, full body head-to-boots with generous padding on a clean flat dark matte charcoal background (#1E2028) with subtle grounded foot shadow ONLY.
+   - Crisp dark-fantasy key-art finish (zero motion blur, zero glowing magic, zero blood, zero text, zero labels).
+
+Save directly to:
+/mnt/d/combat_art_benchmark_01/art/combat_benchmark_01/gate_a3/combat_stance_candidates/stance_03_diagonal_duelist_guard.png
+
+Do not modify any other files. Reply briefly with the exact saved file path and dimensions.

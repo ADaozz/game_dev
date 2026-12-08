@@ -1,0 +1,88 @@
+# Combat Art Benchmark 01 — Gate A3 Updated Weapon Profile: Sword A
+# Authoritative Digital Master: art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_master.blend
+
+profile_version: "3.0-gate-a3"
+approval_status: "pending_human_art_gate"
+weapon_id: "sword_a_penitential_cross_arming"
+display_name: "Penitential Cross Arming Sword (Sword A)"
+animation_family_target: "sword_1h_balanced"
+
+authoritative_references:
+  frozen_orthographic_master: "art/combat_benchmark_01/gate_a2/weapon_master/sword_a/sword_a_hero_orthographic_master.png"
+  blender_3d_master_blend: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_master.blend"
+  blender_3d_master_glb: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_master.glb"
+  blender_views:
+    broadside: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_3d_broadside.png"
+    edge_profile: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_3d_edge_profile.png"
+    three_quarter: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_3d_three_quarter.png"
+    combat_ready: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_3d_combat_ready.png"
+    region_id_broadside: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_3d_broadside_region_id.png"
+    region_id_combat_ready: "art/combat_benchmark_01/gate_a3/weapon_3d_masters/sword_a/sword_a_3d_combat_ready_region_id.png"
+
+morphology_and_structure:
+  blade_symmetry: "symmetrical_double_edged_straight"
+  tip_geometry: "acute_diamond_cross_section_thrust_point"
+  guard_construction: "gently_forward_swept_faceted_gothic_crossguard_with_bronze_langet"
+  grip_construction: "one_handed_oval_ribbed_dark_espresso_leather_with_bronze_ferrules"
+  pommel_construction: "beveled_octagonal_blackened_steel_with_recessed_well_and_raised_bronze_cross"
+  functional_fuller:
+    type: "central_symmetrical_recessed_fuller"
+    representation: "True sculpted 3D concave blade geometry on both broadsides (NOT a scanline dark texture stripe)."
+    span_normalized: [0.244, 0.785]
+    termination: "clean_pointed_lancet_taper_before_diamond_tip"
+    structural_purpose: "Redistributes proximal blade mass and improves stiffness-to-weight efficiency; strictly NOT a bloodletting channel."
+
+blender_3d_geometry_measurements:
+  world_total_length_m: 1.040
+  grip_origin_local_m: [0.0, 0.0, 0.0]
+  pommel_end_local_m: [-0.1373, 0.0, 0.0]
+  blade_root_local_m: [0.0894, 0.0, 0.0]
+  blade_tip_local_m: [0.9027, 0.0, 0.0]
+  static_mesh_proxy_metrics:
+    note: "Measured directly from authoritative Blender 3D art-master mesh (solid steel 7850 kg/m3, grip 1150 kg/m3). Art-master thick facets for pixel legibility yield heavier raw solid-mesh volume than historical slim blades; final gameplay mass/inertia tuning remains Stage B."
+    proxy_mesh_volume_cm3: 339.92
+    proxy_solid_mesh_mass_kg: 2.640
+    proxy_center_of_mass_from_grip_mm: [174.5, 0.0, 0.0]
+  dynamic_combat_properties:
+    validated_gameplay_mass_kg: null
+    validated_moment_of_inertia_kg_m2: null
+    validated_swing_arc_deg: null
+    stage_b_validation_required: true
+
+decoupled_pixel_density_sprites:
+  intended_world_length_px_at_128_character: 84
+  recommended_density: "2x_priority"
+  candidates:
+    1x_baseline:
+      sampling_length_px: 84
+      godot_sprite_scale_factor: 1.0
+      broadside: "godot/assets/combat_benchmark_01/gate_a3/weapons/sword_a_broadside_84px.png"
+      combat_ready: "godot/assets/combat_benchmark_01/gate_a3/weapons/sword_a_combat_ready_84px.png"
+    2x_priority:
+      sampling_length_px: 168
+      godot_sprite_scale_factor: 0.5
+      broadside: "godot/assets/combat_benchmark_01/gate_a3/weapons/sword_a_broadside_168px.png"
+      combat_ready: "godot/assets/combat_benchmark_01/gate_a3/weapons/sword_a_combat_ready_168px.png"
+    4x_optional:
+      sampling_length_px: 336
+      godot_sprite_scale_factor: 0.25
+      broadside: "godot/assets/combat_benchmark_01/gate_a3/weapons/sword_a_broadside_336px.png"
+      combat_ready: "godot/assets/combat_benchmark_01/gate_a3/weapons/sword_a_combat_ready_336px.png"
+
+pose_derived_attachment:
+  contract_file: "godot/assets/combat_benchmark_01/gate_a3/metadata/CHARACTER_WEAPON_ATTACHMENT_A3.json"
+  selected_stance: "stance_01_low_combat_guard"
+  pose_derived_orientation_deg:
+    pitch_down_deg: 16.5
+    oblique_yaw_deg: 6.0
+    roll_deg: -5.0
+  static_compatibility: "Level A baseline"
+  dynamic_compatibility: "Pending Stage B full animation verification"
+
+decoupled_future_masks_2x:
+  clean_base_zero_baked_blood_or_glow: true
+  fuller_region_mask: "godot/assets/combat_benchmark_01/gate_a3/masks/sword_a_combat_ready_168px_fuller_region_mask.png"
+  cutting_edge_mask: "godot/assets/combat_benchmark_01/gate_a3/masks/sword_a_combat_ready_168px_cutting_edge_mask.png"
+  blade_material_mask: "godot/assets/combat_benchmark_01/gate_a3/masks/sword_a_combat_ready_168px_blade_material_mask.png"
+  blood_capacity_mask: "godot/assets/combat_benchmark_01/gate_a3/masks/sword_a_combat_ready_168px_blood_capacity_mask.png"
+  forging_emissive_mask: "godot/assets/combat_benchmark_01/gate_a3/masks/sword_a_combat_ready_168px_forging_emissive_mask.png"
