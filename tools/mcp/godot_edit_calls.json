@@ -1,0 +1,36 @@
+{
+  "command": "cmd",
+  "args": [
+    "/c",
+    "npx",
+    "-y",
+    "@shin2344234/godot-mcp@0.1.2",
+    "--project",
+    "D://GameDev//cathedral-demo//godot"
+  ],
+  "env": {
+    "GODOT_PATH": "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe/Godot_v4.7.2-stable_win64.exe"
+  },
+  "calls": [
+    {
+      "name": "godot_node_find",
+      "arguments": {
+        "type": "Camera3D"
+      }
+    },
+    {
+      "name": "godot_code_diagnostics",
+      "arguments": {
+        "paths": [
+          "res://scripts/test_chamber.gd"
+        ]
+      }
+    },
+    {
+      "name": "godot_scene_tree",
+      "arguments": {
+        "depth": 1
+      }
+    }
+  ]
+}

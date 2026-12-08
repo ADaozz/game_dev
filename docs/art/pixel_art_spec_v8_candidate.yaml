@@ -1,0 +1,100 @@
+# Cathedral HD-2D V8 — Environment Art Overhaul Candidate Specification
+# STATUS: DRAFT / UNLOCKED — MUST NOT BE LOCKED WITHOUT EXPLICIT HUMAN ART APPROVAL.
+
+version: "v8_candidate"
+status: "draft"
+locked: false
+scope: "environment_art_only"
+
+strict_exclusions:
+  - "NO Hero character redesign or sprites"
+  - "NO Boss redesign or sprites"
+  - "NO weapon 3D models or attack animations"
+  - "NO combat state machines, blood attachment, weapon forging mechanics, or combat VFX"
+  - "NO Hero/Boss world scale alterations"
+
+repository_audit:
+  github_reference_repo:
+    url: "https://github.com/ADaozz/game_dev"
+    local_clone: "D:/GameDev/game_dev"
+    branch: "main"
+    commit_sha: "cdf8391"
+    contents: "Combat Art Benchmark 01 (Gate R, Gate A, Gate A2, Gate A3 character & weapon assets ONLY; does NOT contain Cathedral Godot project)"
+  active_cathedral_workspace:
+    windows_root: "D:/GameDev/cathedral-demo"
+    wsl_root: "/mnt/d/GameDev/cathedral-demo"
+    remote: "local_only (NO public push without explicit user authorization)"
+    branch: "feat/cathedral-v8-environment-art"
+    branched_from_commit_sha: "62063f2e8eee887886af03be4e0d72847cdf5982"
+    godot_root: "godot/"
+    blender_root: "blender/"
+    v7_1_scene_entry: "godot/scenes/test_chamber_v7_1_integration.tscn"
+    v7_1_sanctuary_adapter: "godot/scripts/adapters/cathedral_v7_1_sanctuary.gd"
+
+frozen_protected_baselines:
+  - "v3-visual-baseline (tag / commit 62063f2)"
+  - "V4 material benchmark (godot/scenes/cathedral_hd2d_v2.tscn, godot/assets/textures/benchmark_v4/)"
+  - "V6 sanctuary snapshot (godot/scenes/cathedral_v6_sanctuary.tscn, blender/scenes/heretical_sanctuary_v6.blend)"
+  - "V7 sanctuary snapshot (godot/scenes/cathedral_v7_sanctuary.tscn, blender/scenes/heretical_sanctuary_v7.blend)"
+  - "V7.1 integration scene (godot/scenes/test_chamber_v7_1_integration.tscn, blender/scenes/heretical_sanctuary_v7_1.blend)"
+  - "Formal test_chamber.tscn & all Combat Art Benchmark 01 assets"
+
+toolchain_locked:
+  godot: "4.7.2-stable (Standard, GDScript)"
+  renderer: "Forward+ (Vulkan)"
+  blender: "4.5.10 LTS"
+  gpu: "NVIDIA GeForce RTX 4060 Ti"
+  image_production_pipeline:
+    runner: "Local WSL Codex CLI (/home/neo/.nvm/versions/node/v26.13.1/bin/codex, codex-cli 0.172.0)"
+    auth_mode: "ChatGPT Login (built-in image_generation=stable/true, system skill imagegen -> built-in image_gen)"
+    forbidden_silent_fallbacks:
+      - "Gemini image-generator"
+      - "APIYI external image API"
+      - "Python/Pillow/SVG/Canvas procedural fake art masters"
+
+fixed_camera_baseline_from_v7_1_source:
+  source_file: "godot/scripts/adapters/cathedral_v7_1_sanctuary.gd"
+  preset_name: "CAM_B_V7_1_FINAL"
+  resolution: [1600, 900]
+  mode: "fixed"
+  pos: [0.0, 4.35, 30.2]
+  tgt: [0.0, 5.65, -3.5]
+  fov_deg: 40.0
+  combat_plane_z: 8.40
+  hero_reference_screen_height_pct: 14.3
+  boss_reference_screen_height_pct: 22.6
+  reference_foot_from_bottom_pct: 17.0
+
+texel_density_candidates:
+  status: "experimental_candidates_not_locked"
+  architecture_stone: [48, 64, 96]
+  floor_stone: [48, 64, 96]
+  carved_stone: [64, 96, 128]
+  hero_props: [96, 128, 192]
+  furniture: [64, 96, 128]
+  fabric: [64, 96, 128]
+  foliage: [64, 96, 128]
+
+review_modes_v8:
+  A: "Pure Albedo / Unlit (all lighting & post OFF)"
+  B: "Neutral Lighting (white key + soft neutral fill, all post OFF)"
+  C: "Artistic HD-2D Lighting (motivated directional/point lights, NO fog/bloom/DOF crutch)"
+  D: "Final Cathedral Atmosphere (calibrated volumetric/grading/non-combat far depth)"
+
+v7_1_performance_reference:
+  note: "Historical V7.1 benchmark only — V8 MUST re-measure independently on live RTX 4060 Ti"
+  mode_c_62s:
+    avg_frame_ms: 3.22
+    p95_frame_ms: 3.40
+    p99_frame_ms: 3.44
+    draw_calls: 365
+    primitives: 857934
+    vram_mb: 567.8
+
+gate_tracking:
+  phase_0_reference_and_smoke: "done"
+  gate_e1_four_pilot_masters: "submitted_for_human_approval"
+  gate_e2_stone_and_architecture: "blocked_awaiting_e1_human_approval"
+  gate_e3_e4_hero_props_foliage_glass: "blocked_awaiting_e2"
+  gate_e5_e6_full_sanctuary_lighting_perf: "blocked_awaiting_e3_e4"
+  phase_5_final_human_signoff: "pending"

@@ -1,0 +1,215 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/main_cathedral.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/adapters/cathedral_assembler.gd" id="2_asm"]
+[ext_resource type="Script" path="res://scripts/adapters/camera_rig.gd" id="3_cam"]
+
+[sub_resource type="Environment" id="Env_sanctuary"]
+background_mode = 1
+background_color = Color(0.032, 0.028, 0.052, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.30, 0.27, 0.46, 1)
+ambient_light_energy = 0.46
+tonemap_mode = 3
+tonemap_exposure = 1.06
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 1.15
+ssao_intensity = 1.75
+ssil_enabled = true
+ssil_radius = 4.2
+ssil_intensity = 0.85
+sdfgi_enabled = true
+sdfgi_use_occlusion = true
+sdfgi_bounce_feedback = 0.55
+sdfgi_energy = 0.72
+glow_enabled = true
+glow_intensity = 0.26
+glow_strength = 0.72
+glow_bloom = 0.02
+glow_hdr_threshold = 1.32
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0056
+volumetric_fog_albedo = Color(0.68, 0.64, 0.82, 1)
+volumetric_fog_anisotropy = 0.48
+volumetric_fog_length = 64.0
+volumetric_fog_detail_spread = 1.4
+volumetric_fog_ambient_inject = 0.12
+volumetric_fog_sky_affect = 0.0
+
+[node name="MainCathedral" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_sanctuary")
+
+[node name="Sanctuary" type="Node3D" parent="."]
+script = ExtResource("2_asm")
+
+[node name="CameraRig" type="Camera3D" parent="."]
+script = ExtResource("3_cam")
+transform = Transform3D(1, 0, 0, 0, 0.999048, -0.0436194, 0, 0.0436194, 0.999048, 0, 5.1, 22.8)
+fov = 40.0
+near = 0.1
+far = 160.0
+
+[node name="OverlayUI" type="CanvasLayer" parent="."]
+
+[node name="TitleOverlay" type="Control" parent="OverlayUI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BottomGrad" type="ColorRect" parent="OverlayUI/TitleOverlay"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -220.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.03, 0.02, 0.05, 0.58)
+
+[node name="VBox" type="VBoxContainer" parent="OverlayUI/TitleOverlay"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -188.0
+offset_bottom = -34.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="Title" type="Label" parent="OverlayUI/TitleOverlay/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.88, 0.72, 0.96)
+theme_override_colors/font_shadow_color = Color(0.04, 0.02, 0.08, 0.92)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 44
+text = "THE HERETICAL SANCTUARY"
+horizontal_alignment = 1
+
+[node name="SubTitle" type="Label" parent="OverlayUI/TitleOverlay/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.70, 0.86, 0.90)
+theme_override_colors/font_shadow_color = Color(0.03, 0.02, 0.06, 0.90)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 20
+text = "异 神 圣 堂   ·   PRESS ANY KEY TO ENTER"
+horizontal_alignment = 1
+
+[node name="EndingOverlay" type="Control" parent="OverlayUI"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Band" type="ColorRect" parent="OverlayUI/EndingOverlay"]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -78.0
+offset_bottom = 78.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.02, 0.05, 0.62)
+
+[node name="VBox" type="VBoxContainer" parent="OverlayUI/EndingOverlay"]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -64.0
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="EndingTitle" type="Label" parent="OverlayUI/EndingOverlay/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.88, 0.72, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.92)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 42
+text = "THE GLASS BREAKS"
+horizontal_alignment = 1
+
+[node name="EndingSub" type="Label" parent="OverlayUI/EndingOverlay/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.80, 0.90, 0.92)
+theme_override_font_sizes/font_size = 19
+text = "[R] Duel Again"
+horizontal_alignment = 1
+
+[node name="DiegeticToast" type="Label" parent="OverlayUI"]
+visible = false
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 32.0
+offset_bottom = 74.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.44, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.92)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 24
+text = ""
+horizontal_alignment = 1
+
+[node name="BladeStateWhisper" type="Label" parent="OverlayUI"]
+visible = false
+offset_left = 22.0
+offset_top = 18.0
+offset_right = 640.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0.84, 0.78, 0.68, 0.68)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.85)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 15
+text = "BLADE: WEATHERED · UNFORGED"
+
+[node name="ControlsScrim" type="ColorRect" parent="OverlayUI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+color = Color(0.02, 0.014, 0.038, 0.62)
+
+[node name="ControlsHint" type="Label" parent="OverlayUI"]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -33.0
+offset_bottom = -9.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.90, 0.86, 0.94, 0.88)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.92)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 14
+text = "A/D Move  ·  Space Jump  ·  Shift Dodge  ·  J/LMB Light  ·  K Heavy (Boss Blood)  ·  L/RMB Parry (Forge)  ·  E Blood Rite  ·  Tab Blade Edge  ·  H Hide Hints  ·  R Reset"
+horizontal_alignment = 1

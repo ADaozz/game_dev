@@ -1,0 +1,117 @@
+# Cathedral HD-2D — Core Material Specialization Specification
+# NOTE: Candidate experimental values derived from Octopath Traveler II style study
+# and Pixel Material Lab verification — NOT official unpublished Square Enix metrics.
+# Locked only after human visual approval of the 8 benchmark assets.
+
+pixel_art:
+  style: refined_HD2D
+  reference: Octopath Traveler II
+  status: locked
+  locked_date: "2026-12-07"
+  approved_note: "User-approved Benchmark v4 (8 core assets + 3 remodeled hero GLBs + soft interior mist)."
+
+  texel_density:
+    unit: pixels_per_meter
+    default: 48
+    tolerance_percent: 10
+
+    architecture:
+      stone_wall: 48
+      stone_floor: 48
+      column_shaft: 48
+      stone_carvings: 64
+      ornamental_trim: 64
+
+    metal:
+      ordinary_props: 48
+      gilded_capitals: 64
+      armillary_sphere: 96
+      ornamental_details: 96
+
+    fabric:
+      banners: 64
+      altar_cloth: 64
+      embroidery: 64
+
+    # Carried over for narrative stained glass & vegetation compatibility
+    stained_glass:
+      lancet_windows: 64
+    vegetation:
+      hanging_ivy: 48
+      crack_flora: 48
+
+  palette:
+    global_color_budget: 128
+    stone:
+      target_color_count: [16, 32]
+      local_color_ramp: [6, 10]
+
+    metal:
+      target_color_count: [16, 32]
+      local_color_ramp: [6, 12]
+
+    fabric:
+      target_color_count: [12, 24]
+      local_color_ramp: [6, 10]
+
+    stained_glass_exempt: true
+    stained_glass_target_colors: 40
+
+  pixel_clusters:
+    multiscale_design: true
+    structural_coherence: true
+    deliberate_edge_detail: true
+    material_specific_patterns: true
+    preserve_negative_space: true
+    avoid_random_isolated_pixels: true
+    avoid_camouflage_patches: true
+    avoid_mechanical_quantization: true
+
+  texture:
+    filtering: sharp_bilinear_aniso
+    mipmaps: true
+    compression: lossless
+    antialiasing: false
+    dithering: selective
+    uv_density_validation: true
+    preserve_pixel_clusters: true
+    validate_tile_seams: true
+    validate_uv_distortion: true
+    fallback_filtering: nearest_mipmap
+
+  materials:
+    stone:
+      roughness_range: [0.75, 0.95]
+      metallic: 0.0
+      normal_strength_range: [0.25, 0.5]
+
+    antique_metal:
+      roughness_range: [0.35, 0.7]
+      metallic_range: [0.8, 1.0]
+      normal_strength_range: [0.2, 0.4]
+      separate_oxidation_mask: true
+
+    fabric:
+      roughness_range: [0.8, 1.0]
+      metallic: 0.0
+      normal_strength_range: [0.1, 0.3]
+      separate_embroidery_mask: true
+
+  restrictions:
+    photographic_albedo: false
+    random_noise_as_final_art: false
+    downsampling_as_final_art: false
+    fullscreen_pixelation: false
+    baked_directional_lighting: false
+    excessive_specular: false
+
+  quality_gate:
+    raw_albedo_review: true
+    integer_nearest_zoom_review: true
+    seamless_tiling_review: true
+    unlit_material_review: true
+    neutral_lighting_review: true
+    ingame_render_review: true
+    temporal_stability_review: true
+    reference_comparison: true
+    human_approval_required: true

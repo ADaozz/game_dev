@@ -1,0 +1,124 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/test_chamber.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://assets/test_model.glb" id="2_model"]
+[ext_resource type="Texture2D" path="res://assets/checker_nearest.png" id="3_checker"]
+
+[sub_resource type="Environment" id="Environment_main"]
+background_mode = 1
+background_color = Color(0.03, 0.028, 0.04, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.2, 0.23, 0.33, 1)
+ambient_light_energy = 0.14
+tonemap_mode = 3
+tonemap_exposure = 1.0
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 1.2
+ssao_intensity = 1.8
+glow_enabled = true
+glow_intensity = 0.7
+glow_bloom = 0.08
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.055
+volumetric_fog_albedo = Color(0.95, 0.9, 0.84, 1)
+volumetric_fog_anisotropy = 0.5
+volumetric_fog_length = 96.0
+volumetric_fog_detail_spread = 1.6
+volumetric_fog_ambient_inject = 0.15
+volumetric_fog_sky_affect = 0.2
+
+[sub_resource type="StandardMaterial3D" id="Material_ground"]
+albedo_texture = ExtResource("3_checker")
+texture_filter = 0
+uv1_scale = Vector3(6, 6, 1)
+roughness = 0.9
+metallic_specular = 0.3
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
+size = Vector2(28, 28)
+
+[sub_resource type="StandardMaterial3D" id="Material_wall"]
+albedo_color = Color(0.16, 0.145, 0.16, 1)
+roughness = 0.95
+metallic_specular = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall"]
+size = Vector3(28, 12, 0.6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_side"]
+size = Vector3(0.6, 12, 24)
+
+[node name="TestChamber" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_main")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-52, -38, 0)
+light_color = Color(1, 0.93, 0.82, 1)
+light_energy = 1.6
+shadow_enabled = true
+shadow_blur = 1.2
+directional_shadow_max_distance = 80.0
+
+[node name="FogSpot" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4, 8.4, 2.2)
+rotation_degrees = Vector3(-84, 12, 0)
+light_color = Color(0.82, 0.88, 1, 1)
+light_energy = 26.0
+light_volumetric_fog_energy = 9.0
+shadow_enabled = true
+spot_range = 22.0
+spot_angle = 17.0
+spot_attenuation = 0.4
+
+[node name="LampWarm" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 2.2, 3.4)
+light_color = Color(1, 0.72, 0.42, 1)
+light_energy = 0.9
+omni_range = 7.0
+light_volumetric_fog_energy = 1.5
+
+[node name="WallBack" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, -10.2)
+material_override = SubResource("Material_wall")
+mesh = SubResource("BoxMesh_wall")
+
+[node name="WallLeft" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.4, 6, 2)
+material_override = SubResource("Material_wall")
+mesh = SubResource("BoxMesh_side")
+
+[node name="WallRight" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.4, 6, 2)
+material_override = SubResource("Material_wall")
+mesh = SubResource("BoxMesh_side")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+material_override = SubResource("Material_ground")
+mesh = SubResource("PlaneMesh_ground")
+
+[node name="TestModel" parent="." instance=ExtResource("2_model")]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, 8.6)
+rotation_degrees = Vector3(-12, 0, 0)
+fov = 55.0
+near = 0.05
+far = 200.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="InfoLabel" type="Label" parent="HUD"]
+offset_left = 22.0
+offset_top = 14.0
+offset_right = 1560.0
+offset_bottom = 110.0
+theme_override_colors/font_color = Color(1, 0.92, 0.78, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.85)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 20
+text = "booting..."

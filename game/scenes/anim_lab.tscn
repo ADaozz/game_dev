@@ -1,0 +1,66 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/anim_lab.gd" id="1_lab"]
+[ext_resource type="Script" path="res://scripts/adapters/cathedral_assembler.gd" id="2_asm"]
+
+[sub_resource type="Environment" id="Env_lab"]
+background_mode = 1
+background_color = Color(0.032, 0.028, 0.052, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.30, 0.27, 0.46, 1)
+ambient_light_energy = 0.48
+tonemap_mode = 3
+tonemap_exposure = 1.06
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 1.15
+ssao_intensity = 1.65
+ssil_enabled = true
+ssil_radius = 4.0
+ssil_intensity = 0.80
+sdfgi_enabled = true
+sdfgi_use_occlusion = true
+sdfgi_bounce_feedback = 0.55
+sdfgi_energy = 0.72
+glow_enabled = true
+glow_intensity = 0.28
+glow_strength = 0.72
+glow_bloom = 0.02
+glow_hdr_threshold = 1.30
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0052
+volumetric_fog_albedo = Color(0.68, 0.64, 0.82, 1)
+volumetric_fog_anisotropy = 0.46
+volumetric_fog_length = 64.0
+volumetric_fog_detail_spread = 1.4
+volumetric_fog_ambient_inject = 0.12
+volumetric_fog_sky_affect = 0.0
+
+[node name="AnimLab" type="Node3D"]
+script = ExtResource("1_lab")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_lab")
+
+[node name="Sanctuary" type="Node3D" parent="."]
+script = ExtResource("2_asm")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.996195, 0.0871557, 0, -0.0871557, 0.996195, 0, 2.35, 9.2)
+fov = 34.0
+near = 0.1
+far = 160.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="LabInfo" type="Label" parent="HUD"]
+offset_left = 20.0
+offset_top = 14.0
+offset_right = 1560.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.95, 0.88, 0.72, 0.92)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.85)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 18
+text = "ANIM LAB"

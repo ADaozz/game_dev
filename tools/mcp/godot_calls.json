@@ -1,0 +1,13 @@
+{
+  "command": "cmd",
+  "args": ["/c", "npx", "-y", "@shin2344234/godot-mcp@0.1.2", "--project", "D://GameDev//cathedral-demo//godot"],
+  "env": { "GODOT_PATH": "C:/Users/Administrator/AppData/Local/Microsoft/WinGet/Packages/GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe/Godot_v4.7.2-stable_win64.exe" },
+  "calls": [
+    { "name": "godot_project_info", "arguments": {} },
+    { "name": "godot_scene_tree", "arguments": { "depth": 2 } },
+    { "name": "godot_script_validate", "arguments": { "path": "res://scripts/test_chamber.gd" } },
+    { "name": "godot_run_start", "arguments": { "scene": "main", "mode": "process" } },
+    { "name": "godot_game_screenshot", "arguments": { "save_to": "user://mcp_godot_game.png" }, "delayMs": 6000 },
+    { "name": "godot_run_stop", "arguments": {} }
+  ]
+}

@@ -1,0 +1,118 @@
+# Cathedral HD-2D — Benchmark V5 Candidate Specification (INDEPENDENT DRAFT)
+# Preserves docs/art/pixel_art_spec.yaml (V4 snapshot) completely untouched.
+# DO NOT set status to 'locked' without explicit human visual sign-off on all V5 dossiers.
+
+pixel_art_v5:
+  style: refined_HD2D
+  reference: Octopath Traveler II (Flamechurch Cathedral, Sacred Altars, Ancient Stone Ruins)
+  status: draft_v5
+  supersedes_formal_spec: false
+  formal_scene_frozen: true
+
+  art_priority:
+    art_master_gate_required: true
+    min_distinct_candidates_per_p0_asset: 3
+    round1_pilot_pair: [wall_C_dressed, floor_A_grand_flags]
+    round1_target_physical_span_m: [4.0, 4.0]
+    round1_target_native_grid_px: [384, 384]
+    round1_target_density_px_per_m: 96
+    pure_albedo_approval_before_pbr: true
+    separate_engineering_and_art_signoff: true
+
+  reference_provenance_policy:
+    strict_separation: true
+    categories:
+      - ot2_actual_game_screenshot
+      - real_physical_material_photo_cc0
+      - ai_generated_art_reference_or_master
+    forbid_mixing_categories: true
+
+  texel_density_experiment:
+    unit: pixels_per_meter
+    physical_scale_invariant: true
+    feature_sizes_defined_in_meters: true
+    height_to_normal_uses_physical_texel_spacing: true
+    candidate_densities: [48, 64, 96, 128]
+    selection_basis: "Normal game camera + combat camera + macro close-up visual quality (never sacrifice needed structural detail for legacy 48 px/m caps)"
+
+  palette_policy:
+    global_fixed_color_budget: null  # Explicitly removed as a mandatory artistic constraint
+    organization: per_material_independent
+    sanctuary_color_tetrad:
+      - neutral_cool_slate_stone_architecture
+      - muted_olive_green_organic_moss_colonies
+      - deep_purple_ecclesiastical_fabrics
+      - antique_oxidized_brass_and_gilded_relics
+    stone_color_philosophy: "Natural neutral weathered cool-slate/mineral limestone with subtle warm-cool hue shifting; purple-gold sanctuary mood driven by lighting, stained glass, and liturgical fabrics rather than over-purpling base stone."
+
+  moss_environmental_storytelling:
+    architecture: dedicated_moss_atlas_plus_decals_and_world_space_mortar_masks
+    forbid_baking_large_moss_colonies_into_4x4m_base_wall: true
+    initial_scale_candidates_tune_in_camera:
+      micro_moss: "2-8 cm (near-camera mortar seam wisps)"
+      small_clusters: "15-30 cm (ordinary wall brick edges)"
+      medium_clusters: "40-80 cm (primary readable details at normal HD-2D gameplay camera)"
+      large_colonies: "1-2 m (wall corners, dado base, damp capillary zones)"
+      vertical_growth_bands: "2-3 m (beneath window sills, moisture trails, forgotten corners)"
+    color_hierarchy: "dark olive-green cores -> muted forest-green midtones -> restrained yellow-green tips (ZERO neon green, ZERO scattered green noise)"
+
+  pbr_channel_semantics:
+    forbid_single_albedo_luminance_derivation: true
+    allow_flat_normals_on_dressed_flat_stone: true
+    forbid_fake_polyhedral_or_gravel_normals: true
+    required_ablation_sweeps:
+      - micro_tilt_strength
+      - edge_chip_strength
+      - mineral_grain_strength
+    column_geometry_normal_split:
+      macro_flutes_and_drums_in: blender_3d_geometry
+      normal_map_scope: residual_micro_bevels_chisel_marks_pores_grain_only
+      forbid_duplicate_macro_flute_normal: true
+    floor_roughness_experiment:
+      candidate_ranges:
+        dry_matte: [0.78, 0.90]
+        worn_satin: [0.60, 0.74]
+        worn_polished_candidate: [0.48, 0.62]
+        damp_capillary: [0.36, 0.50]
+      require_real_reflection_validation: true
+      forbid_ceramic_tile_look: true
+
+  world_space_anti_tiling:
+    strategy: shared_masonry_topology_with_independent_world_masks
+    forbid_blending_mismatched_brick_boundaries: true
+    world_masks:
+      - capillary_damp_mask
+      - mortar_anchored_moss_mask
+      - architectural_dust_grime_mask
+      - local_micro_erosion_mask
+    major_structural_damage: discrete_block_replacement_or_standalone_damaged_module
+
+  depth_of_field_modes:
+    material_audit:
+      dof_enabled: false
+      bloom_enabled: false
+      fog_enabled: false
+    combat:
+      priority: player_boss_weapon_tells_and_parry_clarity
+      dof_blur_max: 0.015
+    exploration:
+      style: octopath_traveler_ii_miniature_diorama
+      near_and_far_bokeh: true
+    cutscene:
+      style: narrative_focal_pull_on_altar_or_relic
+
+  texture_import:
+    compression: lossless
+    mipmaps: true
+    filtering: sharp_bilinear_aniso
+    fullscreen_pixelation: false
+
+  editable_source_preservation:
+    required_root: art_sources/benchmark_v5/
+    must_preserve:
+      - editable_art_masters
+      - layered_structural_masks
+      - physical_height_sources_meters
+      - blender_source_files
+      - generation_parameter_json
+      - reference_provenance_registry

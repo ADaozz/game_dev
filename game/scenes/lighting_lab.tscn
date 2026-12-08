@@ -1,0 +1,65 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/lighting_lab.gd" id="1_lab"]
+[ext_resource type="Script" path="res://scripts/adapters/cathedral_assembler.gd" id="2_asm"]
+
+[sub_resource type="Environment" id="Env_cathedral"]
+background_mode = 1
+background_color = Color(0.032, 0.028, 0.052, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.30, 0.27, 0.46, 1)
+ambient_light_energy = 0.46
+tonemap_mode = 3
+tonemap_exposure = 1.05
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 1.15
+ssao_intensity = 1.75
+ssil_enabled = true
+ssil_radius = 4.2
+ssil_intensity = 0.85
+sdfgi_enabled = true
+sdfgi_use_occlusion = true
+sdfgi_bounce_feedback = 0.55
+sdfgi_energy = 0.72
+glow_enabled = true
+glow_intensity = 0.26
+glow_strength = 0.72
+glow_bloom = 0.02
+glow_hdr_threshold = 1.32
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.0056
+volumetric_fog_albedo = Color(0.68, 0.64, 0.82, 1)
+volumetric_fog_anisotropy = 0.48
+volumetric_fog_length = 64.0
+volumetric_fog_detail_spread = 1.4
+volumetric_fog_ambient_inject = 0.12
+volumetric_fog_sky_affect = 0.0
+
+[sub_resource type="CapsuleMesh" id="Capsule_probe"]
+radius = 0.32
+height = 1.92
+
+[sub_resource type="StandardMaterial3D" id="Mat_probe"]
+albedo_color = Color(0.82, 0.80, 0.84, 1)
+roughness = 0.62
+
+[node name="LightingLab" type="Node3D"]
+script = ExtResource("1_lab")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env_cathedral")
+
+[node name="Sanctuary" type="Node3D" parent="."]
+script = ExtResource("2_asm")
+
+[node name="CharacterLightProbe" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5, 0.96, 0)
+mesh = SubResource("Capsule_probe")
+surface_material_override/0 = SubResource("Mat_probe")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.999048, -0.0436194, 0, 0.0436194, 0.999048, 0, 5.15, 22.8)
+fov = 40.0
+near = 0.1
+far = 160.0

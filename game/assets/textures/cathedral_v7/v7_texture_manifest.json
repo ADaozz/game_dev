@@ -1,0 +1,164 @@
+{
+  "version": "cathedral_v7_draft",
+  "textures": [
+    {
+      "prefix": "v7_column_limestone",
+      "res": [
+        384,
+        384
+      ],
+      "unique_rgb": 55,
+      "lum_p50": 118.8,
+      "seam_l1": [
+        0.013,
+        0.0119
+      ],
+      "rough_range": [
+        0.89,
+        0.988
+      ],
+      "ao_range": [
+        0.694,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v7_carved_limestone",
+      "res": [
+        384,
+        384
+      ],
+      "unique_rgb": 54,
+      "lum_p50": 130.2,
+      "seam_l1": [
+        0.01,
+        0.0121
+      ],
+      "rough_range": [
+        0.859,
+        0.922
+      ],
+      "ao_range": [
+        0.906,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v7_worn_stair_stone",
+      "res": [
+        384,
+        384
+      ],
+      "unique_rgb": 56,
+      "lum_p50": 114.9,
+      "seam_l1": [
+        0.0111,
+        0.0179
+      ],
+      "rough_range": [
+        0.749,
+        0.957
+      ],
+      "ao_range": [
+        0.69,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v7_hero_altar_stone",
+      "res": [
+        384,
+        384
+      ],
+      "unique_rgb": 57,
+      "lum_p50": 131.4,
+      "seam_l1": [
+        0.0067,
+        0.0128
+      ],
+      "rough_range": [
+        0.808,
+        0.851
+      ],
+      "ao_range": [
+        0.941,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v7_antique_oak",
+      "res": [
+        384,
+        384
+      ],
+      "unique_rgb": 56,
+      "lum_p50": 65.0,
+      "seam_l1": [
+        0.0136,
+        0.0175
+      ],
+      "rough_range": [
+        0.812,
+        0.973
+      ],
+      "ao_range": [
+        0.478,
+        1.0
+      ]
+    }
+  ],
+  "independence_audit": {
+    "max_abs_offdiagonal_correlation": 0.107,
+    "threshold_pass": true,
+    "matrix": {
+      "v6_wall_main": {
+        "v6_wall_main": 1.0,
+        "v7_column_limestone": 0.0107,
+        "v7_carved_limestone": 0.02,
+        "v7_worn_stair_stone": 0.0163,
+        "v7_hero_altar_stone": 0.0247,
+        "v7_antique_oak": -0.0001
+      },
+      "v7_column_limestone": {
+        "v6_wall_main": 0.0107,
+        "v7_column_limestone": 1.0,
+        "v7_carved_limestone": 0.0197,
+        "v7_worn_stair_stone": 0.0349,
+        "v7_hero_altar_stone": 0.0253,
+        "v7_antique_oak": -0.107
+      },
+      "v7_carved_limestone": {
+        "v6_wall_main": 0.02,
+        "v7_column_limestone": 0.0197,
+        "v7_carved_limestone": 1.0,
+        "v7_worn_stair_stone": 0.0061,
+        "v7_hero_altar_stone": 0.0065,
+        "v7_antique_oak": 0.0077
+      },
+      "v7_worn_stair_stone": {
+        "v6_wall_main": 0.0163,
+        "v7_column_limestone": 0.0349,
+        "v7_carved_limestone": 0.0061,
+        "v7_worn_stair_stone": 1.0,
+        "v7_hero_altar_stone": -0.0078,
+        "v7_antique_oak": 0.0223
+      },
+      "v7_hero_altar_stone": {
+        "v6_wall_main": 0.0247,
+        "v7_column_limestone": 0.0253,
+        "v7_carved_limestone": 0.0065,
+        "v7_worn_stair_stone": -0.0078,
+        "v7_hero_altar_stone": 1.0,
+        "v7_antique_oak": -0.011
+      },
+      "v7_antique_oak": {
+        "v6_wall_main": -0.0001,
+        "v7_column_limestone": -0.107,
+        "v7_carved_limestone": 0.0077,
+        "v7_worn_stair_stone": 0.0223,
+        "v7_hero_altar_stone": -0.011,
+        "v7_antique_oak": 1.0
+      }
+    }
+  }
+}

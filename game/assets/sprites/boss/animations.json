@@ -1,0 +1,73 @@
+{
+  "frame_width": 192,
+  "frame_height": 160,
+  "cols": 12,
+  "rows": 10,
+  "pixel_size": 0.025,
+  "foot_baseline_y": 147,
+  "albedo_sheet": "boss_albedo.png",
+  "normal_sheet": "boss_normal.png",
+  "material_sheet": "boss_material.png",
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 8,
+      "fps": 8,
+      "loop": true
+    },
+    "glide": {
+      "row": 1,
+      "frames": 8,
+      "fps": 12,
+      "loop": true
+    },
+    "attack_sweep": {
+      "row": 2,
+      "frames": 11,
+      "fps": 15,
+      "loop": false
+    },
+    "attack_slam": {
+      "row": 3,
+      "frames": 12,
+      "fps": 14,
+      "loop": false
+    },
+    "attack_thrust": {
+      "row": 4,
+      "frames": 10,
+      "fps": 16,
+      "loop": false
+    },
+    "cast_rift": {
+      "row": 5,
+      "frames": 11,
+      "fps": 14,
+      "loop": false
+    },
+    "phase_shift": {
+      "row": 6,
+      "frames": 12,
+      "fps": 13,
+      "loop": false
+    },
+    "stagger": {
+      "row": 7,
+      "frames": 6,
+      "fps": 13,
+      "loop": false
+    },
+    "hurt": {
+      "row": 8,
+      "frames": 4,
+      "fps": 16,
+      "loop": false
+    },
+    "death": {
+      "row": 9,
+      "frames": 12,
+      "fps": 11,
+      "loop": false
+    }
+  }
+}

@@ -1,0 +1,85 @@
+# Cathedral HD-2D V6 — Candidate Architectural Craft & Fixed-Camera Visual Spec
+# STATUS: draft_v6 (UNLOCKED CANDIDATE — Preserves frozen V3/V4 baselines untouched!)
+schema_version: "6.0-candidate"
+status: draft_v6
+locked: false
+target_engine: "Godot 4.7.2-stable (Standard, Forward+, GDScript)"
+target_dcc: "Blender 4.5.10 LTS -> GLB -> godot/assets/models/cathedral_v6/"
+primary_benchmark: "Octopath Traveler II (HD-2D miniature diorama craft & motivated spatial lighting)"
+
+isolation_guard:
+  frozen_v3_tag: "v3-visual-baseline (62063f2)"
+  preserved_v4_spec: "docs/art/pixel_art_spec.yaml"
+  preserved_v4_scene: "godot/scenes/cathedral_hd2d_v2.tscn"
+  preserved_main_scene: "godot/scenes/test_chamber.tscn"
+  v6_isolated_scene: "godot/scenes/cathedral_v6_sanctuary.tscn"
+  v6_editable_blend: "blender/scenes/heretical_sanctuary_v6.blend"
+  v6_models_dir: "godot/assets/models/cathedral_v6/"
+  v6_textures_dir: "godot/assets/textures/cathedral_v6/"
+
+color_architecture:
+  four_pillar_tetrad:
+    primary_architecture: "Neutral cool-slate & weathered grey cathedral limestone (ZERO baked purple tint)"
+    organic_storytelling: "Multi-scale matte olive-green, muted forest-green & dormant brown moss colonies"
+    ecclesiastical_fabric: "Solemn deep royal-purple velvet banners & altar runners"
+    sacred_metal: "Restrained antique oxidized brass (localized gilding on stone capitals, armillary, censers)"
+
+material_suite_v6:
+  native_stone_density: "96 px/m (384x384 per 4.0m x 4.0m metric tile)"
+  floor_zones:
+    - id: "v6_floor_slate"
+      source: "V5 Floor C v2 (cool iron-slate broad flagstones)"
+      zone: "Side aisles, outer bays & framing bands"
+      roughness_range: [0.76, 0.95]
+    - id: "v6_floor_ceremonial"
+      source: "V5 Floor B v2 (monumental quatrefoil ceremonial pavement)"
+      zone: "Ceremonial nave corridors, rear choir & upper sanctuary dais deck"
+      roughness_range: [0.72, 0.94]
+    - id: "v6_floor_combat_calm"
+      source: "Calmed neutral dressed stone derived from V5 Floor C v2 geometry"
+      zone: "Central playable combat arena (high Hero/Boss silhouette readability)"
+      roughness_range: [0.75, 0.93]
+    - id: "v6_floor_medallion"
+      source: "V6 AI pixel-art 8.8m x 8.8m Sun-Eye carved stone octagon inlay (512x512)"
+      zone: "Central combat plaza focal centerpiece"
+      roughness_range: [0.72, 0.94]
+    - id: "v6_step_stone"
+      zone: "Independent overhanging bevelled stair treads vs darker recessed risers"
+      roughness_range: [0.74, 0.96]
+  wall_and_pier_materials:
+    - id: "v6_wall_main"
+      source: "V5 Wall A v2 (calmed cool-slate sedimentary limestone)"
+      zone: "Primary apse & nave sanctuary walls"
+    - id: "v6_wall_weathered"
+      source: "V5 Wall B (ancient chiseled abbey masonry)"
+      zone: "Side-aisle arches, damp corners & rear ambulatory"
+    - id: "v6_column_stone"
+      source: "Cool-neutralized V5 Wall C v2 dressed limestone"
+      zone: "Compound keeled Gothic piers (ZERO glossy metallic pipe reflections)"
+      roughness_range: [0.84, 0.96]
+    - id: "v6_carved_trim"
+      zone: "Moulded 3-order archivolts, carved stone capitals, blind-arcade dado & Hero Altar"
+  moss_overlay_atlas:
+    policy: "Independent RGBA decals + Alpha Masks placed by moisture logic (NEVER tiled every 4m into walls)"
+    archetypes:
+      - "Large/medium clump colonies (0.4-2.0m)"
+      - "Wall-base damp mounds (1-2m)"
+      - "Pier-plinth cushions (0.6-1.2m)"
+      - "Horizontal & L-corner mortar-seam runners (0.2-0.8m)"
+      - "Vertical window-sill & corner moisture bands (2-3m)"
+
+lighting_and_post_policy:
+  no_post_crutch_requirement: "Scene must maintain clear material craftsmanship, chiaroscuro & combat readability with DOF=OFF, VolumetricFog=OFF, Bloom=OFF."
+  layers:
+    - "Cool slate-blue ambient fill (energy 0.22) — authentic grey stone, zero purple wash"
+    - "Focused warm golden clerestory sunbeam carving diagonal architectural chiaroscuro"
+    - "High stained-glass triptych primary light + grounded floor projections (with Hero & Boss shadow occlusion)"
+    - "Rich warm orange-gold candlelight pools on 4 candelabra, 2 incense censers & altar candle clusters"
+    - "Restrained supernatural purple local point light strictly scoped to the rotating Astral Armillary Sphere (7.2m range)"
+    - "Far-only diorama DOF (> 54m) keeping 100% of combat space tack-sharp"
+
+living_micro_motion:
+  - "Slow counter-rotation of Armillary Sphere outer meridian & inner colure brass rings + animated starfield orb"
+  - "Gentle organic candle flame sway & localized warm flicker"
+  - "Subtle breeze ripple on 4 gravity-draped gold-embroidered banners & upper hanging vines"
+  - "Restrained sunlit drifting air dust motes (52 non-distracting motes)"

@@ -1,0 +1,176 @@
+# Cathedral HD-2D V7 — Candidate Art Direction, Material Independence & Fixed-Camera Spec
+# NOTE: Candidate draft ONLY. Remains UNLOCKED awaiting explicit human Art & Gameplay Gate approval.
+
+version: "v7.0-candidate"
+status: "draft_v7"
+locked: false
+benchmark: "Octopath Traveler II (HD-2D Fixed-Camera Gothic Sanctuary)"
+engine:
+  godot: "4.7.2-stable (Standard, GDScript)"
+  renderer: "Forward+ (Vulkan)"
+  blender: "4.5.10 LTS -> GLB"
+
+isolation:
+  isolated_scene: "godot/scenes/cathedral_v7_sanctuary.tscn"
+  isolated_script: "godot/scripts/cathedral_v7_sanctuary.gd"
+  isolated_models_dir: "godot/assets/models/cathedral_v7/"
+  isolated_textures_dir: "godot/assets/textures/cathedral_v7/"
+  isolated_shaders:
+    - "godot/shaders/hd2d_v7_stone.gdshader"
+    - "godot/shaders/hd2d_v7_metal.gdshader"
+    - "godot/shaders/hd2d_v7_foliage.gdshader"
+    - "godot/shaders/hd2d_v7_sprite_lit.gdshader"
+    - "godot/shaders/hd2d_v7_combat_vfx.gdshader"
+  protected_untouched_baselines:
+    - "v3-visual-baseline (commit 62063f2)"
+    - "godot/scenes/test_chamber.tscn"
+    - "godot/scenes/cathedral_hd2d_v2.tscn"
+    - "godot/scenes/cathedral_v6_sanctuary.tscn"
+    - "docs/art/pixel_art_spec.yaml"
+    - "godot/assets/textures/benchmark_v4/"
+    - "godot/assets/textures/cathedral_v6/"
+
+independent_material_masters:
+  source_model: "APIYI / gpt-image-2.6-sunburst (1024x1024 flat swatches -> 384x384 adaptive pixel clusters)"
+  v6_defect_resolved: "V6 column_stone, carved_trim & step_stone shared Wall C v2 bricks (Pearson corr > 0.9999)"
+  audit_report: "reviews/benchmark_v7/v7_material_independence_audit.json"
+  max_off_diagonal_pearson_corr: 0.1070
+  pass_threshold: "< 0.35 (PASS)"
+  palette_policy: "Adaptive natural 54-57 color pixel clusters (NO forced 32-color banding cap)"
+  materials:
+    v7_column_limestone:
+      role: "Compound pier shafts & engaged colonnettes (monolithic chiseled limestone, ZERO brick grid)"
+      colors: 55
+      lum_p50: 118.8
+      roughness_range: [0.890, 0.988]
+      corr_vs_wall_main: 0.0107
+    v7_carved_limestone:
+      role: "Sculpted Gothic capitals, arch moldings, window tracery & relief stele"
+      colors: 54
+      lum_p50: 130.2
+      roughness_range: [0.859, 0.922]
+      corr_vs_wall_main: 0.0200
+    v7_worn_stair_stone:
+      role: "Dais steps & treads (horizontal foot-trodden polished wear bands, rounded nosings)"
+      colors: 56
+      lum_p50: 114.9
+      roughness_range: [0.749, 0.957]
+      corr_vs_wall_main: 0.0163
+    v7_hero_altar_stone:
+      role: "Dedicated high-grade honed dove-grey / calcite-veined Hero Altar slab & dado"
+      colors: 57
+      lum_p50: 131.4
+      roughness_range: [0.808, 0.851]
+      corr_vs_wall_main: 0.0247
+    v7_antique_oak:
+      role: "Hollow-framed Gothic Prie-Dieu kneeler & flying-buttress scripture lectern"
+      colors: 56
+      lum_p50: 65.0
+      roughness_range: [0.812, 0.973]
+      corr_vs_wall_main: -0.0001
+  retuned_metals:
+    v7_armillary_atlas_albedo: "Authentic antique yellow-brass & olive-verdigris oxidized bronze (eliminates V6 rose-gold cast)"
+    v7_antique_brass_albedo: "Matched antique ecclesiastical brass for candelabras, censers & fittings"
+
+craft_geometry_upgrades:
+  blender_source: "blender/scenes/heretical_sanctuary_v7.blend"
+  blender_script: "blender/scripts/build_cathedral_v7.py"
+  exports:
+    - path: "godot/assets/models/cathedral_v7/v7_hero_altar.glb"
+      triangles: 9464
+      notes: "Dedicated Mat_Hero_Altar_Stone slot; eliminates brick texture reuse on centerpiece altar"
+    - path: "godot/assets/models/cathedral_v7/v7_prop_prie_dieu.glb"
+      triangles: 3842
+      notes: "Rebuilt hollow-framed Gothic carved oak kneeler with pierced trefoil side arches, open arcade, deep-plum velvet cushion & resting prayer book"
+    - path: "godot/assets/models/cathedral_v7/v7_prop_lectern_tomes.glb"
+      triangles: 838
+      notes: "Upgraded flying-buttress carved oak lectern & illuminated manuscript"
+
+fixed_camera_candidates:
+  resolution_reference: "1600x900"
+  hero_reference_height_m: 2.24
+  boss_reference_height_m: 3.55
+  presets:
+    baseline_v6_control:
+      pos: [0.0, 5.10, 35.6]
+      tgt: [0.0, 9.25, -6.0]
+      fov: 41.0
+      measured_hero_px: 105.5
+      measured_hero_pct: 11.7
+      measured_boss_px: 159.0
+      measured_boss_pct: 17.7
+    medium_hd2d_stage_recommended:
+      pos: [0.0, 4.45, 30.2]
+      tgt: [0.0, 6.95, -3.5]
+      fov: 40.0
+      measured_hero_px: 134.5
+      measured_hero_pct: 14.9
+      measured_boss_px: 200.6
+      measured_boss_pct: 22.3
+      rationale: "Best balance of Gothic architectural grandeur, foreground framing piers, and crisp parry/slash combat readability"
+    action_focused_framing:
+      pos: [0.0, 3.85, 26.8]
+      tgt: [0.0, 5.65, -2.5]
+      fov: 39.5
+      measured_hero_px: 161.3
+      measured_hero_pct: 17.9
+      measured_boss_px: 238.3
+      measured_boss_pct: 26.5
+
+render_pipeline_candidates:
+  constraints:
+    - "NO fullscreen pixelation filter"
+    - "NO thick cartoon outlines"
+    - "NO harsh comic cel banding"
+    - "NO combat-zone DOF blur (far DOF >= 55m only, keeping combat arena & central Sun-Eye glass 100% sharp)"
+  modes:
+    candidate_A_v6_pbr_baseline:
+      hd2d_mode: 0
+      description: "Realistic Forward+ PBR baseline with standard Lambert/GGX response"
+    candidate_B_artistic_hd2d:
+      hd2d_mode: 1
+      description: "Octopath-style soft-sculpted painterly lighting (cool-slate shadow / warm-ivory highlight shift, matte specular restraint, crisp sharp_uv pixel clusters, ZERO fog/bloom/DOF)"
+    candidate_C_hd2d_diorama_grade:
+      hd2d_mode: 2
+      description: "Candidate B + calibrated right-nave volumetric shaft (clear of central Sun-Eye glass) + subtle SSIL + far-only non-combat diorama DOF (>= 55m) + filmic contrast grade"
+
+measured_gpu_performance:
+  device: "NVIDIA GeForce RTX 4060 Ti"
+  backend: "Vulkan 1.4.357 / Forward+"
+  resolution: "1600x900"
+  vsync: "DISABLED"
+  frames_per_mode: 120
+  telemetry_json: "screenshots/v7_acceptance/raw/v7_perf_benchmark.json"
+  results:
+    mode_A_v6_pbr:
+      avg_frame_ms: 2.88
+      median_frame_ms: 2.76
+      p99_1pct_low_ms: 9.60
+      avg_fps: 346.5
+      one_pct_low_fps: 104.1
+      draw_calls: 337
+      primitives: 841736
+      vram_mb: 545.6
+    mode_B_hd2d_artistic:
+      avg_frame_ms: 2.12
+      median_frame_ms: 2.12
+      p99_1pct_low_ms: 2.16
+      avg_fps: 472.5
+      one_pct_low_fps: 464.3
+      draw_calls: 290
+      primitives: 841642
+      vram_mb: 511.9
+    mode_C_hd2d_diorama:
+      avg_frame_ms: 3.16
+      median_frame_ms: 3.14
+      p99_1pct_low_ms: 3.32
+      avg_fps: 317.3
+      one_pct_low_fps: 300.6
+      draw_calls: 337
+      primitives: 841736
+      vram_mb: 545.6
+
+acceptance_status_separated:
+  engineering_acceptance: "PASS (verify_godot.ps1 0 errors, 24/24 unit tests, strict isolation, 317-472 FPS on RTX 4060 Ti, max |corr|=0.1070)"
+  art_acceptance: "CANDIDATE_READY_FOR_REVIEW (awaiting human Art Director gate on 10 boards)"
+  combat_readability_acceptance: "CANDIDATE_READY_FOR_REVIEW (120-frame real Parry/Blood-Forge/Slash/Boss footage + 3 camera ratios ready for human selection)"

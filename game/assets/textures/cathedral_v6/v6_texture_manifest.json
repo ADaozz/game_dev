@@ -1,0 +1,413 @@
+{
+  "version": "cathedral_v6_draft",
+  "textures": [
+    {
+      "prefix": "v6_wall_main",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 0.96,
+        "seam_x_l1": 0.0105,
+        "seam_y_l1": 0.0425,
+        "lum_p05_p50_p95": [
+          87.1,
+          116.4,
+          134.8
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          -0.37,
+          -3.0
+        ]
+      },
+      "rough_range": [
+        0.851,
+        0.988
+      ],
+      "ao_range": [
+        0.51,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_wall_weathered",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 1.06,
+        "seam_x_l1": 0.0181,
+        "seam_y_l1": 0.0184,
+        "lum_p05_p50_p95": [
+          71.0,
+          107.5,
+          141.9
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          1.08,
+          1.91
+        ]
+      },
+      "rough_range": [
+        0.867,
+        0.988
+      ],
+      "ao_range": [
+        0.471,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_column_stone",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 2.32,
+        "seam_x_l1": 0.0191,
+        "seam_y_l1": 0.0196,
+        "lum_p05_p50_p95": [
+          75.9,
+          113.5,
+          138.6
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          0.56,
+          -0.2
+        ]
+      },
+      "rough_range": [
+        0.863,
+        0.988
+      ],
+      "ao_range": [
+        0.471,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_carved_trim",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 2.32,
+        "seam_x_l1": 0.0211,
+        "seam_y_l1": 0.0216,
+        "lum_p05_p50_p95": [
+          82.2,
+          123.5,
+          151.6
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          0.67,
+          -0.08
+        ]
+      },
+      "rough_range": [
+        0.824,
+        0.984
+      ],
+      "ao_range": [
+        0.471,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_floor_ceremonial",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 1.45,
+        "seam_x_l1": 0.013,
+        "seam_y_l1": 0.0259,
+        "lum_p05_p50_p95": [
+          68.0,
+          114.4,
+          142.6
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          2.0,
+          4.43
+        ]
+      },
+      "rough_range": [
+        0.722,
+        0.988
+      ],
+      "ao_range": [
+        0.478,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_floor_slate",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 2.72,
+        "seam_x_l1": 0.0109,
+        "seam_y_l1": 0.0145,
+        "lum_p05_p50_p95": [
+          66.7,
+          86.3,
+          102.8
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          0.06,
+          0.42
+        ]
+      },
+      "rough_range": [
+        0.82,
+        0.976
+      ],
+      "ao_range": [
+        0.576,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_floor_combat_calm",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 2.72,
+        "seam_x_l1": 0.0132,
+        "seam_y_l1": 0.018,
+        "lum_p05_p50_p95": [
+          77.6,
+          101.2,
+          120.8
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          0.02,
+          0.48
+        ]
+      },
+      "rough_range": [
+        0.792,
+        0.984
+      ],
+      "ao_range": [
+        0.533,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_floor_medallion",
+      "res": [
+        512,
+        512
+      ],
+      "albedo_metrics": {
+        "res": [
+          512,
+          512
+        ],
+        "unique_rgb": 36,
+        "orphan_1px_pct": 6.23,
+        "seam_x_l1": 0.0271,
+        "seam_y_l1": 0.0501,
+        "lum_p05_p50_p95": [
+          61.6,
+          110.2,
+          150.5
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          1.31,
+          3.21
+        ]
+      },
+      "rough_range": [
+        0.722,
+        0.988
+      ],
+      "ao_range": [
+        0.471,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_step_stone",
+      "res": [
+        384,
+        384
+      ],
+      "albedo_metrics": {
+        "res": [
+          384,
+          384
+        ],
+        "unique_rgb": 32,
+        "orphan_1px_pct": 2.32,
+        "seam_x_l1": 0.018,
+        "seam_y_l1": 0.0185,
+        "lum_p05_p50_p95": [
+          72.9,
+          108.5,
+          132.3
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          0.62,
+          -0.17
+        ]
+      },
+      "rough_range": [
+        0.776,
+        0.988
+      ],
+      "ao_range": [
+        0.49,
+        1.0
+      ]
+    },
+    {
+      "prefix": "v6_wood_oak",
+      "res": [
+        256,
+        256
+      ],
+      "albedo_metrics": {
+        "res": [
+          256,
+          256
+        ],
+        "unique_rgb": 43,
+        "orphan_1px_pct": 0.1,
+        "seam_x_l1": 0.0312,
+        "seam_y_l1": 0.026,
+        "lum_p05_p50_p95": [
+          48.0,
+          57.6,
+          66.8
+        ],
+        "near_black_pct_lt20": 0.0,
+        "mean_lab_ab_offset": [
+          6.82,
+          12.92
+        ]
+      },
+      "rough_range": [
+        0.859,
+        0.929
+      ],
+      "ao_range": [
+        0.769,
+        1.0
+      ]
+    }
+  ],
+  "moss_atlas": [
+    {
+      "id": "moss_01_clump_large",
+      "res": [
+        190,
+        192
+      ]
+    },
+    {
+      "id": "moss_02_clump_medium",
+      "res": [
+        160,
+        136
+      ]
+    },
+    {
+      "id": "moss_03_wall_base",
+      "res": [
+        192,
+        106
+      ]
+    },
+    {
+      "id": "moss_04_pier_plinth",
+      "res": [
+        160,
+        154
+      ]
+    },
+    {
+      "id": "moss_05_seam_horiz",
+      "res": [
+        160,
+        53
+      ]
+    },
+    {
+      "id": "moss_06_seam_corner",
+      "res": [
+        160,
+        154
+      ]
+    },
+    {
+      "id": "moss_07_vertical_sill",
+      "res": [
+        128,
+        224
+      ]
+    },
+    {
+      "id": "moss_08_vertical_corner",
+      "res": [
+        89,
+        224
+      ]
+    }
+  ]
+}
