@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/v9_1/cathedral_v9_1_sanctuary.gd" id="1_v91"]
+
+[node name="CathedralV91Sanctuary" type="Node3D"]
+script = ExtResource("1_v91")

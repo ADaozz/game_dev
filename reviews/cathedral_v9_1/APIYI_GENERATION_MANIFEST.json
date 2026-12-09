@@ -1,0 +1,510 @@
+{
+  "schema_version": "cathedral_v9_1_apiyi_generation_manifest_v1",
+  "created_utc": "2026-12-09T12:42:16.892127+00:00",
+  "backend": "APIyi ONLY (tools/v5/apiyi_image_adapter.py) — ZERO Codex CLI image_gen",
+  "model": "gemini-3-pro-image",
+  "protocol": "gemini (native inlineData multi-image references)",
+  "endpoint": "https://api.apiyi.com/v1beta/models/gemini-3-pro-image:generateContent",
+  "hard_budget_cap_requests": 13,
+  "total_requests_made": 13,
+  "total_estimated_cost_usd": 1.04,
+  "assets": {
+    "v9_1_col_shaft_a_dressed_limestone": {
+      "slot": 1,
+      "call_number": 2,
+      "category": "column_shaft",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Dressed Medieval Limestone (Continuous Load-Bearing Pier Shaft)",
+      "construction_method": "Monolithic / tall drum-cut Lutetian & Bercheres dressed limestone; fine tooth-chisel dressing; ZERO vertical brick joints",
+      "scale_m": "4.0m x 4.0m seamless surface wrap for cylindrical/clustered pier core & engaged shafts",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 60.39,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T12:48:17.877974+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_a_dressed_limestone_raw.png",
+      "sha256": "bfdf9a7745f5ab48e253fd55aab7f02ad1b05f531983f07cbe6108cb332cc791",
+      "reference_images": [
+        "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_04_chartres_cathedral.jpg",
+        "reviews/cathedral_v9_1/ref_crops/neg_tiled_pier.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Chartres Cathedral real compound pier): POSITIVE architectural & geological material reference. Study the continuous massive dressed limestone surface with NO brick grid.\n- Image 2 (Previous V9 pier closeup): NEGATIVE ERROR EXAMPLE TO FIX. Notice how Image 2 failed by wrapping rectangular wall-bricks/ceramic tiles with dark vertical joints onto a pillar. NEVER repeat that tiled grid!\n- Image 3 (128px dark fantasy Knight sprite): Internal pixel-art craftsmanship benchmark ONLY (transfer deliberate pixel-cluster intelligence and crisp stepped tonal control; do NOT copy the knight's black steel or crimson colors).\n\nTASK — Candidate A: Dressed Medieval Limestone Pier Shaft Albedo (4.0m x 4.0m seamless flat texture).\nA production-grade pixel-art albedo material for a massive medieval High Gothic cathedral pier, inspired by the dressed limestone surfaces of Chartres Cathedral and Notre-Dame de Paris. Continuous large-scale carved natural limestone, subtle sedimentary mineral variation, broad quiet stone surfaces (~80% calm low-frequency limestone planes), extremely restrained weathering, sparse historical fine chisel tooling traces, gentle cool-to-warm neutral grey and pale ash-buff hues (#8D8981 to #ABA59A). The material belongs to a massive load-bearing sculpted stone pier, NOT a masonry wall. Flat unlit orthographic diffuse albedo presentation, no baked directional illumination, no painted cylindrical shading, no perspective, no objects, seamless tileable surface sampling. Deliberate handcrafted pixel clusters and controlled mid-frequency stone details suitable for a premium Octopath Traveler II-grade HD-2D dark fantasy game.\nSTRICTLY FORBIDDEN: Absolutely no ceramic tiles, no brick pattern, no rectangular grid, no vertical mortar joints, no horizontal tile grid, no bathroom marble, no polished modern granite, no repetitive outlined stone blocks, no photographic noise, no pixelated camouflage, no text or borders.",
+      "rejection_reason": null
+    },
+    "v9_1_col_shaft_b_weathered_shaft": {
+      "slot": 2,
+      "call_number": 3,
+      "category": "column_shaft",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Weathered Medieval Stone Shaft (Aged Continuous Carved Limestone)",
+      "construction_method": "Centuries-aged continuous carved monolithic limestone pier shaft with faint sedimentary strata and localized historic mineral staining",
+      "scale_m": "4.0m x 4.0m seamless cylindrical surface",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 59.82,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T12:53:28.948759+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+      "sha256": "a8a0327e56d0ca507e5c4ee7549df35218267da7a2708199cebe42be3875774a",
+      "reference_images": [
+        "reviews/cathedral_v9_1/ref_crops/flat_notredame_shaft.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Flat dressed limestone surface sample cropped from Notre-Dame de Paris): Use ONLY its calm natural limestone mineral color and quiet dressed surface grain.\n- Image 2 (128px dark fantasy Knight sprite): Internal pixel-art craftsmanship benchmark ONLY (transfer deliberate pixel-cluster intelligence; NEVER draw the knight or copy its black/crimson colors).\n\nCRITICAL COMPOSITION RULE: Generate a 100% FLAT, UNIFORM, EDGE-TO-EDGE 2D SEAMLESS ALBEDO TEXTURE FILLING THE ENTIRE SQUARE CANVAS! ZERO vertical column fluting, ZERO vertical grooves, ZERO cylindrical roll-off shading, ZERO 3D objects, ZERO shadows, ZERO brick/tile mortar grid!\n\nTASK — Candidate B: Continuous Dressed & Lightly Weathered Medieval Cathedral Limestone Albedo (4.0m x 4.0m seamless flat 2D texture for load-bearing pier shafts).\nContinuous massive carved natural Lutetian/Bercheres limestone surface with subtle horizontal sedimentary mineral variation, faint historical stone-chisel drag traces, sparse tiny natural calcareous pores, gentle warm-grey to neutral ash-grey tonal shifts (#848078 to #A6A096), and ~82% broad quiet low-frequency stone planes. Authored as authentic handcrafted HD-2D dark fantasy pixel art (Octopath Traveler II quality) with deliberate coherent multi-pixel clusters, crisp stepped transitions, and zero photographic noise. Completely flat unlit orthographic 2D diffuse albedo — evenly lit across the entire 1024x1024 square.\nSTRICTLY FORBIDDEN: ZERO vertical fluting/pillars/grooves, ZERO vertical dark strips, ZERO painted cylindrical shading, ZERO brick or ceramic tile lines, ZERO rectangular grid, ZERO cracks everywhere, ZERO mosaic, ZERO text or frames.",
+      "rejection_reason": null
+    },
+    "v9_1_floor_a_nave_worn_flagstones": {
+      "slot": 3,
+      "call_number": 4,
+      "category": "floor_flagstone",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Weathered Medieval Limestone Flagstones (Main Nave / Combat Arena)",
+      "construction_method": "Large individually cut rectangular medieval limestone slabs (~0.60m x 0.90m varied staggered courses), centuries of pilgrim foot traffic wear, gently rounded arrises, shallow lime joints",
+      "scale_m": "4.8m x 4.8m seamless top-down paving patch",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 53.1,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:03:23.332173+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_floor_a_nave_worn_flagstones_raw.png",
+      "sha256": "b32b64ec745f43cd12ed2d909f62ed15b50c67e4e64e453d5ec86da48a2e2215",
+      "reference_images": [
+        "reviews/cathedral_v9_1/ref_crops/flat_salisbury_floor.png",
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Real Salisbury Cathedral limestone flagstones): POSITIVE paving proportions & wear reference (transform into 100% pure 90-degree flat orthographic top-down!).\n- Image 2 (Our approved V9.1 limestone pixel-art master): EXACT target pixel-art grid scale, handcrafted cluster grammar, and unified regional limestone quarry family!\n- Image 3 (128px dark fantasy Knight sprite): Internal handcrafted pixel-art benchmark ONLY (NEVER draw any character or copy red/black colors; keep the floor calmer than the Knight).\n\nCRITICAL COMPOSITION RULE: Generate a 100% FLAT, 90-DEGREE ORTHOGRAPHIC TOP-DOWN SEAMLESS 2D GAME TEXTURE filling the entire square edge-to-edge! ZERO perspective, ZERO labyrinth stripes, ZERO people, ZERO directional cast shadows!\n\nTASK — Candidate A: Main Nave Centuries-Worn Medieval Limestone Flagstone Paving (4.8m x 4.8m seamless top-down albedo).\nAuthentic centuries-old medieval limestone flagstone paving inside a European Gothic cathedral (Chartres, Salisbury, Canterbury). Large individually cut rectangular natural limestone slabs (roughly 5 to 6 horizontal staggered courses across the square, varied slab widths from 0.65m to 1.25m — NEVER small uniform square tiles!) arranged in a solemn staggered historic ashlar-flagstone layout. Muted neutral grey-brown and weathered ash-grey limestone tones (#6C6962 to #8A857C) with occasional cooler grey historical replacement slabs (#62666B), broad calm foot-worn slab centers, gently rounded historical edges, very sparse tiny shallow chips, and narrow restrained pale-grey/dusty lime joints (NOT thick black outlines!). Premium handcrafted Octopath Traveler II-grade HD-2D pixel-art color clusters, crisp readable pixel structure, evenly lit flat unlit diffuse albedo.\nSTRICTLY FORBIDDEN: No modern ceramic tiles, no uniform square grid, no black grout grid, no bright specular gloss, no labyrinth pattern, no perspective distortion, no cobblestone, no excessive cracks, no photographic noise.",
+      "rejection_reason": null
+    },
+    "v9_1_floor_b_aisle_weathered_flags": {
+      "slot": 4,
+      "call_number": 5,
+      "category": "floor_flagstone",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Weathered Side-Aisle & Historic Ledger Limestone Flagstones",
+      "construction_method": "Larger irregular aged limestone paving slabs with dusty shallow crevices and muted grey Purbeck replacement slabs",
+      "scale_m": "5.2m x 5.2m seamless top-down paving patch",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 53.14,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:04:18.872881+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_floor_b_aisle_weathered_flags_raw.png",
+      "sha256": "f1e0cc51f16dea9aa99995b0f4b4307349655d227bf18851f5842d5569063a42",
+      "reference_images": [
+        "reviews/cathedral_v9_1/ref_crops/flat_salisbury_floor.png",
+        "reviews/cathedral_v9_1/ref_crops/flat_purbeck_slab.png",
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Salisbury Cathedral cloister limestone flagstone sample): Use its large rectangular staggered limestone slab proportions and restrained weathered ash-grey color family.\n- Image 2 (128px Knight sprite): Internal pixel-art cluster craftsmanship benchmark ONLY (never draw characters).\n\nCRITICAL COMPOSITION RULE: 100% FLAT 90-DEGREE ORTHOGRAPHIC TOP-DOWN SEAMLESS 2D ALBEDO TEXTURE filling the entire square edge-to-edge! ZERO perspective, ZERO walls/arches, ZERO cast shadows!\n\nTASK — Candidate B: Side-Aisle Weathered & Historic Ledger Limestone Flagstone Paving (5.2m x 5.2m seamless top-down albedo).\nLarge staggered rectangular natural limestone slabs (5-6 varied rows, wide varied slab lengths 0.70m-1.30m) in slightly darker, cooler weathered ash-grey and dusty slate-limestone tones (#585753 to #76736C) from the exact same regional limestone quarry as the main nave. Include 1-2 darker grey-slate Purbeck-limestone historic ledger/replacement slabs inlaid flush within the courses, subtle dusty crevices along narrow restrained joints, broad calm aged stone faces, sparse weathered pitting. Handcrafted HD-2D pixel-art clusters, evenly lit flat unlit diffuse albedo.\nSTRICTLY FORBIDDEN: No uniform square grid, no modern bathroom tiles, no heavy black outlines, no perspective, no heavy painted moss, no high-frequency speckling.",
+      "rejection_reason": null
+    },
+    "v9_1_wall_a_dressed_ashlar": {
+      "slot": 5,
+      "call_number": 6,
+      "category": "wall_ashlar",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Monumental Dressed Ashlar Limestone Wall (Main Sanctuary & Apse)",
+      "construction_method": "Large carefully dressed rectangular Lutetian/Caen ashlar limestone courses, subtly varied block lengths, shallow narrow pale lime-mortar joints, coplanar wall face",
+      "scale_m": "4.0m x 4.0m seamless front-facing orthographic wall masonry",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 50.41,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:05:12.303641+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_wall_a_dressed_ashlar_raw.png",
+      "sha256": "54af82d541039c850d3909f01bd628160b15457efc7fcd7491dd750787670ce3",
+      "reference_images": [
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "reviews/cathedral_v9_1/ref_crops/flat_notredame_shaft.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Notre-Dame de Paris dressed ashlar limestone sample): Use its pale neutral-warm limestone hue family and refined ashlar precision.\n- Image 2 (128px Knight sprite): Internal pixel-art cluster craftsmanship benchmark ONLY (never draw characters or red/black colors).\n\nCRITICAL COMPOSITION RULE: 100% FLAT FRONT-FACING ORTHOGRAPHIC SEAMLESS 2D WALL ALBEDO TEXTURE filling the entire square edge-to-edge! ZERO perspective, ZERO windows, ZERO arches, ZERO shadows!\n\nTASK — Candidate A: Monumental Gothic Cathedral Dressed Ashlar Limestone Masonry (4.0m x 4.0m seamless orthographic albedo).\nAuthentic monumental medieval European Gothic cathedral dressed ashlar limestone (Notre-Dame & Chartres). Large carefully dressed rectangular limestone blocks arranged in 6 to 7 horizontal staggered structural courses across the square, subtly varied block lengths, shallow narrow pale-grey lime mortar joints (NOT deep black grooves!), broad calm coplanar stone faces, muted mineral variations in pale warm-grey and neutral weathered ash-grey (#7D7A74 to #9E9990 — ZERO blue wall paint! Cool dusk blue will come from 3D lighting). Handcrafted Octopath Traveler II-grade HD-2D pixel-art clusters, sparse localized tiny edge chips, subtle horizontal sedimentary bedding. Evenly lit flat unlit diffuse albedo.\nSTRICTLY FORBIDDEN: No small modern bricks, no dark blue albedo, no deep black mortar grid, no convex protruding pillow blocks, no repeating diagonal highlight lines, no perspective, no photographic noise.",
+      "rejection_reason": null
+    },
+    "v9_1_wall_b_weathered_ashlar": {
+      "slot": 6,
+      "call_number": 7,
+      "category": "wall_ashlar",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Aged Weathered Lower-Course & Outer-Aisle Ashlar Limestone",
+      "construction_method": "Same regional dressed ashlar limestone quarry with deeper centuries-old humidity patina, faint horizontal sedimentary bedding, and subtle ash-grey weathering",
+      "scale_m": "4.0m x 4.0m seamless front-facing orthographic wall masonry",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 61.06,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:06:16.204067+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_wall_b_weathered_ashlar_raw.png",
+      "sha256": "d99457d00bc1c6b210b00d789021623ecd01b7c6f4ceb386abe5e33e0975b946",
+      "reference_images": [
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "reviews/cathedral_v9_1/ref_crops/flat_chartres_ashlar.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Chartres Cathedral aged ashlar limestone sample): Use its centuries-aged neutral ash-grey and mineral taupe-grey weathered limestone tone.\n- Image 2 (128px Knight sprite): Internal pixel-art cluster craftsmanship benchmark ONLY.\n\nCRITICAL COMPOSITION RULE: 100% FLAT FRONT-FACING ORTHOGRAPHIC SEAMLESS 2D WALL ALBEDO TEXTURE filling the entire square edge-to-edge! ZERO perspective, ZERO arches, ZERO columns!\n\nTASK — Candidate B: Weathered Aged Cathedral Ashlar Limestone (4.0m x 4.0m seamless orthographic albedo).\nSame regional limestone quarry as Candidate A, weathered for centuries in damp lower walls and outer side aisles. 6 to 7 horizontal staggered courses of large rectangular dressed limestone blocks in deeper neutral ash-grey and mineral weathered grey (#63615C to #827E77), subtle vertical mineral aging, shallow narrow aged lime joints, broad quiet stone faces, sparse weathered pitting. Handcrafted HD-2D pixel-art clusters, flat unlit orthographic diffuse albedo.\nSTRICTLY FORBIDDEN: No blue wall paint, no deep black grid outlines, no small bricks, no heavy painted moss, no perspective, no chaotic pixel speckles.",
+      "rejection_reason": null
+    },
+    "v9_1_carved_a_monochrome_sculpture_stone": {
+      "slot": 7,
+      "call_number": 8,
+      "category": "carved_stone",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Fine-Grained Monochrome Carved Limestone (Capitals, Archivolts, Tracery, Ribs)",
+      "construction_method": "Finest-grain bed of regional limestone reserved for 3D Gothic sculpture; pure carved stone letting 3D Mesh geometry & lighting carry sculptural form",
+      "scale_m": "4.0m x 4.0m seamless fine carved limestone surface",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 58.1,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:07:18.080701+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_carved_a_monochrome_sculpture_stone_raw.png",
+      "sha256": "ba58832c3fc5b316a3d41a73ece1825547381f4b2853fee56286f3db8085db71",
+      "reference_images": [
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "reviews/cathedral_v9_1/ref_crops/flat_carved_swatch.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Flat fine-grained pale carved limestone swatch from Notre-Dame de Paris): Use ONLY its pure pale monochrome neutral limestone color and fine calcareous stone texture.\n- Image 2 (128px Knight sprite): Internal pixel-art cluster craftsmanship benchmark ONLY.\n\nCRITICAL COMPOSITION RULE: 100% FLAT UNIFORM EDGE-TO-EDGE 2D STONE SURFACE SWATCH! ZERO 3D leaves, ZERO carved relief objects, ZERO arches, ZERO borders, ZERO gold paint, ZERO brick joints!\n\nTASK — Candidate A: Pure Monochrome Fine-Grained Carved Limestone Albedo (4.0m x 4.0m seamless flat 2D surface for 3D sculpted capitals, Gothic arch ribs & mullions).\nBecause the Gothic capitals, foliate crockets, archivolts, and vault ribs are already sculpted in real 3D Mesh geometry, this texture must be a refined, continuous fine-grained carved natural limestone material — NOT painted 2D ornament! Pale neutral-warm regional limestone (#928D84 to #B2ABA0), ~85% quiet continuous fine-grained stone planes, extremely subtle hand-chisel drag marks and natural calcareous mineral variation crafted in deliberate handcrafted HD-2D pixel clusters. Evenly lit flat unlit orthographic diffuse albedo.\nSTRICTLY FORBIDDEN: ZERO gold/brass/brown paint, ZERO painted foliage or scrollwork, ZERO wood grain, ZERO brick/tile joints, ZERO dark grooves, ZERO glossy marble.",
+      "rejection_reason": null
+    },
+    "v9_1_carved_b_weathered_plinth_purbeck": {
+      "slot": 8,
+      "call_number": 9,
+      "category": "carved_stone",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Dark Fossiliferous Decorative Limestone (Salisbury Purbeck-Style Engaged Shafts & Borders)",
+      "construction_method": "Dense fine-honed dark grey-blue fossiliferous limestone (Purbeck Marble tradition) with subtle shelly calcareous veining and matte centuries-aged finish",
+      "scale_m": "4.0m x 4.0m seamless continuous dressed dark limestone",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 59.45,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:08:22.374967+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_carved_b_weathered_plinth_purbeck_raw.png",
+      "sha256": "4bfa4459a4c98a4e8e20801907cde40acb1ca802ba0d9ee55a6c520d9cfa24c0",
+      "reference_images": [
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "reviews/cathedral_v9_1/ref_crops/flat_purbeck_slab.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Salisbury Cathedral dark Purbeck fossiliferous limestone swatch): Use ONLY its deep muted dark slate-grey / olive-charcoal limestone color and subtle matte shelly mineral character.\n- Image 2 (128px Knight sprite): Internal pixel-art cluster craftsmanship benchmark ONLY.\n\nCRITICAL COMPOSITION RULE: 100% FLAT UNIFORM EDGE-TO-EDGE 2D SEAMLESS STONE SWATCH! ZERO cylindrical shading, ZERO vertical tubes/grooves, ZERO specular highlight streaks, ZERO brick/tile grid!\n\nTASK — Candidate B: Dark Decorative Purbeck-Style Medieval Limestone Albedo (4.0m x 4.0m seamless flat 2D albedo for slender diagonal engaged pier colonnettes & floor border strips).\nContinuous massive dressed dark fossiliferous medieval limestone inspired by Salisbury Cathedral Purbeck shafts. Restrained charcoal-slate grey and deep muted grey-taupe tones (#474A4E to #64676A), subtle organic calcareous fossil streaks and gentle sedimentary clusters, ~80% calm low-frequency dressed stone planes, matte historic finish. Handcrafted HD-2D pixel-art clusters, completely flat evenly lit unlit diffuse albedo.\nSTRICTLY FORBIDDEN: ZERO vertical cylinder highlights or grooves, ZERO glossy modern marble, ZERO bright white veins, ZERO brick/tile seams, ZERO metallic reflection.",
+      "rejection_reason": null
+    },
+    "v9_1_altar_a_fine_honed_aged_limestone": {
+      "slot": 9,
+      "call_number": 10,
+      "category": "altar_and_steps",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Fine Honed Aged Sacred Limestone (Hero Altar Stonework)",
+      "construction_method": "Finest-bed medieval limestone hand-honed for the high sanctuary altar, bearing centuries of warm liturgical patina (NOT new white marble)",
+      "scale_m": "4.0m x 4.0m seamless fine honed sacred stone",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 55.73,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:09:22.043759+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_altar_a_fine_honed_aged_limestone_raw.png",
+      "sha256": "562c28b11bce551b8a4ab93e35b33f8a45c3e35b01d3392b7fe666f1d2738005",
+      "reference_images": [
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "reviews/cathedral_v9_1/ref_crops/flat_carved_swatch.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Fine-grained aged medieval limestone swatch): Use its authentic historic pale neutral limestone family, toned slightly older and more honed.\n- Image 2 (128px Knight sprite): Internal pixel-art cluster craftsmanship benchmark ONLY.\n\nCRITICAL COMPOSITION RULE: 100% FLAT UNIFORM EDGE-TO-EDGE 2D SEAMLESS STONE ALBEDO! ZERO 3D altar objects, ZERO painted 2D arches, ZERO bright new cream ceramic tiles!\n\nTASK — Candidate A: Fine Honed Aged Sacred Limestone Albedo for 3D Sculpted Hero Altar (4.0m x 4.0m seamless flat diffuse albedo).\nNoble centuries-old hand-honed natural medieval limestone belonging to the exact same quarry as the cathedral walls and piers. Muted aged ivory-grey and weathered stone-buff (#868076 to #A29B8F) with gentle centuries-old liturgical patina, whisper-fine pale sedimentary streaks, very sparse subtle wear, broad serene stone faces crafted in deliberate handcrafted HD-2D pixel clusters. Evenly lit flat unlit orthographic diffuse albedo.\nSTRICTLY FORBIDDEN: No bright new white marble, no cream bathroom tile grid, no orange/gold patina wash, no painted fake relief arches, no dark grid lines.",
+      "rejection_reason": null
+    },
+    "v9_1_steps_b_worn_choir_limestone": {
+      "slot": 10,
+      "call_number": 11,
+      "category": "altar_and_steps",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Centuries-Worn Historic Choir Dais Step Limestone",
+      "construction_method": "Heavy cut medieval limestone step blocks showing centuries of ceremonial foot wear, darkened dust near edges, softly burnished neutral stone centers",
+      "scale_m": "4.0m x 4.0m seamless heavy dressed step stone",
+      "aspect_ratio": "1:1",
+      "requested_size": "1024x1024",
+      "actual_resolution": [
+        1024,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 65.87,
+      "estimated_cost_usd": 0.08,
+      "generated_utc": "2026-12-09T13:10:30.582191+00:00",
+      "raw_output_path": "assets/environment/cathedral_v9_1/raw_masters/v9_1_steps_b_worn_choir_limestone_raw.png",
+      "sha256": "17c5f3b31924fdb1fd54d833cc7f632e4b8251ff139c7d768cc48069f1e8c5b2",
+      "reference_images": [
+        "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "reviews/cathedral_v9_1/ref_crops/flat_salisbury_floor.png",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Centuries-worn cathedral limestone swatch): Use its aged neutral-warm stone patina and soft foot-worn character.\n- Image 2 (128px Knight sprite): Internal pixel-art cluster craftsmanship benchmark ONLY.\n\nCRITICAL COMPOSITION RULE: 100% FLAT ORTHOGRAPHIC 2D SEAMLESS STONE ALBEDO! ZERO perspective stairs, ZERO bright clean cream porcelain tiles, ZERO small square tile grid!\n\nTASK — Candidate B: Centuries-Worn Historic Choir Dais Step Limestone Albedo (4.0m x 4.0m seamless flat diffuse albedo).\nHeavy dressed medieval limestone for the 5-step sanctuary dais bridging our worn nave flagstones and fine-honed altar within ONE coherent geological limestone family. Large solemn wide cut-stone slabs in weathered warm-ash grey and aged stone-taupe (#726E66 to #8E887D), gentle foot-burnished smooth centers, faint mineral dust aging, sparse tiny edge chips, very restrained shallow joints between wide horizontal blocks (2-3 wide courses across 4m, NOT small bathroom tiles!). Handcrafted HD-2D pixel-art clusters, completely flat evenly lit unlit diffuse albedo.\nSTRICTLY FORBIDDEN: No bright new white/cream ceramic steps, no small square tile grid, no glossy marble, no heavy black outlines, no perspective.",
+      "rejection_reason": null
+    },
+    "v9_1_concept_a_sacred_limestone_monumentality": {
+      "slot": 11,
+      "call_number": 12,
+      "category": "concept_correction",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Fixed-Layout HD-2D Concept Correction A — Sacred Limestone Monumentality",
+      "construction_method": "100% locked historical V7.1 CAM_B architectural layout upgraded with authentic European High Gothic limestone piers, worn flagstones, monochrome sculpted capitals, and real stained-glass light",
+      "scale_m": "Full widescreen gameplay camera CAM_B_V7_1_FINAL composition",
+      "aspect_ratio": "16:9",
+      "requested_size": "1536x1024",
+      "actual_resolution": [
+        1536,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 52.85,
+      "estimated_cost_usd": 0.12,
+      "generated_utc": "2026-12-09T13:11:25.825160+00:00",
+      "raw_output_path": "reviews/cathedral_v9_1/concepts/v9_1_concept_a_sacred_limestone_monumentality.png",
+      "sha256": "2e540e84b104d4270d6c84fb29c145ef1d6d0a30874f37af723d0789c5866514",
+      "reference_images": [
+        "reviews/cathedral_v8/runtime/e1_1_art_lab/01_cam_b_v7_1_original_pure_albedo.png",
+        "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_02_chartres_cathedral.jpg",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (EXACT LOCKED CATHEDRAL GAMEPLAY LAYOUT): IMMUTABLE ARCHITECTURAL STRUCTURE ANCHOR! Preserve the EXACT camera perspective, exact massive central Sun-Eye stained-glass window size/position, exact left & right narrative stained-glass lancets, exact open vaulted double side-aisle traceried lancets on left and right, exact clustered pillar positions, exact 5-step altar dais, exact Hero Altar & bronze Armillary Sphere position, and exact open combat arena with flush Sun-Eye floor medallion.\n- Image 2 (Chartres Cathedral real interior): Authentic High Gothic pale-to-warm dressed limestone materiality, compound clustered piers, pure monochrome carved stone capitals, and monumental depth.\n- Image 3 (128px dark fantasy Knight sprite): Internal handcrafted pixel-art visual benchmark.\n\nCONCEPT A — SACRED LIMESTONE MONUMENTALITY:\nTransform the supplied fixed-layout cathedral gameplay screenshot (Image 1) into a masterfully art-directed premium HD-2D dark fantasy environment, inspired by historic European Gothic cathedrals (Chartres, Notre-Dame, Salisbury) and the handcrafted pixel-art craftsmanship of Octopath Traveler II.\nPreserve the exact architectural layout, camera perspective, window locations, window dimensions, altar position, armillary sphere position, pillar positions, open side-aisle lancet openings and combat arena boundaries.\nUpgrade the pillars into continuous dressed medieval limestone compound Gothic piers with monochrome sculpted stone foliate capitals, slender engaged shafts, and authentic horizontal drum joints (ZERO brick tiles, ZERO gold paint on stone capitals!).\nUpgrade the floor into authentic centuries-old weathered limestone flagstone paving with large varied stone slabs, restrained joints, subtle worn central sheen, aged honed limestone dais steps, and a calm weathered carved stone Sun-Eye medallion.\nUpgrade the walls into monumental pale-to-warm neutral grey dressed ashlar limestone bathed in solemn cool cathedral twilight, rich patterned stained-glass light projected accurately across the floor from the three apse lancets, restrained diagonal golden clerestory sun shafts, and warm localized altar candlelight.\nMaintain a clean unobstructed combat arena. Deliberate handcrafted HD-2D pixel clusters, crisp architectural silhouettes, sophisticated restrained color script.\nSTRICTLY FORBIDDEN: No ceramic-covered columns, no modern tiles, no hotel lobby aesthetics, no golden furniture-like capitals, no redesigned or shrunk windows, no closed-off side aisles, no camera changes, no excessive fog, no wooden pews blocking the combat arena.",
+      "rejection_reason": null
+    },
+    "v9_1_concept_b_decayed_liturgical_beauty": {
+      "slot": 12,
+      "call_number": 13,
+      "category": "concept_correction",
+      "status": "OK",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "endpoint": "https://api.apiyi.com/v1/images/edits",
+      "material_type": "Fixed-Layout HD-2D Concept Correction B — Decayed Liturgical Beauty",
+      "construction_method": "100% locked historical V7.1 CAM_B architectural layout with centuries-abandoned weathering, moisture-driven restrained moss along plinths/wall bases, cool dusk vs warm candle chiaroscuro",
+      "scale_m": "Full widescreen gameplay camera CAM_B_V7_1_FINAL composition",
+      "aspect_ratio": "16:9",
+      "requested_size": "1536x1024",
+      "actual_resolution": [
+        1536,
+        1024
+      ],
+      "orig_format": "PNG",
+      "http_status": 200,
+      "elapsed_sec": 57.94,
+      "estimated_cost_usd": 0.12,
+      "generated_utc": "2026-12-09T13:12:26.088991+00:00",
+      "raw_output_path": "reviews/cathedral_v9_1/concepts/v9_1_concept_b_decayed_liturgical_beauty.png",
+      "sha256": "cabcc67f7ca826541a7669bb33cf6345091e9c7c96686b9e8fbbefc75e9d66d7",
+      "reference_images": [
+        "reviews/cathedral_v8/runtime/e1_1_art_lab/01_cam_b_v7_1_original_pure_albedo.png",
+        "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_06_salisbury_cathedral.jpg",
+        "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+      ],
+      "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (EXACT LOCKED CATHEDRAL GAMEPLAY LAYOUT): IMMUTABLE ARCHITECTURAL STRUCTURE ANCHOR! Preserve 100% of the exact camera perspective, towering central Sun-Eye stained-glass window, flanking narrative lancets, open side-aisle traceried lancets on both sides, compound pillar positions, 5-step dais, Hero Altar, bronze Armillary Sphere, and open combat arena.\n- Image 2 (Salisbury Cathedral real interior): Authentic pale dressed limestone paired with dark Purbeck-limestone slender engaged shafts, soaring Gothic verticality, and centuries-old atmospheric gravitas.\n- Image 3 (128px dark fantasy Knight sprite): Internal handcrafted pixel-art benchmark.\n\nCONCEPT B — DECAYED LITURGICAL BEAUTY:\nTransform the supplied fixed-layout cathedral gameplay screenshot (Image 1) into a masterfully art-directed premium HD-2D dark fantasy Boss sanctuary abandoned for centuries, combining real historical medieval cathedral stone decay with Octopath Traveler II-grade pixel craftsmanship.\nPreserve 100% of the exact architectural layout, window dimensions, open side aisles, altar/armillary coordinates, pillar locations, and camera framing.\nRender the compound piers in centuries-weathered continuous dressed limestone paired with slender dark Purbeck-limestone engaged shafts, pure monochrome carved stone capitals (NO gold paint), and localized moisture darkening plus subtle velvety olive-green moss strictly hugging damp plinth bases and lower apse corners (leaving the central combat arena and altar 100% clean!).\nRender the floor in authentic centuries-worn medieval limestone flagstones with subtle mineral deposits, rounded worn edges, aged weathered dais steps, and crisp colorful stained-glass pattern light cast onto the worn flagstones.\nCreate deeply poetic sacred decay: cool twilight ambient blue-slate in the vaulted upper heights and outer side aisles contrasted with restrained warm candlepools near the aged altar and a crisp golden shaft piercing through the upper right clerestory.\nMaintain a crystal-clear unobstructed Boss combat arena with intentional pixel clusters and zero murky fog washout.\nSTRICTLY FORBIDDEN: No ceramic-tiled columns, no modern floor tiles, no gilded capitals, no shrunk windows, no deleted side aisles, no camera shifts, no cheesy horror skulls or blood splatter, no heavy fog hiding architecture, no pews.",
+      "rejection_reason": null
+    }
+  },
+  "updated_utc": "2026-12-09T13:12:26.088991+00:00",
+  "active_model": "gpt-image-2.6-sunburst",
+  "active_mode": "edits",
+  "model_selection_rationale": "Attempt #1 tested gemini-3-pro-image which returned APIyi HTTP 429 upstream_rate_limit ('当前分组上游负载已饱和'). Per V9.1 Section 13 authorization, switched to project-verified APIyi gpt-image-2.6-sunburst with reference-guided /v1/images/edits multipart (passing real Gothic cathedral photos + V9 negative crops + 128px Knight + V7.1 fixed layout), staying strictly within the 13-request total cap including the 1 logged 429 attempt.",
+  "call_history": [
+    {
+      "call_no": 2,
+      "id": "v9_1_col_shaft_a_dressed_limestone",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 60.39
+    },
+    {
+      "call_no": 3,
+      "id": "v9_1_col_shaft_b_weathered_shaft",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 59.82
+    },
+    {
+      "call_no": 4,
+      "id": "v9_1_floor_a_nave_worn_flagstones",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 53.1
+    },
+    {
+      "call_no": 5,
+      "id": "v9_1_floor_b_aisle_weathered_flags",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 53.14
+    },
+    {
+      "call_no": 6,
+      "id": "v9_1_wall_a_dressed_ashlar",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 50.41
+    },
+    {
+      "call_no": 7,
+      "id": "v9_1_wall_b_weathered_ashlar",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 61.06
+    },
+    {
+      "call_no": 8,
+      "id": "v9_1_carved_a_monochrome_sculpture_stone",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 58.1
+    },
+    {
+      "call_no": 9,
+      "id": "v9_1_carved_b_weathered_plinth_purbeck",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 59.45
+    },
+    {
+      "call_no": 10,
+      "id": "v9_1_altar_a_fine_honed_aged_limestone",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 55.73
+    },
+    {
+      "call_no": 11,
+      "id": "v9_1_steps_b_worn_choir_limestone",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 65.87
+    },
+    {
+      "call_no": 12,
+      "id": "v9_1_concept_a_sacred_limestone_monumentality",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 52.85
+    },
+    {
+      "call_no": 13,
+      "id": "v9_1_concept_b_decayed_liturgical_beauty",
+      "model": "gpt-image-2.6-sunburst",
+      "mode": "edits",
+      "status": "OK",
+      "http": 200,
+      "elapsed_sec": 57.94
+    }
+  ]
+}

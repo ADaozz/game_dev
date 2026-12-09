@@ -1,0 +1,464 @@
+{
+  "tiers": [
+    {
+      "tier": "tier1_knight_match",
+      "stone_px": 160,
+      "textures": {
+        "v6_wall_main": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 21,
+          "source": "v5_wall_A_v2_sedimentary_sunburst_raw.png"
+        },
+        "v6_wall_weathered": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 24,
+          "source": "v5_wall_cand_B_abbey_chiseled_sunburst_raw.png"
+        },
+        "v7_column_limestone": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 15,
+          "source": "v7_column_limestone_sunburst_raw.png"
+        },
+        "v7_carved_limestone": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 9,
+          "source": "v7_carved_limestone_sunburst_raw.png"
+        },
+        "v7_worn_stair_stone": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 15,
+          "source": "v7_worn_stair_stone_sunburst_raw.png"
+        },
+        "v7_hero_altar_stone": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 15,
+          "source": "v7_hero_altar_stone_sunburst_raw.png"
+        },
+        "v7_antique_oak": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 17,
+          "source": "v7_antique_oak_sunburst_raw.png"
+        },
+        "v6_floor_ceremonial": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 18,
+          "source": "v5_floor_B_v2_ceremonial_sunburst_raw.png"
+        },
+        "v6_floor_slate": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 15,
+          "source": "v5_floor_C_v2_slate_sunburst_raw.png"
+        },
+        "v6_floor_combat_calm": {
+          "size": [
+            160,
+            160
+          ],
+          "colors": 15,
+          "source": "v5_floor_C_v2_slate_sunburst_raw.png"
+        },
+        "v6_floor_medallion": {
+          "size": [
+            256,
+            256
+          ],
+          "colors": 25,
+          "source": "v6_sun_eye_floor_medallion_sunburst_raw.png"
+        },
+        "v7_antique_brass": {
+          "size": [
+            128,
+            128
+          ],
+          "colors": 21,
+          "source": "v7_antique_brass_albedo.png"
+        },
+        "v7_armillary_atlas": {
+          "size": [
+            256,
+            256
+          ],
+          "colors": 22,
+          "source": "v7_armillary_atlas_albedo.png"
+        },
+        "glass_center": {
+          "size": [
+            224,
+            448
+          ],
+          "colors": 34,
+          "source": "glass_center_albedo.png"
+        },
+        "glass_left": {
+          "size": [
+            144,
+            294
+          ],
+          "colors": 34,
+          "source": "glass_left_albedo.png"
+        },
+        "glass_right": {
+          "size": [
+            144,
+            294
+          ],
+          "colors": 34,
+          "source": "glass_right_albedo.png"
+        },
+        "sacred_banner": {
+          "size": [
+            84,
+            212
+          ],
+          "colors": 19,
+          "source": "sacred_banner_albedo.png"
+        },
+        "altar_cloth": {
+          "size": [
+            52,
+            98
+          ],
+          "colors": 17,
+          "source": "altar_cloth_albedo.png"
+        },
+        "v6_moss_01_clump_large": {
+          "size": [
+            110,
+            111
+          ],
+          "colors": 19,
+          "source": "v6_moss_01_clump_large_rgba.png"
+        },
+        "v6_moss_02_clump_medium": {
+          "size": [
+            93,
+            79
+          ],
+          "colors": 19,
+          "source": "v6_moss_02_clump_medium_rgba.png"
+        },
+        "v6_moss_03_wall_base": {
+          "size": [
+            111,
+            61
+          ],
+          "colors": 19,
+          "source": "v6_moss_03_wall_base_rgba.png"
+        },
+        "v6_moss_04_pier_plinth": {
+          "size": [
+            93,
+            89
+          ],
+          "colors": 19,
+          "source": "v6_moss_04_pier_plinth_rgba.png"
+        },
+        "v6_moss_05_seam_horiz": {
+          "size": [
+            93,
+            31
+          ],
+          "colors": 19,
+          "source": "v6_moss_05_seam_horiz_rgba.png"
+        },
+        "v6_moss_06_seam_corner": {
+          "size": [
+            93,
+            89
+          ],
+          "colors": 19,
+          "source": "v6_moss_06_seam_corner_rgba.png"
+        },
+        "v6_moss_07_vertical_sill": {
+          "size": [
+            74,
+            130
+          ],
+          "colors": 19,
+          "source": "v6_moss_07_vertical_sill_rgba.png"
+        },
+        "v6_moss_08_vertical_corner": {
+          "size": [
+            52,
+            130
+          ],
+          "colors": 19,
+          "source": "v6_moss_08_vertical_corner_rgba.png"
+        },
+        "ivy_px_a": {
+          "size": [
+            72,
+            174
+          ],
+          "colors": 5,
+          "source": "ivy_px_a.png"
+        },
+        "ivy_px_b": {
+          "size": [
+            72,
+            174
+          ],
+          "colors": 5,
+          "source": "ivy_px_b.png"
+        }
+      }
+    },
+    {
+      "tier": "tier2_bold_px",
+      "stone_px": 112,
+      "textures": {
+        "v6_wall_main": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 21,
+          "source": "v5_wall_A_v2_sedimentary_sunburst_raw.png"
+        },
+        "v6_wall_weathered": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 23,
+          "source": "v5_wall_cand_B_abbey_chiseled_sunburst_raw.png"
+        },
+        "v7_column_limestone": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 15,
+          "source": "v7_column_limestone_sunburst_raw.png"
+        },
+        "v7_carved_limestone": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 9,
+          "source": "v7_carved_limestone_sunburst_raw.png"
+        },
+        "v7_worn_stair_stone": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 15,
+          "source": "v7_worn_stair_stone_sunburst_raw.png"
+        },
+        "v7_hero_altar_stone": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 15,
+          "source": "v7_hero_altar_stone_sunburst_raw.png"
+        },
+        "v7_antique_oak": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 12,
+          "source": "v7_antique_oak_sunburst_raw.png"
+        },
+        "v6_floor_ceremonial": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 15,
+          "source": "v5_floor_B_v2_ceremonial_sunburst_raw.png"
+        },
+        "v6_floor_slate": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 15,
+          "source": "v5_floor_C_v2_slate_sunburst_raw.png"
+        },
+        "v6_floor_combat_calm": {
+          "size": [
+            112,
+            112
+          ],
+          "colors": 15,
+          "source": "v5_floor_C_v2_slate_sunburst_raw.png"
+        },
+        "v6_floor_medallion": {
+          "size": [
+            192,
+            192
+          ],
+          "colors": 23,
+          "source": "v6_sun_eye_floor_medallion_sunburst_raw.png"
+        },
+        "v7_antique_brass": {
+          "size": [
+            96,
+            96
+          ],
+          "colors": 20,
+          "source": "v7_antique_brass_albedo.png"
+        },
+        "v7_armillary_atlas": {
+          "size": [
+            192,
+            192
+          ],
+          "colors": 22,
+          "source": "v7_armillary_atlas_albedo.png"
+        },
+        "glass_center": {
+          "size": [
+            160,
+            320
+          ],
+          "colors": 33,
+          "source": "glass_center_albedo.png"
+        },
+        "glass_left": {
+          "size": [
+            104,
+            212
+          ],
+          "colors": 34,
+          "source": "glass_left_albedo.png"
+        },
+        "glass_right": {
+          "size": [
+            104,
+            212
+          ],
+          "colors": 34,
+          "source": "glass_right_albedo.png"
+        },
+        "sacred_banner": {
+          "size": [
+            64,
+            160
+          ],
+          "colors": 19,
+          "source": "sacred_banner_albedo.png"
+        },
+        "altar_cloth": {
+          "size": [
+            42,
+            78
+          ],
+          "colors": 16,
+          "source": "altar_cloth_albedo.png"
+        },
+        "v6_moss_01_clump_large": {
+          "size": [
+            80,
+            81
+          ],
+          "colors": 19,
+          "source": "v6_moss_01_clump_large_rgba.png"
+        },
+        "v6_moss_02_clump_medium": {
+          "size": [
+            67,
+            57
+          ],
+          "colors": 19,
+          "source": "v6_moss_02_clump_medium_rgba.png"
+        },
+        "v6_moss_03_wall_base": {
+          "size": [
+            81,
+            45
+          ],
+          "colors": 19,
+          "source": "v6_moss_03_wall_base_rgba.png"
+        },
+        "v6_moss_04_pier_plinth": {
+          "size": [
+            67,
+            65
+          ],
+          "colors": 19,
+          "source": "v6_moss_04_pier_plinth_rgba.png"
+        },
+        "v6_moss_05_seam_horiz": {
+          "size": [
+            67,
+            22
+          ],
+          "colors": 19,
+          "source": "v6_moss_05_seam_horiz_rgba.png"
+        },
+        "v6_moss_06_seam_corner": {
+          "size": [
+            67,
+            65
+          ],
+          "colors": 19,
+          "source": "v6_moss_06_seam_corner_rgba.png"
+        },
+        "v6_moss_07_vertical_sill": {
+          "size": [
+            54,
+            94
+          ],
+          "colors": 19,
+          "source": "v6_moss_07_vertical_sill_rgba.png"
+        },
+        "v6_moss_08_vertical_corner": {
+          "size": [
+            37,
+            94
+          ],
+          "colors": 19,
+          "source": "v6_moss_08_vertical_corner_rgba.png"
+        },
+        "ivy_px_a": {
+          "size": [
+            54,
+            130
+          ],
+          "colors": 5,
+          "source": "ivy_px_a.png"
+        },
+        "ivy_px_b": {
+          "size": [
+            54,
+            130
+          ],
+          "colors": 5,
+          "source": "ivy_px_b.png"
+        }
+      }
+    }
+  ]
+}

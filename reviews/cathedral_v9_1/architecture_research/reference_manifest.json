@@ -1,0 +1,1264 @@
+{
+  "schema_version": "cathedral_v9_1_architecture_reference_manifest_v1",
+  "generated_utc": "2026-12-09T12:18:58.330839+00:00",
+  "source_policy": "Wikimedia Commons open-licensed architectural photography for research & reference-guided study ONLY (never copied directly into textures).",
+  "total_images": 60,
+  "categories": {
+    "01_interiors": {
+      "target_count": 8,
+      "actual_count": 8,
+      "focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+      "contact_sheet": "reviews/cathedral_v9_1/architecture_research/contact_sheet_01_interiors.jpg",
+      "images": [
+        {
+          "id": "01_interiors_01",
+          "category": "01_interiors",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "SEARCH:Notre-Dame de Paris nave interior",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Cathedrale Notre-Dame de Paris nef nouvelles cloches.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACathedrale_Notre-Dame_de_Paris_nef_nouvelles_cloches.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cathedrale_Notre-Dame_de_Paris_nef_nouvelles_cloches.jpg/960px-Cathedrale_Notre-Dame_de_Paris_nef_nouvelles_cloches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Cathedrale_Notre-Dame_de_Paris_nef_nouvelles_cloches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Myrabella",
+          "license": "CC BY-SA 3.0",
+          "description": "The new bells of Notre Dame de Paris on public display in the nave in February 2013, before being hung in the towers of the cathedral.",
+          "downloaded_size": [
+            960,
+            833
+          ],
+          "sha256": "4d5d3033342efec9373189e5227eb309908237823c32b74b43b3429e488f4020",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_01_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "01_interiors_02",
+          "category": "01_interiors",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral nave",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Chartres Cathedral South Aisle View into Nave 2007 08 31.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_Cathedral_South_Aisle_View_into_Nave_2007_08_31.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Chartres_Cathedral_South_Aisle_View_into_Nave_2007_08_31.jpg/960px-Chartres_Cathedral_South_Aisle_View_into_Nave_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Chartres_Cathedral_South_Aisle_View_into_Nave_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Andreas F. Borchert",
+          "license": "CC BY-SA 4.0",
+          "description": "View into the nave from the south aisle of Chartres Cathedral.",
+          "downloaded_size": [
+            960,
+            640
+          ],
+          "sha256": "b45ea9f7e8eb9e571c943df4b3dd71f0dacd0765d075ea9f161d985a884e44cc",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_02_chartres_cathedral.jpg"
+        },
+        {
+          "id": "01_interiors_03",
+          "category": "01_interiors",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral nave",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Cleaned and restored Nave Chartres Cathedral.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACleaned_and_restored_Nave_Chartres_Cathedral.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cleaned_and_restored_Nave_Chartres_Cathedral.jpg/960px-Cleaned_and_restored_Nave_Chartres_Cathedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cleaned_and_restored_Nave_Chartres_Cathedral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Stephen Taber",
+          "license": "CC BY-SA 4.0",
+          "description": "The Nave of Chartres Cathedral, cleaned and painted, contrasts with the gallery, black with age and soot.",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "3a197131a10cb26970913bb8c6bc13d50c0e919da20e9023ae1778fe4ddb65d1",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_03_chartres_cathedral.jpg"
+        },
+        {
+          "id": "01_interiors_04",
+          "category": "01_interiors",
+          "monument": "Sainte-Chapelle",
+          "query_used": "SEARCH:Sainte-Chapelle Paris upper chapel",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Ceiling @ Chapelle Haute @ Sainte-Chapelle @ Paris (29435766164).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACeiling_%40_Chapelle_Haute_%40_Sainte-Chapelle_%40_Paris_%2829435766164%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ceiling_%40_Chapelle_Haute_%40_Sainte-Chapelle_%40_Paris_%2829435766164%29.jpg/960px-Ceiling_%40_Chapelle_Haute_%40_Sainte-Chapelle_%40_Paris_%2829435766164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ceiling_%40_Chapelle_Haute_%40_Sainte-Chapelle_%40_Paris_%2829435766164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Guilhem Vellut from Paris, France",
+          "license": "CC BY 2.0",
+          "description": "Ceiling @ Chapelle Haute @ Sainte-Chapelle @ Paris",
+          "downloaded_size": [
+            960,
+            1440
+          ],
+          "sha256": "821440ed6bb361507cf227708727da0106bcf519b7c75fb23669e26c85eb1cbe",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_04_sainte_chapelle.jpg"
+        },
+        {
+          "id": "01_interiors_05",
+          "category": "01_interiors",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Canterbury Cathedral nave",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Canterbury Cathedral Nave 1, Kent, UK - Diliff.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury_Cathedral_Nave_1%2C_Kent%2C_UK_-_Diliff.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Canterbury_Cathedral_Nave_1%2C_Kent%2C_UK_-_Diliff.jpg/960px-Canterbury_Cathedral_Nave_1%2C_Kent%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Canterbury_Cathedral_Nave_1%2C_Kent%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "description": "The nave of Canterbury Cathedral, viewed from the raised area of the rood screen separating the nave from the choir.",
+          "downloaded_size": [
+            960,
+            913
+          ],
+          "sha256": "62c5b4b6f6e66e11b8cb1074832aef54839935a7ca14ffe3dcdaa212992e2233",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_05_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "01_interiors_06",
+          "category": "01_interiors",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral nave",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Salisbury Cathedral Nave, Wiltshire, UK - Diliff.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral_Nave%2C_Wiltshire%2C_UK_-_Diliff.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Salisbury_Cathedral_Nave%2C_Wiltshire%2C_UK_-_Diliff.jpg/960px-Salisbury_Cathedral_Nave%2C_Wiltshire%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Salisbury_Cathedral_Nave%2C_Wiltshire%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "description": "The nave of Salisbury Cathedral in Wiltshire, England, looking east from the font.",
+          "downloaded_size": [
+            960,
+            1162
+          ],
+          "sha256": "ce2bc77d09edac0e202da182030ac90367a5243899381b9f73b646dce7aefb7c",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_06_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "01_interiors_07",
+          "category": "01_interiors",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris nave",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Paris Notre-Dame Vaults 01.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AParis_Notre-Dame_Vaults_01.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Paris_Notre-Dame_Vaults_01.JPG/960px-Paris_Notre-Dame_Vaults_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Paris_Notre-Dame_Vaults_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Uoaei1",
+          "license": "CC BY-SA 4.0",
+          "description": "Vaults in the nave of cathedral Notre-Dame de Paris, France. The pillars are slightly offset, so that the vaults are a bit skewed.",
+          "downloaded_size": [
+            960,
+            1506
+          ],
+          "sha256": "4651b4bcecf2dd9761c3e68b18ea29468b37426a7adfb73d4f815fc78f967d9b",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_07_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "01_interiors_08",
+          "category": "01_interiors",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral nave",
+          "architectural_focus": "Full Gothic cathedral interior proportions, nave elevation, spatial rhythm, verticality, lighting hierarchy",
+          "commons_title": "File:Salisbury Cathedral Choir, Wiltshire, UK - Diliff.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral_Choir%2C_Wiltshire%2C_UK_-_Diliff.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Salisbury_Cathedral_Choir%2C_Wiltshire%2C_UK_-_Diliff.jpg/960px-Salisbury_Cathedral_Choir%2C_Wiltshire%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Salisbury_Cathedral_Choir%2C_Wiltshire%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "description": "The view looking west from the choir towards the nave at Salisbury Cathedral.",
+          "downloaded_size": [
+            960,
+            855
+          ],
+          "sha256": "e6d327cce5a6f9320361e85ac5e3d4e732c84488da52d4f04b38d1ffd4bff47e",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/01_interiors/01_interiors_08_salisbury_cathedral.jpg"
+        }
+      ]
+    },
+    "02_column_shafts": {
+      "target_count": 10,
+      "actual_count": 10,
+      "focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+      "contact_sheet": "reviews/cathedral_v9_1/architecture_research/contact_sheet_02_column_shafts.jpg",
+      "images": [
+        {
+          "id": "02_column_shafts_01",
+          "category": "02_column_shafts",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris pillars",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Pilares de catedral de Notre Dame de París.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3APilares_de_catedral_de_Notre_Dame_de_Par%C3%ADs.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pilares_de_catedral_de_Notre_Dame_de_Par%C3%ADs.jpg/960px-Pilares_de_catedral_de_Notre_Dame_de_Par%C3%ADs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Pilares_de_catedral_de_Notre_Dame_de_Par%C3%ADs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Omar David Sandoval Sida",
+          "license": "CC BY-SA 4.0",
+          "description": "Pilares de catedral de Notre Dame de París",
+          "downloaded_size": [
+            960,
+            640
+          ],
+          "sha256": "2bf7e19a0d84584154b1adc204f4dd56b599ce97eaf2dc03ee57bfa3abe1d1ca",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_01_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "02_column_shafts_02",
+          "category": "02_column_shafts",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral pillars",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Salisbury Cathedral, bending detail.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral%2C_bending_detail.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Salisbury_Cathedral%2C_bending_detail.jpg/960px-Salisbury_Cathedral%2C_bending_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Salisbury_Cathedral%2C_bending_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Baward14",
+          "license": "CC BY-SA 3.0",
+          "description": "Bending pillars at the Salisbury Cathedral crossing",
+          "downloaded_size": [
+            960,
+            792
+          ],
+          "sha256": "0af55f794bab4c15591702406c7a421a9b199031218b43d77f8a4b6fc9cd9614",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_02_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_03",
+          "category": "02_column_shafts",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Category:Interior of Salisbury Cathedral",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:2010-08-02 Salisbury Cathedral interior 02.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A2010-08-02_Salisbury_Cathedral_interior_02.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2010-08-02_Salisbury_Cathedral_interior_02.jpg/960px-2010-08-02_Salisbury_Cathedral_interior_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2010-08-02_Salisbury_Cathedral_interior_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Szilas",
+          "license": "CC BY-SA 4.0",
+          "description": "A Canterbury katedrális belső részlete",
+          "downloaded_size": [
+            960,
+            1504
+          ],
+          "sha256": "8c1c7dc2d6182fcf43ad23f5a853cbc489f47cffa57c098a0c0535ca873be905",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_03_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_04",
+          "category": "02_column_shafts",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral pillar",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Chartres - Cathedral pillar 01.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_-_Cathedral_pillar_01.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Chartres_-_Cathedral_pillar_01.jpg/960px-Chartres_-_Cathedral_pillar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Chartres_-_Cathedral_pillar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Selbymay",
+          "license": "CC BY-SA 3.0",
+          "description": "Pilier de la Cathédrale de Chartres - Chartres, Eure-et-Loir (France)",
+          "downloaded_size": [
+            960,
+            1535
+          ],
+          "sha256": "ad1a60cfb9c431736c3e7099ba418c70e15cce1d3ac303f1ff5dd5cc9b804a8d",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_04_chartres_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_05",
+          "category": "02_column_shafts",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral column",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Chartres Cathedral North Porch Right Bay Left Jamb Left Column Base 2007 08 31.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Left_Column_Base_2007_08_31.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Left_Column_Base_2007_08_31.jpg/960px-Chartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Left_Column_Base_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Chartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Left_Column_Base_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Andreas F. Borchert",
+          "license": "CC BY-SA 4.0",
+          "description": "Chartres, France\n\n\nBase of the left column of the left jamb in the right bay of the north porch of Chartres Cathedral.",
+          "downloaded_size": [
+            960,
+            1440
+          ],
+          "sha256": "2bba094548988e0de7b84146027d8c2a7f6ba5e7062a63f528bb0f746a43758d",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_05_chartres_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_06",
+          "category": "02_column_shafts",
+          "monument": "Canterbury Cathedral",
+          "query_used": "SEARCH:Canterbury Cathedral aisle columns",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Gedney, St Mary Magdalene church (46472062735).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AGedney%2C_St_Mary_Magdalene_church_%2846472062735%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Gedney%2C_St_Mary_Magdalene_church_%2846472062735%29.jpg/960px-Gedney%2C_St_Mary_Magdalene_church_%2846472062735%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Gedney%2C_St_Mary_Magdalene_church_%2846472062735%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Jules &amp; Jenny from Lincoln, UK",
+          "license": "CC BY 2.0",
+          "description": "St Mary Magdalene church is commonly known as the \"Cathedral of the Fens\".\nThe church dates from the 13th century onwards, it was restored in 1891. The church has a tower, nave, aisles, south porch, chancel and north vestry.\nThe tower is of",
+          "downloaded_size": [
+            960,
+            578
+          ],
+          "sha256": "7f3e6af185096b3e1e556c42b8b1527d0ff70f8af48e84f584910b7f0a71420b",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_06_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_07",
+          "category": "02_column_shafts",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Canterbury Cathedral columns",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Canterbury Cathedral Choir 1, Kent, UK - Diliff.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Canterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg/960px-Canterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Canterbury_Cathedral_Choir_1%2C_Kent%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "description": "The choir of Canterbury Cathedral, facing the Trinity Chapel, in Kent, England.",
+          "downloaded_size": [
+            960,
+            688
+          ],
+          "sha256": "c9e07385ff9f6d6efbe2a689b4691a23313f8ad7c0a4669e611fc4360ce81918",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_07_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_08",
+          "category": "02_column_shafts",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral column",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Chartres Cathedral North Porch Right Bay Left Jamb Central Column Base 2007 08 31.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Central_Column_Base_2007_08_31.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Chartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Central_Column_Base_2007_08_31.jpg/960px-Chartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Central_Column_Base_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Chartres_Cathedral_North_Porch_Right_Bay_Left_Jamb_Central_Column_Base_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Andreas F. Borchert",
+          "license": "CC BY-SA 4.0",
+          "description": "Chartres, France\n\n\nBase of the central column of the left jamb of the right bay of the north porch of Chartres Cathedral.",
+          "downloaded_size": [
+            960,
+            1440
+          ],
+          "sha256": "b0ed5b89cec62439236084d0d45290e9019fd6aa5aec4a5da411e6cd53c630a2",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_08_chartres_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_09",
+          "category": "02_column_shafts",
+          "monument": "Chartres Cathedral",
+          "query_used": "Category:Nave of Cathédrale Notre-Dame de Chartres",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Chartres - Cathédrale (2012.03) 03.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_-_Cath%C3%A9drale_%282012.03%29_03.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Chartres_-_Cath%C3%A9drale_%282012.03%29_03.jpg/960px-Chartres_-_Cath%C3%A9drale_%282012.03%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Chartres_-_Cath%C3%A9drale_%282012.03%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "MMensler",
+          "license": "CC BY-SA 3.0",
+          "description": "Cathédrale Notre-Dame de Chartres.\nVoûte de la nef.",
+          "downloaded_size": [
+            960,
+            638
+          ],
+          "sha256": "de38044e1caafcfa05132697c8fc719cc4b2f430f44a40e4404e1e71eb5511ec",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_09_chartres_cathedral.jpg"
+        },
+        {
+          "id": "02_column_shafts_10",
+          "category": "02_column_shafts",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral Purbeck",
+          "architectural_focus": "Compound piers (pilier cantonne), monolithic/drummed dressed limestone cores, engaged shafts, horizontal joints",
+          "commons_title": "File:Salisbury Cathedral (St. Mary) (14851131624).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral_%28St._Mary%29_%2814851131624%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Salisbury_Cathedral_%28St._Mary%29_%2814851131624%29.jpg/960px-Salisbury_Cathedral_%28St._Mary%29_%2814851131624%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Salisbury_Cathedral_%28St._Mary%29_%2814851131624%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Hugh Llewelyn from Keynsham, UK",
+          "license": "CC BY-SA 2.0",
+          "description": "13th Century Early English column with clustered detached Purbeck black marble shafts at Salisbury Cathedral (St. Mary). Picture taken 28 July 2014.",
+          "downloaded_size": [
+            960,
+            1443
+          ],
+          "sha256": "d6cfcaa8c4aaa330dca31e6c3eb5e6dd3f91bc6f0ad56422b57ae3d0fbc1e222",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_10_salisbury_cathedral.jpg"
+        }
+      ]
+    },
+    "03_capitals_bases": {
+      "target_count": 8,
+      "actual_count": 8,
+      "focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+      "contact_sheet": "reviews/cathedral_v9_1/architecture_research/contact_sheet_03_capitals_bases.jpg",
+      "images": [
+        {
+          "id": "03_capitals_bases_01",
+          "category": "03_capitals_bases",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris chapiteau",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Kapiteel van een bundelpijler in de Notre-Dame te Parijs NOTRE DAME Chapiteau (titel op object), RP-F-00-4149.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AKapiteel_van_een_bundelpijler_in_de_Notre-Dame_te_Parijs_NOTRE_DAME_Chapiteau_%28titel_op_object%29%2C_RP-F-00-4149.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kapiteel_van_een_bundelpijler_in_de_Notre-Dame_te_Parijs_NOTRE_DAME_Chapiteau_%28titel_op_object%29%2C_RP-F-00-4149.jpg/960px-Kapiteel_van_een_bundelpijler_in_de_Notre-Dame_te_Parijs_NOTRE_DAME_Chapiteau_%28titel_op_object%29%2C_RP-F-00-4149.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Kapiteel_van_een_bundelpijler_in_de_Notre-Dame_te_Parijs_NOTRE_DAME_Chapiteau_%28titel_op_object%29%2C_RP-F-00-4149.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Rijksmuseum",
+          "license": "CC0",
+          "description": "IdentificatieTitel(s): Kapiteel van een bundelpijler in de Notre-Dame te Parijs. NOTRE DAME Chapiteau (titel op object)Objecttype: foto Objectnummer: RP-F-00-4149Opschriften / Merken: nummer, recto: ‘236.’opschrift, recto, handgeschreven: ‘",
+          "downloaded_size": [
+            960,
+            689
+          ],
+          "sha256": "090552ee53bdebe2fce4576afb51c7825931625946c89c3823282a094218bd3a",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_01_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "03_capitals_bases_02",
+          "category": "03_capitals_bases",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral chapiteau",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Kapiteel met bladmotief, kathedraal van Chartres T 265 Art Gothique - XIIIe siècle - Chapiteau, Cathedrale de Chartres. (titel op object), RP-F-00-283.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AKapiteel_met_bladmotief%2C_kathedraal_van_Chartres_T_265_Art_Gothique_-_XIIIe_si%C3%A8cle_-_Chapiteau%2C_Cathedrale_de_Chartres._%28titel_op_object%29%2C_RP-F-00-283.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Kapiteel_met_bladmotief%2C_kathedraal_van_Chartres_T_265_Art_Gothique_-_XIIIe_si%C3%A8cle_-_Chapiteau%2C_Cathedrale_de_Chartres._%28titel_op_object%29%2C_RP-F-00-283.jpg/960px-Kapiteel_met_bladmotief%2C_kathedraal_van_Chartres_T_265_Art_Gothique_-_XIIIe_si%C3%A8cle_-_Chapiteau%2C_Cathedrale_de_Chartres._%28titel_op_object%29%2C_RP-F-00-283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kapiteel_met_bladmotief%2C_kathedraal_van_Chartres_T_265_Art_Gothique_-_XIIIe_si%C3%A8cle_-_Chapiteau%2C_Cathedrale_de_Chartres._%28titel_op_object%29%2C_RP-F-00-283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Rijksmuseum",
+          "license": "CC0",
+          "description": "IdentificatieTitel(s): Kapiteel met bladmotief, kathedraal van Chartres. T 265 Art Gothique - XIIIe siècle - Chapiteau, Cathedrale de Chartres. (titel op object)Objecttype: foto Objectnummer: RP-F-00-283Opschriften / Merken: opschrift, rect",
+          "downloaded_size": [
+            960,
+            795
+          ],
+          "sha256": "8672f3db42c281a1ff248f5f0fd13b45cb0cf874f75da1137a3be8a3584f3119",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_02_chartres_cathedral.jpg"
+        },
+        {
+          "id": "03_capitals_bases_03",
+          "category": "03_capitals_bases",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral capital",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Chartres Cathedral; Life of Christ; capital decoration, west facade - Vanderbilt ACT - 00000052.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_Cathedral%3B_Life_of_Christ%3B_capital_decoration%2C_west_facade_-_Vanderbilt_ACT_-_00000052.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Chartres_Cathedral%3B_Life_of_Christ%3B_capital_decoration%2C_west_facade_-_Vanderbilt_ACT_-_00000052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Chartres_Cathedral%3B_Life_of_Christ%3B_capital_decoration%2C_west_facade_-_Vanderbilt_ACT_-_00000052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Anne C. Richardson, Jim Womack",
+          "license": "Public domain",
+          "description": "Chartres Cathedral; Life of Christ; capital decoration, west facade, artwork ACT ID: 26295",
+          "downloaded_size": [
+            900,
+            603
+          ],
+          "sha256": "52dbbe5236104a7b3d893c206813eee5be6664e345a4e70a57e4218941427222",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_03_chartres_cathedral.jpg"
+        },
+        {
+          "id": "03_capitals_bases_04",
+          "category": "03_capitals_bases",
+          "monument": "Canterbury Cathedral",
+          "query_used": "SEARCH:Canterbury Cathedral crypt capital",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Carved Capital in Canterbury Cathedral Crypt - geograph.org.uk - 7428342.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACarved_Capital_in_Canterbury_Cathedral_Crypt_-_geograph.org.uk_-_7428342.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Carved_Capital_in_Canterbury_Cathedral_Crypt_-_geograph.org.uk_-_7428342.jpg/960px-Carved_Capital_in_Canterbury_Cathedral_Crypt_-_geograph.org.uk_-_7428342.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Carved_Capital_in_Canterbury_Cathedral_Crypt_-_geograph.org.uk_-_7428342.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Phil Brandon Hunter",
+          "license": "CC BY-SA 2.0",
+          "description": "Carved Capital in Canterbury Cathedral Crypt",
+          "downloaded_size": [
+            960,
+            768
+          ],
+          "sha256": "c4c9d23e4293a0f3c52c22f7ddc64b0996d02623bfe6e7775ae0809e3b812466",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_04_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "03_capitals_bases_05",
+          "category": "03_capitals_bases",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral column",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Salisbury Cathedral Columns.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral_Columns.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Salisbury_Cathedral_Columns.jpg/960px-Salisbury_Cathedral_Columns.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Salisbury_Cathedral_Columns.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Rafa Esteve",
+          "license": "CC BY-SA 3.0",
+          "description": "The nave of Salisbury Cathedral",
+          "downloaded_size": [
+            960,
+            1440
+          ],
+          "sha256": "0c9937d1f1692e621da88841d6a7877d43e890a3814a999629652d73510568b7",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_05_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "03_capitals_bases_06",
+          "category": "03_capitals_bases",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris capital",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Notre-Dame de Paris capital 2.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ANotre-Dame_de_Paris_capital_2.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Notre-Dame_de_Paris_capital_2.jpg/960px-Notre-Dame_de_Paris_capital_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Notre-Dame_de_Paris_capital_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Renée Kools",
+          "license": "CC BY 4.0",
+          "description": "Capital of a pillar in the Notre-Dame de Paris",
+          "downloaded_size": [
+            960,
+            768
+          ],
+          "sha256": "1f05ab1c802dffff344b996cb40c02f57f0e6f56b04947b2bd4679252370aa26",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_06_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "03_capitals_bases_07",
+          "category": "03_capitals_bases",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "SEARCH:Notre-Dame de Paris chapiteau",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Cathédrale Notre-Dame. Croquis d'un chapiteau de la 2ème colonne - dessin - btv1b10303406q (1 of 2).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACath%C3%A9drale_Notre-Dame._Croquis_d%27un_chapiteau_de_la_2%C3%A8me_colonne_-_dessin_-_btv1b10303406q_%281_of_2%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cath%C3%A9drale_Notre-Dame._Croquis_d%27un_chapiteau_de_la_2%C3%A8me_colonne_-_dessin_-_btv1b10303406q_%281_of_2%29.jpg/960px-Cath%C3%A9drale_Notre-Dame._Croquis_d%27un_chapiteau_de_la_2%C3%A8me_colonne_-_dessin_-_btv1b10303406q_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Cath%C3%A9drale_Notre-Dame._Croquis_d%27un_chapiteau_de_la_2%C3%A8me_colonne_-_dessin_-_btv1b10303406q_%281_of_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Wikimedia Commons",
+          "license": "Public domain",
+          "description": "Sujet : Chapiteaux corinthiens\nParis (France) -- Arrondissement (04e)\nParis (France) -- Île de la Cité\nParis (France) -- Cathédrale Notre-Dame\nDécoration et ornement architecturaux\nComprend : [Cathédrale Notre-Dame. Croquis d'un chapiteau d",
+          "downloaded_size": [
+            960,
+            1246
+          ],
+          "sha256": "2959d44caac973556a8e1f0d5587117eec045b78039a41d8d9dc833d5bd7f902",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_07_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "03_capitals_bases_08",
+          "category": "03_capitals_bases",
+          "monument": "Chartres Cathedral",
+          "query_used": "SEARCH:Chartres Cathedral column base",
+          "architectural_focus": "Sculpted medieval limestone foliate capitals, crockets, abacus, stepped moulded plinths, attic water-holding bases",
+          "commons_title": "File:Chartres- Royal portal of the cathedral (SM stf47).png",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres-_Royal_portal_of_the_cathedral_%28SM_stf47%29.png",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chartres-_Royal_portal_of_the_cathedral_%28SM_stf47%29.png/960px-Chartres-_Royal_portal_of_the_cathedral_%28SM_stf47%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Chartres-_Royal_portal_of_the_cathedral_%28SM_stf47%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Édouard Baldus",
+          "license": "PDM-owner",
+          "description": "architecture · names of historical buildings, sites, streets, etc. (KATHEDRALE CHARTRES (Chartres)) · names of historical buildings, sites, streets, etc. (KATHEDRALE CHARTRES (Chartres), Königsportal) · 'Majestas Domini': Christ in mandorla",
+          "downloaded_size": [
+            960,
+            1247
+          ],
+          "sha256": "996d201250cb442bd29583768b0378127f997c1552e5d1c8c5aa4c75dfb8c043",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/03_capitals_bases/03_capitals_bases_08_chartres_cathedral.jpg"
+        }
+      ]
+    },
+    "04_wall_ashlar": {
+      "target_count": 8,
+      "actual_count": 8,
+      "focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+      "contact_sheet": "reviews/cathedral_v9_1/architecture_research/contact_sheet_04_wall_ashlar.jpg",
+      "images": [
+        {
+          "id": "04_wall_ashlar_01",
+          "category": "04_wall_ashlar",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris triforium",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:Triforium of Notre-Dame de Paris (10055402903).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ATriforium_of_Notre-Dame_de_Paris_%2810055402903%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Triforium_of_Notre-Dame_de_Paris_%2810055402903%29.jpg/960px-Triforium_of_Notre-Dame_de_Paris_%2810055402903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Triforium_of_Notre-Dame_de_Paris_%2810055402903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Michael Costa",
+          "license": "CC BY 2.0",
+          "description": "Paris Notre Dame en.wikipedia.org/wiki/Notre_Dame_de_Paris",
+          "downloaded_size": [
+            960,
+            640
+          ],
+          "sha256": "d30db1566f2cf16e068facd9edb00c8b928ac6c60f746991fa6fd6755345a958",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_01_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "04_wall_ashlar_02",
+          "category": "04_wall_ashlar",
+          "monument": "Salisbury Cathedral",
+          "query_used": "SEARCH:Salisbury Cathedral nave wall",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:001 Salisbury Cathedral nave.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A001_Salisbury_Cathedral_nave.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/001_Salisbury_Cathedral_nave.jpg/960px-001_Salisbury_Cathedral_nave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/001_Salisbury_Cathedral_nave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Richard Avery",
+          "license": "CC0",
+          "description": "This is part of a double light over the south west door in the nave that leads to the cloisters. It is a memorial window to John Charles Brown Angell who died  7th April, 1879 and to Sophia Patterson Angell who died 27th January 1874. The w",
+          "downloaded_size": [
+            960,
+            1250
+          ],
+          "sha256": "6fa7b7c4878df2cde14a678ccbb0ea10bdf38e9d5ae816bc600507557039e7fd",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_02_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "04_wall_ashlar_03",
+          "category": "04_wall_ashlar",
+          "monument": "Canterbury Cathedral",
+          "query_used": "SEARCH:Canterbury Cathedral crypt stone",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:St Alfege Greenwich (8117325185).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASt_Alfege_Greenwich_%288117325185%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/St_Alfege_Greenwich_%288117325185%29.jpg/960px-St_Alfege_Greenwich_%288117325185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/St_Alfege_Greenwich_%288117325185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Elliott Brown from Birmingham, United Kingdom",
+          "license": "CC BY 2.0",
+          "description": "Church in Greenwich Town Centre - St Alfege Greenwich.\nThe church is built on the traditonal site of the martyrdom of St Alfege, a Saxon Archbishop, taken as hostage in Canterbury and killed here in 1012.\nA church has been on this site sinc",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "bca617e876d506128525cdf043601c0ae2c4ed9c4a236b89c233b537cd6d1637",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_03_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "04_wall_ashlar_04",
+          "category": "04_wall_ashlar",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral triforium",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:Salisbury Cathedral from the Triforium Gallery.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral_from_the_Triforium_Gallery.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Salisbury_Cathedral_from_the_Triforium_Gallery.jpg/960px-Salisbury_Cathedral_from_the_Triforium_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Salisbury_Cathedral_from_the_Triforium_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "JackPeasePhotography",
+          "license": "CC BY 2.0",
+          "description": "This magnificent view of the entire Cathedral interior is taken from the West End Triforium Gallery, directly below the Great West Window. It is approximately 45ft above the Cathedral floor.\nTaken on the magnificent Tower Tour, a must for a",
+          "downloaded_size": [
+            960,
+            638
+          ],
+          "sha256": "a64ed9d2e5462001efea960d738774d3247a9ea2dcfce528d6db04decb97f320",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_04_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "04_wall_ashlar_05",
+          "category": "04_wall_ashlar",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral triforium",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:Triforium Chartres.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ATriforium_Chartres.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Triforium_Chartres.jpg/960px-Triforium_Chartres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Triforium_Chartres.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "BT from German Wikipedia",
+          "license": "Public domain",
+          "description": "Three tiers wall structure of Chartres Cathedral\nArcade\nTriforium\nClerestorey (with 2 windows united by a small round Rossete window)",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "cd4fbc508a6ea53ed65ff1eb361c95b111d912052d6ffbe5ec7adea25157de86",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_05_chartres_cathedral.jpg"
+        },
+        {
+          "id": "04_wall_ashlar_06",
+          "category": "04_wall_ashlar",
+          "monument": "Chartres Cathedral",
+          "query_used": "Category:Ambulatory of Cathédrale Notre-Dame de Chartres",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:Chartres cathedral 2863.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_cathedral_2863.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Chartres_cathedral_2863.jpg/960px-Chartres_cathedral_2863.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Chartres_cathedral_2863.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Rama",
+          "license": "Public domain",
+          "description": "Chartres Cathedral",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "6f74b81ef5aeccdd115f714046d86dd6b8ba2d7dd90495825830ca0fa48b66a4",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_06_chartres_cathedral.jpg"
+        },
+        {
+          "id": "04_wall_ashlar_07",
+          "category": "04_wall_ashlar",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris triforium",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:Madonna and Child dit Notre-Dame de Paris Dec 2024 (6).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AMadonna_and_Child_dit_Notre-Dame_de_Paris_Dec_2024_%286%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Madonna_and_Child_dit_Notre-Dame_de_Paris_Dec_2024_%286%29.jpg/960px-Madonna_and_Child_dit_Notre-Dame_de_Paris_Dec_2024_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Madonna_and_Child_dit_Notre-Dame_de_Paris_Dec_2024_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Ibex73",
+          "license": "CC BY 4.0",
+          "description": "Madonna and Child dit Notre-Dame de Paris",
+          "downloaded_size": [
+            960,
+            640
+          ],
+          "sha256": "a887ecce5691d6a713a4f4d52fb17e36bb027ac7410d40e803e03ef7afc9d259",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_07_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "04_wall_ashlar_08",
+          "category": "04_wall_ashlar",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Canterbury Cathedral crypt",
+          "architectural_focus": "Dressed medieval ashlar limestone courses, varied block lengths, narrow shallow lime-mortar joints, quiet stone planes",
+          "commons_title": "File:Canterbury Cathedral Trinity Chapel Stained Glass, Kent, UK - Diliff.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury_Cathedral_Trinity_Chapel_Stained_Glass%2C_Kent%2C_UK_-_Diliff.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Canterbury_Cathedral_Trinity_Chapel_Stained_Glass%2C_Kent%2C_UK_-_Diliff.jpg/960px-Canterbury_Cathedral_Trinity_Chapel_Stained_Glass%2C_Kent%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Canterbury_Cathedral_Trinity_Chapel_Stained_Glass%2C_Kent%2C_UK_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "description": "The stained glass of the southern side of Trinity Chapel in Canterbury Cathedral, Kent, England. These windows are known as the 'miracle windows', and depict the healing miracles that are said to have taken place at the tomb of St Thomas Be",
+          "downloaded_size": [
+            960,
+            1218
+          ],
+          "sha256": "7a5809536e5bbbdedb01a49aca9f3f459ed5aaf7b77b226725f40c2b06576d9f",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/04_wall_ashlar/04_wall_ashlar_08_canterbury_cathedral.jpg"
+        }
+      ]
+    },
+    "05_floor_flagstones": {
+      "target_count": 10,
+      "actual_count": 10,
+      "focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+      "contact_sheet": "reviews/cathedral_v9_1/architecture_research/contact_sheet_05_floor_flagstones.jpg",
+      "images": [
+        {
+          "id": "05_floor_flagstones_01",
+          "category": "05_floor_flagstones",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral floor",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Salisbury Cathedral- floor memorial - geograph.org.uk - 1904030.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral-_floor_memorial_-_geograph.org.uk_-_1904030.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Salisbury_Cathedral-_floor_memorial_-_geograph.org.uk_-_1904030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Salisbury_Cathedral-_floor_memorial_-_geograph.org.uk_-_1904030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Basher Eyre",
+          "license": "CC BY-SA 2.0",
+          "description": "Salisbury Cathedral- floor memorial",
+          "downloaded_size": [
+            640,
+            480
+          ],
+          "sha256": "516e94ffbaee6a92caff47ce6a073f162788d9161831da203f555f3496d19528",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/05_floor_flagstones/05_floor_flagstones_01_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_02",
+          "category": "05_floor_flagstones",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral labyrinth",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Labyrinth at Chartres Cathedral.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ALabyrinth_at_Chartres_Cathedral.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Labyrinth_at_Chartres_Cathedral.JPG/960px-Labyrinth_at_Chartres_Cathedral.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Labyrinth_at_Chartres_Cathedral.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Wikimedia Commons contributor",
+          "license": "CC BY-SA 3.0",
+          "description": "",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "ef89b762e1c8bee3a3e2b958a94ed3654a3ee375e8eb3f6c4ccca37057c1f902",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/05_floor_flagstones/05_floor_flagstones_02_chartres_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_03",
+          "category": "05_floor_flagstones",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Canterbury Cathedral floor",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Floor Canterbury Cathedral (4903840903).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AFloor_Canterbury_Cathedral_%284903840903%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Floor_Canterbury_Cathedral_%284903840903%29.jpg/960px-Floor_Canterbury_Cathedral_%284903840903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Floor_Canterbury_Cathedral_%284903840903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Tony Hisgett from Birmingham, UK",
+          "license": "CC BY 2.0",
+          "description": "Floor Canterbury Cathedral",
+          "downloaded_size": [
+            960,
+            406
+          ],
+          "sha256": "f6ee58919f3aea1e72da5d85958d339bcd2f4becf8b2961d1947c9226ce37a8e",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/05_floor_flagstones/05_floor_flagstones_03_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_04",
+          "category": "05_floor_flagstones",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Category:Floors in Canterbury Cathedral",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Interior of Canterbury Cathedral JC 06.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AInterior_of_Canterbury_Cathedral_JC_06.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Interior_of_Canterbury_Cathedral_JC_06.JPG/960px-Interior_of_Canterbury_Cathedral_JC_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Interior_of_Canterbury_Cathedral_JC_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Jonathan Cardy",
+          "license": "CC BY-SA 3.0",
+          "description": "Interior of Canterbury Cathedral",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "e52e538f4a15470cb7eb6817a4e4f3a5611c53a2a0df3d917868e494666783f5",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/05_floor_flagstones/05_floor_flagstones_04_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_05",
+          "category": "05_floor_flagstones",
+          "monument": "Salisbury Cathedral",
+          "query_used": "SEARCH:Salisbury Cathedral cloister",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Catedral de Salisbury, Salisbury, Inglaterra, 2014-08-12, DD 49.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACatedral_de_Salisbury%2C_Salisbury%2C_Inglaterra%2C_2014-08-12%2C_DD_49.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Catedral_de_Salisbury%2C_Salisbury%2C_Inglaterra%2C_2014-08-12%2C_DD_49.JPG/960px-Catedral_de_Salisbury%2C_Salisbury%2C_Inglaterra%2C_2014-08-12%2C_DD_49.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Catedral_de_Salisbury%2C_Salisbury%2C_Inglaterra%2C_2014-08-12%2C_DD_49.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "description": "View of the spire and cloister of the Salisbury Cathedral, located in the city of Salisbury, Wiltshire, England. The temple, an Anglican cathedral, is one of the leading examples of Early English architecture and was consecrated in 1258. It",
+          "downloaded_size": [
+            960,
+            1489
+          ],
+          "sha256": "188fb6f88024ba3ccb1fe8bbee68d1df0bf08098c5ad52a92e322fb72dfd8dbe",
+          "local_path": "reviews\\cathedral_v9_1\\architecture_research\\05_floor_flagstones\\05_floor_flagstones_05_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_06",
+          "category": "05_floor_flagstones",
+          "monument": "Canterbury Cathedral",
+          "query_used": "SEARCH:Canterbury Cathedral aisle",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Canterbury, Canterbury cathedral 26.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury%2C_Canterbury_cathedral_26.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Canterbury%2C_Canterbury_cathedral_26.JPG/960px-Canterbury%2C_Canterbury_cathedral_26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Canterbury%2C_Canterbury_cathedral_26.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Mattana",
+          "license": "CC BY-SA 3.0",
+          "description": "Canterbury Cathedral, Canterbury, England.  Effigy of Thomas Neville (d.1615), Dean of Canterbury Cathedral and of his brother Alexander Neville, (d.1614), south choir aisle, Canterbury Cathedral.",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "ed974586d7cad8a69d4f50d6b6558deccd2ae9dfa6ad3d1af6652a879a78873a",
+          "local_path": "reviews\\cathedral_v9_1\\architecture_research\\05_floor_flagstones\\05_floor_flagstones_06_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_07",
+          "category": "05_floor_flagstones",
+          "monument": "Chartres Cathedral",
+          "query_used": "SEARCH:Chartres labyrinth",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:AmienCathedralLabyrinth.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AAmienCathedralLabyrinth.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/AmienCathedralLabyrinth.JPG/960px-AmienCathedralLabyrinth.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/AmienCathedralLabyrinth.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Wi1234",
+          "license": "CC BY-SA 3.0",
+          "description": "Amiens Cathedral, France, Labyrinth",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "f9656b3033f6b4784484c8d4681b188f2d6299b7c9393855b2ab2c149aeba327",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/05_floor_flagstones/05_floor_flagstones_07_chartres_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_08",
+          "category": "05_floor_flagstones",
+          "monument": "Chartres Cathedral",
+          "query_used": "SEARCH:stone floor cathedral",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Completion of Portsmouth Cathedral stone, 30 Nov 1994.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACompletion_of_Portsmouth_Cathedral_stone%2C_30_Nov_1994.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Completion_of_Portsmouth_Cathedral_stone%2C_30_Nov_1994.jpg/960px-Completion_of_Portsmouth_Cathedral_stone%2C_30_Nov_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Completion_of_Portsmouth_Cathedral_stone%2C_30_Nov_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Simon Burchell",
+          "license": "CC BY-SA 4.0",
+          "description": "Cathedral Church of St Thomas of Canterbury, Portsmouth, Hampshire, England. 12th century and later, Grade I listed.",
+          "downloaded_size": [
+            960,
+            1280
+          ],
+          "sha256": "97fc8db9bc90504b1ceb1ef70ddee4ff7224c7267bc187c090d5d52eba1126ef",
+          "local_path": "reviews\\cathedral_v9_1\\architecture_research\\05_floor_flagstones\\05_floor_flagstones_08_chartres_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_09",
+          "category": "05_floor_flagstones",
+          "monument": "Canterbury Cathedral",
+          "query_used": "SEARCH:cathedral ledger stone floor",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Detail of the floor-2.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ADetail_of_the_floor-2.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Detail_of_the_floor-2.jpg/960px-Detail_of_the_floor-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Detail_of_the_floor-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Szilas",
+          "license": "Public domain",
+          "description": "Detail of the floor in St. John's Co-Cathedral in Valletta, Malta",
+          "downloaded_size": [
+            960,
+            1116
+          ],
+          "sha256": "d6cc0d83639922a7d98693270622159217209b4b5ddcf691f36bdb0507ccdd21",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/05_floor_flagstones/05_floor_flagstones_09_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "05_floor_flagstones_10",
+          "category": "05_floor_flagstones",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral labyrinth",
+          "architectural_focus": "Centuries-worn limestone flagstones, staggered rectangular slabs, ledger stones, pilgrim wear, aisle/nave paving",
+          "commons_title": "File:Chartres (Eure-et-Loir) - Cathédrale Notre-Dame - Le labyrinthe (47005276914).jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_%28Eure-et-Loir%29_-_Cath%C3%A9drale_Notre-Dame_-_Le_labyrinthe_%2847005276914%29.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Chartres_%28Eure-et-Loir%29_-_Cath%C3%A9drale_Notre-Dame_-_Le_labyrinthe_%2847005276914%29.jpg/960px-Chartres_%28Eure-et-Loir%29_-_Cath%C3%A9drale_Notre-Dame_-_Le_labyrinthe_%2847005276914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Chartres_%28Eure-et-Loir%29_-_Cath%C3%A9drale_Notre-Dame_-_Le_labyrinthe_%2847005276914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Patrick from Compiègne, France",
+          "license": "CC BY-SA 2.0",
+          "description": "Chartres (Eure-et-Loir) - Cathédrale Notre-Dame - Le labyrinthe\nLe labyrinthe de Chartres, œuvre du XIIe siècle, est une figure géométrique circulaire de 12,89 m de diamètre inscrite dans toute la largeur du pavage de la nef principale, ent",
+          "downloaded_size": [
+            960,
+            642
+          ],
+          "sha256": "0f70c85eef4d7b2ba352fe8ac937785761ee6e4343a388a42b7c68705c955bac",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/05_floor_flagstones/05_floor_flagstones_10_chartres_cathedral.jpg"
+        }
+      ]
+    },
+    "06_arches_ribs_tracery": {
+      "target_count": 8,
+      "actual_count": 8,
+      "focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+      "contact_sheet": "reviews/cathedral_v9_1/architecture_research/contact_sheet_06_arches_ribs_tracery.jpg",
+      "images": [
+        {
+          "id": "06_arches_ribs_tracery_01",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Salisbury Cathedral",
+          "query_used": "SEARCH:Salisbury Cathedral vault",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:Canterbury, Canterbury cathedral 07.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury%2C_Canterbury_cathedral_07.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Canterbury%2C_Canterbury_cathedral_07.JPG/960px-Canterbury%2C_Canterbury_cathedral_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Canterbury%2C_Canterbury_cathedral_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Mattana",
+          "license": "CC BY-SA 3.0",
+          "description": "Heraldic bosses on ceiling of South Porch (1422), Canterbury Cathedral. King Henry V and his chief magnates, including Archbishop of Canterbury Chichele.  Dating evidence concerning careers of persons represented by the heraldry suggests it",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "f966f9524a9422cbb1f6454e8ec6a18154d23d10fa1fe210b21e379e21bda122",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_01_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "06_arches_ribs_tracery_02",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Canterbury Cathedral vault",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:Canterbury, Canterbury cathedral 19.JPG",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury%2C_Canterbury_cathedral_19.JPG",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Canterbury%2C_Canterbury_cathedral_19.JPG/960px-Canterbury%2C_Canterbury_cathedral_19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Canterbury%2C_Canterbury_cathedral_19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Mattana",
+          "license": "CC BY-SA 3.0",
+          "description": "Canterbury Cathedral, \n\nCanterbury, England",
+          "downloaded_size": [
+            960,
+            720
+          ],
+          "sha256": "63bb37d8d8136c1eb24b6a941addee0beaf6f0882815bd582985cab953ab27f5",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_02_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "06_arches_ribs_tracery_03",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris vault",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:Cathédrale Notre-Dame de Paris - 15.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACath%C3%A9drale_Notre-Dame_de_Paris_-_15.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Cath%C3%A9drale_Notre-Dame_de_Paris_-_15.jpg/960px-Cath%C3%A9drale_Notre-Dame_de_Paris_-_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Cath%C3%A9drale_Notre-Dame_de_Paris_-_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Carlos Delgado",
+          "license": "CC BY-SA 3.0",
+          "description": "Gothic rib vault in the cathedral of Notre-Dame de Paris, France.",
+          "downloaded_size": [
+            960,
+            756
+          ],
+          "sha256": "0d515877f80e5a723b18e3c82bd8635bc9c8e0990850e64aa16c93da7626482f",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_03_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "06_arches_ribs_tracery_04",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Sainte-Chapelle",
+          "query_used": "SEARCH:Sainte-Chapelle Paris vault",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:2024 04 Sainte-Chapelle Paris 1617.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A2024_04_Sainte-Chapelle_Paris_1617.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2024_04_Sainte-Chapelle_Paris_1617.jpg/960px-2024_04_Sainte-Chapelle_Paris_1617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/2024_04_Sainte-Chapelle_Paris_1617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Mariordo",
+          "license": "CC BY-SA 4.0",
+          "description": "Stained glass windows and rib vaults at Sainte-Chapelle, Paris, France",
+          "downloaded_size": [
+            960,
+            1344
+          ],
+          "sha256": "f64af5f6fb7de1458248676b0c5c0ef577518374aa48b5c8c6d421f48d80b480",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_04_sainte_chapelle.jpg"
+        },
+        {
+          "id": "06_arches_ribs_tracery_05",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral vault",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:Chartres Cathedral Ambulatory Vault 2007 08 31.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_Cathedral_Ambulatory_Vault_2007_08_31.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Chartres_Cathedral_Ambulatory_Vault_2007_08_31.jpg/960px-Chartres_Cathedral_Ambulatory_Vault_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Chartres_Cathedral_Ambulatory_Vault_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Andreas F. Borchert",
+          "license": "CC BY-SA 4.0",
+          "description": "Vault at the ambulatory of Chartres Cathedral.",
+          "downloaded_size": [
+            960,
+            640
+          ],
+          "sha256": "6a90f1b49d04678459e538d8a4a11e70f9e88d9e6f43d1d76fbfa738b2a6b086",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_05_chartres_cathedral.jpg"
+        },
+        {
+          "id": "06_arches_ribs_tracery_06",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Salisbury Cathedral",
+          "query_used": "SEARCH:Salisbury Cathedral cloister arches",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:At Salisbury 2023 182.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AAt_Salisbury_2023_182.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/At_Salisbury_2023_182.jpg/960px-At_Salisbury_2023_182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/At_Salisbury_2023_182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Photograph by Mike Peel (www.mikepeel.net).",
+          "license": "CC BY-SA 4.0",
+          "description": "A Christmas arch in the cloister of Salisbury Cathedral, UK.",
+          "downloaded_size": [
+            960,
+            1280
+          ],
+          "sha256": "485ea2dfe3bd63e2bd398f1fe6257edf403f64b33af44a77fb772e801077ff5f",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_06_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "06_arches_ribs_tracery_07",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Canterbury Cathedral arches",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:Canterbury Cathedral, interior arches.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury_Cathedral%2C_interior_arches.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Canterbury_Cathedral%2C_interior_arches.jpg/960px-Canterbury_Cathedral%2C_interior_arches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Canterbury_Cathedral%2C_interior_arches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "ECetc Church Photos",
+          "license": "CC BY-SA 4.0",
+          "description": "Canterbury Cathedral, interior arches",
+          "downloaded_size": [
+            960,
+            960
+          ],
+          "sha256": "d3a9ae78d8dd9cbf0deb548ebe8ecfc9bf1348db7749a1d3ed7e0eb00601443f",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_07_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "06_arches_ribs_tracery_08",
+          "category": "06_arches_ribs_tracery",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral vault",
+          "architectural_focus": "Pointed Gothic archivolts, ribbed quadripartite vaults, chamfered ribs, stone mullions, bar tracery, oculi",
+          "commons_title": "File:Chartres Cathedral Ambulatory Vault 2 2007 08 31.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_Cathedral_Ambulatory_Vault_2_2007_08_31.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chartres_Cathedral_Ambulatory_Vault_2_2007_08_31.jpg/960px-Chartres_Cathedral_Ambulatory_Vault_2_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Chartres_Cathedral_Ambulatory_Vault_2_2007_08_31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Andreas F. Borchert",
+          "license": "CC BY-SA 4.0",
+          "description": "Vault at the southern side of the ambulatory in Chartres Cathedral.",
+          "downloaded_size": [
+            960,
+            640
+          ],
+          "sha256": "4b4f6a254f23cf289196c09f5673860eece2f8002d3c7c90f523d8680ae4bf35",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/06_arches_ribs_tracery/06_arches_ribs_tracery_08_chartres_cathedral.jpg"
+        }
+      ]
+    },
+    "07_stained_glass": {
+      "target_count": 8,
+      "actual_count": 8,
+      "focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+      "contact_sheet": "reviews/cathedral_v9_1/architecture_research/contact_sheet_07_stained_glass.jpg",
+      "images": [
+        {
+          "id": "07_stained_glass_01",
+          "category": "07_stained_glass",
+          "monument": "Sainte-Chapelle",
+          "query_used": "Sainte-Chapelle stained glass",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:Santa Capilla, París, Francia, 2022-11-01, DD 80-82 HDR.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASanta_Capilla%2C_Par%C3%ADs%2C_Francia%2C_2022-11-01%2C_DD_80-82_HDR.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Santa_Capilla%2C_Par%C3%ADs%2C_Francia%2C_2022-11-01%2C_DD_80-82_HDR.jpg/960px-Santa_Capilla%2C_Par%C3%ADs%2C_Francia%2C_2022-11-01%2C_DD_80-82_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Santa_Capilla%2C_Par%C3%ADs%2C_Francia%2C_2022-11-01%2C_DD_80-82_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "description": "Upper chapel of the Sainte-Chapelle, located in the medieval Palais de la Cité (residence of the Kings of France until the 14th century), Île de la Cité in the Seine, Paris, France. It was commissioned by King Louis IX and its construction ",
+          "downloaded_size": [
+            960,
+            640
+          ],
+          "sha256": "1eb350dba9ea54b4162c91e0dd365a002705a429fae03ea9f96fda9e6c117920",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_01_sainte_chapelle.jpg"
+        },
+        {
+          "id": "07_stained_glass_02",
+          "category": "07_stained_glass",
+          "monument": "Sainte-Chapelle",
+          "query_used": "SEARCH:Sainte-Chapelle Paris stained glass",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:2017-07-29 France, Paris DSC 2729 DxO.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3A2017-07-29_France%2C_Paris_DSC_2729_DxO.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2017-07-29_France%2C_Paris_DSC_2729_DxO.jpg/960px-2017-07-29_France%2C_Paris_DSC_2729_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2017-07-29_France%2C_Paris_DSC_2729_DxO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Laurens R. Krol",
+          "license": "CC BY 4.0",
+          "description": "Stained-glass window of Sainte-Chapelle, Paris, France",
+          "downloaded_size": [
+            960,
+            1446
+          ],
+          "sha256": "47684a713a09894e955445b5d1d8b35349059f5ddfe33b1dbce3943ddeb66dbc",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_02_sainte_chapelle.jpg"
+        },
+        {
+          "id": "07_stained_glass_03",
+          "category": "07_stained_glass",
+          "monument": "Canterbury Cathedral",
+          "query_used": "Canterbury Cathedral stained glass",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:Canterbury Cathedral - Stained Glass - geograph.org.uk - 6636014.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ACanterbury_Cathedral_-_Stained_Glass_-_geograph.org.uk_-_6636014.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Canterbury_Cathedral_-_Stained_Glass_-_geograph.org.uk_-_6636014.jpg/960px-Canterbury_Cathedral_-_Stained_Glass_-_geograph.org.uk_-_6636014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Canterbury_Cathedral_-_Stained_Glass_-_geograph.org.uk_-_6636014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Colin Smith",
+          "license": "CC BY-SA 2.0",
+          "description": "Canterbury Cathedral - Stained Glass",
+          "downloaded_size": [
+            960,
+            1280
+          ],
+          "sha256": "ec31ee0d113c57f4b12b55c9e4c8effc73080bf4ad21aedff465fbbced53d010",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_03_canterbury_cathedral.jpg"
+        },
+        {
+          "id": "07_stained_glass_04",
+          "category": "07_stained_glass",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral lancet",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:Chartres - cathédrale - rosace nord.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_-_cath%C3%A9drale_-_rosace_nord.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Chartres_-_cath%C3%A9drale_-_rosace_nord.jpg/960px-Chartres_-_cath%C3%A9drale_-_rosace_nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Chartres_-_cath%C3%A9drale_-_rosace_nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Eusebius",
+          "license": "Public domain",
+          "description": "Northern rose window of Chartres cathedral. The rose depicts the Glorification of the Virgin Mary, surrounded by angels, twelve kings of Juda (David, Solomon, Abijam, Jehoshaphat, Uzziah, Ahaz, Manasseh, Hezechiah, Jehoiakim, Jehoram, Asa e",
+          "downloaded_size": [
+            960,
+            1329
+          ],
+          "sha256": "59e7fb65a878d519420411364f15a7ee7b23c38e4c130105fe1c3b434ea59688",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_04_chartres_cathedral.jpg"
+        },
+        {
+          "id": "07_stained_glass_05",
+          "category": "07_stained_glass",
+          "monument": "Chartres Cathedral",
+          "query_used": "Chartres Cathedral stained glass",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:Chartres stained window complete - The life of Jesus - retouched final version MK 10.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AChartres_stained_window_complete_-_The_life_of_Jesus_-_retouched_final_version_MK_10.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Chartres_stained_window_complete_-_The_life_of_Jesus_-_retouched_final_version_MK_10.jpg/960px-Chartres_stained_window_complete_-_The_life_of_Jesus_-_retouched_final_version_MK_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Chartres_stained_window_complete_-_The_life_of_Jesus_-_retouched_final_version_MK_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Jean-Baptiste-Antoine Lassus / Eugène Emmanuel Amaury Duval",
+          "license": "Public domain",
+          "description": "Monographia of the cathedral of Chartres, Chrome lithography of the stained glass window: The life of Jesus, Paris, Imprimerie impériale, 1867 - Complete window, Original size 12605 x 30236 px. Retouched and combinded from 5 single sheets (",
+          "downloaded_size": [
+            960,
+            2303
+          ],
+          "sha256": "0882c79748be1ac4a42f8c9f947a23cf47121c2539d14fbf32210368d1bf11ba",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_05_chartres_cathedral.jpg"
+        },
+        {
+          "id": "07_stained_glass_06",
+          "category": "07_stained_glass",
+          "monument": "Notre-Dame de Paris",
+          "query_used": "Notre-Dame de Paris stained glass",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:Vitrail Notre-Dame de Paris 191208 04 Fuite en Egypte.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3AVitrail_Notre-Dame_de_Paris_191208_04_Fuite_en_Egypte.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vitrail_Notre-Dame_de_Paris_191208_04_Fuite_en_Egypte.jpg/960px-Vitrail_Notre-Dame_de_Paris_191208_04_Fuite_en_Egypte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Vitrail_Notre-Dame_de_Paris_191208_04_Fuite_en_Egypte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Vassil",
+          "license": "Public domain",
+          "description": "The Flight into Egypt. Stained glass in a choir chapel, Notre Dame de Paris cathedral, Paris, France.",
+          "downloaded_size": [
+            960,
+            745
+          ],
+          "sha256": "929eeaad10cc1ad52dee9567b3f52cfb8fbb2355e8cc0b1c5ac22c064d1a6a3b",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_06_notre_dame_de_paris.jpg"
+        },
+        {
+          "id": "07_stained_glass_07",
+          "category": "07_stained_glass",
+          "monument": "Salisbury Cathedral",
+          "query_used": "Salisbury Cathedral stained glass",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:Salisbury Cathedral- stained glass windows (1) - geograph.org.uk - 1900824.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASalisbury_Cathedral-_stained_glass_windows_%281%29_-_geograph.org.uk_-_1900824.jpg",
+          "download_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Salisbury_Cathedral-_stained_glass_windows_%281%29_-_geograph.org.uk_-_1900824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Salisbury_Cathedral-_stained_glass_windows_%281%29_-_geograph.org.uk_-_1900824.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Basher Eyre",
+          "license": "CC BY-SA 2.0",
+          "description": "Salisbury Cathedral- stained glass windows (1)",
+          "downloaded_size": [
+            640,
+            480
+          ],
+          "sha256": "fec8de8bd316b4ef00624c8ba1458678e7e806aa2675881f421fe0a790e88deb",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_07_salisbury_cathedral.jpg"
+        },
+        {
+          "id": "07_stained_glass_08",
+          "category": "07_stained_glass",
+          "monument": "Sainte-Chapelle",
+          "query_used": "Sainte-Chapelle stained glass",
+          "architectural_focus": "High Gothic lancets, deep stone window embrasures, mullions, lead cames, narrative stained glass, transmitted light",
+          "commons_title": "File:Small stained glass window from Sainte-Chapelle (Stoning). Paris.jpg",
+          "source_page_url": "https://commons.wikimedia.org/wiki/File%3ASmall_stained_glass_window_from_Sainte-Chapelle_%28Stoning%29._Paris.jpg",
+          "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Small_stained_glass_window_from_Sainte-Chapelle_%28Stoning%29._Paris.jpg/960px-Small_stained_glass_window_from_Sainte-Chapelle_%28Stoning%29._Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Small_stained_glass_window_from_Sainte-Chapelle_%28Stoning%29._Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "author": "Ввласенко",
+          "license": "CC BY 4.0",
+          "description": "Small stained glass window from Sainte-Chapelle (Stoning). Paris",
+          "downloaded_size": [
+            960,
+            929
+          ],
+          "sha256": "2a358461b7e7b9bb80eab6ab2ba8fa77184be9b30e10af1bc1a97b6f8f8631eb",
+          "local_path": "reviews/cathedral_v9_1/architecture_research/07_stained_glass/07_stained_glass_08_sainte_chapelle.jpg"
+        }
+      ]
+    }
+  }
+}

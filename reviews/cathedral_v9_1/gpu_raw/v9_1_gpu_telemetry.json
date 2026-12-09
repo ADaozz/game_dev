@@ -1,0 +1,41 @@
+{
+  "camera_lock": "CAM_B_V7_1_FINAL",
+  "moss_stats": {
+    "altar_coverage": 0.0,
+    "colony_count": 24,
+    "combat_center_coverage": 0.0,
+    "enabled": true,
+    "max_colony_width_m": 1.85,
+    "total_opaque_m2": 3.56
+  },
+  "perf": {
+    "v7_1_baseline": {
+      "avg_frame_ms": 7.1,
+      "draw_calls": 183,
+      "est_fps": 141.0,
+      "label": "V7.1 Baseline Mode C (Read-Only)",
+      "primitives": 300966,
+      "video_mem_mb": 534.7
+    },
+    "v9_1_mode_D": {
+      "avg_frame_ms": 13.06,
+      "draw_calls": 252,
+      "est_fps": 76.6,
+      "label": "V9.1 Mode D (Full Sanctuary)",
+      "primitives": 1025654,
+      "video_mem_mb": 445.1
+    }
+  },
+  "resolution": [
+    1600,
+    900
+  ],
+  "shimmer_metrics": {
+    "hf_grad_std_frames": [
+      19.968,
+      19.908,
+      19.803
+    ],
+    "hf_energy_cv_pct": 0.345
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "schema_version": "cathedral_v9_1_pixel_refinement_and_pbr_v1",
+  "generated_utc": "2026-12-09T13:16:59.860486+00:00",
+  "materials": [
+    {
+      "id": "v9_1_col_shaft_b_weathered_shaft",
+      "game_prefix": "v9_1_pier_dressed",
+      "role": "Primary continuous dressed limestone pier shaft (80%+ quiet stone)",
+      "tile_m": 4.0,
+      "has_joints": false,
+      "rough_range": [
+        0.76,
+        0.91
+      ],
+      "grid": {
+        "detected_pitch_px": 5,
+        "origin_xy": [
+          2,
+          0
+        ],
+        "boundary_ratio": 1.131,
+        "confidence": 0.155,
+        "grid_status": "fundamental_grid_recovered",
+        "recovered_size": [
+          204,
+          205
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 66,
+        "luma_before": 0.571,
+        "luma_after": 0.559,
+        "luma_gain_applied": 0.9894,
+        "seam_delta_before": 3.74,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 5.98
+      },
+      "sha256_raw": "a8a0327e56d0ca507e5c4ee7549df35218267da7a2708199cebe42be3875774a",
+      "sha256_refined": "1b1f07fe5be69ec2f74962de7eef2614407dbfcab6aa9dca5fca2117f25a7f4e",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_b_weathered_shaft_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_col_shaft_b_weathered_shaft_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_col_shaft_b_weathered_shaft_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_col_shaft_b_weathered_shaft_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_dressed_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_col_shaft_a_dressed_limestone",
+      "game_prefix": "v9_1_pier_cand_a_archived",
+      "role": "Archived Cand A (had baked 3D vertical fluting from Chartres full photo; documented in ART_REJECTION_ARCHIVE)",
+      "tile_m": 4.0,
+      "has_joints": false,
+      "rough_range": [
+        0.75,
+        0.9
+      ],
+      "grid": {
+        "detected_pitch_px": 4,
+        "origin_xy": [
+          0,
+          0
+        ],
+        "boundary_ratio": 1.216,
+        "confidence": 0.287,
+        "grid_status": "fundamental_grid_recovered",
+        "recovered_size": [
+          256,
+          256
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 726,
+        "luma_before": 0.5691,
+        "luma_after": 0.5725,
+        "luma_gain_applied": 1.0104,
+        "seam_delta_before": 4.5,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 3.75
+      },
+      "sha256_raw": "bfdf9a7745f5ab48e253fd55aab7f02ad1b05f531983f07cbe6108cb332cc791",
+      "sha256_refined": "1c70dc2c4b725a62ec90d364c837262446e2a7c0843e0b36eca5bb06a9bba505",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_col_shaft_a_dressed_limestone_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_col_shaft_a_dressed_limestone_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_col_shaft_a_dressed_limestone_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_col_shaft_a_dressed_limestone_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_pier_cand_a_archived_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_floor_a_nave_worn_flagstones",
+      "game_prefix": "v9_1_floor_nave",
+      "role": "Main nave centuries-worn medieval limestone flagstones (combat arena)",
+      "tile_m": 4.8,
+      "has_joints": true,
+      "rough_range": [
+        0.54,
+        0.8
+      ],
+      "grid": {
+        "detected_pitch_px": 8,
+        "origin_xy": [
+          0,
+          0
+        ],
+        "boundary_ratio": 1.23,
+        "confidence": 0.308,
+        "grid_status": "fundamental_grid_recovered",
+        "recovered_size": [
+          128,
+          128
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 706,
+        "luma_before": 0.5348,
+        "luma_after": 0.4837,
+        "luma_gain_applied": 0.9069,
+        "seam_delta_before": 20.7,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 13.04
+      },
+      "sha256_raw": "b32b64ec745f43cd12ed2d909f62ed15b50c67e4e64e453d5ec86da48a2e2215",
+      "sha256_refined": "b6e330317025a3df98f39ff81dc8f3c4d8ae0f0fb24c412ff6114afaeb43fda3",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_floor_a_nave_worn_flagstones_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_floor_a_nave_worn_flagstones_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_floor_a_nave_worn_flagstones_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_floor_a_nave_worn_flagstones_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_nave_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_floor_b_aisle_weathered_flags",
+      "game_prefix": "v9_1_floor_aisle",
+      "role": "Weathered side-aisle & historic ledger limestone flagstones",
+      "tile_m": 5.2,
+      "has_joints": true,
+      "rough_range": [
+        0.76,
+        0.93
+      ],
+      "grid": {
+        "detected_pitch_px": 4,
+        "origin_xy": [
+          1,
+          0
+        ],
+        "boundary_ratio": 1.055,
+        "confidence": 0.038,
+        "grid_status": "soft_authored_clusters_working_grid_4px",
+        "recovered_size": [
+          256,
+          256
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 2106,
+        "luma_before": 0.4597,
+        "luma_after": 0.4233,
+        "luma_gain_applied": 0.9245,
+        "seam_delta_before": 8.2,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 9.43
+      },
+      "sha256_raw": "f1e0cc51f16dea9aa99995b0f4b4307349655d227bf18851f5842d5569063a42",
+      "sha256_refined": "8c45b415aaf0cb56059ef7e50691d0f743a203e8ff8164ca4ac65c2ecc0d1600",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_floor_b_aisle_weathered_flags_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_floor_b_aisle_weathered_flags_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_floor_b_aisle_weathered_flags_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_floor_b_aisle_weathered_flags_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_floor_aisle_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_wall_a_dressed_ashlar",
+      "game_prefix": "v9_1_wall_ashlar",
+      "role": "Monumental dressed ashlar limestone sanctuary wall (zero blue paint!)",
+      "tile_m": 4.0,
+      "has_joints": true,
+      "rough_range": [
+        0.74,
+        0.93
+      ],
+      "grid": {
+        "detected_pitch_px": 4,
+        "origin_xy": [
+          3,
+          0
+        ],
+        "boundary_ratio": 1.042,
+        "confidence": 0.018,
+        "grid_status": "soft_authored_clusters_working_grid_4px",
+        "recovered_size": [
+          255,
+          256
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 1711,
+        "luma_before": 0.5997,
+        "luma_after": 0.5304,
+        "luma_gain_applied": 0.8921,
+        "seam_delta_before": 7.45,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 16.67
+      },
+      "sha256_raw": "54af82d541039c850d3909f01bd628160b15457efc7fcd7491dd750787670ce3",
+      "sha256_refined": "85790d2fcd777c1f91deb32471c47cf0da3f0130c01729c9acca894f56c79589",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_wall_a_dressed_ashlar_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_wall_a_dressed_ashlar_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_wall_a_dressed_ashlar_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_wall_a_dressed_ashlar_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_ashlar_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_wall_b_weathered_ashlar",
+      "game_prefix": "v9_1_wall_weathered",
+      "role": "Weathered lower-wall, pier plinth & outer-aisle ashlar limestone",
+      "tile_m": 4.0,
+      "has_joints": true,
+      "rough_range": [
+        0.78,
+        0.95
+      ],
+      "grid": {
+        "detected_pitch_px": 8,
+        "origin_xy": [
+          0,
+          4
+        ],
+        "boundary_ratio": 1.127,
+        "confidence": 0.149,
+        "grid_status": "fundamental_grid_recovered",
+        "recovered_size": [
+          128,
+          127
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 247,
+        "luma_before": 0.4584,
+        "luma_after": 0.4515,
+        "luma_gain_applied": 0.9925,
+        "seam_delta_before": 7.19,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 4.17
+      },
+      "sha256_raw": "d99457d00bc1c6b210b00d789021623ecd01b7c6f4ceb386abe5e33e0975b946",
+      "sha256_refined": "26dd34436cb3d94c89eca071208ec3ea1737f5dc5738ea1f6e500998893e2cd1",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_wall_b_weathered_ashlar_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_wall_b_weathered_ashlar_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_wall_b_weathered_ashlar_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_wall_b_weathered_ashlar_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_wall_weathered_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_carved_a_monochrome_sculpture_stone",
+      "game_prefix": "v9_1_carved_stone",
+      "role": "Pure monochrome fine-grained carved limestone for 3D capitals, arches, ribs & mullions",
+      "tile_m": 4.0,
+      "has_joints": false,
+      "rough_range": [
+        0.74,
+        0.89
+      ],
+      "grid": {
+        "detected_pitch_px": 4,
+        "origin_xy": [
+          1,
+          0
+        ],
+        "boundary_ratio": 1.101,
+        "confidence": 0.109,
+        "grid_status": "soft_authored_clusters_working_grid_4px",
+        "recovered_size": [
+          256,
+          256
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 6,
+        "luma_before": 0.6249,
+        "luma_after": 0.6019,
+        "luma_gain_applied": 0.9682,
+        "seam_delta_before": 2.77,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 5.1
+      },
+      "sha256_raw": "ba58832c3fc5b316a3d41a73ece1825547381f4b2853fee56286f3db8085db71",
+      "sha256_refined": "56578df00c46d32d8144414b38f7df1d9e0f7044ab7a41bd682bf077e4ec8a56",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_carved_a_monochrome_sculpture_stone_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_carved_a_monochrome_sculpture_stone_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_carved_a_monochrome_sculpture_stone_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_carved_a_monochrome_sculpture_stone_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_carved_stone_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_carved_b_weathered_plinth_purbeck",
+      "game_prefix": "v9_1_purbeck_dark",
+      "role": "Dark decorative Purbeck-style limestone for diagonal engaged shafts & floor framing strips",
+      "tile_m": 4.0,
+      "has_joints": false,
+      "rough_range": [
+        0.58,
+        0.78
+      ],
+      "grid": {
+        "detected_pitch_px": 4,
+        "origin_xy": [
+          0,
+          0
+        ],
+        "boundary_ratio": 1.559,
+        "confidence": 0.813,
+        "grid_status": "fundamental_grid_recovered",
+        "recovered_size": [
+          256,
+          256
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 10,
+        "luma_before": 0.291,
+        "luma_after": 0.3444,
+        "luma_gain_applied": 1.1857,
+        "seam_delta_before": 2.48,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 13.79
+      },
+      "sha256_raw": "4bfa4459a4c98a4e8e20801907cde40acb1ca802ba0d9ee55a6c520d9cfa24c0",
+      "sha256_refined": "f750f0fe3748d8f1a3353a7706541c8b2679fb8f26ec210a98f461f0d95b542a",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_carved_b_weathered_plinth_purbeck_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_carved_b_weathered_plinth_purbeck_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_carved_b_weathered_plinth_purbeck_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_carved_b_weathered_plinth_purbeck_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_purbeck_dark_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_altar_a_fine_honed_aged_limestone",
+      "game_prefix": "v9_1_altar_honed",
+      "role": "Fine honed aged sacred limestone for sculpted 3D Hero Altar",
+      "tile_m": 4.0,
+      "has_joints": false,
+      "rough_range": [
+        0.58,
+        0.79
+      ],
+      "grid": {
+        "detected_pitch_px": 8,
+        "origin_xy": [
+          1,
+          0
+        ],
+        "boundary_ratio": 1.131,
+        "confidence": 0.155,
+        "grid_status": "fundamental_grid_recovered",
+        "recovered_size": [
+          128,
+          128
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 0,
+        "luma_before": 0.5628,
+        "luma_after": 0.5712,
+        "luma_gain_applied": 1.0216,
+        "seam_delta_before": 2.29,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 4.35
+      },
+      "sha256_raw": "562c28b11bce551b8a4ab93e35b33f8a45c3e35b01d3392b7fe666f1d2738005",
+      "sha256_refined": "f9a0cf368f25b8893fe09800824d64fe082341ac777b1e6b626557c74c2e3a7f",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_altar_a_fine_honed_aged_limestone_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_altar_a_fine_honed_aged_limestone_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_altar_a_fine_honed_aged_limestone_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_altar_a_fine_honed_aged_limestone_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_altar_honed_albedo_96pxm.png"
+        }
+      }
+    },
+    {
+      "id": "v9_1_steps_b_worn_choir_limestone",
+      "game_prefix": "v9_1_steps_worn",
+      "role": "Centuries-worn historic choir dais step limestone (bridges nave flagstones to altar)",
+      "tile_m": 4.0,
+      "has_joints": true,
+      "rough_range": [
+        0.56,
+        0.82
+      ],
+      "grid": {
+        "detected_pitch_px": 4,
+        "origin_xy": [
+          1,
+          0
+        ],
+        "boundary_ratio": 1.039,
+        "confidence": 0.014,
+        "grid_status": "soft_authored_clusters_working_grid_4px",
+        "recovered_size": [
+          256,
+          256
+        ]
+      },
+      "refine": {
+        "orphans_cleaned_px": 435,
+        "luma_before": 0.5305,
+        "luma_after": 0.5113,
+        "luma_gain_applied": 0.9707,
+        "seam_delta_before": 4.51,
+        "seam_delta_after": 0.0,
+        "mean_pixel_delta_rgb": 5.86
+      },
+      "sha256_raw": "17c5f3b31924fdb1fd54d833cc7f632e4b8251ff139c7d768cc48069f1e8c5b2",
+      "sha256_refined": "b4bba0b1b61a99337df9a2f08641605c9b3d9eda6701d55d3619fa92f0b82200",
+      "paths": {
+        "raw": "assets/environment/cathedral_v9_1/raw_masters/v9_1_steps_b_worn_choir_limestone_raw.png",
+        "native_recovered": "assets/environment/cathedral_v9_1/native_recovered/v9_1_steps_b_worn_choir_limestone_native_recovered.png",
+        "refined_native": "assets/environment/cathedral_v9_1/refined_native/v9_1_steps_b_worn_choir_limestone_refined_native.png",
+        "game_albedo": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_albedo.png",
+        "height": "assets/environment/cathedral_v9_1/pbr_maps/v9_1_steps_b_worn_choir_limestone_height.png",
+        "normal": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_normal.png",
+        "ao": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_ao.png",
+        "roughness": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_roughness.png",
+        "densities": {
+          "32pxm": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_albedo_32pxm.png",
+          "48pxm": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_albedo_48pxm.png",
+          "64pxm": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_albedo_64pxm.png",
+          "96pxm": "game/assets/textures/cathedral_v9_1/v9_1_steps_worn_albedo_96pxm.png"
+        }
+      }
+    }
+  ]
+}

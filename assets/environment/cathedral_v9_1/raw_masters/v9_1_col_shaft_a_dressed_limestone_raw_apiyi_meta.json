@@ -1,0 +1,60 @@
+{
+  "provider": "APIYI",
+  "model": "gemini-3-pro-image",
+  "protocol": "gemini",
+  "endpoint": "https://api.apiyi.com/v1beta/models/gemini-3-pro-image:generateContent",
+  "task_id": "v9_1_col_shaft_a_dressed_limestone",
+  "status": "FAILED_HTTP_RETRY_EXHAUSTED",
+  "http_status": 429,
+  "attempts": 1,
+  "read_timeout_sec": 360,
+  "prompt": "REFERENCE INSTRUCTIONS:\n- Image 1 (Chartres Cathedral real compound pier): POSITIVE architectural & geological material reference. Study the continuous massive dressed limestone surface with NO brick grid.\n- Image 2 (Previous V9 pier closeup): NEGATIVE ERROR EXAMPLE TO FIX. Notice how Image 2 failed by wrapping rectangular wall-bricks/ceramic tiles with dark vertical joints onto a pillar. NEVER repeat that tiled grid!\n- Image 3 (128px dark fantasy Knight sprite): Internal pixel-art craftsmanship benchmark ONLY (transfer deliberate pixel-cluster intelligence and crisp stepped tonal control; do NOT copy the knight's black steel or crimson colors).\n\nTASK — Candidate A: Dressed Medieval Limestone Pier Shaft Albedo (4.0m x 4.0m seamless flat texture).\nA production-grade pixel-art albedo material for a massive medieval High Gothic cathedral pier, inspired by the dressed limestone surfaces of Chartres Cathedral and Notre-Dame de Paris. Continuous large-scale carved natural limestone, subtle sedimentary mineral variation, broad quiet stone surfaces (~80% calm low-frequency limestone planes), extremely restrained weathering, sparse historical fine chisel tooling traces, gentle cool-to-warm neutral grey and pale ash-buff hues (#8D8981 to #ABA59A). The material belongs to a massive load-bearing sculpted stone pier, NOT a masonry wall. Flat unlit orthographic diffuse albedo presentation, no baked directional illumination, no painted cylindrical shading, no perspective, no objects, seamless tileable surface sampling. Deliberate handcrafted pixel clusters and controlled mid-frequency stone details suitable for a premium Octopath Traveler II-grade HD-2D dark fantasy game.\nSTRICTLY FORBIDDEN: Absolutely no ceramic tiles, no brick pattern, no rectangular grid, no vertical mortar joints, no horizontal tile grid, no bathroom marble, no polished modern granite, no repetitive outlined stone blocks, no photographic noise, no pixelated camouflage, no text or borders.",
+  "prompt_sha256": "92167fb7e3563f8b3948309b6b5e4ba26d9abe0503d0df0b04aa5650b663b72c",
+  "reference_images": [
+    {
+      "path": "D:/GameDev/game_dev/reviews/cathedral_v9_1/architecture_research/02_column_shafts/02_column_shafts_04_chartres_cathedral.jpg",
+      "sha256": "ad1a60cfb9c431736c3e7099ba418c70e15cce1d3ac303f1ff5dd5cc9b804a8d",
+      "mime_type": "image/jpeg",
+      "format": "JPEG",
+      "resolution": [
+        960,
+        1535
+      ],
+      "size_bytes": 420642
+    },
+    {
+      "path": "D:/GameDev/game_dev/reviews/cathedral_v9_1/ref_crops/neg_tiled_pier.png",
+      "sha256": "e39859036363183bb57fa11936566179fb9bbb8be29810f86e29ee4daab76e8f",
+      "mime_type": "image/png",
+      "format": "PNG",
+      "resolution": [
+        400,
+        520
+      ],
+      "size_bytes": 92040
+    },
+    {
+      "path": "D:/GameDev/game_dev/assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png",
+      "sha256": "ffcf25cddba1f5eb8f611adca8ed8f5a608a0be495e75fe2f789bb03bf4e8cfa",
+      "mime_type": "image/png",
+      "format": "PNG",
+      "resolution": [
+        640,
+        640
+      ],
+      "size_bytes": 20820
+    }
+  ],
+  "elapsed_sec": 8.078,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-09T12:42:24.985731+00:00",
+  "requested_params": {
+    "aspect_ratio": "1:1",
+    "image_size": "2K",
+    "response_modalities": [
+      "IMAGE"
+    ]
+  },
+  "error": "{\"error\":{\"message\":\"当前分组上游负载已饱和，请稍后再试 (request id: 2026120912421850248204596e93ae3a4edAOc3)\",\"localized_message\":\"Unknown error\",\"type\":\"shell_api_error\",\"param\":\"\",\"code\":\"upstream_rate_limit\"}}"
+}

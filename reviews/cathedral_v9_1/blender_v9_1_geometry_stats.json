@@ -1,0 +1,50 @@
+{
+  "v9_1_pier_16seg.glb": {
+    "objects": 1,
+    "vertices": 7340,
+    "triangles": 13072,
+    "size_kb": 921
+  },
+  "v9_1_clustered_pier.glb": {
+    "objects": 1,
+    "vertices": 8508,
+    "triangles": 15072,
+    "size_kb": 1047
+  },
+  "v9_1_pier_32seg.glb": {
+    "objects": 1,
+    "vertices": 9804,
+    "triangles": 17264,
+    "size_kb": 1190
+  },
+  "v9_1_apse_and_arches.glb": {
+    "objects": 3,
+    "vertices": 94778,
+    "triangles": 185834,
+    "size_kb": 17190
+  },
+  "v9_1_ribbed_vault.glb": {
+    "objects": 1,
+    "vertices": 11847,
+    "triangles": 22380,
+    "size_kb": 2076
+  },
+  "v9_1_hero_altar.glb": {
+    "objects": 1,
+    "vertices": 4918,
+    "triangles": 9464,
+    "size_kb": 858
+  },
+  "v9_1_floor_method_a.glb": {
+    "objects": 1,
+    "vertices": 1020,
+    "triangles": 1862,
+    "size_kb": 209
+  },
+  "v9_1_floor_and_dais.glb": {
+    "objects": 1,
+    "vertices": 3780,
+    "triangles": 6894,
+    "size_kb": 728
+  }
+}

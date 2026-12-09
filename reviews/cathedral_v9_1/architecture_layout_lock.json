@@ -1,0 +1,2570 @@
+{
+  "schema_version": "cathedral_v9_1_architecture_layout_lock_v1",
+  "generated_utc": "2026-12-09T12:07:46.134241+00:00",
+  "baseline_authority": {
+    "primary_baseline": "V7.1 + V8 E1.1 Shared Architectural Geometry (build_cathedral_v6.py + build_cathedral_v7.py + build_cathedral_v7_1.py)",
+    "git_reference_commit": "bf053749f8d6128f12116fac0d9fd1c2b5f5f59f",
+    "prior_history_commit": "f4d6e82be1c872ce3157e59c5a3c9828acf71347",
+    "rejected_regression_version": "cathedral_v9_vertical_slice.glb (unauthorized layout shrinkage)"
+  },
+  "camera_lock": {
+    "name": "CAM_B_V7_1_FINAL",
+    "position_godot": [
+      0.0,
+      4.35,
+      30.2
+    ],
+    "target_godot": [
+      0.0,
+      5.65,
+      -3.5
+    ],
+    "fov_deg": 40.0,
+    "near": 0.25,
+    "far": 220.0,
+    "reference_resolution": [
+      1600,
+      900
+    ],
+    "rule": "ZERO_UNAUTHORIZED_CHANGE — never alter camera transform or FOV to compensate for geometry."
+  },
+  "combat_contract_lock": {
+    "combat_plane_z": 8.4,
+    "playable_x_bounds": [
+      -11.4,
+      11.4
+    ],
+    "hero_spawn_world": [
+      -4.4,
+      0.0,
+      8.4
+    ],
+    "boss_spawn_world": [
+      4.2,
+      0.0,
+      8.4
+    ],
+    "hero_height_m": 2.24,
+    "sun_eye_medallion_center_godot": [
+      0.0,
+      0.014,
+      8.8
+    ],
+    "sun_eye_medallion_size_m": [
+      8.8,
+      8.8
+    ],
+    "combat_plaza_x_bounds": [
+      -10.1,
+      10.1
+    ],
+    "combat_plaza_z_bounds": [
+      1.8,
+      15.6
+    ],
+    "sun_dir_normalized": [
+      -0.07,
+      -0.52,
+      0.851
+    ]
+  },
+  "apse_wall_lock": {
+    "apse_front_plane_z_godot": -14.2,
+    "apse_back_plane_z_godot": -16.7,
+    "apse_wall_thickness_m": 2.5,
+    "apse_top_y_m": 25.8,
+    "apse_x_span": [
+      -15.6,
+      15.6
+    ],
+    "engaged_apse_pier_xs": [
+      -5.9,
+      5.9
+    ],
+    "blind_arcade_dado_y_range": [
+      0.0,
+      3.6
+    ],
+    "overarching_hood_arch_heights_m": {
+      "center": 24.8,
+      "side": 22.4
+    },
+    "spandrel_carved_oculi": [
+      {
+        "x": -10.5,
+        "y": 18.05,
+        "z": -14.02,
+        "radius_m": 1.15
+      },
+      {
+        "x": 10.5,
+        "y": 18.05,
+        "z": -14.02,
+        "radius_m": 1.15
+      }
+    ]
+  },
+  "stained_glass_triptych_lock": {
+    "Glass_Center": {
+      "world_center_x": 0.0,
+      "world_width_m": 8.2,
+      "world_sill_y": 3.8,
+      "world_apex_y": 21.6,
+      "world_height_m": 17.8,
+      "world_plane_z": -16.44,
+      "aspect_h_over_w": 2.1707,
+      "opening_area_bbox_m2": 145.96,
+      "screen_bbox_px_1600x900": {
+        "x_min": 691.18,
+        "x_max": 908.82,
+        "y_min": 46.18,
+        "y_max": 512.3,
+        "width_px": 217.64,
+        "height_px": 466.12,
+        "screen_area_pct": 7.045
+      },
+      "glb_mesh_bbox": {
+        "faces": 2,
+        "area_m2": 151.558,
+        "bbox_min_godot": [
+          -4.1902,
+          3.74,
+          -16.44
+        ],
+        "bbox_max_godot": [
+          4.1902,
+          21.8248,
+          -16.44
+        ],
+        "size_godot": [
+          8.3804,
+          18.0848,
+          0.0
+        ]
+      },
+      "boss_hp_shatterable": true,
+      "hollow_exterior_behind_glass": true
+    },
+    "Glass_Left": {
+      "world_center_x": -10.5,
+      "world_width_m": 5.1,
+      "world_sill_y": 4.2,
+      "world_apex_y": 14.6,
+      "world_height_m": 10.4,
+      "world_plane_z": -16.44,
+      "aspect_h_over_w": 2.0392,
+      "opening_area_bbox_m2": 53.04,
+      "screen_bbox_px_1600x900": {
+        "x_min": 453.76,
+        "x_max": 590.87,
+        "y_min": 227.86,
+        "y_max": 501.68,
+        "width_px": 137.11,
+        "height_px": 273.82,
+        "screen_area_pct": 2.607
+      },
+      "glb_mesh_bbox": {
+        "faces": 2,
+        "area_m2": 55.074,
+        "bbox_min_godot": [
+          -13.1061,
+          4.14,
+          -16.44
+        ],
+        "bbox_max_godot": [
+          -7.8939,
+          14.7064,
+          -16.44
+        ],
+        "size_godot": [
+          5.2122,
+          10.5664,
+          0.0
+        ]
+      },
+      "boss_hp_shatterable": false,
+      "hollow_exterior_behind_glass": true
+    },
+    "Glass_Right": {
+      "world_center_x": 10.5,
+      "world_width_m": 5.1,
+      "world_sill_y": 4.2,
+      "world_apex_y": 14.6,
+      "world_height_m": 10.4,
+      "world_plane_z": -16.44,
+      "aspect_h_over_w": 2.0392,
+      "opening_area_bbox_m2": 53.04,
+      "screen_bbox_px_1600x900": {
+        "x_min": 1009.13,
+        "x_max": 1146.24,
+        "y_min": 227.86,
+        "y_max": 501.68,
+        "width_px": 137.11,
+        "height_px": 273.82,
+        "screen_area_pct": 2.607
+      },
+      "glb_mesh_bbox": {
+        "faces": 2,
+        "area_m2": 55.074,
+        "bbox_min_godot": [
+          7.8939,
+          4.14,
+          -16.44
+        ],
+        "bbox_max_godot": [
+          13.1061,
+          14.7064,
+          -16.44
+        ],
+        "size_godot": [
+          5.2122,
+          10.5664,
+          0.0
+        ]
+      },
+      "boss_hp_shatterable": false,
+      "hollow_exterior_behind_glass": true
+    }
+  },
+  "v9_unauthorized_window_regression": {
+    "Glass_Center_V9_REJECTED": {
+      "world_center_x": 0.0,
+      "world_width_m": 5.4,
+      "world_sill_y": 4.3,
+      "world_apex_y": 15.7,
+      "world_height_m": 11.4,
+      "world_plane_z": -13.92,
+      "aspect_h_over_w": 2.1111,
+      "opening_area_bbox_m2": 61.56,
+      "screen_bbox_px_1600x900": {
+        "x_min": 724.28,
+        "x_max": 875.72,
+        "y_min": 182.29,
+        "y_max": 499.1,
+        "width_px": 151.44,
+        "height_px": 316.81,
+        "screen_area_pct": 3.332
+      }
+    },
+    "Glass_Left_V9_REJECTED": {
+      "world_center_x": -10.2,
+      "world_width_m": 3.6,
+      "world_sill_y": 4.55,
+      "world_apex_y": 12.95,
+      "world_height_m": 8.4,
+      "world_plane_z": -13.92,
+      "aspect_h_over_w": 2.3333,
+      "opening_area_bbox_m2": 30.24,
+      "screen_bbox_px_1600x900": {
+        "x_min": 463.54,
+        "x_max": 566.19,
+        "y_min": 258.14,
+        "y_max": 492.08,
+        "width_px": 102.65,
+        "height_px": 233.94,
+        "screen_area_pct": 1.668
+      }
+    },
+    "Glass_Right_V9_REJECTED": {
+      "world_center_x": 10.2,
+      "world_width_m": 3.6,
+      "world_sill_y": 4.55,
+      "world_apex_y": 12.95,
+      "world_height_m": 8.4,
+      "world_plane_z": -13.92,
+      "aspect_h_over_w": 2.3333,
+      "opening_area_bbox_m2": 30.24,
+      "screen_bbox_px_1600x900": {
+        "x_min": 1033.81,
+        "x_max": 1136.46,
+        "y_min": 258.14,
+        "y_max": 492.08,
+        "width_px": 102.65,
+        "height_px": 233.94,
+        "screen_area_pct": 1.668
+      }
+    }
+  },
+  "side_aisle_and_ambulatory_openings_lock": {
+    "nave_pier_x": 15.2,
+    "aisle_mid_colonnade_x": 24.6,
+    "aisle_outer_wall_x": 34.2,
+    "ambulatory_back_wall_z_godot": -24.8,
+    "aisle_wall_height_m": 22.8,
+    "side_aisle_traceried_lancet_count_per_side": 7,
+    "back_ambulatory_traceried_lancet_count_per_side": 3,
+    "back_ambulatory_bay_xs": [
+      19.6,
+      27.4,
+      34.8
+    ],
+    "transverse_ambulatory_arch_xs": [
+      20.1,
+      29.4
+    ],
+    "secondary_grisaille_glass_z_ambulatory": -25.46,
+    "secondary_grisaille_glass_x_outer_aisle": 34.88,
+    "ruined_vault_sunshaft_bay": {
+      "side": "+X",
+      "bay_index": 1,
+      "z_span": [
+        -6.3,
+        1.2
+      ]
+    }
+  },
+  "pier_layout_lock": {
+    "nave_pier_x": 15.2,
+    "bay_zs_godot": [
+      -13.8,
+      -6.3,
+      1.2,
+      8.7,
+      16.2,
+      23.7,
+      31.2
+    ],
+    "total_nave_piers": 14,
+    "pier_envelope_from_v7_1_glb": [
+      3.12,
+      23.4064,
+      3.12
+    ],
+    "pier_bbox_min_local": [
+      -1.56,
+      0.0,
+      -1.56
+    ],
+    "pier_bbox_max_local": [
+      1.56,
+      23.4064,
+      1.56
+    ],
+    "shaft_z_range_m": [
+      2.26,
+      17.65
+    ],
+    "plinth_z_range_m": [
+      0.0,
+      2.26
+    ],
+    "capital_z_range_m": [
+      17.65,
+      19.65
+    ],
+    "abacus_and_springing_z_range_m": [
+      19.32,
+      23.38
+    ]
+  },
+  "dais_and_sanctuary_lock": {
+    "dais_back_z_godot": -6.2,
+    "dais_step_count": 5,
+    "dais_steps_godot": [
+      {
+        "step": 1,
+        "width_m": 23.4,
+        "front_z": 1.8,
+        "top_y": 0.2
+      },
+      {
+        "step": 2,
+        "width_m": 21.4,
+        "front_z": 1.16,
+        "top_y": 0.4
+      },
+      {
+        "step": 3,
+        "width_m": 19.4,
+        "front_z": 0.52,
+        "top_y": 0.6
+      },
+      {
+        "step": 4,
+        "width_m": 17.4,
+        "front_z": -0.12,
+        "top_y": 0.8
+      },
+      {
+        "step": 5,
+        "width_m": 15.4,
+        "front_z": -0.76,
+        "top_y": 1.0
+      }
+    ],
+    "hero_altar_transform_godot": {
+      "pos": [
+        0.0,
+        1.0,
+        -2.2
+      ],
+      "bbox_min": [
+        -3.61,
+        1.0,
+        -3.52
+      ],
+      "bbox_max": [
+        3.61,
+        2.97,
+        -0.844
+      ]
+    },
+    "armillary_transform_godot": {
+      "pos": [
+        0.0,
+        2.97,
+        -2.2
+      ],
+      "bbox_min": [
+        -1.96,
+        2.97,
+        -3.8952
+      ],
+      "bbox_max": [
+        1.96,
+        8.19,
+        -0.5048
+      ]
+    }
+  },
+  "historical_glb_measurements": {
+    "v6_apse_and_arches": {
+      "glb_path": "game/assets/models/cathedral_v6/v6_apse_and_arches.glb",
+      "file_size_bytes": 17262012,
+      "world_offset_godot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_min_godot": [
+        -38.89,
+        -0.04,
+        -26.45
+      ],
+      "bbox_max_godot": [
+        38.89,
+        47.0,
+        38.8844
+      ],
+      "size_godot": [
+        77.78,
+        47.04,
+        65.3344
+      ],
+      "objects": [
+        {
+          "name": "V6_ApseAndArches",
+          "vertices": 317686,
+          "triangles": 185834,
+          "bbox_min_godot": [
+            -38.89,
+            -0.04,
+            -26.45
+          ],
+          "bbox_max_godot": [
+            38.89,
+            47.0,
+            38.8844
+          ],
+          "size_godot": [
+            77.78,
+            47.04,
+            65.3344
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_Antique_Gold": {
+          "faces": 6336,
+          "area_m2": 23.377,
+          "bbox_min_godot": [
+            -25.1616,
+            9.592,
+            -15.6684
+          ],
+          "bbox_max_godot": [
+            25.1616,
+            23.422,
+            31.7475
+          ],
+          "size_godot": [
+            50.3231,
+            13.83,
+            47.4159
+          ]
+        },
+        "Mat_Carved_Stone": {
+          "faces": 148024,
+          "area_m2": 15365.848,
+          "bbox_min_godot": [
+            -38.89,
+            -0.04,
+            -26.45
+          ],
+          "bbox_max_godot": [
+            38.89,
+            43.2,
+            38.8844
+          ],
+          "size_godot": [
+            77.78,
+            43.24,
+            65.3344
+          ]
+        },
+        "Mat_Column_Stone": {
+          "faces": 13304,
+          "area_m2": 1839.765,
+          "bbox_min_godot": [
+            -25.2652,
+            1.1,
+            -15.6178
+          ],
+          "bbox_max_godot": [
+            25.2652,
+            17.8,
+            31.8652
+          ],
+          "size_godot": [
+            50.5304,
+            16.7,
+            47.483
+          ]
+        },
+        "Mat_Glass_Center": {
+          "faces": 2,
+          "area_m2": 151.558,
+          "bbox_min_godot": [
+            -4.1902,
+            3.74,
+            -16.44
+          ],
+          "bbox_max_godot": [
+            4.1902,
+            21.8248,
+            -16.44
+          ],
+          "size_godot": [
+            8.3804,
+            18.0848,
+            0.0
+          ]
+        },
+        "Mat_Glass_Left": {
+          "faces": 2,
+          "area_m2": 55.074,
+          "bbox_min_godot": [
+            -13.1061,
+            4.14,
+            -16.44
+          ],
+          "bbox_max_godot": [
+            -7.8939,
+            14.7064,
+            -16.44
+          ],
+          "size_godot": [
+            5.2122,
+            10.5664,
+            0.0
+          ]
+        },
+        "Mat_Glass_Right": {
+          "faces": 2,
+          "area_m2": 55.074,
+          "bbox_min_godot": [
+            7.8939,
+            4.14,
+            -16.44
+          ],
+          "bbox_max_godot": [
+            13.1061,
+            14.7064,
+            -16.44
+          ],
+          "size_godot": [
+            5.2122,
+            10.5664,
+            0.0
+          ]
+        },
+        "Mat_Wall_Main": {
+          "faces": 4068,
+          "area_m2": 3488.437,
+          "bbox_min_godot": [
+            -15.78,
+            0.0,
+            -16.73
+          ],
+          "bbox_max_godot": [
+            15.78,
+            47.0,
+            38.78
+          ],
+          "size_godot": [
+            31.56,
+            47.0,
+            55.51
+          ]
+        },
+        "Mat_Wall_Weathered": {
+          "faces": 11972,
+          "area_m2": 6882.703,
+          "bbox_min_godot": [
+            -38.4,
+            -0.04,
+            -26.0
+          ],
+          "bbox_max_godot": [
+            38.4,
+            31.008,
+            38.7
+          ],
+          "size_godot": [
+            76.8,
+            31.048,
+            64.7
+          ]
+        },
+        "Mat_Wrought_Iron": {
+          "faces": 2124,
+          "area_m2": 43.531,
+          "bbox_min_godot": [
+            -13.0767,
+            3.8,
+            -16.45
+          ],
+          "bbox_max_godot": [
+            13.0767,
+            21.487,
+            -16.29
+          ],
+          "size_godot": [
+            26.1535,
+            17.687,
+            0.16
+          ]
+        }
+      }
+    },
+    "v6_ribbed_vault": {
+      "glb_path": "game/assets/models/cathedral_v6/v6_ribbed_vault.glb",
+      "file_size_bytes": 2127420,
+      "world_offset_godot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_min_godot": [
+        -35.25,
+        18.859,
+        -25.9
+      ],
+      "bbox_max_godot": [
+        35.25,
+        36.1,
+        39.5
+      ],
+      "size_godot": [
+        70.5,
+        17.241,
+        65.4
+      ],
+      "objects": [
+        {
+          "name": "V6_RibbedVault",
+          "vertices": 41427,
+          "triangles": 22380,
+          "bbox_min_godot": [
+            -35.25,
+            18.859,
+            -25.9
+          ],
+          "bbox_max_godot": [
+            35.25,
+            36.1,
+            39.5
+          ],
+          "size_godot": [
+            70.5,
+            17.241,
+            65.4
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_Antique_Gold": {
+          "faces": 308,
+          "area_m2": 10.604,
+          "bbox_min_godot": [
+            -0.4914,
+            35.14,
+            -10.5414
+          ],
+          "bbox_max_godot": [
+            0.4914,
+            35.34,
+            35.4414
+          ],
+          "size_godot": [
+            0.9829,
+            0.2,
+            45.9829
+          ]
+        },
+        "Mat_Carved_Stone": {
+          "faces": 20012,
+          "area_m2": 4725.256,
+          "bbox_min_godot": [
+            -34.3894,
+            18.859,
+            -14.34
+          ],
+          "bbox_max_godot": [
+            34.3894,
+            35.88,
+            39.24
+          ],
+          "size_godot": [
+            68.7789,
+            17.021,
+            53.58
+          ]
+        },
+        "Mat_Wall_Main": {
+          "faces": 1140,
+          "area_m2": 4053.673,
+          "bbox_min_godot": [
+            -16.75,
+            21.1,
+            -16.675
+          ],
+          "bbox_max_godot": [
+            16.75,
+            36.1,
+            39.5
+          ],
+          "size_godot": [
+            33.5,
+            15.0,
+            56.175
+          ]
+        },
+        "Mat_Wall_Weathered": {
+          "faces": 920,
+          "area_m2": 3497.713,
+          "bbox_min_godot": [
+            -35.25,
+            19.2,
+            -25.9
+          ],
+          "bbox_max_godot": [
+            35.25,
+            23.4,
+            38.7
+          ],
+          "size_godot": [
+            70.5,
+            4.2,
+            64.6
+          ]
+        }
+      }
+    },
+    "v6_floor_and_dais": {
+      "glb_path": "game/assets/models/cathedral_v6/v6_floor_and_dais.glb",
+      "file_size_bytes": 213864,
+      "world_offset_godot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_min_godot": [
+        -44.0,
+        -0.64,
+        -32.0
+      ],
+      "bbox_max_godot": [
+        44.0,
+        1.006,
+        44.0
+      ],
+      "size_godot": [
+        88.0,
+        1.646,
+        76.0
+      ],
+      "objects": [
+        {
+          "name": "V6_FloorAndDais",
+          "vertices": 4060,
+          "triangles": 1862,
+          "bbox_min_godot": [
+            -44.0,
+            -0.64,
+            -32.0
+          ],
+          "bbox_max_godot": [
+            44.0,
+            1.006,
+            44.0
+          ],
+          "size_godot": [
+            88.0,
+            1.646,
+            76.0
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_Carved_Stone": {
+          "faces": 704,
+          "area_m2": 85.738,
+          "bbox_min_godot": [
+            -17.3798,
+            -0.0218,
+            15.3154
+          ],
+          "bbox_max_godot": [
+            17.3845,
+            0.6794,
+            16.686
+          ],
+          "size_godot": [
+            34.7642,
+            0.7012,
+            1.3706
+          ]
+        },
+        "Mat_Floor_Ceremonial": {
+          "faces": 220,
+          "area_m2": 1871.228,
+          "bbox_min_godot": [
+            -14.6,
+            -0.056,
+            -14.3
+          ],
+          "bbox_max_godot": [
+            14.6,
+            1.006,
+            33.5
+          ],
+          "size_godot": [
+            29.2,
+            1.062,
+            47.8
+          ]
+        },
+        "Mat_Floor_Combat": {
+          "faces": 44,
+          "area_m2": 569.062,
+          "bbox_min_godot": [
+            -10.1,
+            -0.055,
+            1.7
+          ],
+          "bbox_max_godot": [
+            10.1,
+            0.005,
+            15.7
+          ],
+          "size_godot": [
+            20.2,
+            0.06,
+            14.0
+          ]
+        },
+        "Mat_Floor_Medallion": {
+          "faces": 2,
+          "area_m2": 77.44,
+          "bbox_min_godot": [
+            -4.4,
+            0.014,
+            4.4
+          ],
+          "bbox_max_godot": [
+            4.4,
+            0.014,
+            13.2
+          ],
+          "size_godot": [
+            8.8,
+            0.0,
+            8.8
+          ]
+        },
+        "Mat_Floor_Slate": {
+          "faces": 452,
+          "area_m2": 13745.09,
+          "bbox_min_godot": [
+            -44.0,
+            -0.64,
+            -32.0
+          ],
+          "bbox_max_godot": [
+            44.0,
+            0.016,
+            44.0
+          ],
+          "size_godot": [
+            88.0,
+            0.656,
+            76.0
+          ]
+        },
+        "Mat_Step_Riser": {
+          "faces": 220,
+          "area_m2": 1355.461,
+          "bbox_min_godot": [
+            -11.67,
+            0.0,
+            -6.21
+          ],
+          "bbox_max_godot": [
+            11.67,
+            0.96,
+            1.75
+          ],
+          "size_godot": [
+            23.34,
+            0.96,
+            7.96
+          ]
+        },
+        "Mat_Step_Tread": {
+          "faces": 220,
+          "area_m2": 1350.627,
+          "bbox_min_godot": [
+            -11.72,
+            0.149,
+            -6.225
+          ],
+          "bbox_max_godot": [
+            11.72,
+            1.0,
+            1.825
+          ],
+          "size_godot": [
+            23.44,
+            0.851,
+            8.05
+          ]
+        }
+      }
+    },
+    "v7_1_clustered_pier": {
+      "glb_path": "game/assets/models/cathedral_v7_1/v7_1_clustered_pier.glb",
+      "file_size_bytes": 645480,
+      "world_offset_godot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_min_godot": [
+        -1.56,
+        0.0,
+        -1.56
+      ],
+      "bbox_max_godot": [
+        1.56,
+        23.4064,
+        1.56
+      ],
+      "size_godot": [
+        3.12,
+        23.4064,
+        3.12
+      ],
+      "objects": [
+        {
+          "name": "V7_1_ClusteredPier",
+          "vertices": 12472,
+          "triangles": 7200,
+          "bbox_min_godot": [
+            -1.56,
+            0.0,
+            -1.56
+          ],
+          "bbox_max_godot": [
+            1.56,
+            23.4064,
+            1.56
+          ],
+          "size_godot": [
+            3.12,
+            23.4064,
+            3.12
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_Antique_Gold": {
+          "faces": 640,
+          "area_m2": 4.599,
+          "bbox_min_godot": [
+            -1.5519,
+            17.775,
+            -1.5519
+          ],
+          "bbox_max_godot": [
+            1.5519,
+            19.345,
+            1.5519
+          ],
+          "size_godot": [
+            3.1038,
+            1.57,
+            3.1038
+          ]
+        },
+        "Mat_Carved_Stone": {
+          "faces": 4656,
+          "area_m2": 214.654,
+          "bbox_min_godot": [
+            -1.56,
+            0.0,
+            -1.56
+          ],
+          "bbox_max_godot": [
+            1.56,
+            23.4064,
+            1.56
+          ],
+          "size_godot": [
+            3.12,
+            23.4064,
+            3.12
+          ]
+        },
+        "Mat_Column_Stone": {
+          "faces": 1904,
+          "area_m2": 271.807,
+          "bbox_min_godot": [
+            -1.28,
+            0.54,
+            -1.28
+          ],
+          "bbox_max_godot": [
+            1.28,
+            17.65,
+            1.28
+          ],
+          "size_godot": [
+            2.56,
+            17.11,
+            2.56
+          ]
+        }
+      }
+    },
+    "v7_hero_altar": {
+      "glb_path": "game/assets/models/cathedral_v7/v7_hero_altar.glb",
+      "file_size_bytes": 879364,
+      "world_offset_godot": [
+        0.0,
+        1.0,
+        -2.2
+      ],
+      "bbox_min_godot": [
+        -3.61,
+        1.0,
+        -3.52
+      ],
+      "bbox_max_godot": [
+        3.61,
+        2.97,
+        -0.844
+      ],
+      "size_godot": [
+        7.22,
+        1.97,
+        2.676
+      ],
+      "objects": [
+        {
+          "name": "V7_HeroAltar",
+          "vertices": 16994,
+          "triangles": 9464,
+          "bbox_min_godot": [
+            -3.61,
+            1.0,
+            -3.52
+          ],
+          "bbox_max_godot": [
+            3.61,
+            2.97,
+            -0.844
+          ],
+          "size_godot": [
+            7.22,
+            1.97,
+            2.676
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_Altar_Cloth": {
+          "faces": 216,
+          "area_m2": 11.918,
+          "bbox_min_godot": [
+            -2.34,
+            1.32,
+            -3.52
+          ],
+          "bbox_max_godot": [
+            2.34,
+            2.9085,
+            -0.844
+          ],
+          "size_godot": [
+            4.68,
+            1.5885,
+            2.676
+          ]
+        },
+        "Mat_Antique_Gold": {
+          "faces": 2092,
+          "area_m2": 38.139,
+          "bbox_min_godot": [
+            -3.45,
+            1.2675,
+            -3.39
+          ],
+          "bbox_max_godot": [
+            3.45,
+            2.72,
+            -0.8525
+          ],
+          "size_godot": [
+            6.9,
+            1.4525,
+            2.5375
+          ]
+        },
+        "Mat_Carved_Stone": {
+          "faces": 44,
+          "area_m2": 37.19,
+          "bbox_min_godot": [
+            -3.07,
+            1.44,
+            -3.08
+          ],
+          "bbox_max_godot": [
+            3.07,
+            2.56,
+            -1.44
+          ],
+          "size_godot": [
+            6.14,
+            1.12,
+            1.64
+          ]
+        },
+        "Mat_Celestial_Orb": {
+          "faces": 48,
+          "area_m2": 0.11,
+          "bbox_min_godot": [
+            -0.11,
+            1.89,
+            -1.16
+          ],
+          "bbox_max_godot": [
+            0.11,
+            2.11,
+            -1.078
+          ],
+          "size_godot": [
+            0.22,
+            0.22,
+            0.082
+          ]
+        },
+        "Mat_Column_Stone": {
+          "faces": 256,
+          "area_m2": 2.269,
+          "bbox_min_godot": [
+            -2.972,
+            1.52,
+            -1.222
+          ],
+          "bbox_max_godot": [
+            2.972,
+            2.4,
+            -1.118
+          ],
+          "size_godot": [
+            5.944,
+            0.88,
+            0.104
+          ]
+        },
+        "Mat_Hero_Altar_Stone": {
+          "faces": 6808,
+          "area_m2": 212.013,
+          "bbox_min_godot": [
+            -3.61,
+            1.0,
+            -3.5
+          ],
+          "bbox_max_godot": [
+            3.61,
+            2.97,
+            -0.9
+          ],
+          "size_godot": [
+            7.22,
+            1.97,
+            2.6
+          ]
+        }
+      }
+    },
+    "v6_armillary_animated": {
+      "glb_path": "game/assets/models/cathedral_v6/v6_armillary_animated.glb",
+      "file_size_bytes": 731964,
+      "world_offset_godot": [
+        0.0,
+        2.97,
+        -2.2
+      ],
+      "bbox_min_godot": [
+        -1.96,
+        2.97,
+        -3.8952
+      ],
+      "bbox_max_godot": [
+        1.96,
+        8.19,
+        -0.5048
+      ],
+      "size_godot": [
+        3.92,
+        5.22,
+        3.3904
+      ],
+      "objects": [
+        {
+          "name": "Armillary_Pedestal",
+          "vertices": 1492,
+          "triangles": 816,
+          "bbox_min_godot": [
+            -1.7401,
+            2.97,
+            -3.22
+          ],
+          "bbox_max_godot": [
+            1.7401,
+            8.19,
+            -1.18
+          ],
+          "size_godot": [
+            3.4802,
+            5.22,
+            2.04
+          ]
+        },
+        {
+          "name": "Armillary_OuterRing",
+          "vertices": 7326,
+          "triangles": 3744,
+          "bbox_min_godot": [
+            -1.96,
+            3.75,
+            -3.8952
+          ],
+          "bbox_max_godot": [
+            1.96,
+            7.67,
+            -0.5048
+          ],
+          "size_godot": [
+            3.92,
+            3.92,
+            3.3904
+          ]
+        },
+        {
+          "name": "Armillary_InnerRing",
+          "vertices": 3888,
+          "triangles": 1952,
+          "bbox_min_godot": [
+            -1.2606,
+            4.2588,
+            -3.3223
+          ],
+          "bbox_max_godot": [
+            1.2606,
+            7.2357,
+            -1.0777
+          ],
+          "size_godot": [
+            2.5211,
+            2.9769,
+            2.2445
+          ]
+        },
+        {
+          "name": "Armillary_StarOrb",
+          "vertices": 1398,
+          "triangles": 1720,
+          "bbox_min_godot": [
+            -0.7495,
+            4.9605,
+            -2.9277
+          ],
+          "bbox_max_godot": [
+            0.7495,
+            6.4595,
+            -1.4723
+          ],
+          "size_godot": [
+            1.499,
+            1.499,
+            1.4555
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_Armillary_Atlas": {
+          "faces": 7280,
+          "area_m2": 54.241,
+          "bbox_min_godot": [
+            -1.96,
+            2.97,
+            -3.8952
+          ],
+          "bbox_max_godot": [
+            1.96,
+            8.19,
+            -0.5048
+          ],
+          "size_godot": [
+            3.92,
+            5.22,
+            3.3904
+          ]
+        },
+        "Mat_Celestial_Orb": {
+          "faces": 952,
+          "area_m2": 6.462,
+          "bbox_min_godot": [
+            -0.72,
+            4.99,
+            -2.92
+          ],
+          "bbox_max_godot": [
+            0.72,
+            6.43,
+            -1.48
+          ],
+          "size_godot": [
+            1.44,
+            1.44,
+            1.44
+          ]
+        }
+      }
+    },
+    "v6_distant_spires": {
+      "glb_path": "game/assets/models/cathedral_v6/v6_distant_spires.glb",
+      "file_size_bytes": 458416,
+      "world_offset_godot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_min_godot": [
+        -49.188,
+        -1.1,
+        -44.0361
+      ],
+      "bbox_max_godot": [
+        49.188,
+        32.2138,
+        29.0
+      ],
+      "size_godot": [
+        98.376,
+        33.3138,
+        73.0361
+      ],
+      "objects": [
+        {
+          "name": "V6_DistantSpires",
+          "vertices": 8876,
+          "triangles": 5160,
+          "bbox_min_godot": [
+            -49.188,
+            -1.1,
+            -44.0361
+          ],
+          "bbox_max_godot": [
+            49.188,
+            32.2138,
+            29.0
+          ],
+          "size_godot": [
+            98.376,
+            33.3138,
+            73.0361
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_Distant_Spire": {
+          "faces": 5160,
+          "area_m2": 11581.903,
+          "bbox_min_godot": [
+            -49.188,
+            -1.1,
+            -44.0361
+          ],
+          "bbox_max_godot": [
+            49.188,
+            32.2138,
+            29.0
+          ],
+          "size_godot": [
+            98.376,
+            33.3138,
+            73.0361
+          ]
+        }
+      }
+    },
+    "cathedral_v9_vertical_slice_rejected": {
+      "glb_path": "game/assets/models/cathedral_v9/cathedral_v9_vertical_slice.glb",
+      "file_size_bytes": 703696,
+      "world_offset_godot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_min_godot": [
+        -24.0,
+        -0.5,
+        -16.0
+      ],
+      "bbox_max_godot": [
+        24.0,
+        23.8,
+        36.0
+      ],
+      "size_godot": [
+        48.0,
+        24.3,
+        52.0
+      ],
+      "objects": [
+        {
+          "name": "V9_Altar_Braziers",
+          "vertices": 312,
+          "triangles": 184,
+          "bbox_min_godot": [
+            -5.3678,
+            0.96,
+            -6.8001
+          ],
+          "bbox_max_godot": [
+            5.3678,
+            2.52,
+            -5.3999
+          ],
+          "size_godot": [
+            10.7356,
+            1.56,
+            1.4002
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_0_0",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.71,
+            10.87,
+            15.7002
+          ],
+          "bbox_max_godot": [
+            -13.29,
+            15.62,
+            24.1998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_0_1",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.71,
+            10.87,
+            8.2002
+          ],
+          "bbox_max_godot": [
+            -13.29,
+            15.62,
+            16.6998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_0_2",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.71,
+            10.87,
+            0.7002
+          ],
+          "bbox_max_godot": [
+            -13.29,
+            15.62,
+            9.1998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_0_3",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.71,
+            10.87,
+            -6.7998
+          ],
+          "bbox_max_godot": [
+            -13.29,
+            15.62,
+            1.6998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_1_0",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            13.29,
+            10.87,
+            15.7002
+          ],
+          "bbox_max_godot": [
+            14.71,
+            15.62,
+            24.1998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_1_1",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            13.29,
+            10.87,
+            8.2002
+          ],
+          "bbox_max_godot": [
+            14.71,
+            15.62,
+            16.6998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_1_2",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            13.29,
+            10.87,
+            0.7002
+          ],
+          "bbox_max_godot": [
+            14.71,
+            15.62,
+            9.1998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Arcade_Arch_1_3",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            13.29,
+            10.87,
+            -6.7998
+          ],
+          "bbox_max_godot": [
+            14.71,
+            15.62,
+            1.6998
+          ],
+          "size_godot": [
+            1.42,
+            4.75,
+            8.4996
+          ]
+        },
+        {
+          "name": "V9_Architectural_Cornices",
+          "vertices": 72,
+          "triangles": 36,
+          "bbox_min_godot": [
+            -17.0,
+            3.64,
+            -14.04
+          ],
+          "bbox_max_godot": [
+            17.0,
+            12.63,
+            32.0
+          ],
+          "size_godot": [
+            34.0,
+            8.99,
+            46.04
+          ]
+        },
+        {
+          "name": "V9_Banner_Apse_L",
+          "vertices": 384,
+          "triangles": 192,
+          "bbox_min_godot": [
+            -6.875,
+            5.1,
+            -13.3101
+          ],
+          "bbox_max_godot": [
+            -5.325,
+            9.2,
+            -13.185
+          ],
+          "size_godot": [
+            1.55,
+            4.1,
+            0.1251
+          ]
+        },
+        {
+          "name": "V9_Banner_Apse_R",
+          "vertices": 384,
+          "triangles": 192,
+          "bbox_min_godot": [
+            5.325,
+            5.1,
+            -13.3101
+          ],
+          "bbox_max_godot": [
+            6.875,
+            9.2,
+            -13.185
+          ],
+          "size_godot": [
+            1.55,
+            4.1,
+            0.1251
+          ]
+        },
+        {
+          "name": "V9_Banner_L1",
+          "vertices": 384,
+          "triangles": 192,
+          "bbox_min_godot": [
+            -12.6601,
+            5.3,
+            11.575
+          ],
+          "bbox_max_godot": [
+            -12.535,
+            9.5,
+            13.225
+          ],
+          "size_godot": [
+            0.1251,
+            4.2,
+            1.65
+          ]
+        },
+        {
+          "name": "V9_Banner_L2",
+          "vertices": 384,
+          "triangles": 192,
+          "bbox_min_godot": [
+            -12.6601,
+            5.3,
+            4.075
+          ],
+          "bbox_max_godot": [
+            -12.535,
+            9.5,
+            5.725
+          ],
+          "size_godot": [
+            0.1251,
+            4.2,
+            1.65
+          ]
+        },
+        {
+          "name": "V9_Banner_R1",
+          "vertices": 384,
+          "triangles": 192,
+          "bbox_min_godot": [
+            12.535,
+            5.3,
+            11.575
+          ],
+          "bbox_max_godot": [
+            12.6601,
+            9.5,
+            13.225
+          ],
+          "size_godot": [
+            0.1251,
+            4.2,
+            1.65
+          ]
+        },
+        {
+          "name": "V9_Banner_R2",
+          "vertices": 384,
+          "triangles": 192,
+          "bbox_min_godot": [
+            12.535,
+            5.3,
+            4.075
+          ],
+          "bbox_max_godot": [
+            12.6601,
+            9.5,
+            5.725
+          ],
+          "size_godot": [
+            0.1251,
+            4.2,
+            1.65
+          ]
+        },
+        {
+          "name": "V9_Chandelier_Left",
+          "vertices": 1140,
+          "triangles": 676,
+          "bbox_min_godot": [
+            -9.4378,
+            10.45,
+            3.3622
+          ],
+          "bbox_max_godot": [
+            -5.7622,
+            22.8,
+            7.0378
+          ],
+          "size_godot": [
+            3.6756,
+            12.35,
+            3.6756
+          ]
+        },
+        {
+          "name": "V9_Chandelier_Right",
+          "vertices": 1140,
+          "triangles": 676,
+          "bbox_min_godot": [
+            5.7622,
+            10.45,
+            3.3622
+          ],
+          "bbox_max_godot": [
+            9.4378,
+            22.8,
+            7.0378
+          ],
+          "size_godot": [
+            3.6756,
+            12.35,
+            3.6756
+          ]
+        },
+        {
+          "name": "V9_Floor_Ceremonial_Border",
+          "vertices": 96,
+          "triangles": 48,
+          "bbox_min_godot": [
+            -11.425,
+            0.0,
+            2.025
+          ],
+          "bbox_max_godot": [
+            11.425,
+            0.028,
+            20.375
+          ],
+          "size_godot": [
+            22.85,
+            0.028,
+            18.35
+          ]
+        },
+        {
+          "name": "V9_Floor_Combat_Arena",
+          "vertices": 24,
+          "triangles": 12,
+          "bbox_min_godot": [
+            -24.0,
+            -0.5,
+            -16.0
+          ],
+          "bbox_max_godot": [
+            24.0,
+            0.0,
+            36.0
+          ],
+          "size_godot": [
+            48.0,
+            0.5,
+            52.0
+          ]
+        },
+        {
+          "name": "V9_Hero_Altar_And_Dais",
+          "vertices": 216,
+          "triangles": 108,
+          "bbox_min_godot": [
+            -10.9,
+            0.0,
+            -13.9
+          ],
+          "bbox_max_godot": [
+            10.9,
+            2.24,
+            1.7
+          ],
+          "size_godot": [
+            21.8,
+            2.24,
+            15.6
+          ]
+        },
+        {
+          "name": "V9_Hero_Altar_Relief_Front",
+          "vertices": 4,
+          "triangles": 2,
+          "bbox_min_godot": [
+            -2.45,
+            1.18,
+            -6.37
+          ],
+          "bbox_max_godot": [
+            2.45,
+            2.06,
+            -6.37
+          ],
+          "size_godot": [
+            4.9,
+            0.88,
+            0.0
+          ]
+        },
+        {
+          "name": "V9_Hero_Armillary_Sphere",
+          "vertices": 2360,
+          "triangles": 1440,
+          "bbox_min_godot": [
+            -1.59,
+            2.15,
+            -9.0589
+          ],
+          "bbox_max_godot": [
+            1.59,
+            5.44,
+            -6.5411
+          ],
+          "size_godot": [
+            3.18,
+            3.29,
+            2.5178
+          ]
+        },
+        {
+          "name": "V9_Masonry_Walls_Shell",
+          "vertices": 240,
+          "triangles": 120,
+          "bbox_min_godot": [
+            -23.5,
+            0.0,
+            -15.5
+          ],
+          "bbox_max_godot": [
+            23.5,
+            23.8,
+            33.5
+          ],
+          "size_godot": [
+            47.0,
+            23.8,
+            49.0
+          ]
+        },
+        {
+          "name": "V9_Pier_Capitals",
+          "vertices": 960,
+          "triangles": 560,
+          "bbox_min_godot": [
+            -15.4413,
+            9.86,
+            -7.7413
+          ],
+          "bbox_max_godot": [
+            15.4413,
+            11.18,
+            25.1413
+          ],
+          "size_godot": [
+            30.8825,
+            1.32,
+            32.8825
+          ]
+        },
+        {
+          "name": "V9_Pier_Collars",
+          "vertices": 960,
+          "triangles": 560,
+          "bbox_min_godot": [
+            -15.1271,
+            5.32,
+            -7.4271
+          ],
+          "bbox_max_godot": [
+            15.1271,
+            9.86,
+            24.8271
+          ],
+          "size_godot": [
+            30.2543,
+            4.54,
+            32.2543
+          ]
+        },
+        {
+          "name": "V9_Pier_Lantern_Sconces",
+          "vertices": 432,
+          "triangles": 216,
+          "bbox_min_godot": [
+            -13.16,
+            3.6,
+            0.9413
+          ],
+          "bbox_max_godot": [
+            13.16,
+            4.44,
+            16.4587
+          ],
+          "size_godot": [
+            26.32,
+            0.84,
+            15.5174
+          ]
+        },
+        {
+          "name": "V9_Pier_Plinths",
+          "vertices": 1440,
+          "triangles": 840,
+          "bbox_min_godot": [
+            -15.4413,
+            0.0,
+            -7.7413
+          ],
+          "bbox_max_godot": [
+            15.4413,
+            1.38,
+            25.1413
+          ],
+          "size_godot": [
+            30.8825,
+            1.38,
+            32.8825
+          ]
+        },
+        {
+          "name": "V9_Pier_Shafts",
+          "vertices": 2400,
+          "triangles": 1400,
+          "bbox_min_godot": [
+            -15.1417,
+            1.38,
+            -7.4417
+          ],
+          "bbox_max_godot": [
+            15.1417,
+            9.6,
+            24.8417
+          ],
+          "size_godot": [
+            30.2835,
+            8.22,
+            32.2835
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Center",
+          "vertices": 21,
+          "triangles": 19,
+          "bbox_min_godot": [
+            -2.7,
+            4.3,
+            -13.92
+          ],
+          "bbox_max_godot": [
+            2.7,
+            15.7,
+            -13.92
+          ],
+          "size_godot": [
+            5.4,
+            11.4,
+            0.0
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Center_ArchHood",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -3.1151,
+            11.872,
+            -14.03
+          ],
+          "bbox_max_godot": [
+            3.1151,
+            16.508,
+            -13.37
+          ],
+          "size_godot": [
+            6.2302,
+            4.636,
+            0.66
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Center_Frame",
+          "vertices": 72,
+          "triangles": 36,
+          "bbox_min_godot": [
+            -3.22,
+            3.86,
+            -14.02
+          ],
+          "bbox_max_godot": [
+            3.22,
+            12.28,
+            -13.28
+          ],
+          "size_godot": [
+            6.44,
+            8.42,
+            0.74
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Left",
+          "vertices": 21,
+          "triangles": 19,
+          "bbox_min_godot": [
+            -12.0,
+            4.55,
+            -13.92
+          ],
+          "bbox_max_godot": [
+            -8.4,
+            12.95,
+            -13.92
+          ],
+          "size_godot": [
+            3.6,
+            8.4,
+            0.0
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Left_ArchHood",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -12.4151,
+            10.082,
+            -14.03
+          ],
+          "bbox_max_godot": [
+            -7.9849,
+            13.698,
+            -13.37
+          ],
+          "size_godot": [
+            4.4302,
+            3.616,
+            0.66
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Left_Frame",
+          "vertices": 72,
+          "triangles": 36,
+          "bbox_min_godot": [
+            -12.52,
+            4.11,
+            -14.02
+          ],
+          "bbox_max_godot": [
+            -7.88,
+            10.43,
+            -13.28
+          ],
+          "size_godot": [
+            4.64,
+            6.32,
+            0.74
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Right",
+          "vertices": 21,
+          "triangles": 19,
+          "bbox_min_godot": [
+            8.4,
+            4.55,
+            -13.92
+          ],
+          "bbox_max_godot": [
+            12.0,
+            12.95,
+            -13.92
+          ],
+          "size_godot": [
+            3.6,
+            8.4,
+            0.0
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Right_ArchHood",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            7.9849,
+            10.082,
+            -14.03
+          ],
+          "bbox_max_godot": [
+            12.4151,
+            13.698,
+            -13.37
+          ],
+          "size_godot": [
+            4.4302,
+            3.616,
+            0.66
+          ]
+        },
+        {
+          "name": "V9_Stained_Glass_Right_Frame",
+          "vertices": 72,
+          "triangles": 36,
+          "bbox_min_godot": [
+            7.88,
+            4.11,
+            -14.02
+          ],
+          "bbox_max_godot": [
+            12.52,
+            10.43,
+            -13.28
+          ],
+          "size_godot": [
+            4.64,
+            6.32,
+            0.74
+          ]
+        },
+        {
+          "name": "V9_Vault_Transverse_Arch_0",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.5704,
+            12.02,
+            15.61
+          ],
+          "bbox_max_godot": [
+            14.5704,
+            22.45,
+            16.79
+          ],
+          "size_godot": [
+            29.1408,
+            10.43,
+            1.18
+          ]
+        },
+        {
+          "name": "V9_Vault_Transverse_Arch_1",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.5704,
+            12.02,
+            8.11
+          ],
+          "bbox_max_godot": [
+            14.5704,
+            22.45,
+            9.29
+          ],
+          "size_godot": [
+            29.1408,
+            10.43,
+            1.18
+          ]
+        },
+        {
+          "name": "V9_Vault_Transverse_Arch_2",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.5704,
+            12.02,
+            0.61
+          ],
+          "bbox_max_godot": [
+            14.5704,
+            22.45,
+            1.79
+          ],
+          "size_godot": [
+            29.1408,
+            10.43,
+            1.18
+          ]
+        },
+        {
+          "name": "V9_Vault_Transverse_Arch_3",
+          "vertices": 344,
+          "triangles": 224,
+          "bbox_min_godot": [
+            -14.5704,
+            12.02,
+            -6.89
+          ],
+          "bbox_max_godot": [
+            14.5704,
+            22.45,
+            -5.71
+          ],
+          "size_godot": [
+            29.1408,
+            10.43,
+            1.18
+          ]
+        }
+      ],
+      "materials": {
+        "Mat_V9_Altar_Mensa": {
+          "faces": 108,
+          "area_m2": 2463.771,
+          "bbox_min_godot": [
+            -10.9,
+            0.0,
+            -13.9
+          ],
+          "bbox_max_godot": [
+            10.9,
+            2.24,
+            1.7
+          ],
+          "size_godot": [
+            21.8,
+            2.24,
+            15.6
+          ]
+        },
+        "Mat_V9_Altar_Relief": {
+          "faces": 2,
+          "area_m2": 4.312,
+          "bbox_min_godot": [
+            -2.45,
+            1.18,
+            -6.37
+          ],
+          "bbox_max_godot": [
+            2.45,
+            2.06,
+            -6.37
+          ],
+          "size_godot": [
+            4.9,
+            0.88,
+            0.0
+          ]
+        },
+        "Mat_V9_Arch_Trim_Capital": {
+          "faces": 560,
+          "area_m2": 344.913,
+          "bbox_min_godot": [
+            -15.4413,
+            9.86,
+            -7.7413
+          ],
+          "bbox_max_godot": [
+            15.4413,
+            11.18,
+            25.1413
+          ],
+          "size_godot": [
+            30.8825,
+            1.32,
+            32.8825
+          ]
+        },
+        "Mat_V9_Arch_Trim_Cornice": {
+          "faces": 1376,
+          "area_m2": 936.919,
+          "bbox_min_godot": [
+            -17.0,
+            3.64,
+            -14.04
+          ],
+          "bbox_max_godot": [
+            17.0,
+            16.508,
+            32.0
+          ],
+          "size_godot": [
+            34.0,
+            12.868,
+            46.04
+          ]
+        },
+        "Mat_V9_Arch_Trim_Plinth": {
+          "faces": 840,
+          "area_m2": 423.59,
+          "bbox_min_godot": [
+            -15.4413,
+            0.0,
+            -7.7413
+          ],
+          "bbox_max_godot": [
+            15.4413,
+            1.38,
+            25.1413
+          ],
+          "size_godot": [
+            30.8825,
+            1.38,
+            32.8825
+          ]
+        },
+        "Mat_V9_Arch_Trim_Voussoir": {
+          "faces": 2688,
+          "area_m2": 1895.961,
+          "bbox_min_godot": [
+            -14.71,
+            10.87,
+            -6.89
+          ],
+          "bbox_max_godot": [
+            14.71,
+            22.45,
+            24.1998
+          ],
+          "size_godot": [
+            29.42,
+            11.58,
+            31.0898
+          ]
+        },
+        "Mat_V9_Banner_Cloth": {
+          "faces": 1152,
+          "area_m2": 38.997,
+          "bbox_min_godot": [
+            -12.6601,
+            5.1,
+            -13.3101
+          ],
+          "bbox_max_godot": [
+            12.6601,
+            9.5,
+            13.225
+          ],
+          "size_godot": [
+            25.3201,
+            4.4,
+            26.5351
+          ]
+        },
+        "Mat_V9_Column_Shaft": {
+          "faces": 1400,
+          "area_m2": 1011.765,
+          "bbox_min_godot": [
+            -15.1417,
+            1.38,
+            -7.4417
+          ],
+          "bbox_max_godot": [
+            15.1417,
+            9.6,
+            24.8417
+          ],
+          "size_godot": [
+            30.2835,
+            8.22,
+            32.2835
+          ]
+        },
+        "Mat_V9_Floor_Border": {
+          "faces": 48,
+          "area_m2": 183.319,
+          "bbox_min_godot": [
+            -11.425,
+            0.0,
+            2.025
+          ],
+          "bbox_max_godot": [
+            11.425,
+            0.028,
+            20.375
+          ],
+          "size_godot": [
+            22.85,
+            0.028,
+            18.35
+          ]
+        },
+        "Mat_V9_Floor_Combat": {
+          "faces": 12,
+          "area_m2": 5092.0,
+          "bbox_min_godot": [
+            -24.0,
+            -0.5,
+            -16.0
+          ],
+          "bbox_max_godot": [
+            24.0,
+            0.0,
+            36.0
+          ],
+          "size_godot": [
+            48.0,
+            0.5,
+            52.0
+          ]
+        },
+        "Mat_V9_Metal_Bronze": {
+          "faces": 3192,
+          "area_m2": 92.148,
+          "bbox_min_godot": [
+            -13.16,
+            0.96,
+            -9.0589
+          ],
+          "bbox_max_godot": [
+            13.16,
+            22.8,
+            16.4587
+          ],
+          "size_godot": [
+            26.32,
+            21.84,
+            25.5176
+          ]
+        },
+        "Mat_V9_Stained_Glass_Center": {
+          "faces": 19,
+          "area_m2": 56.335,
+          "bbox_min_godot": [
+            -2.7,
+            4.3,
+            -13.92
+          ],
+          "bbox_max_godot": [
+            2.7,
+            15.7,
+            -13.92
+          ],
+          "size_godot": [
+            5.4,
+            11.4,
+            0.0
+          ]
+        },
+        "Mat_V9_Stained_Glass_Side": {
+          "faces": 38,
+          "area_m2": 55.347,
+          "bbox_min_godot": [
+            -12.0,
+            4.55,
+            -13.92
+          ],
+          "bbox_max_godot": [
+            12.0,
+            12.95,
+            -13.92
+          ],
+          "size_godot": [
+            24.0,
+            8.4,
+            0.0
+          ]
+        },
+        "Mat_V9_Wall": {
+          "faces": 120,
+          "area_m2": 14318.064,
+          "bbox_min_godot": [
+            -23.5,
+            0.0,
+            -15.5
+          ],
+          "bbox_max_godot": [
+            23.5,
+            23.8,
+            33.5
+          ],
+          "size_godot": [
+            47.0,
+            23.8,
+            49.0
+          ]
+        }
+      }
+    }
+  }
+}

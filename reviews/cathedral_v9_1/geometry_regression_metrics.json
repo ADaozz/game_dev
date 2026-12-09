@@ -1,0 +1,217 @@
+{
+  "max_window_coordinate_delta_m": 0.0,
+  "all_windows_zero_drift_pass": true,
+  "window_regression_checks": {
+    "Glass_Center": {
+      "locked_size_m": [
+        8.3804,
+        18.0848,
+        0.0
+      ],
+      "v9_1_size_m": [
+        8.3804,
+        18.0848,
+        0.0
+      ],
+      "delta_min_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_max_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_size_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_delta_m": 0.0,
+      "pass_zero_drift": true
+    },
+    "Glass_Left": {
+      "locked_size_m": [
+        5.2122,
+        10.5664,
+        0.0
+      ],
+      "v9_1_size_m": [
+        5.2122,
+        10.5664,
+        0.0
+      ],
+      "delta_min_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_max_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_size_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_delta_m": 0.0,
+      "pass_zero_drift": true
+    },
+    "Glass_Right": {
+      "locked_size_m": [
+        5.2122,
+        10.5664,
+        0.0
+      ],
+      "v9_1_size_m": [
+        5.2122,
+        10.5664,
+        0.0
+      ],
+      "delta_min_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_max_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_size_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_delta_m": 0.0,
+      "pass_zero_drift": true
+    }
+  },
+  "independent_shatterable_center_glass_node": true,
+  "apse_object_nodes": [
+    "V9_1_Glass_Center_Shatterable",
+    "V9_1_Glass_Sides",
+    "V9_1_ApseAndArches"
+  ],
+  "zero_gold_on_architecture_stone": true,
+  "gold_material_presence": {
+    "apse": false,
+    "pier": false,
+    "vault": false
+  },
+  "pier_envelope_check": {
+    "v7_1_locked_size_m": [
+      3.12,
+      23.4064,
+      3.12
+    ],
+    "v9_1_size_m": [
+      3.177,
+      23.4064,
+      3.177
+    ],
+    "delta_m": [
+      0.057,
+      0.0,
+      0.057
+    ],
+    "within_envelope": true
+  },
+  "floor_footprint_check": {
+    "v7_1_locked_size_m": [
+      88.0,
+      1.646,
+      76.0
+    ],
+    "v9_1_size_m": [
+      88.0,
+      1.646,
+      76.0
+    ],
+    "delta_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "within_tolerance": true
+  },
+  "v9_1_glb_summaries": {
+    "apse": {
+      "size_godot": [
+        77.78,
+        47.04,
+        65.3344
+      ],
+      "materials": [
+        "Mat_Ashlar_Limestone",
+        "Mat_Carved_Limestone",
+        "Mat_Dressed_Limestone",
+        "Mat_Glass_Center",
+        "Mat_Glass_Left",
+        "Mat_Glass_Right",
+        "Mat_Weathered_Limestone",
+        "Mat_Wrought_Iron"
+      ]
+    },
+    "vault": {
+      "size_godot": [
+        70.5,
+        17.241,
+        65.4
+      ],
+      "materials": [
+        "Mat_Ashlar_Limestone",
+        "Mat_Carved_Limestone",
+        "Mat_Weathered_Limestone"
+      ]
+    },
+    "pier": {
+      "size_godot": [
+        3.177,
+        23.4064,
+        3.177
+      ],
+      "materials": [
+        "Mat_Carved_Limestone",
+        "Mat_Dark_Decorative_Stone",
+        "Mat_Dressed_Limestone",
+        "Mat_Weathered_Limestone"
+      ]
+    },
+    "floor": {
+      "size_godot": [
+        88.0,
+        1.646,
+        76.0
+      ],
+      "materials": [
+        "Mat_Dark_Decorative_Stone",
+        "Mat_Fine_Honed_Step_Riser",
+        "Mat_Fine_Honed_Step_Tread",
+        "Mat_Floor_Aisle_Weathered",
+        "Mat_Floor_Ceremonial",
+        "Mat_Floor_Combat_Flagstone",
+        "Mat_Floor_Medallion",
+        "Mat_Weathered_Limestone"
+      ]
+    },
+    "altar": {
+      "size_godot": [
+        7.22,
+        1.97,
+        2.676
+      ],
+      "materials": [
+        "Mat_Altar_Cloth",
+        "Mat_Antique_Gold",
+        "Mat_Carved_Limestone",
+        "Mat_Celestial_Orb",
+        "Mat_Dressed_Limestone",
+        "Mat_Fine_Honed_Altar"
+      ]
+    }
+  }
+}
