@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成唯一原图，并未经任何后处理原字节复制。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a25691-f998-71d2-879e-4a05c8932d52/exec-36e5340a-49a1-43fa-b5ff-c399973489c8.png`
+- 工作区文件：[v9_floor_border_cand_b_astrolabe_inlay_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_floor_border_cand_b_astrolabe_inlay_raw.png)
+- 格式：PNG，8-bit RGB，非隔行
+- 尺寸：`1254 × 1254`
+- 大小：`998,513 bytes`
+- SHA-256：`a6159b173f9c3ad621ca19b2cab88f366b555be50de892a97847f30287545d9d`
+- `cmp`：byte-for-byte identical
+
+最终提示词按用户规格组织为：深色玄武岩、双氧化青铜轨道、罗盘星与新月石质嵌花、正交俯视、横向无缝、约 112–136 authored-pixel 网格、克制底色光照及全部禁止项。视觉读取已完成；原始生成结果上下存在较大的黑色负空间，因严格遵守“仅生成一次、原 PNG 不修改”而保留。

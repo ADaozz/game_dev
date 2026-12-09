@@ -1,0 +1,95 @@
+# Cathedral HD-2D V9 — Artistic Direction & Pixel Craftsmanship Candidate Specification
+# STATUS: DRAFT / UNLOCKED — MUST NOT BE LOCKED WITHOUT EXPLICIT HUMAN ART APPROVAL (Gate V9-H).
+
+version: "v9_candidate"
+status: "draft"
+locked: false
+scope: "environment_art_vertical_slice_and_craftsmanship_overhaul"
+art_positioning: "High-Craft Dark Fantasy Pixel Art x Cinematic HD-2D"
+
+repository_baseline:
+  repo_url: "https://github.com/ADaozz/game_dev"
+  windows_root: "D:/GameDev/game_dev"
+  wsl_root: "/mnt/d/GameDev/game_dev"
+  review_baseline_commit: "f4d6e82be1c872ce3157e59c5a3c9828acf71347"
+  development_branch: "feat/cathedral-v9-art-overhaul"
+  protected_baselines_untouched:
+    - "game/scenes/test_chamber.tscn"
+    - "game/scenes/test_chamber_v7_1_integration.tscn"
+    - "game/scenes/cathedral_v8_art_lab.tscn"
+    - "game/project.godot"
+    - "assets/characters_and_weapons/combat_benchmark_01/"
+    - "game/assets/combat_benchmark_01/"
+    - "assets/environment/cathedral_v8/"
+    - "reviews/cathedral_v8/"
+
+internal_art_benchmark:
+  primary_character_sprites:
+    - "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_1x.png"
+    - "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png"
+    - "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_1x.png"
+    - "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png"
+  user_target_hd2d_reference:
+    - "assets/environment/cathedral_v9/references/user_target_hd2d_cathedral_ref.jpg"
+  immutable_character_rule: "ZERO modification to character/boss/weapon sprites, scales, hitboxes, or combat mechanics."
+
+toolchain_locked:
+  godot: "4.7.2-stable (Standard, GDScript)"
+  renderer: "Forward+ (Vulkan)"
+  blender: "4.5.10 LTS (Blender -> GLB -> Godot)"
+  gpu: "NVIDIA GeForce RTX 4060 Ti"
+  image_production:
+    runner: "Local WSL Codex CLI (/home/neo/.nvm/versions/node/v26.13.1/bin/codex, codex-cli 0.172.0)"
+    model: "gpt-5.6-sol"
+    tool: "built-in image_gen"
+    forbidden:
+      - "Silent model fallback"
+      - "Gemini / APIYI external image fallback"
+      - "Python/Pillow/SVG/Canvas procedural fake art masters"
+      - "Fullscreen pixelation shaders or camera resolution downscaling"
+
+camera_contract:
+  preset: "CAM_B_V7_1_FINAL"
+  resolution: [1600, 900]
+  pos: [0.0, 4.35, 30.2]
+  tgt: [0.0, 5.65, -3.5]
+  fov_deg: 40.0
+  combat_plane_z: 8.40
+  knight_height_m: 2.24
+  knight_screen_height_px: 128.7
+  knight_screen_px_per_art_px: 1.005
+
+experimental_texel_density_policy:
+  status: "experimental_candidates_not_locked"
+  priority_test_band_px_per_m: [24, 32, 48]
+  full_reference_range_px_per_m: [16, 24, 32, 48, 64, 96]
+  depth_aware_vertical_slice_candidate:
+    walls: 24
+    combat_floor: 24
+    column_shaft_and_arch_trim: 32
+    hero_altar_and_focal_props: 32
+    stained_glass_and_banners: 32
+  samplers_tested:
+    - "NEAREST"
+    - "NEAREST_MIPMAP"
+    - "NEAREST_MIPMAP_ANISO"
+
+asset_provenance_taxonomy:
+  1: "original_generated_master"
+  2: "recovered_native_pixel_source"
+  3: "mechanically_resampled_variant"
+  4: "independently_designed_artistic_variant"
+  5: "artistically_refined_native_source"
+
+rendering_validation_modes:
+  Mode_A: "Pure Albedo (zero lights, zero post, linear tonemap)"
+  Mode_B: "Neutral Lighting (neutral directional key + cool fill, zero post)"
+  Mode_C: "Artistic HD-2D Lighting (motivated twilight + real 3D lantern/chandelier/altar point lights + clerestory key, zero bloom/fog crutch)"
+  Mode_D: "Final Cathedral Atmosphere (calibrated golden clerestory sunbeams, restrained thresholded bloom, subtle deep-apse haze, zero combat-plane blur)"
+
+gates:
+  gate_v9_r_research_and_diagnosis: "done"
+  gate_v9_a_artistic_direction: "in_progress"
+  gate_v9_p_pixel_craftsmanship_benchmark: "pending"
+  gate_v9_s_in_engine_vertical_slice: "pending"
+  gate_v9_h_human_art_approval: "blocked_awaiting_human_signoff"

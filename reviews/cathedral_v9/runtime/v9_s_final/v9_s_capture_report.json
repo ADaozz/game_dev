@@ -1,0 +1,23 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "shots": [
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_01_camb_mode_A.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_01_camb_mode_B.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_01_camb_mode_C.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_01_camb_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_02_camb_dir_B_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_02_camb_dir_C_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_03_close_pier_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_03_close_altar_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_03_close_floor_knight_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_04_density_24pxm_mode_C.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_04_density_32pxm_mode_C.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_04_density_48pxm_mode_C.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_05_sampler_nearest_f0.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_05_sampler_nearest_f1.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_05_sampler_nm_f0.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_05_sampler_nm_f1.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_05_sampler_nma_f0.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\runtime\\v9_s_final/v9_s_05_sampler_nma_f1.png"
+  ]
+}

@@ -1,0 +1,12 @@
+已使用内置 `image_gen` 工具生成且仅生成一张 PNG，未经缩放、裁切、重编码或其他后处理。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2568f-4e2c-7980-828e-9ca4bf2c3810/exec-b3b83a00-5d18-46db-86c5-41d6dcd8228f.png`
+- 工作区文件：[v9_floor_combat_cand_a_dark_slate_flags_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_floor_combat_cand_a_dark_slate_flags_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：8-bit RGB PNG，非隔行
+- 文件大小：`1,242,470 bytes`
+- SHA-256：`19d23d5580202add9eb088bf316ab5d78438bd58e8f6a2338402d3be8be419b4`
+
+源文件与目标文件的 `file`、`sha256sum` 和大小结果一致，`cmp` 逐字节验证通过。
+
+最终提示词完整保留了所给 V9 美术规范，并结构化强调了 4×4 错缝板岩、无透视正交贴图、可平铺边缘、克制暗色阶、清晰像素簇、战斗可读性及全部禁止项。

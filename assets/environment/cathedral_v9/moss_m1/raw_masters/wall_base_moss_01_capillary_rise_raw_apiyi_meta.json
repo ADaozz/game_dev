@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "wall_base_moss_01_capillary_rise",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 300,
+  "prompt": "MANDATORY IMAGE GENERATION MASTER PROMPT:\nCreate a premium handcrafted pixel-art moss decal asset for a dark fantasy Gothic cathedral in an Octopath Traveler II-inspired HD-2D game.\n\nThe subject is a low-profile, compact, velvety moss colony growing directly against ancient weathered limestone.\n\nIt must read as a thin organic carpet of densely clustered moss rather than leaves, bushes, ferns, miniature trees, ivy, or hanging vegetation.\n\nConstruct the moss using deliberately authored pixel clusters with crisp stepped contours, controlled color ramps, irregular organic islands, dense mature cores, sparse peripheral growth, subtle dead brown-green areas, and occasional restrained yellow-olive highlights.\n\nMatch the pixel craftsmanship of the mature 128px dark-fantasy Gothic pixel-art knight sprite and warm-ash/cool-slate weathered Gothic limestone ashlar masonry. Preserve a consistent native pixel grid (target ~72x72 to 96x96 crisp uniform square art-pixels on the 1:1 canvas so every pixel cell is clean and unblurred) and coherent pixel-cluster scale.\n\nThe colony should have a naturally irregular asymmetric silhouette, with small detached satellite colonies and occasional gaps exposing the underlying surface.\n\nUse a restrained dark olive, muted sage, moss green and earthy brown palette calibrated to dark limestone:\n- Damp dark core: `#30392B`\n- Shadow moss: `#424C32`\n- Mature moss body: `#56623C`\n- Fresh moss: `#69754A`\n- Sparse local sprout accent: `#828957` (use sparingly, <= 8% of pixels!)\n- Dried / weathered moss: `#6D6744`\n\nThe texture must be suitable for a transparent RGBA surface decal applied directly onto real 3D architectural geometry.\n\nUse neutral diffuse material coloration without directional lighting, cast shadows, ambient occlusion painted around the silhouette, artificial glow, or photographic texture.\n\nGenuine transparent background. No stone backdrop, no text, no labels, no presentation board, no decorative frame.\n\nAvoid smooth gradients, blurred alpha edges, realistic foliage rendering, leafy branches, fern fronds, hanging vines, glossy leaves, neon green, black outlines, checkerboard transparency painted into the image, repetitive circular clumps and mechanically generated noise.\n\nProduce an authentic game-ready pixel-art material master with the visual sophistication of a professionally authored commercial HD-2D environment.\n\nCATEGORY 4 — WALL BASE MOSS (Candidate 1 of 3: Dense Ground-Junction Base Rising Unevenly Upward).\nMorphology & Placement: Anchored tightly along the flat horizontal BOTTOM edge of the canvas (the wall-floor junction), thickest and darkest along the lower 25% (`#30392B` / `#424C32`), rising unevenly on the left side up to ~65% height via capillary dampness while staying low (~25%) on the right, breaking cleanly into scattered micro velvet islands near the top!\nStructure & Lifecycle: Compact flat cushion pixel clusters that hug the stone wall flush — ZERO upright shrub shoots, ZERO leaf clusters, ZERO grass blades!",
+  "prompt_sha256": "55394c05b665e6aa36c97b178322d62f1d124f5b6be1e291bc9cb606313a0b2a",
+  "reference_images": [],
+  "elapsed_sec": 55.797,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-08T23:49:10.759492+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "transparent"
+  },
+  "saved_png_path": "D:/GameDev/game_dev/assets/environment/cathedral_v9/moss_m1/raw_masters/wall_base_moss_01_capillary_rise_raw.png",
+  "saved_png_sha256": "2ab7bab4891d0c4029bf8df3d1f0390332b493da4e066dc07de000fd249b5df8",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 634,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 634
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2390
+  }
+}

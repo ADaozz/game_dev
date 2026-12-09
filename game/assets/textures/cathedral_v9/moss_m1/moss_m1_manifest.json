@@ -1,0 +1,615 @@
+{
+  "schema": "gate_m1_moss_manifest_v1",
+  "count": 21,
+  "assets": {
+    "corner_moss_01_inner_vertical_l": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 8.403,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.1454,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        89.3,
+        93.1,
+        55.2
+      ],
+      "transparent_bleed_rgb_mean": [
+        112.7,
+        116.4,
+        64.2
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/corner_moss_01_inner_vertical_l_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/corner_moss_01_inner_vertical_l_native_rgba.png",
+      "raw_sha256": "6abc90c98611e161a5d5913a4baf98c068ce28e42e8bc525c221ee36456e5248"
+    },
+    "corner_moss_02_recess_vertical_spine": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 4.359,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.2059,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        88.1,
+        88.7,
+        52.2
+      ],
+      "transparent_bleed_rgb_mean": [
+        109.4,
+        107.5,
+        59.8
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/corner_moss_02_recess_vertical_spine_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/corner_moss_02_recess_vertical_spine_native_rgba.png",
+      "raw_sha256": "b65682a096655a2c6ebd79e5ee3e4aed343f7b57f5ae343ff41ee569c627e12d"
+    },
+    "corner_moss_03_upper_sill_angle": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 4.681,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.1246,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        90.1,
+        94.5,
+        51.8
+      ],
+      "transparent_bleed_rgb_mean": [
+        98.6,
+        104.4,
+        54.7
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/corner_moss_03_upper_sill_angle_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/corner_moss_03_upper_sill_angle_native_rgba.png",
+      "raw_sha256": "c9fe273c4cd847b684a7a07926c0f1e5217ba7a4f6d02d03f0f81d25651e21a2"
+    },
+    "floor_carpet_moss_01_flagstone_web": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 4.763,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.1975,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        92.6,
+        95.2,
+        56.4
+      ],
+      "transparent_bleed_rgb_mean": [
+        102.6,
+        105.7,
+        58.7
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/floor_carpet_moss_01_flagstone_web_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/floor_carpet_moss_01_flagstone_web_native_rgba.png",
+      "raw_sha256": "1c106ea313e45096c1ef0c9e80224cbd64b687d475652173b019276dc1f29b96"
+    },
+    "floor_carpet_moss_02_damp_margin_mat": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 3.993,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.3598,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        83.9,
+        88.9,
+        53.8
+      ],
+      "transparent_bleed_rgb_mean": [
+        100.2,
+        103.1,
+        59.9
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/floor_carpet_moss_02_damp_margin_mat_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/floor_carpet_moss_02_damp_margin_mat_native_rgba.png",
+      "raw_sha256": "464262a29f310e577ef88e9891e9f4537db02b2f24146efda3e41264c3ea1fb2"
+    },
+    "floor_carpet_moss_03_pooled_corner_carpet": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 3.793,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.3152,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        76.8,
+        85.3,
+        47.3
+      ],
+      "transparent_bleed_rgb_mean": [
+        95.3,
+        104.5,
+        53.5
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/floor_carpet_moss_03_pooled_corner_carpet_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/floor_carpet_moss_03_pooled_corner_carpet_native_rgba.png",
+      "raw_sha256": "2ddd430c54c3196045ff0f354a7410e4dd04cc1a878ec8861fd9978723d70c4c"
+    },
+    "micro_moss_01_fissure_specks": {
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "native_size": [
+        117,
+        115
+      ],
+      "detected_pitch": 10.723,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.0155,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        86.4,
+        90.6,
+        48.9
+      ],
+      "transparent_bleed_rgb_mean": [
+        95.1,
+        97.7,
+        52.8
+      ],
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/micro_moss_01_fissure_specks_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/micro_moss_01_fissure_specks_native_rgba.png",
+      "raw_sha256": "60362c64f283e7edd09db72f05a4862b3b7308837ab23607e22f07ace1c4c0de"
+    },
+    "micro_moss_02_mortar_pockets": {
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "native_size": [
+        106,
+        115
+      ],
+      "detected_pitch": 11.8,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.0721,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        88.1,
+        91.0,
+        51.9
+      ],
+      "transparent_bleed_rgb_mean": [
+        110.4,
+        112.2,
+        61.2
+      ],
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/micro_moss_02_mortar_pockets_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/micro_moss_02_mortar_pockets_native_rgba.png",
+      "raw_sha256": "dfe4477275ac4da7a972b61bfcacdda3910d32fa6b13728c863f4d67505af9df"
+    },
+    "micro_moss_03_weathered_spores": {
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "native_size": [
+        102,
+        100
+      ],
+      "detected_pitch": 12.386,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.1112,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        81.7,
+        81.6,
+        49.8
+      ],
+      "transparent_bleed_rgb_mean": [
+        91.6,
+        91.6,
+        53.9
+      ],
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/micro_moss_03_weathered_spores_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/micro_moss_03_weathered_spores_native_rgba.png",
+      "raw_sha256": "8fea0597177992f31840428ee80c3d6376a1e98c7b9399dec8cb9ed562b0dbc8"
+    },
+    "plinth_moss_01_stepped_chamfer": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 4.264,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.1469,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        89.0,
+        92.7,
+        49.2
+      ],
+      "transparent_bleed_rgb_mean": [
+        98.8,
+        99.0,
+        52.1
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/plinth_moss_01_stepped_chamfer_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/plinth_moss_01_stepped_chamfer_native_rgba.png",
+      "raw_sha256": "50dfdb2e782dd84fa7f66f80fdba927bb697cdb659ba1979552861c02e61d09b"
+    },
+    "plinth_moss_02_base_groove_pocket": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        94
+      ],
+      "detected_pitch": 7.965,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.1369,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        78.6,
+        82.2,
+        50.4
+      ],
+      "transparent_bleed_rgb_mean": [
+        85.2,
+        89.3,
+        52.4
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/plinth_moss_02_base_groove_pocket_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/plinth_moss_02_base_groove_pocket_native_rgba.png",
+      "raw_sha256": "ab748750191f3b5b061f882759c1fc0ad15f63a849c8ea0eada49de42a4a866e"
+    },
+    "plinth_moss_03_aged_collar_ring": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 8.01,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.0979,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        90.3,
+        92.5,
+        51.9
+      ],
+      "transparent_bleed_rgb_mean": [
+        100.0,
+        103.6,
+        54.8
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/plinth_moss_03_aged_collar_ring_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/plinth_moss_03_aged_collar_ring_native_rgba.png",
+      "raw_sha256": "8647f18752428e99af8cff250997f721d0bd211ff6855e9fde96f1c2efd1870a"
+    },
+    "seam_moss_01_broken_horizontal": {
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "native_size": [
+        93,
+        96
+      ],
+      "detected_pitch": 9.294,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.0469,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        82.8,
+        87.2,
+        53.4
+      ],
+      "transparent_bleed_rgb_mean": [
+        94.0,
+        98.2,
+        54.0
+      ],
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/seam_moss_01_broken_horizontal_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/seam_moss_01_broken_horizontal_native_rgba.png",
+      "raw_sha256": "5520b5e995fbcb69dc289b7b07c2a3780c7ec0d88507393ab126cf2d67147927"
+    },
+    "seam_moss_02_stepped_mortar_l": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 4.331,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.0552,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        73.7,
+        75.6,
+        37.7
+      ],
+      "transparent_bleed_rgb_mean": [
+        83.4,
+        82.4,
+        41.1
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/seam_moss_02_stepped_mortar_l_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/seam_moss_02_stepped_mortar_l_native_rgba.png",
+      "raw_sha256": "980738287c0a4441750ff739edf4072412ed6fa9ec7d8fc97620ec52b0e3b071"
+    },
+    "seam_moss_03_vertical_crack_seam": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 4.681,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.0612,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        87.8,
+        90.0,
+        54.7
+      ],
+      "transparent_bleed_rgb_mean": [
+        97.9,
+        99.7,
+        57.6
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/seam_moss_03_vertical_crack_seam_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/seam_moss_03_vertical_crack_seam_native_rgba.png",
+      "raw_sha256": "303a1436e5ccdb57e248dd820b19b8d5eaee7df7a7b337bae3803df6ec15a9c2"
+    },
+    "surface_colony_01_velvet_archipelago": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 7.131,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.2872,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        80.2,
+        86.7,
+        50.3
+      ],
+      "transparent_bleed_rgb_mean": [
+        85.9,
+        92.1,
+        52.2
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/surface_colony_01_velvet_archipelago_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/surface_colony_01_velvet_archipelago_native_rgba.png",
+      "raw_sha256": "3b9623f2f7230fe8b27bc498efb52859ccd311264557ab874808225342909ea4"
+    },
+    "surface_colony_02_aged_ring_patina": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 3.759,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.3161,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        90.5,
+        93.9,
+        56.9
+      ],
+      "transparent_bleed_rgb_mean": [
+        101.0,
+        107.9,
+        61.1
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/surface_colony_02_aged_ring_patina_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/surface_colony_02_aged_ring_patina_native_rgba.png",
+      "raw_sha256": "78231a5f952331ac3a882db3bdba9d69433a02f4e0daa3198a74ea9e9e9619a9"
+    },
+    "surface_colony_03_seepage_fan": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 8.027,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.3147,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        85.0,
+        90.2,
+        52.9
+      ],
+      "transparent_bleed_rgb_mean": [
+        100.9,
+        102.0,
+        59.2
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/surface_colony_03_seepage_fan_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/surface_colony_03_seepage_fan_native_rgba.png",
+      "raw_sha256": "cef83d6a15574b86dfbec42500bf30e14441153a00e6bf0cba65ca6283ed57d2"
+    },
+    "wall_base_moss_01_capillary_rise": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 4.231,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.2197,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        79.8,
+        85.6,
+        51.7
+      ],
+      "transparent_bleed_rgb_mean": [
+        100.1,
+        107.5,
+        59.5
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/wall_base_moss_01_capillary_rise_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/wall_base_moss_01_capillary_rise_native_rgba.png",
+      "raw_sha256": "2ab7bab4891d0c4029bf8df3d1f0390332b493da4e066dc07de000fd249b5df8"
+    },
+    "wall_base_moss_02_mortar_climb": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 8.1,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.1787,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        92.3,
+        93.1,
+        55.8
+      ],
+      "transparent_bleed_rgb_mean": [
+        102.9,
+        104.3,
+        60.4
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/wall_base_moss_02_mortar_climb_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/wall_base_moss_02_mortar_climb_native_rgba.png",
+      "raw_sha256": "081c44270b19be7972994b979fde4761ea79fb6d8e6598c0545fa10fd3823f89"
+    },
+    "wall_base_moss_03_sparse_damp_apron": {
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "native_size": [
+        96,
+        96
+      ],
+      "detected_pitch": 5.623,
+      "had_native_alpha": true,
+      "bg_fallback_used": false,
+      "opaque_fill_ratio": 0.068,
+      "semi_alpha_fringe_pct": 0.0,
+      "opaque_rgb_mean": [
+        86.8,
+        91.1,
+        53.8
+      ],
+      "transparent_bleed_rgb_mean": [
+        103.0,
+        106.7,
+        60.1
+      ],
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "raw_master": "assets/environment/cathedral_v9/moss_m1/raw_masters/wall_base_moss_03_sparse_damp_apron_raw.png",
+      "native_rgba": "assets/environment/cathedral_v9/moss_m1/native_rgba/wall_base_moss_03_sparse_damp_apron_native_rgba.png",
+      "raw_sha256": "c396218a8813968c1fe65dd819bccce8b360d77e1461ee45f883b053486ca71a"
+    }
+  }
+}

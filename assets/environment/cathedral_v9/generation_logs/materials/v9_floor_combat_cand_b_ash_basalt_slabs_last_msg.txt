@@ -1,0 +1,12 @@
+已使用内置 `image_gen` 生成并交付一张全新像素材质原图，未进行任何后处理、缩放或重编码。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2568f-4e2b-7a23-827e-47261e1ec19d/exec-5e67848e-51eb-49c2-add6-6be79da839c2.png`
+- 工作区文件：[v9_floor_combat_cand_b_ash_basalt_slabs_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_floor_combat_cand_b_ash_basalt_slabs_raw.png)
+- 格式：PNG，RGB 8-bit，非交错
+- 尺寸：`1254 × 1254`
+- 文件大小：`1,245,883 bytes`
+- SHA-256：`53f569afc2ff483bc919fa854d8e7e0303c3c0ac72c28eccbfe878d1323184ce`
+- 验证：源文件与工作区文件的 `file`、`sha256sum` 结果一致，`cmp` 确认逐字节完全相同
+- 视觉复核：工作区 PNG 可正常解码，内容为暖灰黑色、宽大错缝玄武岩圣所铺地，保持清晰阶梯状像素簇与克制的磨损层次
+
+最终提示词采用用户完整规范的结构化版本，重点锁定：正交无透视、四边无缝、3–4 道宽阔错缝铺石、暖灰黑玄武岩色阶、约 112–136 像素 authored grid、无抗锯齿、无湿润反光、无噪点碎屑及无场景元素。

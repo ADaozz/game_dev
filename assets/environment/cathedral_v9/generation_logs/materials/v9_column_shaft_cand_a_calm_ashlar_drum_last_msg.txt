@@ -1,0 +1,10 @@
+已完成唯一一张内置 `image_gen` 生成，并原样复制至目标位置；未进行缩放、重绘或后处理。
+
+- 原始文件：[exec-b1bd4520-e4f3-4f18-b4ff-17057f6e00bc.png](/home/neo/.codex/generated_images/01a2568c-34a7-7303-9eae-2c287029ea3d/exec-b1bd4520-e4f3-4f18-b4ff-17057f6e00bc.png)
+- 工作区文件：[v9_column_shaft_cand_a_calm_ashlar_drum_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_column_shaft_cand_a_calm_ashlar_drum_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非隔行
+- SHA-256：`9f3a803c518ae92a0faeed4e436e3758778b47d59d05ad7d70aa83c77ec53025`
+- 字节校验：`cmp_exit=0`，源文件与目标文件完全一致
+
+最终提示词严格整理自你提供的 V9 规格，包含五层鼓形砌块、平视正交、平静暖灰石材、像素簇纪律、可平铺要求及全部禁止项。工作区文件已重新读取并完成视觉确认。

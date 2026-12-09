@@ -1,0 +1,136 @@
+{
+  "artist_override_verification": {
+    "locked_delete_blocked": true,
+    "single_colony_regen_ok": true,
+    "unlocked_delete_ok": true
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "presets": {
+    "A": {
+      "anchor_count": 79,
+      "avg_gpu_frame_ms": 3.99,
+      "category_counts": {
+        "corner_moss": 1,
+        "micro_moss": 13,
+        "plinth_moss": 2,
+        "seam_moss": 1,
+        "surface_colony": 2,
+        "wall_base_moss": 7
+      },
+      "colony_count": 26,
+      "draw_quads": 26,
+      "generation_time_ms": 1.18,
+      "max_single_decal_m": 1.125,
+      "preset_id": "candidate_a",
+      "regional_coverage_pct": {
+        "altar_ornament": 0.0,
+        "combat_center": 0.0,
+        "damp_wall_base": 2.29,
+        "dark_corner": 1.49,
+        "floor_side_margins": 0.0,
+        "normal_wall": 0.0,
+        "pier_plinth": 0.25,
+        "pier_upper_shaft": 0.0,
+        "rear_apse_overall": 0.48,
+        "window_sill_runoff": 0.0
+      },
+      "seed": 10901,
+      "tier_counts": {
+        "large": 0,
+        "medium": 6,
+        "micro": 12,
+        "small": 8
+      },
+      "total_actual_moss_m2": 0.86
+    },
+    "B": {
+      "anchor_count": 79,
+      "avg_gpu_frame_ms": 4.29,
+      "category_counts": {
+        "corner_moss": 8,
+        "floor_carpet_moss": 7,
+        "micro_moss": 63,
+        "plinth_moss": 4,
+        "seam_moss": 13,
+        "surface_colony": 5,
+        "wall_base_moss": 12
+      },
+      "colony_count": 112,
+      "draw_quads": 112,
+      "generation_time_ms": 1.88,
+      "max_single_decal_m": 1.78,
+      "preset_id": "candidate_b",
+      "regional_coverage_pct": {
+        "altar_ornament": 0.0,
+        "combat_center": 0.0,
+        "damp_wall_base": 7.86,
+        "dark_corner": 9.2,
+        "floor_side_margins": 1.1,
+        "normal_wall": 0.0,
+        "pier_plinth": 2.01,
+        "pier_upper_shaft": 0.0,
+        "rear_apse_overall": 2.37,
+        "window_sill_runoff": 2.51
+      },
+      "seed": 20907,
+      "tier_counts": {
+        "large": 6,
+        "medium": 19,
+        "micro": 61,
+        "small": 26
+      },
+      "total_actual_moss_m2": 5.52
+    },
+    "C": {
+      "anchor_count": 79,
+      "avg_gpu_frame_ms": 10.24,
+      "category_counts": {
+        "corner_moss": 12,
+        "floor_carpet_moss": 7,
+        "micro_moss": 88,
+        "plinth_moss": 10,
+        "seam_moss": 18,
+        "surface_colony": 10,
+        "wall_base_moss": 18
+      },
+      "colony_count": 163,
+      "draw_quads": 163,
+      "generation_time_ms": 2.29,
+      "max_single_decal_m": 1.92,
+      "preset_id": "candidate_c",
+      "regional_coverage_pct": {
+        "altar_ornament": 0.0,
+        "combat_center": 0.0,
+        "damp_wall_base": 7.25,
+        "dark_corner": 12.16,
+        "floor_side_margins": 1.11,
+        "normal_wall": 0.0,
+        "pier_plinth": 4.29,
+        "pier_upper_shaft": 0.0,
+        "rear_apse_overall": 3.06,
+        "window_sill_runoff": 5.58
+      },
+      "seed": 30919,
+      "tier_counts": {
+        "large": 8,
+        "medium": 30,
+        "micro": 83,
+        "small": 42
+      },
+      "total_actual_moss_m2": 7.34
+    }
+  },
+  "shots": [
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_01_camb_no_moss_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_02_camb_no_moss_mode_A_albedo.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_03_camb_candidate_A_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_03_camb_candidate_B_mode_D.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_04_camb_candidate_B_mode_A_albedo.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_05_cand_B_close_apse_moss.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_05_cand_B_close_plinth_moss.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_05_cand_B_close_floor_knight.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_06_cand_B_3d_heatmap.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_07_cand_B_3d_anchors.png",
+    "D:\\GameDev\\game_dev\\reviews\\cathedral_v9\\moss_m1\\runtime_final/m1_03_camb_candidate_C_mode_D.png"
+  ]
+}

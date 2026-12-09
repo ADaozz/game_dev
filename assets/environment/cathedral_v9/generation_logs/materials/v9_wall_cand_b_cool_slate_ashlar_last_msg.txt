@@ -1,0 +1,12 @@
+已生成并保存唯一一张全新像素材质母版，未进行任何后处理、缩放或重新编码。
+
+- 生成方式：内置 `image_gen`
+- 原始文件：`/home/neo/.codex/generated_images/01a2568c-34a6-7432-a96a-874d036ef4a5/exec-cc64ba8f-18f0-42fe-8ae7-04d49ca015ed.png`
+- 工作区文件：[v9_wall_cand_b_cool_slate_ashlar_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_wall_cand_b_cool_slate_ashlar_raw.png)
+- 格式：PNG，8-bit RGB，非交错
+- 尺寸：`1254 × 1254`
+- 文件大小：`1,259,457 bytes`
+- SHA-256：`bc40072a1fc53eae88a705849de189e21c201f32b017a09632b784bcf76d0458`
+- `cmp` 验证：源文件与工作区文件逐字节完全一致
+
+最终提示词完整包含用户指定的冷灰板岩配色、五层错缝巨型方石、正交无透视、可无缝平铺、约 112–136 authored pixel grid、克制色阶及全部禁止项。

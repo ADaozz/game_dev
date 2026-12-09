@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成且仅生成一张全新 PNG，未进行任何后处理或重新编码。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2568f-4e29-7d41-9bd2-b15b83ad5800/exec-2314988a-14cf-4e63-947a-6254e3b79f60.png`
+- 工作区文件：[v9_arch_trim_cand_b_occult_chamfer_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_arch_trim_cand_b_occult_chamfer_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit RGB，非隔行
+- 文件大小：`1,418,251 bytes`
+- SHA-256：`bc2046a5faa9bc744f1e801d9ec8bfeb50cf92fdd3ad6123f4093820e6c9592e`
+- 字节比较：`cmp_exit=0`，源文件与工作区文件完全一致
+
+最终生成提示严格包含四等分横带、横向无缝、正交平面、可恢复硬边像素网格、暗板岩/玄武岩与古铜嵌线，以及全部指定禁用项。

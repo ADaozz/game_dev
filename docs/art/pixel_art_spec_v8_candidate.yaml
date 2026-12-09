@@ -14,30 +14,26 @@ strict_exclusions:
   - "NO Hero/Boss world scale alterations"
 
 repository_audit:
-  github_reference_repo:
+  unified_repo:
     url: "https://github.com/ADaozz/game_dev"
-    local_clone: "D:/GameDev/game_dev"
-    branch: "main"
-    commit_sha: "cdf8391"
-    contents: "Combat Art Benchmark 01 (Gate R, Gate A, Gate A2, Gate A3 character & weapon assets ONLY; does NOT contain Cathedral Godot project)"
-  active_cathedral_workspace:
-    windows_root: "D:/GameDev/cathedral-demo"
-    wsl_root: "/mnt/d/GameDev/cathedral-demo"
-    remote: "local_only (NO public push without explicit user authorization)"
-    branch: "feat/cathedral-v8-environment-art"
-    branched_from_commit_sha: "62063f2e8eee887886af03be4e0d72847cdf5982"
-    godot_root: "godot/"
-    blender_root: "blender/"
-    v7_1_scene_entry: "godot/scenes/test_chamber_v7_1_integration.tscn"
-    v7_1_sanctuary_adapter: "godot/scripts/adapters/cathedral_v7_1_sanctuary.gd"
+    windows_root: "D:/GameDev/game_dev"
+    wsl_root: "/mnt/d/GameDev/game_dev"
+    baseline_commit_sha: "f4d6e82be1c872ce3157e59c5a3c9828acf71347"
+    contents: "Unified monorepo containing Combat Art Benchmark 01 (assets/characters_and_weapons/), Cathedral Godot 4.7.2 project (game/), Blender 4.5.10 LTS sources (assets/blender/), Environment Masters (assets/environment/), Reviews (reviews/), and Automation Tools (tools/)"
+    godot_root: "game/"
+    blender_root: "assets/blender/"
+    v7_1_scene_entry: "game/scenes/test_chamber_v7_1_integration.tscn"
+    v7_1_sanctuary_adapter: "game/scripts/adapters/cathedral_v7_1_sanctuary.gd"
+    v8_art_lab_scene: "game/scenes/cathedral_v8_art_lab.tscn"
 
 frozen_protected_baselines:
-  - "v3-visual-baseline (tag / commit 62063f2)"
-  - "V4 material benchmark (godot/scenes/cathedral_hd2d_v2.tscn, godot/assets/textures/benchmark_v4/)"
-  - "V6 sanctuary snapshot (godot/scenes/cathedral_v6_sanctuary.tscn, blender/scenes/heretical_sanctuary_v6.blend)"
-  - "V7 sanctuary snapshot (godot/scenes/cathedral_v7_sanctuary.tscn, blender/scenes/heretical_sanctuary_v7.blend)"
-  - "V7.1 integration scene (godot/scenes/test_chamber_v7_1_integration.tscn, blender/scenes/heretical_sanctuary_v7_1.blend)"
-  - "Formal test_chamber.tscn & all Combat Art Benchmark 01 assets"
+  - "v3-visual-baseline"
+  - "V4 material benchmark (game/scenes/cathedral_hd2d_v2.tscn, game/assets/textures/benchmark_v4/)"
+  - "V6 sanctuary snapshot (game/scenes/cathedral_v6_sanctuary.tscn, assets/blender/scenes/heretical_sanctuary_v6.blend)"
+  - "V7 sanctuary snapshot (game/scenes/cathedral_v7_sanctuary.tscn, assets/blender/scenes/heretical_sanctuary_v7.blend)"
+  - "V7.1 integration scene (game/scenes/test_chamber_v7_1_integration.tscn, assets/blender/scenes/heretical_sanctuary_v7_1.blend)"
+  - "V8 Gate E1 & Gate E1.1 archives (assets/environment/cathedral_v8/, reviews/cathedral_v8/)"
+  - "Formal game/scenes/test_chamber.tscn & all Combat Art Benchmark 01 character/weapon assets"
 
 toolchain_locked:
   godot: "4.7.2-stable (Standard, GDScript)"
@@ -53,7 +49,7 @@ toolchain_locked:
       - "Python/Pillow/SVG/Canvas procedural fake art masters"
 
 fixed_camera_baseline_from_v7_1_source:
-  source_file: "godot/scripts/adapters/cathedral_v7_1_sanctuary.gd"
+  source_file: "game/scripts/adapters/cathedral_v7_1_sanctuary.gd"
   preset_name: "CAM_B_V7_1_FINAL"
   resolution: [1600, 900]
   mode: "fixed"

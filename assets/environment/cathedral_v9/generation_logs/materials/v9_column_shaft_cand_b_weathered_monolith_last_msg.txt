@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成唯一一张全新 PNG，并原样复制，未进行任何后处理或重编码。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2568c-34a4-75a0-bbf5-bb8e9ad84161/exec-87c2a1ef-ab8b-4b69-9f5c-036255cf839b.png`
+- 工作区文件：[v9_column_shaft_cand_b_weathered_monolith_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_column_shaft_cand_b_weathered_monolith_raw.png)
+- 格式：PNG，8-bit RGB，非交错
+- 尺寸：`1254 × 1254`
+- 文件大小：`1,550,582 bytes`
+- SHA-256：`85623f0ec8e0bd66411e3eaa266625442c95301f3d315061ebfac99492af3f0e`
+- 字节校验：两端哈希相同，`cmp_exit=0`
+
+最终生成提示词完整落实了四列冷银板岩石柱、无透视正交像素画、无边框、无抗锯齿、受控冷灰色阶、克制风化与无迷彩噪点等约束。工作区文件也已重新读取并确认可正常解码。

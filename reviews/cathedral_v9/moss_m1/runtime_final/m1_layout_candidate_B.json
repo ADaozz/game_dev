@@ -1,0 +1,3085 @@
+{
+  "colonies": [
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "corner_moss_01_inner_vertical_l",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.857,
+      "growth_weight": 0.726,
+      "id": "moss_001",
+      "locked": false,
+      "pos": [
+        -13.1,
+        1.48,
+        -14.06
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "size": [
+        0.915,
+        1.09
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_03_sparse_damp_apron",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.857,
+      "growth_weight": 0.726,
+      "id": "moss_002",
+      "locked": false,
+      "pos": [
+        -12.948,
+        1.842,
+        -14.06
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.4
+      ],
+      "size": [
+        0.342,
+        0.324
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.857,
+      "growth_weight": 0.726,
+      "id": "moss_003",
+      "locked": false,
+      "pos": [
+        -12.797,
+        1.476,
+        -14.06
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.4
+      ],
+      "size": [
+        0.161,
+        0.113
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "surface_colony_01_velvet_archipelago",
+      "category": "surface_colony",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_004",
+      "locked": false,
+      "pos": [
+        -11.6,
+        1.48,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.4
+      ],
+      "size": [
+        1.578,
+        0.996
+      ],
+      "tier": "large"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "seam_moss_03_vertical_crack_seam",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_005",
+      "locked": false,
+      "pos": [
+        -12.887,
+        1.843,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.6
+      ],
+      "size": [
+        0.597,
+        0.435
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_006",
+      "locked": false,
+      "pos": [
+        -10.266,
+        2.044,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.6
+      ],
+      "size": [
+        0.208,
+        0.15
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_007",
+      "locked": false,
+      "pos": [
+        -12.229,
+        1.505,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.6
+      ],
+      "size": [
+        0.118,
+        0.114
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "wall_base_moss_03_sparse_damp_apron",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_008",
+      "locked": false,
+      "pos": [
+        -10.1,
+        1.48,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.2
+      ],
+      "size": [
+        0.627,
+        0.435
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "wall_base_moss_01_capillary_rise",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_009",
+      "locked": false,
+      "pos": [
+        -10.45,
+        1.512,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.8
+      ],
+      "size": [
+        0.512,
+        0.449
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_010",
+      "locked": false,
+      "pos": [
+        -9.575,
+        1.59,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.1
+      ],
+      "size": [
+        0.238,
+        0.249
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_011",
+      "locked": false,
+      "pos": [
+        -10.24,
+        1.814,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.3
+      ],
+      "size": [
+        0.123,
+        0.117
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_012",
+      "locked": false,
+      "pos": [
+        -9.953,
+        1.721,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      "size": [
+        0.195,
+        0.151
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "surface_colony_03_seepage_fan",
+      "category": "surface_colony",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_013",
+      "locked": false,
+      "pos": [
+        -8.5,
+        1.48,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "size": [
+        1.774,
+        1.267
+      ],
+      "tier": "large"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "seam_moss_01_broken_horizontal",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_014",
+      "locked": false,
+      "pos": [
+        -7.313,
+        1.726,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.9
+      ],
+      "size": [
+        0.389,
+        0.212
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_015",
+      "locked": false,
+      "pos": [
+        -8.682,
+        2.333,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.6
+      ],
+      "size": [
+        0.24,
+        0.23
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_016",
+      "locked": false,
+      "pos": [
+        -9.885,
+        1.947,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.9
+      ],
+      "size": [
+        0.081,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "surface_colony_03_seepage_fan",
+      "category": "surface_colony",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_017",
+      "locked": false,
+      "pos": [
+        -7.2,
+        1.48,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.8
+      ],
+      "size": [
+        1.34,
+        1.032
+      ],
+      "tier": "large"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "seam_moss_03_vertical_crack_seam",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_018",
+      "locked": false,
+      "pos": [
+        -6.143,
+        1.793,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.7
+      ],
+      "size": [
+        0.539,
+        0.434
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_019",
+      "locked": false,
+      "pos": [
+        -6.577,
+        2.146,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "size": [
+        0.245,
+        0.21
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_020",
+      "locked": false,
+      "pos": [
+        -6.995,
+        1.747,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.112,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.766,
+      "growth_weight": 0.649,
+      "id": "moss_021",
+      "locked": false,
+      "pos": [
+        -8.133,
+        2.029,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.9
+      ],
+      "size": [
+        0.165,
+        0.149
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "surface_colony_03_seepage_fan",
+      "category": "surface_colony",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.656,
+      "growth_weight": 0.391,
+      "id": "moss_022",
+      "locked": false,
+      "pos": [
+        11.9,
+        1.48,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.8
+      ],
+      "size": [
+        0.883,
+        0.558
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "seam_moss_03_vertical_crack_seam",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.656,
+      "growth_weight": 0.391,
+      "id": "moss_023",
+      "locked": false,
+      "pos": [
+        11.527,
+        1.524,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.5
+      ],
+      "size": [
+        0.461,
+        0.247
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.656,
+      "growth_weight": 0.391,
+      "id": "moss_024",
+      "locked": false,
+      "pos": [
+        11.621,
+        1.485,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "size": [
+        0.243,
+        0.208
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.656,
+      "growth_weight": 0.391,
+      "id": "moss_025",
+      "locked": false,
+      "pos": [
+        12.284,
+        1.401,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.9
+      ],
+      "size": [
+        0.128,
+        0.108
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "wall_base",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.656,
+      "growth_weight": 0.391,
+      "id": "moss_026",
+      "locked": false,
+      "pos": [
+        11.159,
+        1.705,
+        -14.06
+      ],
+      "region": "damp_wall_base",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.4
+      ],
+      "size": [
+        0.118,
+        0.095
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_03_sparse_damp_apron",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.72,
+      "growth_weight": 0.429,
+      "id": "moss_027",
+      "locked": false,
+      "pos": [
+        13.1,
+        1.48,
+        -14.06
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "size": [
+        0.608,
+        0.754
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_03_sparse_damp_apron",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.72,
+      "growth_weight": 0.429,
+      "id": "moss_028",
+      "locked": false,
+      "pos": [
+        13.307,
+        1.363,
+        -14.06
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.9
+      ],
+      "size": [
+        0.268,
+        0.137
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.72,
+      "growth_weight": 0.429,
+      "id": "moss_029",
+      "locked": false,
+      "pos": [
+        13.174,
+        1.741,
+        -14.06
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "size": [
+        0.244,
+        0.246
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.72,
+      "growth_weight": 0.429,
+      "id": "moss_030",
+      "locked": false,
+      "pos": [
+        13.472,
+        1.697,
+        -14.06
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.7
+      ],
+      "size": [
+        0.088,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_01_capillary_rise",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.893,
+      "growth_weight": 0.789,
+      "id": "moss_031",
+      "locked": false,
+      "pos": [
+        -13.22,
+        1.85,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "size": [
+        1.056,
+        1.144
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_03_sparse_damp_apron",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.893,
+      "growth_weight": 0.789,
+      "id": "moss_032",
+      "locked": false,
+      "pos": [
+        -12.499,
+        2.318,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "size": [
+        0.592,
+        0.403
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.893,
+      "growth_weight": 0.789,
+      "id": "moss_033",
+      "locked": false,
+      "pos": [
+        -13.32,
+        1.845,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "size": [
+        0.126,
+        0.121
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.893,
+      "growth_weight": 0.789,
+      "id": "moss_034",
+      "locked": false,
+      "pos": [
+        -12.467,
+        2.515,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "size": [
+        0.104,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_02_mortar_climb",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.865,
+      "growth_weight": 0.714,
+      "id": "moss_035",
+      "locked": false,
+      "pos": [
+        -13.22,
+        3.45,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "size": [
+        1.672,
+        1.78
+      ],
+      "tier": "large"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "corner_moss_03_upper_sill_angle",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.865,
+      "growth_weight": 0.714,
+      "id": "moss_036",
+      "locked": false,
+      "pos": [
+        -14.574,
+        2.845,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "size": [
+        0.271,
+        0.209
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.865,
+      "growth_weight": 0.714,
+      "id": "moss_037",
+      "locked": false,
+      "pos": [
+        -14.448,
+        3.479,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.1
+      ],
+      "size": [
+        0.242,
+        0.253
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.865,
+      "growth_weight": 0.714,
+      "id": "moss_038",
+      "locked": false,
+      "pos": [
+        -13.569,
+        3.179,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.6
+      ],
+      "size": [
+        0.096,
+        0.093
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_02_mortar_climb",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.781,
+      "growth_weight": 0.555,
+      "id": "moss_039",
+      "locked": false,
+      "pos": [
+        13.18,
+        3.25,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.9
+      ],
+      "size": [
+        0.707,
+        0.903
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_03_sparse_damp_apron",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.781,
+      "growth_weight": 0.555,
+      "id": "moss_040",
+      "locked": false,
+      "pos": [
+        13.196,
+        3.633,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -1.9
+      ],
+      "size": [
+        0.259,
+        0.244
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.781,
+      "growth_weight": 0.555,
+      "id": "moss_041",
+      "locked": false,
+      "pos": [
+        13.369,
+        3.273,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -1.5
+      ],
+      "size": [
+        0.138,
+        0.11
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.781,
+      "growth_weight": 0.555,
+      "id": "moss_042",
+      "locked": false,
+      "pos": [
+        13.343,
+        3.684,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "size": [
+        0.245,
+        0.212
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.781,
+      "growth_weight": 0.555,
+      "id": "moss_043",
+      "locked": false,
+      "pos": [
+        12.713,
+        3.37,
+        -14.05
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.4
+      ],
+      "size": [
+        0.139,
+        0.101
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "corner_moss_02_recess_vertical_spine",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.858,
+      "growth_weight": 0.708,
+      "id": "moss_044",
+      "locked": false,
+      "pos": [
+        -12.4,
+        1.45,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        90.0,
+        0.3
+      ],
+      "size": [
+        0.615,
+        0.805
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "corner_moss_02_recess_vertical_spine",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.858,
+      "growth_weight": 0.708,
+      "id": "moss_045",
+      "locked": false,
+      "pos": [
+        -12.642,
+        1.733,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        90.0,
+        2.3
+      ],
+      "size": [
+        0.433,
+        0.246
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.858,
+      "growth_weight": 0.708,
+      "id": "moss_046",
+      "locked": false,
+      "pos": [
+        -12.145,
+        1.572,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -1.4
+      ],
+      "size": [
+        0.158,
+        0.145
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.858,
+      "growth_weight": 0.708,
+      "id": "moss_047",
+      "locked": false,
+      "pos": [
+        -12.211,
+        1.526,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -1.5
+      ],
+      "size": [
+        0.223,
+        0.188
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.858,
+      "growth_weight": 0.708,
+      "id": "moss_048",
+      "locked": false,
+      "pos": [
+        -12.594,
+        1.215,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        90.0,
+        0.9
+      ],
+      "size": [
+        0.199,
+        0.163
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "corner_moss_03_upper_sill_angle",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.788,
+      "growth_weight": 0.575,
+      "id": "moss_049",
+      "locked": false,
+      "pos": [
+        12.4,
+        1.35,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        -90.0,
+        -2.0
+      ],
+      "size": [
+        1.058,
+        1.4
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "wall_base_moss_03_sparse_damp_apron",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.788,
+      "growth_weight": 0.575,
+      "id": "moss_050",
+      "locked": false,
+      "pos": [
+        13.103,
+        1.867,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        -90.0,
+        0.9
+      ],
+      "size": [
+        0.489,
+        0.406
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.788,
+      "growth_weight": 0.575,
+      "id": "moss_051",
+      "locked": false,
+      "pos": [
+        12.045,
+        0.904,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        -90.0,
+        1.8
+      ],
+      "size": [
+        0.185,
+        0.139
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.788,
+      "growth_weight": 0.575,
+      "id": "moss_052",
+      "locked": false,
+      "pos": [
+        12.015,
+        1.882,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        -90.0,
+        -1.9
+      ],
+      "size": [
+        0.094,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "inner_corner",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.788,
+      "growth_weight": 0.575,
+      "id": "moss_053",
+      "locked": false,
+      "pos": [
+        12.155,
+        1.893,
+        -6.3
+      ],
+      "region": "dark_corner",
+      "rot_deg": [
+        0.0,
+        -90.0,
+        1.5
+      ],
+      "size": [
+        0.214,
+        0.218
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "seam_moss_03_vertical_crack_seam",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.822,
+      "growth_weight": 0.679,
+      "id": "moss_054",
+      "locked": false,
+      "pos": [
+        -10.25,
+        3.92,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.8
+      ],
+      "size": [
+        0.683,
+        0.349
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "seam_moss_02_stepped_mortar_l",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.822,
+      "growth_weight": 0.679,
+      "id": "moss_055",
+      "locked": false,
+      "pos": [
+        -10.064,
+        4.122,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.9
+      ],
+      "size": [
+        0.522,
+        0.366
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.822,
+      "growth_weight": 0.679,
+      "id": "moss_056",
+      "locked": false,
+      "pos": [
+        -9.904,
+        4.156,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -1.8
+      ],
+      "size": [
+        0.231,
+        0.219
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.822,
+      "growth_weight": 0.679,
+      "id": "moss_057",
+      "locked": false,
+      "pos": [
+        -10.797,
+        4.013,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "size": [
+        0.221,
+        0.173
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "water_runoff",
+      "asset_id": "surface_colony_01_velvet_archipelago",
+      "category": "surface_colony",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.801,
+      "growth_weight": 0.634,
+      "id": "moss_058",
+      "locked": false,
+      "pos": [
+        -10.1,
+        1.98,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.9
+      ],
+      "size": [
+        0.743,
+        1.019
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "water_runoff",
+      "asset_id": "corner_moss_02_recess_vertical_spine",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.801,
+      "growth_weight": 0.634,
+      "id": "moss_059",
+      "locked": false,
+      "pos": [
+        -10.127,
+        1.937,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      "size": [
+        0.421,
+        0.235
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "water_runoff",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.801,
+      "growth_weight": 0.634,
+      "id": "moss_060",
+      "locked": false,
+      "pos": [
+        -10.023,
+        2.419,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.7
+      ],
+      "size": [
+        0.218,
+        0.152
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "water_runoff",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.801,
+      "growth_weight": 0.634,
+      "id": "moss_061",
+      "locked": false,
+      "pos": [
+        -9.802,
+        2.297,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.9
+      ],
+      "size": [
+        0.084,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "corner_moss_03_upper_sill_angle",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.738,
+      "growth_weight": 0.382,
+      "id": "moss_062",
+      "locked": false,
+      "pos": [
+        10.2,
+        3.92,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.969,
+        0.515
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "corner_moss_03_upper_sill_angle",
+      "category": "corner_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.738,
+      "growth_weight": 0.382,
+      "id": "moss_063",
+      "locked": false,
+      "pos": [
+        10.658,
+        4.274,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "size": [
+        0.581,
+        0.505
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.738,
+      "growth_weight": 0.382,
+      "id": "moss_064",
+      "locked": false,
+      "pos": [
+        9.872,
+        3.713,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "size": [
+        0.168,
+        0.163
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "window_sill",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.738,
+      "growth_weight": 0.382,
+      "id": "moss_065",
+      "locked": false,
+      "pos": [
+        10.011,
+        4.429,
+        -14.06
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        2.2
+      ],
+      "size": [
+        0.09,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "stone_crack",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.731,
+      "growth_weight": 0.433,
+      "id": "moss_066",
+      "locked": false,
+      "pos": [
+        -7.65,
+        2.35,
+        -14.06
+      ],
+      "region": "rear_apse_overall",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.3
+      ],
+      "size": [
+        0.987,
+        1.164
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "stone_crack",
+      "asset_id": "seam_moss_01_broken_horizontal",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.731,
+      "growth_weight": 0.433,
+      "id": "moss_067",
+      "locked": false,
+      "pos": [
+        -7.632,
+        2.977,
+        -14.06
+      ],
+      "region": "rear_apse_overall",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -0.8
+      ],
+      "size": [
+        0.593,
+        0.558
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "stone_crack",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.731,
+      "growth_weight": 0.433,
+      "id": "moss_068",
+      "locked": false,
+      "pos": [
+        -8.401,
+        2.272,
+        -14.06
+      ],
+      "region": "rear_apse_overall",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -1.2
+      ],
+      "size": [
+        0.22,
+        0.221
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "stone_crack",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.731,
+      "growth_weight": 0.433,
+      "id": "moss_069",
+      "locked": false,
+      "pos": [
+        -7.917,
+        2.011,
+        -14.06
+      ],
+      "region": "rear_apse_overall",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -4.5
+      ],
+      "size": [
+        0.146,
+        0.114
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "stone_crack",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.731,
+      "growth_weight": 0.433,
+      "id": "moss_070",
+      "locked": false,
+      "pos": [
+        -7.047,
+        2.04,
+        -14.06
+      ],
+      "region": "rear_apse_overall",
+      "rot_deg": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "size": [
+        0.195,
+        0.165
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "plinth_moss_03_aged_collar_ring",
+      "category": "plinth_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.843,
+      "growth_weight": 0.671,
+      "id": "moss_071",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.52,
+        8.7
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -2.5
+      ],
+      "size": [
+        1.54,
+        1.187
+      ],
+      "tier": "large"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "seam_moss_02_stepped_mortar_l",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.843,
+      "growth_weight": 0.671,
+      "id": "moss_072",
+      "locked": false,
+      "pos": [
+        -12.5,
+        1.241,
+        9.841
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        0.4
+      ],
+      "size": [
+        0.287,
+        0.267
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.843,
+      "growth_weight": 0.671,
+      "id": "moss_073",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.567,
+        9.254
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -0.7
+      ],
+      "size": [
+        0.197,
+        0.149
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.843,
+      "growth_weight": 0.671,
+      "id": "moss_074",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.994,
+        7.49
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -1.3
+      ],
+      "size": [
+        0.224,
+        0.231
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.843,
+      "growth_weight": 0.671,
+      "id": "moss_075",
+      "locked": false,
+      "pos": [
+        -12.5,
+        1.43,
+        7.872
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -0.7
+      ],
+      "size": [
+        0.104,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.843,
+      "growth_weight": 0.671,
+      "id": "moss_076",
+      "locked": false,
+      "pos": [
+        -12.5,
+        1.361,
+        9.973
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -1.9
+      ],
+      "size": [
+        0.248,
+        0.245
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "plinth_moss_01_stepped_chamfer",
+      "category": "plinth_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.785,
+      "growth_weight": 0.558,
+      "id": "moss_077",
+      "locked": false,
+      "pos": [
+        -12.92,
+        0.48,
+        9.78
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        45.0,
+        3.4
+      ],
+      "size": [
+        1.107,
+        0.801
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "plinth_moss_02_base_groove_pocket",
+      "category": "plinth_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.785,
+      "growth_weight": 0.558,
+      "id": "moss_078",
+      "locked": false,
+      "pos": [
+        -12.92,
+        0.53,
+        8.847
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        45.0,
+        0.9
+      ],
+      "size": [
+        0.525,
+        0.295
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.785,
+      "growth_weight": 0.558,
+      "id": "moss_079",
+      "locked": false,
+      "pos": [
+        -12.92,
+        0.76,
+        9.243
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        45.0,
+        -3.4
+      ],
+      "size": [
+        0.094,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.785,
+      "growth_weight": 0.558,
+      "id": "moss_080",
+      "locked": false,
+      "pos": [
+        -12.92,
+        0.481,
+        9.934
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        45.0,
+        -1.6
+      ],
+      "size": [
+        0.14,
+        0.119
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.785,
+      "growth_weight": 0.558,
+      "id": "moss_081",
+      "locked": false,
+      "pos": [
+        -12.92,
+        0.736,
+        9.503
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        45.0,
+        3.2
+      ],
+      "size": [
+        0.166,
+        0.172
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "mortar_joint",
+      "asset_id": "seam_moss_02_stepped_mortar_l",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.661,
+      "growth_weight": 0.434,
+      "id": "moss_082",
+      "locked": false,
+      "pos": [
+        -12.82,
+        1.65,
+        8.76
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -0.7
+      ],
+      "size": [
+        0.882,
+        0.453
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "mortar_joint",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.661,
+      "growth_weight": 0.434,
+      "id": "moss_083",
+      "locked": false,
+      "pos": [
+        -12.82,
+        2.208,
+        8.97
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -0.5
+      ],
+      "size": [
+        0.594,
+        0.515
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "mortar_joint",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.661,
+      "growth_weight": 0.434,
+      "id": "moss_084",
+      "locked": false,
+      "pos": [
+        -12.82,
+        1.96,
+        8.229
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -1.6
+      ],
+      "size": [
+        0.136,
+        0.097
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "wall_base_moss_02_mortar_climb",
+      "category": "wall_base_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.764,
+      "growth_weight": 0.423,
+      "id": "moss_085",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.52,
+        1.2
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        2.0
+      ],
+      "size": [
+        0.763,
+        0.45
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "seam_moss_02_stepped_mortar_l",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.764,
+      "growth_weight": 0.423,
+      "id": "moss_086",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.725,
+        1.35
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        2.4
+      ],
+      "size": [
+        0.582,
+        0.427
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.764,
+      "growth_weight": 0.423,
+      "id": "moss_087",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.465,
+        1.651
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        0.1
+      ],
+      "size": [
+        0.235,
+        0.204
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "plinth_moss_03_aged_collar_ring",
+      "category": "plinth_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.805,
+      "growth_weight": 0.543,
+      "id": "moss_088",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.52,
+        -6.3
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -0.5
+      ],
+      "size": [
+        1.008,
+        0.671
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "seam_moss_03_vertical_crack_seam",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.805,
+      "growth_weight": 0.543,
+      "id": "moss_089",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.919,
+        -5.513
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        2.0
+      ],
+      "size": [
+        0.381,
+        0.292
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.805,
+      "growth_weight": 0.543,
+      "id": "moss_090",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.629,
+        -5.534
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        0.9
+      ],
+      "size": [
+        0.183,
+        0.121
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.805,
+      "growth_weight": 0.543,
+      "id": "moss_091",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.531,
+        -5.811
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        1.9
+      ],
+      "size": [
+        0.196,
+        0.181
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "pier_plinth",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.805,
+      "growth_weight": 0.543,
+      "id": "moss_092",
+      "locked": false,
+      "pos": [
+        -12.5,
+        0.713,
+        -6.385
+      ],
+      "region": "pier_plinth",
+      "rot_deg": [
+        0.0,
+        90.0,
+        -0.9
+      ],
+      "size": [
+        0.096,
+        0.083
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "floor_carpet_moss_01_flagstone_web",
+      "category": "floor_carpet_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.441,
+      "id": "moss_093",
+      "locked": false,
+      "pos": [
+        -11.6,
+        0.02,
+        16.4
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        275.2,
+        0.0
+      ],
+      "size": [
+        0.863,
+        0.839
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "floor_carpet_moss_02_damp_margin_mat",
+      "category": "floor_carpet_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.441,
+      "id": "moss_094",
+      "locked": false,
+      "pos": [
+        -11.388,
+        0.02,
+        16.213
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        271.8,
+        0.0
+      ],
+      "size": [
+        0.458,
+        0.315
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.441,
+      "id": "moss_095",
+      "locked": false,
+      "pos": [
+        -10.938,
+        0.02,
+        16.553
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        -5.9,
+        0.0
+      ],
+      "size": [
+        0.174,
+        0.167
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "floor_carpet_moss_03_pooled_corner_carpet",
+      "category": "floor_carpet_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.761,
+      "growth_weight": 0.554,
+      "id": "moss_096",
+      "locked": false,
+      "pos": [
+        -11.45,
+        0.02,
+        9.6
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        91.7,
+        0.0
+      ],
+      "size": [
+        0.983,
+        1.023
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "floor_carpet_moss_02_damp_margin_mat",
+      "category": "floor_carpet_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.761,
+      "growth_weight": 0.554,
+      "id": "moss_097",
+      "locked": false,
+      "pos": [
+        -11.083,
+        0.02,
+        9.694
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        4.1,
+        0.0
+      ],
+      "size": [
+        0.355,
+        0.193
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_03_weathered_spores",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.761,
+      "growth_weight": 0.554,
+      "id": "moss_098",
+      "locked": false,
+      "pos": [
+        -11.903,
+        0.02,
+        10.22
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        85.8,
+        0.0
+      ],
+      "size": [
+        0.245,
+        0.205
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.761,
+      "growth_weight": 0.554,
+      "id": "moss_099",
+      "locked": false,
+      "pos": [
+        -10.788,
+        0.02,
+        10.052
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        0.3,
+        0.0
+      ],
+      "size": [
+        0.092,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.761,
+      "growth_weight": 0.554,
+      "id": "moss_100",
+      "locked": false,
+      "pos": [
+        -11.985,
+        0.02,
+        9.739
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        265.7,
+        0.0
+      ],
+      "size": [
+        0.234,
+        0.213
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "floor_carpet_moss_02_damp_margin_mat",
+      "category": "floor_carpet_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.472,
+      "id": "moss_101",
+      "locked": false,
+      "pos": [
+        -9.15,
+        0.26,
+        1.15
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        271.2,
+        0.0
+      ],
+      "size": [
+        1.136,
+        0.952
+      ],
+      "tier": "medium"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "floor_carpet_moss_01_flagstone_web",
+      "category": "floor_carpet_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.472,
+      "id": "moss_102",
+      "locked": false,
+      "pos": [
+        -9.74,
+        0.26,
+        1.48
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        267.9,
+        0.0
+      ],
+      "size": [
+        0.404,
+        0.237
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.472,
+      "id": "moss_103",
+      "locked": false,
+      "pos": [
+        -8.484,
+        0.26,
+        1.436
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        -3.9,
+        0.0
+      ],
+      "size": [
+        0.163,
+        0.128
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.472,
+      "id": "moss_104",
+      "locked": false,
+      "pos": [
+        -8.392,
+        0.26,
+        1.837
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        274.9,
+        0.0
+      ],
+      "size": [
+        0.135,
+        0.11
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.712,
+      "growth_weight": 0.472,
+      "id": "moss_105",
+      "locked": false,
+      "pos": [
+        -9.452,
+        0.26,
+        1.289
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        6.8,
+        0.0
+      ],
+      "size": [
+        0.173,
+        0.123
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "floor_carpet_moss_02_damp_margin_mat",
+      "category": "floor_carpet_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.579,
+      "growth_weight": 0.228,
+      "id": "moss_106",
+      "locked": false,
+      "pos": [
+        11.75,
+        0.02,
+        15.8
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        272.1,
+        0.0
+      ],
+      "size": [
+        0.302,
+        0.299
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.579,
+      "growth_weight": 0.228,
+      "id": "moss_107",
+      "locked": false,
+      "pos": [
+        11.712,
+        0.02,
+        15.672
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        186.8,
+        0.0
+      ],
+      "size": [
+        0.164,
+        0.141
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.579,
+      "growth_weight": 0.228,
+      "id": "moss_108",
+      "locked": false,
+      "pos": [
+        11.702,
+        0.02,
+        15.712
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        1.6,
+        0.0
+      ],
+      "size": [
+        0.165,
+        0.171
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "seam_moss_01_broken_horizontal",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.635,
+      "growth_weight": 0.332,
+      "id": "moss_109",
+      "locked": false,
+      "pos": [
+        9.25,
+        0.26,
+        0.95
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        94.1,
+        0.0
+      ],
+      "size": [
+        0.599,
+        0.588
+      ],
+      "tier": "small"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_01_fissure_specks",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.635,
+      "growth_weight": 0.332,
+      "id": "moss_110",
+      "locked": false,
+      "pos": [
+        9.071,
+        0.26,
+        0.89
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        184.6,
+        0.0
+      ],
+      "size": [
+        0.218,
+        0.146
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "floor_joint",
+      "asset_id": "micro_moss_02_mortar_pockets",
+      "category": "micro_moss",
+      "deleted": false,
+      "flip_x": true,
+      "growth_suitability": 0.635,
+      "growth_weight": 0.332,
+      "id": "moss_111",
+      "locked": false,
+      "pos": [
+        8.948,
+        0.26,
+        1.335
+      ],
+      "region": "floor_side_margins",
+      "rot_deg": [
+        -90.0,
+        -3.9,
+        0.0
+      ],
+      "size": [
+        0.111,
+        0.08
+      ],
+      "tier": "micro"
+    },
+    {
+      "anchor_type": "water_runoff",
+      "asset_id": "seam_moss_03_vertical_crack_seam",
+      "category": "seam_moss",
+      "deleted": false,
+      "flip_x": false,
+      "growth_suitability": 0.92,
+      "growth_weight": 0.9,
+      "id": "moss_112",
+      "locked": false,
+      "pos": [
+        -11.3,
+        3.6,
+        -13.92
+      ],
+      "region": "window_sill_runoff",
+      "rot_deg": [
+        0.0,
+        0.0,
+        -2.5
+      ],
+      "size": [
+        1.78,
+        1.638
+      ],
+      "tier": "large"
+    }
+  ],
+  "colony_count": 112,
+  "global_density": 1.0,
+  "label": "Candidate B — Moisture-Driven Abandoned Cathedral (PRIORITY)",
+  "max_single_width_m": 1.78,
+  "preset_id": "candidate_b",
+  "region_density": {
+    "altar_ornament": 0.0,
+    "combat_center": 0.0,
+    "damp_wall_base": 1.0,
+    "dark_corner": 1.0,
+    "floor_side_margins": 0.82,
+    "normal_wall": 0.36,
+    "pier_plinth": 0.96,
+    "pier_upper_shaft": 0.14,
+    "rear_apse_overall": 0.78,
+    "window_sill_runoff": 0.95
+  },
+  "schema": "cathedral_moss_m1_v1",
+  "seed": 20907,
+  "stats": {
+    "anchor_count": 79,
+    "avg_gpu_frame_ms": 4.29,
+    "category_counts": {
+      "corner_moss": 8,
+      "floor_carpet_moss": 7,
+      "micro_moss": 63,
+      "plinth_moss": 4,
+      "seam_moss": 13,
+      "surface_colony": 5,
+      "wall_base_moss": 12
+    },
+    "colony_count": 112,
+    "draw_quads": 112,
+    "generation_time_ms": 1.88,
+    "max_single_decal_m": 1.78,
+    "preset_id": "candidate_b",
+    "regional_coverage_pct": {
+      "altar_ornament": 0.0,
+      "combat_center": 0.0,
+      "damp_wall_base": 7.86,
+      "dark_corner": 9.2,
+      "floor_side_margins": 1.1,
+      "normal_wall": 0.0,
+      "pier_plinth": 2.01,
+      "pier_upper_shaft": 0.0,
+      "rear_apse_overall": 2.37,
+      "window_sill_runoff": 2.51
+    },
+    "seed": 20907,
+    "tier_counts": {
+      "large": 6,
+      "medium": 19,
+      "micro": 61,
+      "small": 26
+    },
+    "total_actual_moss_m2": 5.52
+  }
+}

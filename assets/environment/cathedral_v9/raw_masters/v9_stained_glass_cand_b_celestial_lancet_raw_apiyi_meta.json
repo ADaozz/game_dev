@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v9_stained_glass_cand_b_celestial_lancet",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 300,
+  "prompt": "UNIVERSAL V9 ARTISTIC DIRECTION (NON-NEGOTIABLE):\nCreate an authentic, handcrafted, commercial-quality dark-fantasy pixel-art material master for an Octopath Traveler II-inspired HD-2D Gothic cathedral game.\nShape First, Texture Second. Establish clear architectural form, strong material identity, disciplined tonal grouping, and generous visual breathing room before adding fine details.\nConstruct every surface from intentional, readable pixel clusters and coherent connected color masses with crisp staircase boundaries, restrained discrete color ramps (10-16 purposeful tones), and selective 1-2px structural accents.\nMatch the pixel-art craftsmanship and cluster discipline of the mature 128px dark-fantasy Gothic pixel-art knight sprite — do NOT copy the knight's steel colors or character lighting into stone/fabric.\nTarget authored pixel grid: roughly 112x112 to 136x136 crisp uniform square pixel cells filling the entire square 1:1 canvas edge-to-edge (each pixel cell clearly ~8-10 screen pixels wide so native pixel grid recovery is lossless!).\nCRITICAL TECHNICAL RULES:\n- Flat 100% orthographic head-on surface texture (zero perspective foreshortening, zero 3D bevel preview frame, zero border margin, zero text, zero watermarks).\n- Neutral base-albedo shading suitable for real-time 3D Forward+ lighting (zero dramatic baked spotlighting, zero harsh drop shadows).\n- STRICTLY FORBIDDEN: photorealistic or downsampled painted stone, noisy camouflage mottling, repetitive identical diagonal top-left '///' corner highlight slashes, pure #000000 cartoon outlines, soft airbrushed gradients, blurred anti-aliased pixels, or noisy pixel confetti!\n\n\nREFERENCE IMAGES:\n- Image 1: 128px Knight sprite (pixel-art craft benchmark).\n- Image 2 & Image 3: Flanking Gothic stained glass lancets & celestial astronomical stained glass (Direction C).\n- Image 4: EXPLICIT ANTI-EXAMPLE (reject blurry painterly illustration!).\n\nSUBJECT: Orthographic flat front-view 1:1 pixel-art **Astronomical Sanctuary Flanking Lancet Stained Glass Master** — natively handcrafted crisp dark-fantasy pixel art for flanking windows & rose tracery!\n- Construction: Crisp stepped dark lead cames (`#14161F`) dividing broad organized jewel-like pixel glass panes (NO tiny muddy noise, NO smooth airbrushing).\n- Composition: Tall pointed Gothic lancet design featuring an upper **radiant astrolabe star & crescent celestial wheel** in warm liturgical gold (`#C98C2E`, `#EFC260`) pouring diagonal stepped gold light bands through rich midnight-cobalt & twilight-indigo glass (`#16244A`, `#243F7A`, `#3C63A8`), framed by subtle antique-ruby & desaturated plum border lozenges (`#6E2232`, `#583366`).\n- Clean silhouette, bold pixel color-blocking, zero gaudy neon magenta/cyan.",
+  "prompt_sha256": "7e8962c4e706af3a4fc5cdbc830b15edf41819cdb58a99b82d42b6d61f11277e",
+  "reference_images": [],
+  "elapsed_sec": 46.922,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-08T23:41:08.958200+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "D:/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_stained_glass_cand_b_celestial_lancet_raw.png",
+  "saved_png_sha256": "a2bad91a3b39c956aec50f5d2c7acfceae359de7df5a4240b5f5e2491d4d9344",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 626,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 626
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2382
+  }
+}

@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成唯一一张全新 PNG，并未经任何后处理原样复制。
+
+- 原始文件：[/home/neo/.codex/generated_images/01a25691-f97d-7051-bb45-43e7c3a4ef7b/exec-8c489cb4-1ec1-4c5c-adc0-148c01da5bff.png](/home/neo/.codex/generated_images/01a25691-f97d-7051-bb45-43e7c3a4ef7b/exec-8c489cb4-1ec1-4c5c-adc0-148c01da5bff.png)
+- 工作区文件：[v9_altar_mensa_cand_b_ivory_ash_slab_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_altar_mensa_cand_b_ivory_ash_slab_raw.png)
+- 格式：PNG，RGB 8-bit，非隔行
+- 尺寸：`1254 × 1254`
+- 文件大小：`1,479,794 bytes`
+- SHA-256：`f2a84b1bdb26242820cebc52356a9a1b63afb9b4a96d044d4792f45a1f536c55`
+- `cmp`：通过，源文件与目标文件逐字节一致
+
+最终提示严格采用了指定的冷调骨灰象牙石色板、双阶工具槽、安静大色块、稀疏风化、正交全幅和清晰像素簇约束。

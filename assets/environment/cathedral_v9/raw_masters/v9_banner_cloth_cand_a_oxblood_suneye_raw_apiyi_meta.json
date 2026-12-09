@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v9_banner_cloth_cand_a_oxblood_suneye",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 300,
+  "prompt": "UNIVERSAL V9 ARTISTIC DIRECTION (NON-NEGOTIABLE):\nCreate an authentic, handcrafted, commercial-quality dark-fantasy pixel-art material master for an Octopath Traveler II-inspired HD-2D Gothic cathedral game.\nShape First, Texture Second. Establish clear architectural form, strong material identity, disciplined tonal grouping, and generous visual breathing room before adding fine details.\nConstruct every surface from intentional, readable pixel clusters and coherent connected color masses with crisp staircase boundaries, restrained discrete color ramps (10-16 purposeful tones), and selective 1-2px structural accents.\nMatch the pixel-art craftsmanship and cluster discipline of the mature 128px dark-fantasy Gothic pixel-art knight sprite — do NOT copy the knight's steel colors or character lighting into stone/fabric.\nTarget authored pixel grid: roughly 112x112 to 136x136 crisp uniform square pixel cells filling the entire square 1:1 canvas edge-to-edge (each pixel cell clearly ~8-10 screen pixels wide so native pixel grid recovery is lossless!).\nCRITICAL TECHNICAL RULES:\n- Flat 100% orthographic head-on surface texture (zero perspective foreshortening, zero 3D bevel preview frame, zero border margin, zero text, zero watermarks).\n- Neutral base-albedo shading suitable for real-time 3D Forward+ lighting (zero dramatic baked spotlighting, zero harsh drop shadows).\n- STRICTLY FORBIDDEN: photorealistic or downsampled painted stone, noisy camouflage mottling, repetitive identical diagonal top-left '///' corner highlight slashes, pure #000000 cartoon outlines, soft airbrushed gradients, blurred anti-aliased pixels, or noisy pixel confetti!\n\n\nREFERENCE IMAGES:\n- Image 1: 128px Knight sprite (STUDY how his dark-crimson cloak uses rich heavy oxblood folds with ZERO black cartoon outlines!).\n- Image 2 & Image 3: Tall crimson-and-gold liturgical banners hanging cleanly between Gothic piers.\n- Image 4: EXPLICIT ANTI-EXAMPLE — our old `sacred_banner_albedo.png` FAILED because of harsh `#000000` black cartoon outlines, pillow-shaded bright yellow, and busy speckled brocade noise!\n\nSUBJECT: Orthographic flat front-view 1:1 pixel-art albedo of **Heavy Oxblood-Crimson Ceremonial Sanctuary Banner Fabric** (fills canvas edge-to-edge as a vertical ecclesiastical banner textile).\n- Drapery & Weight: Rich heavy ecclesiastical oxblood velvet (`#240E14`, `#3D161F`, `#5C2029`, `#7A2C34`, selective muted highlight `#943B41`) organized into **3-4 broad, solemn vertical cloth fold masses** — ZERO speckled noise, ZERO busy floral wallpaper pattern, ZERO `#000000` outlines!\n- Iconography: Clean vertical muted antique-gold woven border trim (`#6B532F` / `#9E7F4B` / `#C4A460`) framing a bold, unmistakable original **Sun-Eye Celestial Compass emblem** in the upper-center and smaller diamond star near the bottom — clean crisp pixel shapes readable at 32m gameplay distance!",
+  "prompt_sha256": "28332fc8abd0de026788321cf21dc72e06c186cea5026d9a3864f8b6df47991f",
+  "reference_images": [],
+  "elapsed_sec": 52.719,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-08T23:36:46.350366+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "D:/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_banner_cloth_cand_a_oxblood_suneye_raw.png",
+  "saved_png_sha256": "d094fc8812a7ddfbbf5b6fe9fa509c3a5e441f6f9f6ec4c3598353f8d690c2f8",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 677,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 677
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2433
+  }
+}

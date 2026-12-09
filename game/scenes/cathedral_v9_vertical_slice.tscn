@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/v9/cathedral_v9_vertical_slice.gd" id="1_v9"]
+
+[node name="CathedralV9VerticalSlice" type="Node3D"]
+script = ExtResource("1_v9")

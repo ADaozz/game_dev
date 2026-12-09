@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v9_banner_cloth_cand_b_burgundy_eclipse",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 300,
+  "prompt": "UNIVERSAL V9 ARTISTIC DIRECTION (NON-NEGOTIABLE):\nCreate an authentic, handcrafted, commercial-quality dark-fantasy pixel-art material master for an Octopath Traveler II-inspired HD-2D Gothic cathedral game.\nShape First, Texture Second. Establish clear architectural form, strong material identity, disciplined tonal grouping, and generous visual breathing room before adding fine details.\nConstruct every surface from intentional, readable pixel clusters and coherent connected color masses with crisp staircase boundaries, restrained discrete color ramps (10-16 purposeful tones), and selective 1-2px structural accents.\nMatch the pixel-art craftsmanship and cluster discipline of the mature 128px dark-fantasy Gothic pixel-art knight sprite — do NOT copy the knight's steel colors or character lighting into stone/fabric.\nTarget authored pixel grid: roughly 112x112 to 136x136 crisp uniform square pixel cells filling the entire square 1:1 canvas edge-to-edge (each pixel cell clearly ~8-10 screen pixels wide so native pixel grid recovery is lossless!).\nCRITICAL TECHNICAL RULES:\n- Flat 100% orthographic head-on surface texture (zero perspective foreshortening, zero 3D bevel preview frame, zero border margin, zero text, zero watermarks).\n- Neutral base-albedo shading suitable for real-time 3D Forward+ lighting (zero dramatic baked spotlighting, zero harsh drop shadows).\n- STRICTLY FORBIDDEN: photorealistic or downsampled painted stone, noisy camouflage mottling, repetitive identical diagonal top-left '///' corner highlight slashes, pure #000000 cartoon outlines, soft airbrushed gradients, blurred anti-aliased pixels, or noisy pixel confetti!\n\n\nREFERENCE IMAGES:\n- Image 1: 128px Knight sprite (crimson cloak drapery craft).\n- Image 2 & Image 3: Weathered dark burgundy liturgical banners (Direction B/C).\n- Image 4: EXPLICIT ANTI-EXAMPLE (reject `#000` outlines, pillow-shaded yellow, and noisy speckles!).\n\nSUBJECT: Orthographic flat front-view 1:1 pixel-art albedo of **Weathered Deep Burgundy-Wine Ecclesiastical Banner Cloth** — darker, more solemn and time-aged than Candidate A!\n- Drapery: Deep plum-oxblood heavy woven wool/velvet (`#1E0D14`, `#33141E`, `#4E1E2A`, `#682834`, restrained weathered thread `#7E3843`) shaped with 3 broad vertical drapery folds and subtle worn fabric edge texture near the bottom hem.\n- Iconography: Restrained tarnished antique-gold border frame and stark original **Heretical Solar Eclipse & Vertical Astrolabe Axis sigil** woven in bold 3-5px crisp pixel embroidery (`#665031`, `#8E7245`, `#B6975E`). Zero `#000` outlines, zero cartoon gloss.",
+  "prompt_sha256": "fd8b688600240485801cb92786d3881e57ed869b1469b4a47e6279f940742e54",
+  "reference_images": [],
+  "elapsed_sec": 47.656,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-08T23:37:35.516365+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "D:/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_banner_cloth_cand_b_burgundy_eclipse_raw.png",
+  "saved_png_sha256": "ee8804b3232ef77fa2a070d5108f1a10a771278ac617850332d90eb75862aaeb",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 616,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 616
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2372
+  }
+}

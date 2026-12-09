@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -u
+export PATH="/home/neo/.nvm/versions/node/v26.13.1/bin:$PATH"
+if [ -z "${https_proxy:-}" ]; then
+  _wsl_host_ip="$(ip route show 2>/dev/null | awk '/default/ {print $3; exit}')"
+  if [ -n "$_wsl_host_ip" ]; then
+    export http_proxy="http://${_wsl_host_ip}:12450"
+    export https_proxy="http://${_wsl_host_ip}:12450"
+    export all_proxy="http://${_wsl_host_ip}:12450"
+    export HTTP_PROXY="$http_proxy"
+    export HTTPS_PROXY="$https_proxy"
+    export ALL_PROXY="$all_proxy"
+    export no_proxy="localhost,127.0.0.1,::1"
+    export NO_PROXY="$no_proxy"
+  fi
+fi
+mkdir -p "$HOME/.codex/generated_images"
+cd /mnt/d/GameDev/game_dev
+echo "[V9-A] >>> Generating v9_a_dir_b_decayed_liturgical_beauty via local WSL Codex CLI (gpt-5.6-sol + image_gen)..."
+codex exec -m gpt-5.6-sol -s workspace-write --add-dir "$HOME/.codex/generated_images" \
+  -i "assets/characters_and_weapons/combat_benchmark_01/gate_a2/character_native/128px/knight_body_128px_4x.png" \
+  -i "assets/characters_and_weapons/combat_benchmark_01/gate_a3/character_combat_128px/knight_combat_body_128px_4x.png" \
+  -i "assets/environment/cathedral_v9/references/user_target_hd2d_cathedral_ref.jpg" \
+  -i "reviews/cathedral_v8/runtime/e1_1_art_lab/01_cam_b_v7_1_original_pure_albedo.png" \
+  --json \
+  -o "assets/environment/cathedral_v9/generation_logs/concepts/v9_a_dir_b_decayed_liturgical_beauty_last_msg.txt" \
+  - < "assets/environment/cathedral_v9/prompts/concepts/v9_a_dir_b_decayed_liturgical_beauty.md" \
+  > "assets/environment/cathedral_v9/generation_logs/concepts/v9_a_dir_b_decayed_liturgical_beauty.jsonl" \
+  2> "assets/environment/cathedral_v9/generation_logs/concepts/v9_a_dir_b_decayed_liturgical_beauty_stderr.log"
+EC=$?
+echo "[V9-A] <<< v9_a_dir_b_decayed_liturgical_beauty exit=$EC file=$(ls -lh "assets/environment/cathedral_v9/concepts/v9_a_dir_b_decayed_liturgical_beauty_raw.png" 2>&1 || echo MISSING)"

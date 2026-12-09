@@ -1,0 +1,886 @@
+{
+  "schema": "v9_p_asset_manifest_v1",
+  "count": 20,
+  "materials": {
+    "v9_altar_mensa_cand_a_honed_sacred_limestone": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_altar_mensa_cand_a_honed_sacred_limestone_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "7c8fafd6ca2eb0c49c7d6cec2b05924684662d314867a7ddfd1afa910f04ee03",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_altar_mensa_cand_a_honed_sacred_limestone_native.png",
+      "recovered_native_size": [
+        224,
+        231
+      ],
+      "detected_pitch_xy": [
+        5.702,
+        5.646
+      ],
+      "grid_confidence": 0.7228,
+      "intra_cell_rgb_std": 0.64,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_mensa_cand_a_honed_sacred_limestone_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_mensa_cand_a_honed_sacred_limestone_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_mensa_cand_a_honed_sacred_limestone_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_altar_mensa_cand_a_honed_sacred_limestone_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 14,
+        "seam_wrap_reconciled_px": 42,
+        "total_modified_px": 56,
+        "modified_pct": 0.108,
+        "before_seam_h_mae": 5.7,
+        "after_seam_h_mae": 5.35,
+        "before_seam_v_mae": 6.03,
+        "after_seam_v_mae": 5.42
+      },
+      "luma_stats": {
+        "mean": 136.46,
+        "p10": 124.0,
+        "p90": 147.0
+      }
+    },
+    "v9_altar_mensa_cand_b_ivory_ash_slab": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_altar_mensa_cand_b_ivory_ash_slab_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "f2a84b1bdb26242820cebc52356a9a1b63afb9b4a96d044d4792f45a1f536c55",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_altar_mensa_cand_b_ivory_ash_slab_native.png",
+      "recovered_native_size": [
+        208,
+        208
+      ],
+      "detected_pitch_xy": [
+        6.093,
+        6.678
+      ],
+      "grid_confidence": 0.6661,
+      "intra_cell_rgb_std": 0.781,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_mensa_cand_b_ivory_ash_slab_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_mensa_cand_b_ivory_ash_slab_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_mensa_cand_b_ivory_ash_slab_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_altar_mensa_cand_b_ivory_ash_slab_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 28,
+        "total_modified_px": 28,
+        "modified_pct": 0.065,
+        "before_seam_h_mae": 4.8,
+        "after_seam_h_mae": 4.45,
+        "before_seam_v_mae": 4.69,
+        "after_seam_v_mae": 4.31
+      },
+      "luma_stats": {
+        "mean": 113.29,
+        "p10": 103.0,
+        "p90": 125.0
+      }
+    },
+    "v9_altar_relief_cand_a_gothic_arcade_sun": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_altar_relief_cand_a_gothic_arcade_sun_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "094e41245e7c586bc155eb6d0ce9bf6581c7fea3c8b6bcb97cca59a3c520db5d",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_altar_relief_cand_a_gothic_arcade_sun_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        8.066,
+        8.328
+      ],
+      "grid_confidence": 0.4503,
+      "intra_cell_rgb_std": 5.191,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_relief_cand_a_gothic_arcade_sun_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_relief_cand_a_gothic_arcade_sun_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_relief_cand_a_gothic_arcade_sun_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_altar_relief_cand_a_gothic_arcade_sun_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 0,
+        "modified_pct": 0.0,
+        "before_seam_h_mae": 1.71,
+        "after_seam_h_mae": 1.71,
+        "before_seam_v_mae": 67.74,
+        "after_seam_v_mae": 67.74
+      },
+      "luma_stats": {
+        "mean": 124.01,
+        "p10": 66.0,
+        "p90": 174.0
+      }
+    },
+    "v9_altar_relief_cand_b_eclipse_sanctuary": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_altar_relief_cand_b_eclipse_sanctuary_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "aba9094c996779c17d46673086eaba330c66f47b7571ece2ac35e96be12ed322",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_altar_relief_cand_b_eclipse_sanctuary_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        6.484,
+        7.067
+      ],
+      "grid_confidence": 0.4981,
+      "intra_cell_rgb_std": 3.751,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_relief_cand_b_eclipse_sanctuary_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_relief_cand_b_eclipse_sanctuary_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_altar_relief_cand_b_eclipse_sanctuary_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_altar_relief_cand_b_eclipse_sanctuary_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 0,
+        "modified_pct": 0.0,
+        "before_seam_h_mae": 1.88,
+        "after_seam_h_mae": 1.88,
+        "before_seam_v_mae": 63.61,
+        "after_seam_v_mae": 63.61
+      },
+      "luma_stats": {
+        "mean": 102.4,
+        "p10": 46.0,
+        "p90": 161.0
+      }
+    },
+    "v9_arch_trim_cand_a_gothic_foliate": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_arch_trim_cand_a_gothic_foliate_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "6e2503444c1329b855f47b8eef285ad0ad35343c019fc9d3b329f154ee70b440",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_arch_trim_cand_a_gothic_foliate_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        17.41,
+        16.002
+      ],
+      "grid_confidence": 0.3563,
+      "intra_cell_rgb_std": 7.331,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_arch_trim_cand_a_gothic_foliate_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_arch_trim_cand_a_gothic_foliate_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_arch_trim_cand_a_gothic_foliate_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_arch_trim_cand_a_gothic_foliate_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 4,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 4,
+        "modified_pct": 0.024,
+        "before_seam_h_mae": 2.39,
+        "after_seam_h_mae": 2.39,
+        "before_seam_v_mae": 1.36,
+        "after_seam_v_mae": 1.36
+      },
+      "luma_stats": {
+        "mean": 80.57,
+        "p10": 47.0,
+        "p90": 119.0
+      }
+    },
+    "v9_arch_trim_cand_b_occult_chamfer": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_arch_trim_cand_b_occult_chamfer_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "bc2046a5faa9bc744f1e801d9ec8bfeb50cf92fdd3ad6123f4093820e6c9592e",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_arch_trim_cand_b_occult_chamfer_native.png",
+      "recovered_native_size": [
+        124,
+        133
+      ],
+      "detected_pitch_xy": [
+        10.108,
+        9.502
+      ],
+      "grid_confidence": 0.6468,
+      "intra_cell_rgb_std": 1.814,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_arch_trim_cand_b_occult_chamfer_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_arch_trim_cand_b_occult_chamfer_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_arch_trim_cand_b_occult_chamfer_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_arch_trim_cand_b_occult_chamfer_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 1,
+        "seam_wrap_reconciled_px": 4,
+        "total_modified_px": 5,
+        "modified_pct": 0.03,
+        "before_seam_h_mae": 1.93,
+        "after_seam_h_mae": 1.74,
+        "before_seam_v_mae": 21.3,
+        "after_seam_v_mae": 21.3
+      },
+      "luma_stats": {
+        "mean": 56.97,
+        "p10": 32.0,
+        "p90": 88.0
+      }
+    },
+    "v9_banner_cloth_cand_a_oxblood_suneye": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_banner_cloth_cand_a_oxblood_suneye_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "d094fc8812a7ddfbbf5b6fe9fa509c3a5e441f6f9f6ec4c3598353f8d690c2f8",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_banner_cloth_cand_a_oxblood_suneye_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        7.812,
+        7.872
+      ],
+      "grid_confidence": 0.4468,
+      "intra_cell_rgb_std": 3.332,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_banner_cloth_cand_a_oxblood_suneye_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_banner_cloth_cand_a_oxblood_suneye_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_banner_cloth_cand_a_oxblood_suneye_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_banner_cloth_cand_a_oxblood_suneye_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 14,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 14,
+        "modified_pct": 0.085,
+        "before_seam_h_mae": 2.34,
+        "after_seam_h_mae": 2.34,
+        "before_seam_v_mae": 13.67,
+        "after_seam_v_mae": 13.67
+      },
+      "luma_stats": {
+        "mean": 64.4,
+        "p10": 32.0,
+        "p90": 129.0
+      }
+    },
+    "v9_banner_cloth_cand_b_burgundy_eclipse": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_banner_cloth_cand_b_burgundy_eclipse_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "ee8804b3232ef77fa2a070d5108f1a10a771278ac617850332d90eb75862aaeb",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_banner_cloth_cand_b_burgundy_eclipse_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        7.694,
+        8.133
+      ],
+      "grid_confidence": 0.364,
+      "intra_cell_rgb_std": 3.656,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_banner_cloth_cand_b_burgundy_eclipse_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_banner_cloth_cand_b_burgundy_eclipse_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_banner_cloth_cand_b_burgundy_eclipse_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_banner_cloth_cand_b_burgundy_eclipse_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 12,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 12,
+        "modified_pct": 0.073,
+        "before_seam_h_mae": 2.11,
+        "after_seam_h_mae": 2.11,
+        "before_seam_v_mae": 10.79,
+        "after_seam_v_mae": 10.79
+      },
+      "luma_stats": {
+        "mean": 46.49,
+        "p10": 27.0,
+        "p90": 86.0
+      }
+    },
+    "v9_column_shaft_cand_a_calm_ashlar_drum": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_column_shaft_cand_a_calm_ashlar_drum_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "9f3a803c518ae92a0faeed4e436e3758778b47d59d05ad7d70aa83c77ec53025",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_column_shaft_cand_a_calm_ashlar_drum_native.png",
+      "recovered_native_size": [
+        129,
+        127
+      ],
+      "detected_pitch_xy": [
+        9.449,
+        9.957
+      ],
+      "grid_confidence": 0.735,
+      "intra_cell_rgb_std": 0.521,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_column_shaft_cand_a_calm_ashlar_drum_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_column_shaft_cand_a_calm_ashlar_drum_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_column_shaft_cand_a_calm_ashlar_drum_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_column_shaft_cand_a_calm_ashlar_drum_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 0,
+        "modified_pct": 0.0,
+        "before_seam_h_mae": 2.18,
+        "after_seam_h_mae": 2.18,
+        "before_seam_v_mae": 4.74,
+        "after_seam_v_mae": 4.74
+      },
+      "luma_stats": {
+        "mean": 88.38,
+        "p10": 78.0,
+        "p90": 102.0
+      }
+    },
+    "v9_column_shaft_cand_b_weathered_monolith": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_column_shaft_cand_b_weathered_monolith_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "85623f0ec8e0bd66411e3eaa266625442c95301f3d315061ebfac99492af3f0e",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_column_shaft_cand_b_weathered_monolith_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        19.627,
+        20.5
+      ],
+      "grid_confidence": 0.5714,
+      "intra_cell_rgb_std": 4.023,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_column_shaft_cand_b_weathered_monolith_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_column_shaft_cand_b_weathered_monolith_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_column_shaft_cand_b_weathered_monolith_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_column_shaft_cand_b_weathered_monolith_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 12,
+        "total_modified_px": 12,
+        "modified_pct": 0.073,
+        "before_seam_h_mae": 3.47,
+        "after_seam_h_mae": 3.47,
+        "before_seam_v_mae": 4.93,
+        "after_seam_v_mae": 4.25
+      },
+      "luma_stats": {
+        "mean": 104.89,
+        "p10": 75.0,
+        "p90": 127.0
+      }
+    },
+    "v9_floor_border_cand_a_carved_stone_trim": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_floor_border_cand_a_carved_stone_trim_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "ddb562ec832e65d06ea2494fab62b19d6a79fc463b3650ce850c0711cf7915d4",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_floor_border_cand_a_carved_stone_trim_native.png",
+      "recovered_native_size": [
+        107,
+        117
+      ],
+      "detected_pitch_xy": [
+        11.855,
+        10.698
+      ],
+      "grid_confidence": 0.6661,
+      "intra_cell_rgb_std": 1.595,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_border_cand_a_carved_stone_trim_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_border_cand_a_carved_stone_trim_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_border_cand_a_carved_stone_trim_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_floor_border_cand_a_carved_stone_trim_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 30,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 30,
+        "modified_pct": 0.24,
+        "before_seam_h_mae": 3.42,
+        "after_seam_h_mae": 3.42,
+        "before_seam_v_mae": 35.4,
+        "after_seam_v_mae": 35.4
+      },
+      "luma_stats": {
+        "mean": 62.4,
+        "p10": 38.0,
+        "p90": 89.0
+      }
+    },
+    "v9_floor_border_cand_b_astrolabe_inlay": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_floor_border_cand_b_astrolabe_inlay_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "a6159b173f9c3ad621ca19b2cab88f366b555be50de892a97847f30287545d9d",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_floor_border_cand_b_astrolabe_inlay_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        18.048,
+        19.105
+      ],
+      "grid_confidence": 0.5445,
+      "intra_cell_rgb_std": 2.769,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_border_cand_b_astrolabe_inlay_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_border_cand_b_astrolabe_inlay_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_border_cand_b_astrolabe_inlay_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_floor_border_cand_b_astrolabe_inlay_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 46,
+        "dead_black_lifted_px": 68,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 15970,
+        "modified_pct": 97.473,
+        "before_seam_h_mae": 1.71,
+        "after_seam_h_mae": 2.63,
+        "before_seam_v_mae": 0.0,
+        "after_seam_v_mae": 27.82
+      },
+      "luma_stats": {
+        "mean": 37.85,
+        "p10": 24.0,
+        "p90": 63.0
+      }
+    },
+    "v9_floor_combat_cand_a_dark_slate_flags": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_floor_combat_cand_a_dark_slate_flags_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "19d23d5580202add9eb088bf316ab5d78438bd58e8f6a2338402d3be8be419b4",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_floor_combat_cand_a_dark_slate_flags_native.png",
+      "recovered_native_size": [
+        230,
+        229
+      ],
+      "detected_pitch_xy": [
+        5.546,
+        5.549
+      ],
+      "grid_confidence": 0.6334,
+      "intra_cell_rgb_std": 0.613,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_combat_cand_a_dark_slate_flags_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_combat_cand_a_dark_slate_flags_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_combat_cand_a_dark_slate_flags_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_floor_combat_cand_a_dark_slate_flags_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 14,
+        "total_modified_px": 14,
+        "modified_pct": 0.027,
+        "before_seam_h_mae": 2.57,
+        "after_seam_h_mae": 1.78,
+        "before_seam_v_mae": 1.51,
+        "after_seam_v_mae": 1.51
+      },
+      "luma_stats": {
+        "mean": 54.44,
+        "p10": 46.0,
+        "p90": 65.0
+      }
+    },
+    "v9_floor_combat_cand_b_ash_basalt_slabs": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_floor_combat_cand_b_ash_basalt_slabs_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "53f569afc2ff483bc919fa854d8e7e0303c3c0ac72c28eccbfe878d1323184ce",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_floor_combat_cand_b_ash_basalt_slabs_native.png",
+      "recovered_native_size": [
+        191,
+        181
+      ],
+      "detected_pitch_xy": [
+        6.742,
+        7.328
+      ],
+      "grid_confidence": 0.5967,
+      "intra_cell_rgb_std": 0.645,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_combat_cand_b_ash_basalt_slabs_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_combat_cand_b_ash_basalt_slabs_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_floor_combat_cand_b_ash_basalt_slabs_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_floor_combat_cand_b_ash_basalt_slabs_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 0,
+        "modified_pct": 0.0,
+        "before_seam_h_mae": 1.3,
+        "after_seam_h_mae": 1.3,
+        "before_seam_v_mae": 2.43,
+        "after_seam_v_mae": 2.43
+      },
+      "luma_stats": {
+        "mean": 53.13,
+        "p10": 44.0,
+        "p90": 63.0
+      }
+    },
+    "v9_metal_bronze_cand_a_antique_armillary": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_metal_bronze_cand_a_antique_armillary_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "21b0cc6370b36f46ec347fb4871becfb112182980631c0da957f7d7396ab0b77",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_metal_bronze_cand_a_antique_armillary_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        4.519,
+        4.347
+      ],
+      "grid_confidence": 0.3197,
+      "intra_cell_rgb_std": 4.857,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_metal_bronze_cand_a_antique_armillary_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_metal_bronze_cand_a_antique_armillary_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_metal_bronze_cand_a_antique_armillary_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_metal_bronze_cand_a_antique_armillary_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 10,
+        "seam_wrap_reconciled_px": 50,
+        "total_modified_px": 60,
+        "modified_pct": 0.366,
+        "before_seam_h_mae": 8.99,
+        "after_seam_h_mae": 4.41,
+        "before_seam_v_mae": 5.6,
+        "after_seam_v_mae": 5.6
+      },
+      "luma_stats": {
+        "mean": 73.73,
+        "p10": 36.0,
+        "p90": 117.0
+      }
+    },
+    "v9_metal_bronze_cand_b_patinated_brass_iron": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_metal_bronze_cand_b_patinated_brass_iron_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "406cdbf8b43b24ce2e40b663c613f7f2109c79c14941fd4430517da7c3876a47",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_metal_bronze_cand_b_patinated_brass_iron_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        5.333,
+        4.977
+      ],
+      "grid_confidence": 0.5139,
+      "intra_cell_rgb_std": 2.916,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_metal_bronze_cand_b_patinated_brass_iron_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_metal_bronze_cand_b_patinated_brass_iron_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_metal_bronze_cand_b_patinated_brass_iron_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_metal_bronze_cand_b_patinated_brass_iron_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 23,
+        "seam_wrap_reconciled_px": 10,
+        "total_modified_px": 33,
+        "modified_pct": 0.201,
+        "before_seam_h_mae": 5.49,
+        "after_seam_h_mae": 4.97,
+        "before_seam_v_mae": 44.08,
+        "after_seam_v_mae": 44.08
+      },
+      "luma_stats": {
+        "mean": 66.9,
+        "p10": 37.0,
+        "p90": 104.0
+      }
+    },
+    "v9_stained_glass_cand_a_suneye_oracle": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_stained_glass_cand_a_suneye_oracle_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "12b5c3d54888aae398c3f677540dc57b0f0c2f53955b7245671240d3c5bfbac4",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_stained_glass_cand_a_suneye_oracle_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        7.37,
+        7.016
+      ],
+      "grid_confidence": 0.3285,
+      "intra_cell_rgb_std": 7.154,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_stained_glass_cand_a_suneye_oracle_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_stained_glass_cand_a_suneye_oracle_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_stained_glass_cand_a_suneye_oracle_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_stained_glass_cand_a_suneye_oracle_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 5498,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 5498,
+        "modified_pct": 33.557,
+        "before_seam_h_mae": 0.02,
+        "after_seam_h_mae": 0.0,
+        "before_seam_v_mae": 32.2,
+        "after_seam_v_mae": 13.76
+      },
+      "luma_stats": {
+        "mean": 63.73,
+        "p10": 22.0,
+        "p90": 133.0
+      }
+    },
+    "v9_stained_glass_cand_b_celestial_lancet": {
+      "generation_backend": "APIYI (gpt-image-2.6-sunburst) — user-authorized fallback after Codex quota limit",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_stained_glass_cand_b_celestial_lancet_raw.png",
+      "raw_size": [
+        1024,
+        1024
+      ],
+      "raw_sha256": "a2bad91a3b39c956aec50f5d2c7acfceae359de7df5a4240b5f5e2491d4d9344",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_stained_glass_cand_b_celestial_lancet_native.png",
+      "recovered_native_size": [
+        128,
+        128
+      ],
+      "detected_pitch_xy": [
+        7.436,
+        7.163
+      ],
+      "grid_confidence": 0.3696,
+      "intra_cell_rgb_std": 6.651,
+      "grid_status": "UNSUITABLE_NO_STABLE_AUTHORED_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_stained_glass_cand_b_celestial_lancet_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_stained_glass_cand_b_celestial_lancet_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_stained_glass_cand_b_celestial_lancet_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_stained_glass_cand_b_celestial_lancet_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 0,
+        "total_modified_px": 0,
+        "modified_pct": 0.0,
+        "before_seam_h_mae": 6.43,
+        "after_seam_h_mae": 6.43,
+        "before_seam_v_mae": 21.41,
+        "after_seam_v_mae": 21.41
+      },
+      "luma_stats": {
+        "mean": 87.8,
+        "p10": 35.0,
+        "p90": 156.0
+      }
+    },
+    "v9_wall_cand_a_warm_ash_ashlar": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_wall_cand_a_warm_ash_ashlar_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "51e2bd4d9e55634a9e29f512a2c35bd384c92463262dfa3ce73a2ee1817a3cd5",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_wall_cand_a_warm_ash_ashlar_native.png",
+      "recovered_native_size": [
+        106,
+        105
+      ],
+      "detected_pitch_xy": [
+        12.255,
+        12.023
+      ],
+      "grid_confidence": 0.7187,
+      "intra_cell_rgb_std": 1.02,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_wall_cand_a_warm_ash_ashlar_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_wall_cand_a_warm_ash_ashlar_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_wall_cand_a_warm_ash_ashlar_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_wall_cand_a_warm_ash_ashlar_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 20,
+        "total_modified_px": 19,
+        "modified_pct": 0.171,
+        "before_seam_h_mae": 6.56,
+        "after_seam_h_mae": 5.34,
+        "before_seam_v_mae": 1.86,
+        "after_seam_v_mae": 1.86
+      },
+      "luma_stats": {
+        "mean": 94.22,
+        "p10": 73.9,
+        "p90": 111.0
+      }
+    },
+    "v9_wall_cand_b_cool_slate_ashlar": {
+      "generation_backend": "WSL Codex CLI (gpt-5.6-sol + built-in image_gen)",
+      "category_1_raw_master": "assets/environment/cathedral_v9/raw_masters/v9_wall_cand_b_cool_slate_ashlar_raw.png",
+      "raw_size": [
+        1254,
+        1254
+      ],
+      "raw_sha256": "bc40072a1fc53eae88a705849de189e21c201f32b017a09632b784bcf76d0458",
+      "category_2_recovered_native": "assets/environment/cathedral_v9/native_pixel_sources/v9_wall_cand_b_cool_slate_ashlar_native.png",
+      "recovered_native_size": [
+        160,
+        153
+      ],
+      "detected_pitch_xy": [
+        7.965,
+        8.305
+      ],
+      "grid_confidence": 0.6905,
+      "intra_cell_rgb_std": 0.9,
+      "grid_status": "RECOVERED_STABLE_GRID",
+      "category_3_mechanical_resamples": {
+        "24pxm": "assets/environment/cathedral_v9/resampled_variants/v9_wall_cand_b_cool_slate_ashlar_mech_24pxm_96.png",
+        "32pxm": "assets/environment/cathedral_v9/resampled_variants/v9_wall_cand_b_cool_slate_ashlar_mech_32pxm_128.png",
+        "48pxm": "assets/environment/cathedral_v9/resampled_variants/v9_wall_cand_b_cool_slate_ashlar_mech_48pxm_192.png"
+      },
+      "category_5_artistically_refined": "assets/environment/cathedral_v9/refined_native_sources/v9_wall_cand_b_cool_slate_ashlar_refined.png",
+      "refinement_metrics": {
+        "letterbox_cropped_rows": 0,
+        "dead_black_lifted_px": 0,
+        "orphan_noise_cleaned_px": 0,
+        "seam_wrap_reconciled_px": 30,
+        "total_modified_px": 30,
+        "modified_pct": 0.123,
+        "before_seam_h_mae": 4.22,
+        "after_seam_h_mae": 2.05,
+        "before_seam_v_mae": 1.79,
+        "after_seam_v_mae": 1.79
+      },
+      "luma_stats": {
+        "mean": 72.83,
+        "p10": 62.0,
+        "p90": 90.0
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+已完成，使用内置 `image_gen` 透明背景模式生成，未进行任何后处理或像素修改。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a25690-fa55-7f90-a81b-d6368d21bf71/exec-48044fb7-cacc-422c-b680-1317acd11cb0.png`
+- 工作区文件：[micro_moss_02_mortar_pockets_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/moss_m1/raw_masters/micro_moss_02_mortar_pockets_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit/color RGBA，真实透明背景
+- 文件大小：`245487 bytes`
+- SHA-256：`dfe4477275ac4da7a972b61bfcacdda3910d32fa6b13728c863f4d67505af9df`
+- `cmp`：返回 `0`，源文件与目标文件逐字节一致
+
+最终提示词保留了用户给定的 Mandatory Master Prompt、四张参考图角色、三处 T 形交汇微型苔藓口袋及无叶/无藤/无石材背景约束。工作区成品也已重新读取确认。

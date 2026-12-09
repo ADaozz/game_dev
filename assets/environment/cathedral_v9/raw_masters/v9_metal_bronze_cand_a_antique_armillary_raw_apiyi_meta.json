@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v9_metal_bronze_cand_a_antique_armillary",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 300,
+  "prompt": "UNIVERSAL V9 ARTISTIC DIRECTION (NON-NEGOTIABLE):\nCreate an authentic, handcrafted, commercial-quality dark-fantasy pixel-art material master for an Octopath Traveler II-inspired HD-2D Gothic cathedral game.\nShape First, Texture Second. Establish clear architectural form, strong material identity, disciplined tonal grouping, and generous visual breathing room before adding fine details.\nConstruct every surface from intentional, readable pixel clusters and coherent connected color masses with crisp staircase boundaries, restrained discrete color ramps (10-16 purposeful tones), and selective 1-2px structural accents.\nMatch the pixel-art craftsmanship and cluster discipline of the mature 128px dark-fantasy Gothic pixel-art knight sprite — do NOT copy the knight's steel colors or character lighting into stone/fabric.\nTarget authored pixel grid: roughly 112x112 to 136x136 crisp uniform square pixel cells filling the entire square 1:1 canvas edge-to-edge (each pixel cell clearly ~8-10 screen pixels wide so native pixel grid recovery is lossless!).\nCRITICAL TECHNICAL RULES:\n- Flat 100% orthographic head-on surface texture (zero perspective foreshortening, zero 3D bevel preview frame, zero border margin, zero text, zero watermarks).\n- Neutral base-albedo shading suitable for real-time 3D Forward+ lighting (zero dramatic baked spotlighting, zero harsh drop shadows).\n- STRICTLY FORBIDDEN: photorealistic or downsampled painted stone, noisy camouflage mottling, repetitive identical diagonal top-left '///' corner highlight slashes, pure #000000 cartoon outlines, soft airbrushed gradients, blurred anti-aliased pixels, or noisy pixel confetti!\n\n\nREFERENCE IMAGES:\n- Image 1: 128px Knight sprite (STUDY how his dark-steel armor uses broad dark-to-mid metallic value planes + crisp narrow 1-2px specular rim glints — apply that exact metallic pixel-art discipline to antique bronze!).\n- Image 2 & Image 3: Antique bronze Armillary Sphere rings and wrought-iron cathedral chandeliers.\n\nSUBJECT: Seamless horizontally-tileable 1:1 orthographic pixel-art **Oxidized Antique Bronze & Engraved Astrolabe Trim Sheet** (4 clean horizontal metallic strips for Armillary rings, chandelier hoops, rivets, and brazier bowls).\n- Material Articulation (MUST read unmistakably as aged metal, NOT yellow-painted stone!):\n  - Strip 1 (0–25%): Engraved antique bronze celestial astrolabe ring band with crisp notched degree ticks & recessed oxidized dark grooves (`#211B15`, `#473723`, `#755B37`, `#A3824B`, selective 1-2px glint `#D8BA74`).\n  - Strip 2 (25–50%): Hammered antique dark bronze sheet with subtle recessed verdigris-patina crevices (`#2E3832`) and crisp beveled metallic ridges.\n  - Strip 3 (50–75%): Heavy dark wrought-iron cathedral chandelier hoop & riveted iron strapwork (`#191B20`, `#2E323A`, `#484E59`, crisp steel-iron rivet glint `#7E8591`).\n  - Strip 4 (75–100%): Fluted bronze candlestick / relic pedestal collar with bold metallic value jumps.\n- Crisp uniform square pixel grid, flat orthographic sheet, zero text, zero frame.",
+  "prompt_sha256": "0b4b863de7abc6bc9fd74fa9550633e86ca3847594ce1a670c8a1de9145b1da3",
+  "reference_images": [],
+  "elapsed_sec": 52.406,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-08T23:38:29.432825+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "D:/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_metal_bronze_cand_a_antique_armillary_raw.png",
+  "saved_png_sha256": "21b0cc6370b36f46ec347fb4871becfb112182980631c0da957f7d7396ab0b77",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 730,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 730
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2486
+  }
+}

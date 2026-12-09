@@ -1,0 +1,12 @@
+已完成并保存 1 张全新像素苔藓贴花，使用内置 `image_gen` 默认模式生成，明确请求 genuine transparent background。未使用 Python、Pillow、SVG、Canvas，也未重编码或后处理。
+
+- 原始生成文件：[exec-cc87347b-7922-42b4-a4eb-5fcfe5a5d769.png](/home/neo/.codex/generated_images/01a25690-fa5f-7f50-b594-a663f6058b45/exec-cc87347b-7922-42b4-a4eb-5fcfe5a5d769.png)
+- 工作区成品：[micro_moss_03_weathered_spores_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/moss_m1/raw_masters/micro_moss_03_weathered_spores_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：PNG，8-bit/color RGBA，non-interlaced
+- 文件大小：`388459 bytes`
+- SHA-256：`8fea0597177992f31840428ee80c3d6376a1e98c7b9399dec8cb9ed562b0dbc8`
+- 字节校验：`cmp` 确认源文件与目标文件完全一致
+- Alpha：范围 `0–255`，同时包含完全透明与非透明像素，生成 alpha 原样保留
+
+最终提示词采用了用户提供的 mandatory master prompt，并按四张参考图的指定角色进行了结构化，没有添加新的题材元素。

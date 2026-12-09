@@ -1,0 +1,10 @@
+已使用内置 `image_gen` 生成唯一一张全新 Direction C 概念图，未进行任何后处理。
+
+- 原始文件：[/home/neo/.codex/generated_images/01a25681-cb2b-7333-bce1-0175344b54e5/exec-97741355-87b6-4e83-9e77-be24abe29b20.png](/home/neo/.codex/generated_images/01a25681-cb2b-7333-bce1-0175344b54e5/exec-97741355-87b6-4e83-9e77-be24abe29b20.png)
+- 工程文件：[v9_a_dir_c_occult_architectural_elegance_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/concepts/v9_a_dir_c_occult_architectural_elegance_raw.png)
+- 尺寸：`1672 × 941`，16:9 横向 PNG
+- 格式：8-bit RGB、非隔行
+- SHA-256：`bdf5a8161ce00f8a38bab350b7c6a54c6674e600f147d2e978eb3b7513dc3297`
+- `cmp` 校验：`IDENTICAL`
+
+最终提示严格采用四张参考图的指定分工，并落实开放战斗场、成熟暗钢骑士、双材质哥特结构、日蚀祭坛、青铜浑天仪、天文彩窗及冷暖明暗对照。源文件与工程文件字节完全一致。

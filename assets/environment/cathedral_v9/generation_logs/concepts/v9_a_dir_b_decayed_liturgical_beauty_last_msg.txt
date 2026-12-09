@@ -1,0 +1,10 @@
+已生成并保存一张 Cathedral HD-2D V9 Direction B 概念图，使用内置 `image_gen`，未进行裁切、重编码或后处理。
+
+- 原始 PNG：`/home/neo/.codex/generated_images/01a25681-b706-7182-862f-ee5ae0b4f451/exec-0f104710-bf5e-4a34-9b07-7cc25cfc93aa.png`
+- 工作区文件：[v9_a_dir_b_decayed_liturgical_beauty_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/concepts/v9_a_dir_b_decayed_liturgical_beauty_raw.png)
+- 尺寸：`1672 × 941`，16:9 横向
+- 格式：8-bit RGB PNG，非隔行
+- SHA-256：`e3de0bf1feaa5910ba3ad127f3540d385e02717839d01e4396e817f151a9548d`
+- 逐字节验证：`cmp_exit=0`
+
+最终生成提示完整保留了四张参考图的指定角色、固定空间布局、Direction B 衰败礼仪美学、成熟骑士比例、开放战斗区以及所有禁止项。

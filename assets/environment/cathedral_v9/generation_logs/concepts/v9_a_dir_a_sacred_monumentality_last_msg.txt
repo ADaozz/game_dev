@@ -1,0 +1,10 @@
+已使用内置 `image_gen` 生成并完成视觉检查与原始字节复制。
+
+- 原始文件：[exec-be4415d2-b2ca-458d-9a6b-a69de3fbf307.png](/home/neo/.codex/generated_images/01a25681-b168-7751-994a-6db7c2af32e6/exec-be4415d2-b2ca-458d-9a6b-a69de3fbf307.png)
+- 工作区文件：[v9_a_dir_a_sacred_monumentality_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/concepts/v9_a_dir_a_sacred_monumentality_raw.png)
+- 尺寸：`1672 × 941`，RGB PNG，非交错
+- SHA-256：`557f99016e5a7d3af04ef92a55b6c765a41bbbaf7d9f78cfd63de1b7e442c612`
+- 字节校验：源文件与目标文件 `sha256sum` 相同，`cmp` 返回成功
+- 未进行裁切、重采样或任何后处理
+
+最终提示词采用了用户完整 brief 的结构化版本，明确锁定四张参考图的不同职责、成年骑士比例、开放战斗场地、固定对称机位及所有排除项。

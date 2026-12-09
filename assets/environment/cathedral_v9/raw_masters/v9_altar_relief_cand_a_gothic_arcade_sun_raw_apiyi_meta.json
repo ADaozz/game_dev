@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "v9_altar_relief_cand_a_gothic_arcade_sun",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 300,
+  "prompt": "UNIVERSAL V9 ARTISTIC DIRECTION (NON-NEGOTIABLE):\nCreate an authentic, handcrafted, commercial-quality dark-fantasy pixel-art material master for an Octopath Traveler II-inspired HD-2D Gothic cathedral game.\nShape First, Texture Second. Establish clear architectural form, strong material identity, disciplined tonal grouping, and generous visual breathing room before adding fine details.\nConstruct every surface from intentional, readable pixel clusters and coherent connected color masses with crisp staircase boundaries, restrained discrete color ramps (10-16 purposeful tones), and selective 1-2px structural accents.\nMatch the pixel-art craftsmanship and cluster discipline of the mature 128px dark-fantasy Gothic pixel-art knight sprite — do NOT copy the knight's steel colors or character lighting into stone/fabric.\nTarget authored pixel grid: roughly 112x112 to 136x136 crisp uniform square pixel cells filling the entire square 1:1 canvas edge-to-edge (each pixel cell clearly ~8-10 screen pixels wide so native pixel grid recovery is lossless!).\nCRITICAL TECHNICAL RULES:\n- Flat 100% orthographic head-on surface texture (zero perspective foreshortening, zero 3D bevel preview frame, zero border margin, zero text, zero watermarks).\n- Neutral base-albedo shading suitable for real-time 3D Forward+ lighting (zero dramatic baked spotlighting, zero harsh drop shadows).\n- STRICTLY FORBIDDEN: photorealistic or downsampled painted stone, noisy camouflage mottling, repetitive identical diagonal top-left '///' corner highlight slashes, pure #000000 cartoon outlines, soft airbrushed gradients, blurred anti-aliased pixels, or noisy pixel confetti!\n\n\nREFERENCE IMAGES:\n- Image 1: 128px Knight sprite (pixel cluster scale benchmark).\n- Image 2 & Image 3: Carved stone Hero Altar front face with Gothic arcade niches and central celestial medallion!\n\nSUBJECT: Orthographic front-elevation 1:1 square pixel-art albedo of **Sculpted Gothic Limestone Hero Altar Front Relief Panel** (maps cleanly across the vertical front of our Hero Altar!).\n- Shape-First Composition (MUST read cleanly from 32m gameplay camera!):\n  - Heavy horizontal stepped top cornice molding & stepped bottom base plinth.\n  - Bold central recessed square sanctuary frame housing an iconic, clean **carved Solar-Astrolabe Sunburst Medallion** (`>=4px` bold pixel stone ribs, deep recessed dark-ash background `#2B2828` making the pale carved stone relief `#8E8577 / #ABA08E` pop!).\n  - Flanking left & right twin pointed Gothic blind-arcade niches with crisp stepped columns and trefoil cusps.\n- CRITICAL: Bold mid-scale carved pixel masonry shapes ONLY — ZERO microscopic ornamental pattern soup that dissolves into grey mud at camera distance! Flat neutral lighting, zero baked cast shadows from external lights.",
+  "prompt_sha256": "ff44ee75cf192d9144a9095d564d0b86261a44cf42249bb54dbdbd570c708c8c",
+  "reference_images": [],
+  "elapsed_sec": 41.266,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-08T23:34:51.744603+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "saved_png_path": "D:/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_altar_relief_cand_a_gothic_arcade_sun_raw.png",
+  "saved_png_sha256": "094e41245e7c586bc155eb6d0ce9bf6581c7fea3c8b6bcb97cca59a3c520db5d",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 617,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 617
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2373
+  }
+}

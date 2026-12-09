@@ -1,0 +1,11 @@
+已使用内置 `image_gen` 生成唯一一张全新 PNG，并原样复制，未进行任何后处理。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a25691-f998-7943-9322-35d55f3ced3e/exec-3b7c7ec7-54e1-4891-875e-a1af45ae759b.png`
+- 工作区文件：[v9_altar_mensa_cand_a_honed_sacred_limestone_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_altar_mensa_cand_a_honed_sacred_limestone_raw.png)
+- 格式：PNG，8-bit RGB，非隔行
+- 尺寸：`1254 × 1254`，1:1 正方形
+- 文件大小：`1,305,215 bytes`
+- SHA-256：`7c8fafd6ca2eb0c49c7d6cec2b05924684662d314867a7ddfd1afa910f04ee03`
+- 字节校验：`cmp` 确认源文件与目标文件完全一致
+
+最终提示词采用了用户提供的完整 V9 规范，明确限定：2×2 精制祭坛石板、可无缝平铺、正交纯反照率、克制的 10–16 色石灰岩色阶、清晰像素簇，以及禁止透视、抗锯齿、噪点和烘焙戏剧光照。

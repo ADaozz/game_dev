@@ -1,0 +1,10 @@
+已使用内置 `image_gen` 生成唯一一张新图，并未经任何后处理原样复制。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2568c-34a3-7d70-8cda-8206f07067cf/exec-f1d1cdd1-d47a-437a-bf50-8de44f5d8c45.png`
+- 项目文件：[v9_wall_cand_a_warm_ash_ashlar_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_wall_cand_a_warm_ash_ashlar_raw.png)
+- 格式：PNG，8-bit RGB，非交错
+- 尺寸：`1254 × 1254`
+- SHA-256：`51e2bd4d9e55634a9e29f512a2c35bd384c92463262dfa3ce73a2ee1817a3cd5`
+- 字节校验：源文件与目标文件哈希一致，`cmp_exit=0`
+
+最终生成提示完整保留了所给 V9 艺术方向、六层错缝暖灰方石结构、正交无边框、克制色阶、像素簇纪律及全部禁止项。

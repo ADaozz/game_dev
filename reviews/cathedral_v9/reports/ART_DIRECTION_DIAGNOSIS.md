@@ -1,0 +1,41 @@
+# Critical Visual Diagnosis of Current Project Baseline (`f4d6e82`) — Gate V9-R
+
+> **Evidence Board**: `reviews/cathedral_v9/diagnosis/v9_r_critical_diagnosis_board.png`
+> **Audited Baseline**: Commit `f4d6e82be1c872ce3157e59c5a3c9828acf71347` (V7.1 integrated scene, V8 Gate E1, V8 Gate E1.1 Art Lab real GPU renders, and existing `benchmark_v4`/`cathedral_v7` hero props, banners, armillary, and stained glass).
+
+---
+
+## 1. Executive Verdict
+
+**Gate E1.1 proved *technical pixel-grid identity*, NOT finished *commercial game art quality*.**
+
+When judged strictly as an Art Director comparing actual Godot GPU renders (`03_cam_b_v8_e1_1_mixed_depth_nma.png`, `close_column_cand_a_32pxm.png`, `close_altar_cand_a_32pxm.png`) against our immutable Knight (`knight_body_128px_4x.png`) and the user's target HD-2D cathedral reference (`user_target_hd2d_cathedral_ref.jpg`), the scene still reads as **3D cathedral meshes wrapped with square-pixelized stone swatches**, rather than a **sculpturally designed, cohesive dark-fantasy pixel-art world**.
+
+Quantitative luminance comparison confirms the structural value failure immediately:
+- **Current V8 E1.1 (Pure Albedo CAM B)**: `mean = 122.2`, `p10 = 43.0`, `p90 = 177.0` — overly bright, chalky mid-light wash where piers, capitals, arches, walls, and altar all compete in the exact same luminance band.
+- **Target HD-2D Cathedral Reference**: `mean = 68.4`, `p10 = 24.0`, `p90 = 125.0` — grounded, solemn dark-stone framing (`p10 = 24`) that carves strong architectural depth and lets focal light, stained glass, and foreground characters dominate effortlessly.
+
+---
+
+## 2. Ten-Point Section 04 Critical Visual Audit (Observed Facts vs Inferences)
+
+| # | Diagnostic Question | Verdict | Direct Observed Visual Evidence (`v9_r_critical_diagnosis_board.png`) | Concrete V9 Redesign Remedy |
+|---|---|---|---|---|
+| **1** | Does the scene read merely as pixelated 3D materials rather than an art-directed pixel world? | **YES (Critical Defect)** | Panels 1, 3, 5, 7: Repeating tileable limestone textures are box-projected across raw 3D blocks without structural seams, corner dressing, or architectural value grouping. | Adopt **Shape First, Texture Second**: sculpt clear ashlar piers, stepped bases, carved capitals, and voussoir arches in Blender with dedicated structural UVs + trim sheets. |
+| **2** | Do pixels serve clear form, structure, and material identity? | **PARTIAL / FAIL on Piers & Altar** | Panel 7 (`close_column_cand_a`): Diagonal sedimentary cloud bands cut randomly across octagonal column shafts and capitals, breaking vertical structural integrity. | Separate **quiet monolithic vertical Column Shaft** from **explicitly authored Carved Capital / Base / Arch Moulding Trim Sheet**. |
+| **3** | Does stone exhibit camouflage blotches, noise, cloud patches, or mechanical repetition? | **YES (Severe on Columns & Arches)** | Panels 1 & 7: `Column A` wrapped onto both shafts and `Mat_Carved_Stone` arches creates pale beige/grey camouflage mottling across the entire upper half of the frame. | Replace blotchy sedimentary camo with **clean, dressed architectural ashlar blocks** (quiet flat faces, disciplined 4–5 value hue-shifted ramps, localized structural wear only). |
+| **4** | Is architectural structure obscured by uniform-strength textures? | **YES (Critical Defect)** | Panels 3 & 5 (Grayscale & 160×90 Thumbnail): Piers, capitals, arch ribs, rear wall, and altar merge into one uniform chalky grey silhouette; archivolts and capitals disappear into texture noise. | Establish strict value hierarchy across architectural parts (darker recessed wall/vault shadow planes, crisp dressed pier shafts, sculpted capital/arch trim accents with carved edge definition). |
+| **5** | Do all objects share overly similar detail frequency? | **YES** | Panels 1 & 7: Rear wall, side piers, capitals, vault ribs, and dais steps all carry nearly identical mid-frequency texture busyness. | Implement **3-Tier Detail Hierarchy**: quiet broad primary planes on walls/shafts/combat floor; medium carved structure on capitals/arches/borders; selective high craft concentrated on Hero Altar, Armillary & focal glass. |
+| **6** | Do stained glass, metal, stone, fabric, and Knight belong to different drawing styles? | **YES (Severe Medium Clash)** | Panels 9–12: **Knight** = sculptural dark-fantasy pixel clusters with zero black outlines; **Stained Glass** (`glass_center_albedo.png`) = downsampled high-res painterly illustration with busy micro-vines; **Armillary** (`v7_armillary_atlas_albedo.png`) = microscopic 2px rune noise on muddy brown; **Banner** (`sacred_banner_albedo.png`) = thick `#000000` cartoon outlines + pillow-shaded yellow + speckled brocade noise. | Re-author **Stained Glass**, **Antique Bronze Metal**, and **Ceremonial Crimson Banner/Altar Cloth** in V9 using the Knight's unified dark-fantasy pixel-cluster language (zero harsh `#000` outlines, zero shrunk high-res paintings, zero micro-noise). |
+| **7** | Does high-precision ornament collapse into visual noise at gameplay scale? | **YES** | Panels 8 & 11: Armillary zodiac/Gothic micro-bands (`v7_armillary_atlas`) and tiny stained-glass border vines collapse into unreadable muddy speckles at 32m CAM B distance. | Redesign Altar relief, Armillary metal bands, and Banner emblem with **bold, iconic, mid-scale pixel silhouettes** readable at exact 1:1 `1600×900` CAM B scale. |
+| **8** | Does the floor compete with combat characters, weapons, blood, and parry VFX? | **MODERATE RISK (Improved in E1.1, still too bright/uniform)** | Panels 1 & 2: V8 E1.1 Floor B is calmer than V7.1 medallion, but overall scene brightness (`mean=122`) leaves insufficient dark value headroom for glowing crimson blood trails, molten forged edges, and golden parry starbursts. | Deepen combat floor value into a calm, darker weathered-slate limestone range (`L ≈ 50–78`) with quiet flat slab interiors and subtle grazing sheen (inspired by Target Ref), confining carved trim strictly to perimeter/step borders. |
+| **9** | Does the scene lack clear primary focus, secondary framing, and visual rest zones? | **YES** | Panel 5 vs Panel 6 (160×90 Thumbnails): Target Ref reads instantaneously (dark colonnade frame → golden clerestory sunbeam → luminous altar focal point); V8 E1.1 thumbnail reads as uniform grey stripes with zero visual rest zones. | Build clear 4-Level visual hierarchy: Level 1 Combatants → Level 2 Hero Altar + Armillary + Pixel Stained Glass → Level 3 Sculpted Piers/Arches/Chandeliers → Level 4 Quiet Dark Ashlar Walls & Calm Combat Floor. |
+| **10** | Does the architecture lack original world-building art identity? | **PARTIAL** | Current geometry has good Gothic bones and a unique Sun-Eye/Armillary theme, but repetitive generic tiling and clashing asset styles dilute the cohesive "Heretical Astronomical Sanctuary" identity. | Unify all V9 assets around an original visual language: monumental weathered ash-taupe Gothic masonry + dark wrought iron & patinated astrolabe bronze + deep ceremonial oxblood/crimson vestments + cohesive Sun-Eye / Solar-Astrolabe pixel iconography. |
+
+---
+
+## 3. Explicit Distinction of Evidence Confidence
+
+- **Directly Observed (100% Verified from Real Renders & Source Pixels)**: Luminance histograms (`122.2` vs `68.4`), camouflage pier wrapping (`close_column_cand_a`), grayscale/thumbnail collapse (`v9_r_critical_diagnosis_board.png`), harsh `#000000` outlines on `sacred_banner_albedo.png` & `altar_cloth_albedo.png`, painterly downsampling of `glass_center_albedo.png`, microscopic band muddying on `v7_armillary_atlas_albedo.png`.
+- **Reasonable Engineering Inference**: Deepening the stone base albedo into solemn weathered ash-taupe/slate (`L ≈ 55–95` raw albedo) combined with dedicated UV-separated pier shafts/capitals/arches and motivated real 3D lantern/clerestory lighting (Modes C & D) will close the visual chasm toward the user's target reference without sacrificing combat readability.
+- **To Be Empirically Verified in Gate V9-S**: Exact in-engine readability of the immutable 128px Knight silhouette, 4-mode progression (Mode A Pure Albedo through Mode D Final Atmosphere), and RTX 4060 Ti pixel stability inside our new Blender+Godot **Art Direction Vertical Slice**.

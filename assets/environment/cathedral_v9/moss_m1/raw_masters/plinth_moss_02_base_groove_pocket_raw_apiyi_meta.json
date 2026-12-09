@@ -1,0 +1,46 @@
+{
+  "provider": "APIYI",
+  "model": "gpt-image-2.6-sunburst",
+  "protocol": "openai_images",
+  "endpoint": "https://api.apiyi.com/v1/images/generations",
+  "task_id": "plinth_moss_02_base_groove_pocket",
+  "status": "SUCCESS",
+  "http_status": 200,
+  "attempts": 1,
+  "read_timeout_sec": 300,
+  "prompt": "MANDATORY IMAGE GENERATION MASTER PROMPT:\nCreate a premium handcrafted pixel-art moss decal asset for a dark fantasy Gothic cathedral in an Octopath Traveler II-inspired HD-2D game.\n\nThe subject is a low-profile, compact, velvety moss colony growing directly against ancient weathered limestone.\n\nIt must read as a thin organic carpet of densely clustered moss rather than leaves, bushes, ferns, miniature trees, ivy, or hanging vegetation.\n\nConstruct the moss using deliberately authored pixel clusters with crisp stepped contours, controlled color ramps, irregular organic islands, dense mature cores, sparse peripheral growth, subtle dead brown-green areas, and occasional restrained yellow-olive highlights.\n\nMatch the pixel craftsmanship of the mature 128px dark-fantasy Gothic pixel-art knight sprite and warm-ash/cool-slate weathered Gothic limestone ashlar masonry. Preserve a consistent native pixel grid (target ~72x72 to 96x96 crisp uniform square art-pixels on the 1:1 canvas so every pixel cell is clean and unblurred) and coherent pixel-cluster scale.\n\nThe colony should have a naturally irregular asymmetric silhouette, with small detached satellite colonies and occasional gaps exposing the underlying surface.\n\nUse a restrained dark olive, muted sage, moss green and earthy brown palette calibrated to dark limestone:\n- Damp dark core: `#30392B`\n- Shadow moss: `#424C32`\n- Mature moss body: `#56623C`\n- Fresh moss: `#69754A`\n- Sparse local sprout accent: `#828957` (use sparingly, <= 8% of pixels!)\n- Dried / weathered moss: `#6D6744`\n\nThe texture must be suitable for a transparent RGBA surface decal applied directly onto real 3D architectural geometry.\n\nUse neutral diffuse material coloration without directional lighting, cast shadows, ambient occlusion painted around the silhouette, artificial glow, or photographic texture.\n\nGenuine transparent background. No stone backdrop, no text, no labels, no presentation board, no decorative frame.\n\nAvoid smooth gradients, blurred alpha edges, realistic foliage rendering, leafy branches, fern fronds, hanging vines, glossy leaves, neon green, black outlines, checkerboard transparency painted into the image, repetitive circular clumps and mechanically generated noise.\n\nProduce an authentic game-ready pixel-art material master with the visual sophistication of a professionally authored commercial HD-2D environment.\n\nCATEGORY 6 — PLINTH MOSS (Candidate 2 of 3: Recessed Pier-Plinth Side Groove).\nMorphology & Placement: Compact asymmetric velvety moss pocket concentrated along the lower-right recessed bevel and base joint of an octagonal stone pier plinth, hugging the horizontal stepped shelf and breaking leftward into scattered pixel-cluster islands.\nStructure & Lifecycle: Mature dark olive `#424C32` & `#56623C` cushion texture with selective pale `#828957` fresh velvet rim clusters along the damp shelf lip. ZERO leaves, ZERO shrub outline!",
+  "prompt_sha256": "b6b083426f658ae9d150f1eae6667fc5ae6a41ad204976277aad4104b75d9e28",
+  "reference_images": [],
+  "elapsed_sec": 51.766,
+  "estimated_cost_usd_ref": null,
+  "cost_note": "See usage_metadata & APIYI dashboard for exact token-based billing.",
+  "timestamp_utc": "2026-12-08T23:43:05.279502+00:00",
+  "requested_params": {
+    "size": "1024x1024",
+    "quality": "high",
+    "output_format": "png",
+    "background": "transparent"
+  },
+  "saved_png_path": "D:/GameDev/game_dev/assets/environment/cathedral_v9/moss_m1/raw_masters/plinth_moss_02_base_groove_pocket_raw.png",
+  "saved_png_sha256": "ab748750191f3b5b061f882759c1fc0ad15f63a849c8ea0eada49de42a4a866e",
+  "original_mime_type": "image/png",
+  "original_decoded_format": "PNG",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "extracted_image_part_count": 1,
+  "usage_metadata": {
+    "input_tokens": 609,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 609
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+      "image_tokens": 1756,
+      "text_tokens": 0
+    },
+    "total_tokens": 2365
+  }
+}

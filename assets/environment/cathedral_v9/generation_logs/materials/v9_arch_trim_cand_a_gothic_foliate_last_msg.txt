@@ -1,0 +1,10 @@
+已使用内置 `image_gen` 生成唯一原始 PNG，未进行任何后处理或重编码。
+
+- 原始文件：`/home/neo/.codex/generated_images/01a2568f-4e29-76d0-adef-a14683dc9fbf/exec-373a5230-a13d-485a-ad7b-9ed8f7b3a41a.png`
+- 工作区文件：[v9_arch_trim_cand_a_gothic_foliate_raw.png](/mnt/d/GameDev/game_dev/assets/environment/cathedral_v9/raw_masters/v9_arch_trim_cand_a_gothic_foliate_raw.png)
+- 尺寸：`1254 × 1254`
+- 格式：8-bit RGB PNG，非交错
+- SHA-256：`6e2503444c1329b855f47b8eef285ad0ad35343c019fc9d3b329f154ee70b440`
+- 字节校验：源文件与目标文件 `cmp` 完全一致
+
+最终提示词采用用户给定规范的结构化版本，完整保留四等分哥特装饰带、水平无缝、正交正视、手工像素簇、限定石材色阶以及所有禁止项。
