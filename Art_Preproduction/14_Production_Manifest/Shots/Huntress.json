@@ -1,0 +1,17 @@
+{
+  "id": "Huntress",
+  "state": "D1",
+  "room": "R2-01",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Transparent production character layer sheet, only three separate, entire, non-overlapping full-body separate drawings of THE VERY SAME adult female hunter from reference 1, original exact face and 7.6 heads tall slim human proportions. The second reference gives handling of paint only. Side scrolling game. Three poses all facing RIGHT so we see HER right shoulder near the viewer, right hand clenched in a loose grip for a separately composited weapon, both feet visible. First standing still catching her breath looking up at the right; second a confident long stride looking ahead, right arm forward; third leaning forward in a combat lunge with both gloved hands gripping an invisible sword ahead. Each silhouette needs its own wide gap, crown through sole, same scale. Her very pale round cheek, sea grey focused eyes and small nose are seen in right-facing profile, layered silver ash bob with long fringe, straw-yellow tips in the short braid at nape. This is the INNER BASE after losing equipment. No shoulder armor, NO fur, no cape, no blade, no scabbard, no metal knee plates. Reproduce exactly ivory high collar and cascading ruffled jabot with thin black ribbon, uncovered pearl ivory gathered puff sleeves and ivory cuff frills, dark leather forearm bracers and fitted gloves, short fitted matte black fish scale corset with matching narrow hip tassets, crossed aged belts pale oval buckle, tiny brown leather bags at right hip, thigh harness, charcoal leggings and tall narrow plain dark leather low-heeled ankle-strap boots. Weathered edges and dust. Closed neck, pin, weapon and outer equipment drawn on other layers. Clear delicate features, flat light catching ivory, quiet earth shadows. Wide landscape one row, full alpha transparent background, no other figures, scenery, props, ground, halo, text or frames.",
+  "refs": [
+    "MHW.png",
+    "00_Art_Bible/Trials/D3.png"
+  ],
+  "png": "03_Characters/Atelier/Huntress.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "8053f3643c6f9e2575b766358c748494205698c0896d3cdc03346e77c64540b7"
+}

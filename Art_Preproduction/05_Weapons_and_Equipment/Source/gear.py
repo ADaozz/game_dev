@@ -4,7 +4,7 @@ BASE=Path(__file__).resolve().parent.parent
 OUT=BASE/'Plates'
 OUT.mkdir(exist_ok=True)
 src=next(BASE.glob('Equipment*.md')).read_text()
-refs='MHW.png / weapon.png / 比例.png / Locked_Master C-01'
+refs='MHW.png / weapon.png / 比例.png / Locked_Master D'
 def plain(s):
  s=s.replace('<br>',' ').replace('**','').replace('*','').replace('`','').replace('；','。')
  return s.strip().strip('• ')

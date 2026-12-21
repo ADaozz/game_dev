@@ -1,8 +1,8 @@
 # 《圣钟城（钟坑）》四件契具、叙事器物与太刀全演化及 2D 骨骼分层规格书
 （Equipment, Blade Evolution & Modular Rigging Technical Art Bible）
 
-> **文档级别**：Art Preproduction & Technical Art Master Specification（直接指导 2D/3D 道具拆分图、AI 生图 `-i` 映射、Spine/Godot 2D 骨骼绑定与 `2^4=16` 模块化换装管线）  
-> **基准锁定**：严格锚定 [MHW.png](file:///d:/GameDev/MHW.png)（含左下 3 张局部特写）、[weapon.png](file:///d:/GameDev/weapon.png)、[比例.png](file:///d:/GameDev/比例.png)，并与 [游戏剧情框架与世界观设定.md](file:///d:/GameDev/游戏剧情框架与世界观设定.md)、[银河恶魔城地图设计、能力成长与剧情联动.md](file:///d:/GameDev/银河恶魔城地图设计、能力成长与剧情联动.md)、[横版游戏场景搭建与照明规范-完整版.md](file:///d:/GameDev/横版游戏场景搭建与照明规范-完整版.md)、[BELL_PIT_ARCHITECTURE_AND_INTERACTION_GRAMMAR.md](file:///d:/GameDev/Art_Preproduction/06_Architecture/BELL_PIT_ARCHITECTURE_AND_INTERACTION_GRAMMAR.md) 及 [审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md) 保持逐像素、逐毫米一致。
+> 当前采用 [D 切面水粉](../00_Art_Bible/Locked_Master/母版.md)。本册为可编辑配件拆解与挂点技术图。每件回收后的损伤、能力和可用时刻见 [states.json](../14_Production_Manifest/Continuity/states.json)。
+> 造型比例取 [猎人](../../MHW.png)、[太刀与骨鞘](../../weapon.png)、[比例](../../比例.png)。剧情按 [世界观](../../游戏剧情框架与世界观设定.md) 与 [能力地图](../../银河恶魔城地图设计、能力成长与剧情联动.md)，光照按 [搭建规范](../../横版游戏场景搭建与照明规范-完整版.md)。
 
 ---
 
@@ -24,14 +24,14 @@
 | **08 · 夺回穿戴态**<br>*(实机常驻异化外观)* | **严格保留伤痕**：回到主角左肩后，灰白毛领下缘永久留有一圈**洗不净的炭黑煤焦硬边与几根剪断残留的铜丝箍痕**，提花呢摆坠着沉重干煤灰。 | **严格保留伤痕**：挂回主角右腰后，精巧古铜筒外永远箍着那圈**粗粝生铁棘轮与难看焊疤**，转动时发出厚重清脆的机械铁棘轮“咔咔”锁齿声。 | **严格保留伤痕**：套回主角右肩与双膝后，右肩原 5 片铁棘外**永久多出两道暗铜灰厚重谐振钟铁片与大帽粗铆钉**，视觉质量感更沉稳悍烈。 | **严格保留伤痕**：背回背部 `52°` 后，鞘口双翼内壁永久沾染**暗银水银氧化斑、紫黑蜡垢与双折射棱裂纹**，持鞘自带 `2.5H` 持续微光。 |
 | **09 · 激活态**<br>*(能力发动机械与光效)* | **常规疾掠（`2.6H` / 穿 `≤0.8H` 薄栅）**：披风顺势拉展化作冷灰焦炭风尾。<br>**重悟（凝滞锅炉灰）**：起点原地留下一尊由凝滞黑煤灰与浅白绒毛构成、维持 `2.2s` 的**人形灰烬残影**，回溯瞬间残影崩散成黑霜粉尘。 | **常规勾索（`5.5H`）**：棘轮高速倒转吐出泛哑白微光的绷紧骨丝，钩爪咬死铜环内弧。<br>**重悟（修道院铁棘轮）**：按住蓄力 `0.8s`，铁棘轮卡爪死死咬齿摩擦喷出**连续橘红过载火花**，爆发巨力崩断锈铁链或撕碎重盾。 | **常规挂壁 / 1–2 档重坠**：肩甲与护胫暗刺向外弹出 `0.04H` 狠咬粗石/铆铁壁缝溅出石屑。<br>**重悟（栈桥谐振铁片）**：贴壁蓄力 `0.5s` 铁片高频低嗡发动 `4.5H` 壁弹；空中下砸迎撞敌红波时钟铁片爆发一圈**厚重青铜暗金震荡声环**完成逆震反跃 `+3.5H`。 | **常规归鞘拔斩 / 投光（`6.5H`，折射 `+4.5H`）**：鞘口双翼机械微张，激射一枚旋转的多面体暗紫**辉棱**悬停 `5.0s` 铺开 `3.0H` 光圈固化虚影。<br>**重悟（水银裂面）**：刀锋抽射辉棱二次变向；敌暗影射线击中辉棱折射面时瞬间炸出锐利折射紫束反杀。 |
 | **10 · 组合态**<br>*(4×4 物理涌现协同)* | • **A1+A4 折光长疾掠（`3.9H`）**：灰烬披风穿过己方辉棱，煤灰带瞬间裹上极细冷紫折射边沿；<br>• **A1+A3 高空留影重坠**：留影悬于高处，本体砸穿脆地后瞬回安全点。 | • **A2+A4 凌空造锚（限 1 次）**：细骨丝直接套绞己方悬浮紫晶辉棱借爆拉高 `+3.2H`；<br>• **A2+拔销钉刃**：勾索直接钩住插在远壁的 `0.68H` 前刃柄榫借力摆荡并顺手拔回锁死！ | • **A3+A4 隔空震波放大**：本侧重坠震波撞击对侧辉棱，经双折射裂面放大震垮隔墙脆石；<br>• **A3+A2 破单墙 2 次上限**：连蹬 2 次接勾索抓环刷新次数续攀。 | • **A4+A1 致盲强闪（`5.0H`）**：向己方煤灰残影投棱引爆强白紫矿尘爆闪；<br>• **A4+拔销钉刃**：钉入墙面的 `0.68H` 紫晶前刃直接充当第二面临时折光棱镜！ |
-| **11 · 终局破障楔态**<br>*(高廊 P2 主动舍弃与蜕变)* | 披风内丝过载烧红冒黑焦烟，主角反手将其扯下揉成滚烫焦灰楔团，**死死塞入第 1 道晶障裂口引爆粉碎**！<br>**键位蜕变**：卸重后化作零前摇、极致轻盈的**纯凡身黑白疾闪**（无煤灰无紫光）。 | 铁棘轮过载烧得暗红卡死，主角解下滚烫绞筒连丝带轮**狠狠楔入第 2 道晶障齿轮缝强行绞爆**！<br>**键位蜕变**：无缝切为**随从猫高机动商路铃索拉扯与连投松脂油罐协同**！ | 肩甲与双膝护胫谐振铁片过载灼热发赤，主角卸下护甲将其化作重铁破城锤**凌空重砸钉入第 3 道晶障底座震碎**！<br>**键位蜕变**：卸甲轻身空战 + 鸣哨召唤**鹭鹰龙低空俯冲与高速蹬鞍坠斩**！ | 骨鞘双翼剧烈过载裂纹纵横，主角将整根 `0.90H` 滚烫骨鞘如长矛般**笔直钉穿第 4 道晶障核心引爆归零**！<br>**键位蜕变**：**鹭鹰龙**满场 `5.2H` 冷青磷焰彻底清雾 + 太刀熄灭紫光进入**纯粹凡铁铁棘架刀 P3 决胜**！ |
+| **11 · 终局破障楔态**<br>*(高廊 P2 主动舍弃，四件任序)* | 披风内丝过载烧红冒黑焦烟，主角反手将其扯下揉成滚烫焦灰楔团，**死死塞入晶障裂口引爆粉碎**！<br>**键位蜕变**：卸重后化作零前摇、极致轻盈的**纯凡身黑白疾闪**（无煤灰无紫光）。 | 铁棘轮过载烧得暗红卡死，主角解下滚烫绞筒连丝带轮**狠狠楔入晶障齿轮缝强行绞爆**！<br>**键位蜕变**：无缝切为**随从猫高机动商路铃索拉扯与连投松脂油罐协同**！ | 肩甲与双膝护胫谐振铁片过载灼热发赤，主角卸下护甲将其化作重铁破城锤**凌空重砸钉入晶障底座震碎**！<br>**键位蜕变**：卸甲轻身空战 + 鸣哨召唤**鹭鹰龙低空俯冲与高速蹬鞍坠斩**！ | 骨鞘双翼剧烈过载裂纹纵横，主角将整根 `0.90H` 滚烫骨鞘如长矛般**笔直钉穿晶障核心引爆归零**！<br>**键位蜕变**：**鹭鹰龙**满场 `5.2H` 冷青磷焰彻底清雾 + 太刀熄灭紫光进入**凡铁架刀。四件全楔后进入 P3**！ |
 
 ---
 
 ## 二、两大核心叙事器物精密工艺图谱
 
 ### 2.1 报丧领针（Mourning Lapel Pin）—— 红契死锁与冷酷反转之眼
-* **绝对母版锚定**：严格逐线跟随 [MHW.png](file:///d:/GameDev/MHW.png) 左下特写 1 与 [审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md) 第 29 行判据！
+* **绝对母版锚定**：严格逐线跟随 [MHW.png](../../MHW.png) 左下特写 1 与 [01_原稿复核.md](../13_Reviews/D_Audit/01_原稿复核.md) 第 29 行判据！
 * **精确尺寸与造型**：
   * 全高仅 **`0.045H`** × 宽 `0.038H`（常规中景中仅表现为洁白领巾正中一点极克制的暗黑铁扣，**全部微距细节专留手部与特写镜头！**）；
   * **外框轮廓**：逐线锚定 `MHW.png` 特写 1——**上收下展的暗黑锻铁小梯框**，表面仅带极细双道工业压筋，零雕花、零华丽宝石；
@@ -57,7 +57,7 @@
 ## 三、紫晶骨刃太刀全 9 态演化精密规格（严格锚定 `weapon.png` & `比例.png`）
 
 ### 3.1 母版实测几何锁尺（零篡改底线）
-依据 [weapon.png](file:///d:/GameDev/weapon.png)、[比例.png](file:///d:/GameDev/比例.png) 与 [审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md) 第 30、37 行实测：
+依据 [weapon.png](../../weapon.png)、[比例.png](../../比例.png) 与 [01_原稿复核.md](../13_Reviews/D_Audit/01_原稿复核.md) 第 30、37 行实测：
 * **全长**：**`1.35H`**（常规攻距 **`1.85H`**）。
 * **刀柄段**：长 **`0.45H`**（自柄尾至护手前缘）。由两段深紫黑交缠斜绑皮带分段构成，中间嵌一枚灰银骨骼小节，**柄尾收尖处嵌一颗菱形小紫晶**（背面藏报丧领针专用可拔细钢秘针孔！）。
 * **护手（刀锷）**：大型镂空骨铁复合肋拱结构，一侧向前包指、另一侧向内弯曲掠出数根**锋利黑铁倒钩棘刺（`0.15s` 铁棘架刀的核心受力件！）**；护手正心嵌有一颗体积最大的**多面主紫晶核**。
@@ -79,7 +79,7 @@
 | **B-06** | **双黑铁箍 + 黄铜退销栓完全体**<br>*(Stage 2 · 中后期主力)* | 全长 `1.35H`<br>*(残柄 `0.67H` + 可拆前刃 `0.68H`)*<br>攻距 `1.85H` | **绝不焊成丑铁棍，100% 保持 `weapon.png` 修长冷冽廓形！** 仅在刃身 `0.22H` 与 `0.57H` 两处留有两道极醒目、冷硬粗糙的**冷锻薄黑铁箍与溢出灰黑铅瘤**。第 1 道黑铁箍（护手前 `0.22H`）改装成带燕尾滑槽的可分离锁扣：外侧装一枚亮磨**黄铜退销栓**连着直通护手拇指位的细铜拨片，箍内隐藏一卷连接前刃根部的**暗灰细高碳钢缆**。 | 扣死卡栓即恢复 `1.85H` 完整长刃与归鞘拔斩，且全程独立保留 `0.15s` 铁棘架刀；**双铁箍与黑铅压死了初代应力节共振频率**（伏笔终局 P1 令洛克音叉全面失灵！）。 |
 | **B-07** | **机械「拔销钉刃」分离态**<br>*(纯机械双态核心战技)* | 残柄 `0.67H` + 钉出前刃 `0.68H` | 战斗中拇指拨开黄铜退销栓接重劈，第 1 道铁箍卡舌弹开，前端 `0.68H`（含中段+第 2 铁箍+锋尖）凭惯性脱榫**死死钉入强敌躯干/颈甲缝或岩壁深处**！两截之间由一条绷紧或微垂的细暗高碳钢缆相连；主角单手持轻便 `0.67H` 残柄切入高频贴身搏命态。 | 贴身每次挥斩均令插在敌身的 `0.68H` 前刃共振撕裂创口；**钉在岩壁的前刃在拔回前可充当 1 次临时 A2 勾索支点或 A4 光棱反射镜面**！ |
 | **B-08** | **钢缆 / 勾索机械回收态**<br>*(收刃闭合瞬间)* | 动态收拢 → `1.35H` | 主角发力扯动高碳钢缆（或甩出 A2 骨丝勾扯前刃尾榫），`0.68H` 前刃带血灰/石屑暴力拔出目标高速飞回，沿第 1 铁箍燕尾导槽笔直撞回锁位，黄铜退销栓弹簧「咔哒」弹锁归位，迸出极短一簇**冷白金属咬合火星**。 | 回收途径沿线造成穿透割裂判定；锁死瞬间可无缝衔接居合或架刀。 |
-| **B-09** | **终局熄紫凡铁态**<br>*(高廊 P3 40 秒白刃 & 双结局)* | 全长 `1.35H`<br>攻距 `1.85H` | **零紫色自发光！** P2 楔毁全部四件紫硝契具后，刀身内残存紫硝彻底燃尽熄灭——原本透亮的紫晶刃芯与护手主晶全部褪为**冷冽暗哑的深灰烟石英质地**（保留半透明晶面切线与刀背银灰阶刺、以及两道扎眼的**冷锻黑铁箍与黑铅瘤**）。 | 挥斩仅余冷钢破空银影，铁棘架刀与洛克铁锤相撞只迸**炽白与暖橙纯凡铁火星**！终局洛克靠钟架滑落时，布满紫硝硬茧的拇指轻轻蹭过胸口这道黑铅瘤，哑声道出「……焊得真难看」。 |
+| **B-09** | **终局熄紫凡铁态**<br>*(P2 楔入 A4 后、P3 白刃 40 秒及双结局)* | 全长 `1.35H`<br>攻距 `1.85H` | **零紫色自发光！** P2 主动楔入 A4 的当下，刀身内残存紫硝彻底燃尽熄灭——原本透亮的紫晶刃芯与护手主晶全部褪为**冷冽暗哑的深灰烟石英质地**（保留半透明晶面切线与刀背银灰阶刺、以及两道扎眼的**冷锻黑铁箍与黑铅瘤**）。 | 挥斩仅余冷钢破空银影，铁棘架刀与洛克铁锤相撞只迸**炽白与暖橙纯凡铁火星**！终局洛克靠钟架滑落时，布满紫硝硬茧的拇指轻轻蹭过胸口这道黑铅瘤，哑声道出「……焊得真难看」。 |
 
 ---
 
@@ -122,7 +122,7 @@ root (0, 0 站立接触线脚底中心；严禁对此节点直接做非对称贴
 │   └── torso_lower ──► torso_upper (胸廓主干)
 │       ├── neck ──► head (灰蓝冷眼 + 银白碎刘海，支持微低头视角控制)
 │       │   ├── hair_front_L / R (碎刘海，带铜盐淡青黄发梢，1 节微摆)
-│       │   └── hair_braid_back_1 ──► _2      # 脑后铜盐青黄短麻花辫物理链
+│       │   └── hair_braid_back_1 ──► _2 ──► _3 ──► _4 # 脑后及腰铜盐青黄长麻花辫物理链（4 节摆动至腰带）
 │       ├── jabot_collar (象牙白褶皱领巾，常驻)
 │       │   └── [Slot: prop_mourning_pin]     # 报丧领针（微红 / 极微红 / 拆后留白印）
 │       ├── bone_A4_sheath_back (角度锚定 52°，右肩 0.84H → 左小腿 0.13H)
@@ -161,7 +161,7 @@ root (0, 0 站立接触线脚底中心；严禁对此节点直接做非对称贴
 
 | 局部 Z-Index | 槽位分组 | 包含渲染内容（以面朝右 `Facing=+1` 为基准；面朝左按 5.2 表动态对调 Far/Near） |
 |---:|---|---|
-| `-22` | 脑后发丝与远侧披风底 | `hair_braid_back`（铜盐青黄短辫）、`equip_A1_cape`（朝右时在远侧展开） |
+| `-22` | 脑后发丝与远侧披风底 | `hair_braid_back`（铜盐青黄及腰长辫，垂至腰带）、`equip_A1_cape`（朝右时在远侧展开） |
 | `-16` | 远侧上肢与远侧腿 | `arm_far`（远侧象牙白蓬袖与黑手套）、`leg_far`（远腿皮裤长靴）、`armor_shin_far`（A3 远护胫） |
 | `-10` | 背挂鞘与远侧腰件 | `equip_A4_sheath`（`0.90H` 背部斜挂骨鞘；含拔刀/入鞘双状态切换） |
 | `0` | 躯干核心底衣（永不缺失） | `torso_vest`（黑铁鳞皮束腰马甲）、`skirt_scale`（黑鳞护裙与象牙白衬布）、`jabot_collar`（白领巾）、`prop_mourning_pin`（`0.045H` 报丧领针） |
@@ -194,7 +194,7 @@ enum EquipCondition {
 func apply_equipment_visuals(
     mask: int,
     cond: EquipCondition,
-    blade_stage: int,       # 0=临时箍0.67H / 1=单箍1.02H / 2=双箍1.35H / 3=拔销态 / 4=终局熄紫凡铁
+    blade_visual: int,       # 本地渲染枚举，地图 C_BladeStage 只存 0/1/2。0=临时箍0.67H / 1=单箍1.02H / 2=双箍1.35H / 3=拔销态 / 4=终局熄紫凡铁
     has_mourning_pin: bool, # 终局卡热阀后为 false，改显示领巾净白压痕
     facing_dir: int         # +1 = 右, -1 = 左
 ) -> void:
@@ -204,11 +204,11 @@ func apply_equipment_visuals(
     _bind_asymmetric_slot("A3_SHOULD", mask & EquipMask.A3_ARMOR,  cond, is_near = (facing_dir == +1))
     _bind_symmetric_shins("A3_SHINS",  mask & EquipMask.A3_ARMOR,  cond)
     _bind_back_sheath("A4_SHEATH",     mask & EquipMask.A4_SHEATH, cond, facing_dir)
-    _bind_blade_segments(blade_stage)
+    _bind_blade_segments(blade_visual)
     _set_slot_attachment("prop_mourning_pin", "pin_warm" if has_mourning_pin else "jabot_clean_mark")
 
     # 2. 动态同步随身光半径（遵守《照明规范》7.2 节与地图文档 2.1 节）
-    var has_sheath := (mask & EquipMask.A4_SHEATH) != 0 and blade_stage != 4
+    var has_sheath := (mask & EquipMask.A4_SHEATH) != 0 and blade_visual != 4
     light_anchor_body.texture_scale = 2.5 if has_sheath else 2.0 # 吞光雾中由区域体积强压至 0.8H
 ```
 
@@ -222,14 +222,14 @@ func apply_equipment_visuals(
 
 ---
 
-## 六、装备与太刀概念生图 `-i` 参考图映射矩阵
+## 六、现行模板与原图分工
 
-| 生图目标板块 | 强制 `-i` 参考图输入 | 精准结构锁死词（Positive Anchors） | 一票否决负向词（Negative Bans） |
-|---|---|---|---|
-| **A1–A3 契具拆解、改装与穿戴对照板** | `-i d:\GameDev\MHW.png`（必须裁照对应左下特写 2/3 与主身左右方位） | `exact Victorian dark-fantasy equipment plate matching reference: A1 single left-shoulder grey fur collar & frayed jacquard wool cape (modified: lashed with crude copper wire, hardened black coal soot crust); A2 right-hip antique bronze cord spool (modified: crudely welded rough iron ratchet gear & weld scars); A3 right-shoulder 5 upturned black iron spiked plates & knee greaves (modified: riveted with crude thick cast bell-iron resonance plates)` | `symmetrical double shoulder armor, shiny steampunk gold gears, magical glowing runes, oversized fantasy pauldrons, wrong left/right side swap, clean spotless look after Bell-Pit modification` |
-| **A4 紫晶骨鞘 11 态演化与密窖灯臂态** | `-i d:\GameDev\weapon.png`<br>*(穿戴背挂时追加)* `-i d:\GameDev\比例.png` | `0.90H curved dark bone-and-iron sword scabbard matching right side of weapon reference: twin-winged mouth with diamond purple crystal window, secondary slit window, two diagonal braided iron cages wrapping dull purple core; modified state: clamped in brass adjustable desk-lamp arm, silver-mercury ink stains, wax drips and dual-refraction hairline crack on mouth crystal` | `straight plain scabbard, glowing neon purple lightsaber sheath, guard growing out of scabbard, hip-mounted katana sheath, fantasy magic staff` |
-| **太刀 9 态全演化对照板（B-01 至 B-09）** | `-i d:\GameDev\weapon.png`<br>`-i d:\GameDev\比例.png` | `exact slender curved longsword matching weapon reference (1.35H total = 0.45H two-segment purple-wrapped grip with small diamond pommel crystal + 0.90H single-curved purple crystal blade backed by stepped silver-grey bone-iron spines, pierced rib-arch guard with inward black iron thorns and central purple crystal); Stage 1 & 2: TWO thin cold-forged matte black iron bands clamped tightly at 0.22H and 0.57H cracks with rough dark-grey lead solder beads, small worn brass release pin and thin coiled high-carbon steel tether wire; Stage 9 final state: purple glow completely extinguished into dead matte dark-grey smoky quartz, ugly iron bands preserved` | `thick clumsy iron welding slabs, wide greatsword blade, glowing floating magic segments, telekinetic flying sword, laser purple blade, missing guard thorns, losing slender silhouette` |
-| **报丧领针 5 态 & 初代退卯音叉工艺图** | 报丧领针强制 `-i d:\GameDev\MHW.png`（左下特写 1）；音叉不挂主角图 | **领针**：`microscopic macro plate of dark forged-iron brooch from reference bottom-left inset 1 (narrower top widening downward, enclosing tiny inverted-trapezoid clear quartz wax tube with hairline dull crimson warm wax thread inside; final state clamped tightly onto hot oxidized cast-iron steam valve rim; ruined predecessors shattered black wax)`<br>**音叉**：`plain austere forged-steel craftsman resonance tuning fork in worn sheepskin belt pouch, sliding dull brass damping collar, tiny stamped clipped inverted-trapezoid maker mark` | `ornate heart/cross brooch, glowing magic amulet, huge chest medallion, fantasy wizard wand, glowing electric lightning fork` |
+统一取 [D 的唯一风格段](../14_Production_Manifest/Prompts/D.txt)。沿用 [雨桥](../00_Art_Bible/Trials/D3.png)、[废灰沟](../00_Art_Bible/Trials/D4.png) 与 [高廊](../00_Art_Bible/Trials/D5.png) 的笔触。服装、装配和时刻由下表决定。
+
+| 资产 | 造型、时刻和颜色来源 |
+|---|---|
+| A1 至 A4 | MHW 约束左肩披风、右腰绞筒、右肩与双膝棘甲，weapon 约束背鞘。比例图只作立尺和背挂。四件的剥离按 SB05a 至 SB05，主动楔毁按任一合法顺序。|
+| 太刀、领针、音叉 | 太刀沿 weapon 单弧。第一锻一箍，第二锻两箍与退销。楔 A4 当下熄光。领针取 MHW 左下特写一。音叉为洛克右腰冷钢工具，不套猎人五官。逐项状态号、房间与引用见 [装备清单](gear.csv)。|
 
 ---
 

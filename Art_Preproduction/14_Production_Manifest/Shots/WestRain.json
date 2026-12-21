@@ -1,0 +1,17 @@
+{
+  "id": "WestRain",
+  "state": "D2",
+  "room": "R3-03",
+  "kind": "environment",
+  "template": "D",
+  "brief": "Use case: precise-object-edit. Landscape 16:9 full bleed, high resolution, no UI, captions, letters or framing. Original game environment for a Victorian city in a vertical mine. Pure lateral 2.5D elevation with finite edges, no road receding into the distance. Ref 1 is the edit target. Preserve its painterly shapes, hand-laid opaque pigment and slate facets, composition, restrained values and negative space. Other images if present are for brushwork only. Produce a clean plate for a multi-layer stage. The room extends BEFORE us while the game path will run across the screen close to camera later. For now only the distant skyline beyond. Completely remove the nearest housing, projecting roofs, clothesline, huge chains, free hanging bell, platforms, characters and every foreground object from the original. Reveal a vista of this vast working-class city chiselled laterally in layers into near-vertical west cliffs on the LEFT, dwindling towards the right and DOWN into bottomless space. A sheared cross-section of a ravine with one black basalt pinnacle on the RIGHT at x=75%. Give this tiny city's architecture three fixed distant silhouettes. Near the very top over the right pinnacle: a very high horizontal trussed iron beam carried by two uneven white blade-like stone pylons (taller on left, shorter on right), one heavy enclosed inverted bell-shaped pressure vessel hanging on three chains in the middle UNDER THIS BEAM and its bottom pipes bent back into rock, a separate little broken rail overhanging on the right. Below that, at 52% image height on the same vertical axis a compact broken rose-stone dome flanked by two lopsided squat belfries on a SINGLE massive stone arch spanning two real cliff supports. Arch has a clear opening beneath, no floating center joint. Further right a ledge with a foundry, tiny working crane and ONE faint amber furnace mouth. Two miniature ore skips on a single taut service cable between cliff walls at the bottom. Leave the middle of screen wide open to rain and space. Only a handful of warm windows. Maintain the paper-thin silver rain, immense staggered purple-brown cliff facets and spare negative air of reference 2. No overbearing foreground, bridges across the entire screen, giant trees or sunbeams.",
+  "refs": [
+    "00_Art_Bible/Trials/D2.png",
+    "00_Art_Bible/Trials/D3.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/WestRain.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "0da8473c7504fc89c878295a3f90c2d1002c68b32c9dc99fca98a25e13669a71"
+}

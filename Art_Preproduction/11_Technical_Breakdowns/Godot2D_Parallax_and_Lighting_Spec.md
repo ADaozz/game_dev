@@ -2,11 +2,11 @@
 
 > **文档级别**：技术美术总监工程落地规格书（Godot 4.x 2D / HD-2.5D 玩法平面直采版）  
 > **严格对齐基准**：  
-> - 核心标准：[横版游戏场景搭建与照明规范-完整版.md](file:///d:/GameDev/横版游戏场景搭建与照明规范-完整版.md)（第 1–13 节）  
-> - 尺度与拓扑：[银河恶魔城地图设计、能力成长与剧情联动.md](file:///d:/GameDev/银河恶魔城地图设计、能力成长与剧情联动.md)（`H = 100`，`1600×900` 基准视口，99 间龙行区）  
-> - 审片校准：[审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md)（站姿量尺、机位算式与四次同堂）  
-> - 全局光色：[Global_Color_and_Lighting_Script.md](file:///d:/GameDev/Art_Preproduction/09_Lighting_and_Color/Global_Color_and_Lighting_Script.md)  
-> - 配套爆炸图：[Cathedral_9Layer_Exploded_Diagram.png](file:///d:/GameDev/Art_Preproduction/11_Technical_Breakdowns/Cathedral_9Layer_Exploded_Diagram.png)
+> - 核心标准：[横版游戏场景搭建与照明规范-完整版.md](../../横版游戏场景搭建与照明规范-完整版.md)（第 1–13 节）  
+> - 尺度与拓扑：[银河恶魔城地图设计、能力成长与剧情联动.md](../../银河恶魔城地图设计、能力成长与剧情联动.md)（`H = 100`，`1600×900` 基准视口，99 间龙行区）  
+> - 审片校准：[01_原稿复核.md](../13_Reviews/D_Audit/01_原稿复核.md)（站姿量尺、机位算式与四次同堂）  
+> - 全局光色：[Global_Color_and_Lighting_Script.md](../09_Lighting_and_Color/Global_Color_and_Lighting_Script.md)  
+> - 配套爆炸图：`Cathedral_9Layer_Exploded_Diagram.png`（待出图）
 
 ---
 
@@ -51,7 +51,7 @@ const MASK_NEAR_FG          := 1 << 4  # Bit 5 (16): 近景局部装饰（仅物
 
 ## 二、骑龙 1.3x 拉远相机 + 20% 朝向预留的精确补绘算式
 
-> 适用于全城 **99 间龙行骨架房（45.0% 全图）**，尤其是 **④ 铸钟栈桥**、**⑦ 冷窑外环矿坡** 与 **② 秤砣堂中殿**。直接对齐《横版游戏场景搭建与照明规范-完整版.md》第 4.3、6.3 节与 [审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md) 第 94 行。
+> 适用于全城 **99 间龙行骨架房（45.0% 全图）**，尤其是 **④ 铸钟栈桥**、**⑦ 冷窑外环矿坡** 与 **② 秤砣堂中殿**。直接对齐《横版游戏场景搭建与照明规范-完整版.md》第 4.3、6.3 节与 [01_原稿复核.md](../13_Reviews/D_Audit/01_原稿复核.md) 第 94 行。
 
 ### 2.1 视口几何与 2.0 秒决策视野校验
 | 参数项 | 计算公式 | 数值（世界单位 `1H = 100 px`） | 工程意义 |

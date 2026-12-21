@@ -1,0 +1,31 @@
+{
+  "master": "D",
+  "reference": [
+    "D3",
+    "D4",
+    "D5"
+  ],
+  "styles": {
+    "A": {
+      "file": "A.txt",
+      "scope": "comparison",
+      "sha256": "7e3a8df9acd4eec9819d670f06f1cd09667da07c595a0e3d85b9a5c3f372fcf1"
+    },
+    "B": {
+      "file": "B.txt",
+      "scope": "comparison",
+      "sha256": "745edc74c421bd456e4960333e5503771b76f3133d5d70b1ad53433e43c0514c"
+    },
+    "C": {
+      "file": "C.txt",
+      "scope": "comparison",
+      "sha256": "0ccdc19c44925269f7e78fab4a05e04dbf33674f908519727a9cb47d210a0c3e"
+    },
+    "D": {
+      "file": "D.txt",
+      "scope": "production",
+      "sha256": "b04113db2677a7d8846cc6b04dc917026b19d7a45ff3c72455e94a6acdf82d42"
+    }
+  },
+  "frame": "2c48e039a1d8397996000a310b1ea35ce3cd8f182815f846194a8cc76343e0db"
+}

@@ -25,3 +25,5 @@
 2026-12-21 00:04 UTC · 首版本地交互检视 220房_通路检视.html 与 tools/{interactive.py,viewer.html} 已存。新单房统一局部原点 0,0 为水平中央、主舞台站立线。+x向右 +y向下，单位1=1px于常规，H=100。JSON 每房键为 R2-01 等，值为 {floors:[[x_min,x_max,y],...],spawn:[x,y],things:[{id,x,y},...],...}，平面采上沿，左右端点均计。R2-01 升台 x=-225..225 y=0，圆盘西接圣堂到-830、东到+830，西阶每级下降+20，东栅杆 x560。主场宽镜头能见+-1040，y=-962..208，普通16H镜头+-800 y=-740..160。门序合并脚本不改源。单房文件严格写 02_Regions/0*/Survey/Room/R2-01.svg。
 
 2026-12-21 00:09 UTC · 交互页面 Playwright 211 事件、升井与 603 暂淹、模拟脚本 220 室逐项已过。需要 LD_LIBRARY_PATH=/tmp/bellsurvey/apt/usr/lib/x86_64-linux-gnu FONTCONFIG_FILE=/tmp/bellsurvey/fontconfig.conf PLAYWRIGHT_BROWSERS_PATH=/tmp/bp-browser /tmp/bp/bin/python /tmp/bellsurvey/test.py。单房 data/rooms/01.txt、02.txt 手绘几何与说明已存，格式见首行。原房注可按段短读 python3 /tmp/bellsurvey/info 301 336 90。
+
+2026-12-21 05:19 UTC · 衔接旧稿。修正 D0/D5 洛克站位、D1 汤碗钟匠与东闩、R2-16 由洞外向内看同组破链的尾高。data/rooms/03.txt 与 04.txt 完成，1–4 区共 114 间，四个数的面段是左端、右端、左高、右高的直坡。D2、D3 局部坐标和门槛按 D_anchors 绑定。按独审要求 D3 为 B 先、D4 为 A 先。下一步补 05–07，建立单房脚本与审查。当前可用 python3 tools/render.py 和 /tmp/bellsurvey/info。

@@ -1,0 +1,20 @@
+{
+  "id": "DayOne",
+  "state": "D0",
+  "room": "R1-14",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "A single transparent character painting cutout from the opening scene. Keep the exact silhouette and design of Reference 1, the adult female hunter, shown in strict RIGHT-FACING side view, bare face focused, windswept short silver fringe and a small straw tipped nape braid. Pristine gear. She rides astride a two-legged feathered mount from Reference 2, facing RIGHT in a poised walking step, the entirety of both together, not cropped. Both facing right. This is the first instant of arrival BEFORE any damage. Faithfully preserve each design and garment, natural slim proportions. Reference 3 gives scabbard and sword hilt only, reference 4 sizes only. Reference 5 gives hand-painted treatment only. Her near shoulder is her RIGHT with ONE small dark five-prong iron pauldron, far LEFT shoulder wears the original ash-white fur trimming and torn long ivory cape caught by wind flying left. White puff sleeves belted at wrist, ruffled ivory cravat and very small trapezoid black pin, black scale corset, leather glove holding rein, brown pouch belt, small slim bronze reel vertical at visible right belt, thigh straps, exact spiked knee plates and greaves over slim black boots with toes forward in stirrups. Her one sheathed weapon diagonal across back, ornate dark violet bony long narrow sheath sloping DOWN and BACK to left calf with thorned handguard and purple wrapped pommel projecting up behind right shoulder. Hands hold reins, no drawn weapon. Mount 1.4x height of a standing human, about 75% total height to rider crown. Long low trailing tail, layered brown feathers with tongues of icy white-turquoise phosphor on crest throat breast tail, covered V-shaped engraved bronze bird brow guard, black hooked beak, TWO pristine long red tassels on cheeks, antique gilt harness, complete rich red embroidered saddlecloth and plenty of small tassels, intact girth. Two long scaly bird legs with talons. Calm readiness and a sense of icy wind. Isolated transparent square, open space 6 percent margin on all sides, full body, transparent background, no shadows on ground. No lettering, cats, landscape, or extra people.",
+  "refs": [
+    "MHW.png",
+    "ride.png",
+    "weapon.png",
+    "比例.png",
+    "00_Art_Bible/Trials/D5.png"
+  ],
+  "png": "03_Characters/Atelier/DayOne.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "91baf606db700ca2866ed88cc35495324e6bd217ca8322387c2669d274539ffc"
+}

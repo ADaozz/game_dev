@@ -1,0 +1,17 @@
+{
+  "id": "Hush02",
+  "state": "D4",
+  "room": "R7-05",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Use case: exact surgical edit to first transparent image of wounded creature at the instant BEFORE extraction. Preserve original framing, brush, anatomy, stance, transparent pixels around, color, candle white crest, flank, saddle, fallen open belt, two bird feet. Change only injury details: we face its LEFT cheek. The large NEAR red tassel on our right of the eye, crossing pale breast, MUST BE SHORT and torn: remove its lower bell bead and entire lower tassel tier leaving a bit of frayed scarlet cord and the upper tier. The OTHER tassel behind the beak should hang LONG, two red tiers separated by a bead, no break on that side. Clearly lodge two angular dull BLACK thorns into the folded wing, piercing up out of feathers just BEHIND the saddle by the hanging red tassel. Add dark purplish clinker rocks wedged BETWEEN claws of the two bird feet. No change to the beak. No other additions. No typography. Entire creature in frame alpha cutout.",
+  "refs": [
+    "03_Characters/Atelier/Hush.png",
+    "ride.png"
+  ],
+  "png": "03_Characters/Atelier/Hush02.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "2bbe6761dba328b893da8d5c1a0d4432f8b372bd79b2cffcfd8638cb2cfd6b39"
+}

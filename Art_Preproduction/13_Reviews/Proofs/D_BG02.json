@@ -1,0 +1,50 @@
+[
+  {
+    "file": "00_Art_Bible/Locked_Master/Plates/Chancel.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 644,
+      "top": 61,
+      "width": 451,
+      "height": 254
+    },
+    "q": [
+      39,
+      74,
+      136
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Locked_Master/Plates/WestRain.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 1179,
+      "top": 24,
+      "width": 451,
+      "height": 254
+    },
+    "q": [
+      90,
+      129,
+      159
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Locked_Master/Plates/SilverWeather.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 477,
+      "top": 409,
+      "width": 451,
+      "height": 254
+    },
+    "q": [
+      110,
+      146,
+      196
+    ]
+  }
+]

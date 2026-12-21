@@ -1,0 +1,18 @@
+{
+  "id": "Chancel",
+  "state": "D1",
+  "room": "R2-01",
+  "kind": "environment",
+  "template": "D",
+  "brief": "Use case: style-transfer. New finished 16:9 wide landscape painterly BACKGROUND ONLY for the first awakening in a broad round mining cathedral. First image shows the PLACEMENT ONLY. Repaint the whole vaulted BACK WALL of this one finite room in the style of references 2 and 3. Understatement, asymmetry, broken planes of dark mineral pigment. Full bleed. Stage viewed from the side. The camera is significantly further BACK. The rear wall is a gently curving sealed stone bowl of dusky weathered rose limestone. At the very top centre a single ragged torn opening in the collapsed fluted stone dome, its width one quarter of the picture, glint of diffuse pearl rain sky visible, highest broken edge touches top edge of canvas. NOTHING hanging from the rim, no tower outside yet. Under that oculus, shallow raised relief of three fine calibrated grooves ending in a clipped iron trapezoid in a tall stretch of plain limewashed wall. The most impressive feature is two physically plausible fan-shaped stone corbels like the skirts of a great upturned bell, each with three broad folded ribs, contracting INTO substantial tapering engaged stone piers with dark feet on the left and right shoulders of the room. Narrow old brass stitch plates holding one cracked rib. Pale rain light grazes flaking rosestone planes and fades to quieter dark low values across center. Each side bay contains a bank of SIX tall disused patinated brass organ tubes ascending like folded wings set well back in stone niches. Their wood housings have been patched. Low arc of dark empty back pews with a ragged gap at the center. The bottom fifth is deep umber below that line ready to receive an added platform later. In the west a low unoccupied dark work recess and on the right a small broken lancet with a dull coal-red distant reflection. No floor in front, NO altar, foreground, chains, lamps, figures, people, signs, letters, banners or effects. No corridor, no repeating arches, no central vanishing point, no white rays, no isometric. Full breadth is twenty human heights.",
+  "refs": [
+    "00_Art_Bible/Trials/D1.png",
+    "00_Art_Bible/Trials/D3.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/Chancel.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "a3ce046c074c432064dad166e2f697c379de18007162f6ce9610bed127f2eeab"
+}

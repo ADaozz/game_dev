@@ -1,59 +1,99 @@
-"""圣钟城 · 镜头、服装与机关连续性。标准 Python 3.10+，从本目录执行 python3 make.py。"""
+"""统一目录、正文切片及确定性写入。只操作本目录产物。"""
+import csv
+import hashlib
+import html
+import io
+import json
+import os
+import re
 from pathlib import Path
-import sys,csv,json,html,re,os,math,statistics,itertools
-BASE=Path(__file__).resolve().parent
-ART=BASE.parents[1]
-ROOT=ART.parent
-def sub(n):
-    return next(ART.glob(f'{int(n):02}_*'))/'Continuity'
-def src(n):
-    return next(sub(n).parent.glob('*.md')).read_text(encoding='utf-8-sig')
-def put(path,s):
-    path.parent.mkdir(parents=True,exist_ok=True)
-    if not path.exists() or path.read_text(encoding='utf-8')!=s:
-        path.write_text(s,encoding='utf-8')
-def save_json(path,data):
-    put(path,json.dumps(data,ensure_ascii=False,indent=2)+'\n')
-def save_csv(path,header,rows):
-    import io
-    sio=io.StringIO()
-    wr=csv.writer(sio)
+
+BASE = Path(__file__).resolve().parent
+ART = BASE.parents[1]
+ROOT = ART.parent
+SURVEY = ART / '01_World_Overview/Survey'
+ROOM_FILE = BASE.parent / 'Spatial/rooms.json'
+ROOMS = {int(r['number']): r for r in json.loads(ROOM_FILE.read_text(encoding='utf8'))}
+WS = ['W_ExhaustCooled', 'W_CisternDrained', 'W_BridgeGateBroken', 'W_ArchiveDarkened',
+      'W_BoilerPressurized', 'W_CounterweightFreed', 'W_BelfryBrakeReleased', 'W_OldMineWallBroken']
+KS = ['K_SawDomeChains', 'K_ReadLiftBlueprint', 'K_KnowNeedleRule', 'K_ReadCutTheRope']
+CS = ['C_BladeStage', 'C_CatJoined', 'C_MountStage']
+IMAGES = ['MHW.png', 'weapon.png', '比例.png', 'cat.png', 'ride.png']
+SOURCES = {
+    '剧': ROOT / '游戏剧情框架与世界观设定.md',
+    '图': ROOT / '银河恶魔城地图设计、能力成长与剧情联动.md',
+    '光': ROOT / '横版游戏场景搭建与照明规范-完整版.md',
+    '人': ART / '03_Characters/Characters_Art_Bible.md',
+    '生': ART / '04_Creatures/Creatures_Bestiary_Art_Bible.md',
+    '装': ART / '05_Weapons_and_Equipment/Equipment_and_Blade_Evolution.md',
+    '变': ART / '12_World_State_Variations/World_State_Visual_Transitions.md'
+}
+LINES = {k: p.read_text(encoding='utf-8-sig').splitlines() for k,p in SOURCES.items()}
+
+
+def check(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def verify_source_hashes():
+    checked = {}
+    for row in (BASE.parent / 'sources.sha256').read_text(encoding='utf-8-sig').splitlines():
+        digest, name = row.split(maxsplit=1)
+        actual = hashlib.sha256((ROOT/name).read_bytes()).hexdigest()
+        check(digest == actual, f'根目录依据发生变化，请复核 {name}')
+        checked[name] = digest
+    check(set(checked) == set(IMAGES) | {SOURCES[k].name for k in '剧图光'}, '8 份权威依据不全')
+    check(len(ROOMS)==220, '房间表应有 220 房')
+    return checked
+
+
+def read_cite(token):
+    m = re.fullmatch(r'([剧图光人生装变])(\d+)(?:-(\d+))?',token)
+    check(m, f'引文格式不对 {token}')
+    key, start, end = m.groups()
+    lo, hi = int(start), int(end or start)
+    check(0 < lo <= hi <= len(LINES[key]), token)
+    text = '\n'.join(LINES[key][lo-1:hi]).strip()
+    check(text, f'空引文 {token}')
+    return text
+
+
+def put(path, text):
+    path = Path(path)
+    check(path.resolve().is_relative_to(BASE), f'越界写入 {path}')
+    binary = text.encode('utf8')
+    if not path.exists() or path.read_bytes() != binary:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(binary)
+
+
+def save_json(path, data):
+    put(path, json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+
+
+def save_csv(path, header, rows):
+    sio = io.StringIO(newline='')
+    wr = csv.writer(sio,lineterminator='\r\n')
     wr.writerow(header)
     for r in rows:
-        if isinstance(r,dict):r=list(r.values())
-        assert len(r)==len(header),(len(r),len(header),r)
-        wr.writerow([(' · '.join(map(str,x)) if isinstance(x,list) else x) for x in r])
-    put(path,'\ufeff'+sio.getvalue())
-def tabletxt(path,ncol=None):
+        check(len(r) == len(header), f'CSV 列数 {len(r)} / {len(header)} • {r}')
+        wr.writerow([' · '.join(map(str,x)) if isinstance(x, (list,tuple)) else x for x in r])
+    put(path, '\ufeff'+sio.getvalue())
+
+
+def tabletxt(path,ncol):
     out=[]
     for i,s in enumerate(path.read_text(encoding='utf8').splitlines(),1):
-        if not s.strip() or s.startswith('#'):continue
+        if not s.strip() or s.startswith('#'): continue
         r=s.split('|')
-        if ncol:assert len(r)==ncol,(path,i,ncol,len(r))
+        check(len(r)==ncol, f'{path.name} 第 {i} 行应有 {ncol} 列，实有 {len(r)} 列')
         out.append(r)
     return out
-ROOMS={int(r['number']):r for r in json.loads((ART/'14_Production_Manifest/Spatial/rooms.json').read_text())}
-assert len(ROOMS)==220
-def idof(n):return ROOMS[int(n)]['id']
-def ridlist(ns):return [idof(n) for n in ns]
-def roomkey(n):return idof(n)+' '+ROOMS[int(n)]['name']
-def roomnums(s):
-    res=[]
-    for n in s.split():
-        l=n.split('-')
-        res.extend(range(int(l[0]),int(l[-1])+1))
-    assert all(x in ROOMS for x in res),res
-    return list(dict.fromkeys(res))
-def plain(t):return re.sub(r'(\*\*|\x60|</?[^>]+>)','',t).strip().replace('；','。')
-def esc(s):return html.escape(str(s),quote=True)
-def words(t):return re.sub(r'\s+',' ',str(t)).strip()
-def relpath(p):return Path(p).relative_to(ART).as_posix()
-def direct(p,there):return os.path.relpath(p,there)
-def by_number(a):return int(a[1:].replace('-',''))
-def mixclip(s,n=80):return s[:n]+('…' if len(s)>n else '')
-WS=['W_ExhaustCooled','W_CisternDrained','W_BridgeGateBroken','W_ArchiveDarkened','W_BoilerPressurized','W_CounterweightFreed','W_BelfryBrakeReleased','W_OldMineWallBroken']
-KS=['K_SawDomeChains','K_ReadLiftBlueprint','K_KnowNeedleRule','K_ReadCutTheRope']
-CS=['C_BladeStage','C_CatJoined','C_MountStage']
-ARTIFACTS={n:f'A{n}' for n in range(1,5)}
-for i in [3,4,5,7,8,12,14]:sub(i).mkdir(parents=True,exist_ok=True)
 
+
+def idof(n): return ROOMS[int(n)]['id']
+def roomkey(n): return idof(n)+' '+ROOMS[int(n)]['name']
+def plain(t): return re.sub(r'(\*\*|`|</?[^>]+>)','',t).strip().replace('；','。')
+def esc(s): return html.escape(str(s),quote=True)
+def direct(p): return Path(os.path.relpath(p,BASE)).as_posix()

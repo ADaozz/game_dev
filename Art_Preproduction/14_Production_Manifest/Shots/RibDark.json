@@ -1,0 +1,16 @@
+{
+  "id": "RibDark",
+  "state": "D4",
+  "room": "R7-05",
+  "kind": "environment",
+  "template": "D",
+  "brief": "Use case: precise-object-edit. Landscape 16:9 full bleed, high resolution, no UI, captions, letters or framing. Original game environment for a Victorian city in a vertical mine. Pure lateral 2.5D elevation with finite edges, no road receding into the distance. Ref 1 is the edit target. Preserve its painterly shapes, hand-laid opaque pigment and slate facets, composition, restrained values and negative space. Other images if present are for brushwork only. Produce a clean plate for a multi-layer stage. Keep the enormous sloping fossil mass and porous bone from top left like a toppled cathedral. Break the evenly spaced teeth, one eroded rib gone with the crushed rock beneath it. Keep that tiny tipped iron prop at right behind. Value key is near black, black plum and soft cracked stone. Nearer diagonal fossil has faint matte ash relief with barely legible phosphor-grey rim, deep negative space above and behind coal black. Top left dim rather than sunlit. No sky or light from above. Delete ALL people, animals, fire and glow, railings, streams and the entire flat foreground and walking surface, leaving just a subtle, slightly lighter broken slope of crumbled coal and fossil fragments at the base of the rib at 75% image height. This is the scene BEFORE any character lights or foreground are added. No lanterns, crystals, light shafts, architecture, writing or signs.",
+  "refs": [
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/RibDark.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "9432087edddc9e9365702492052e266b3b09339a68d9301202048870aee36ed2"
+}

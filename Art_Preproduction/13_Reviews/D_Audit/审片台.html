@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圣钟城 · D 稿独立审片台</title>
+<style>
+:root{color-scheme:dark;--ink:#eee7da;--mute:#a8aeaa;--paper:#1b2124;--rule:#384043;--bronze:#dfba8b;--cut:#dc9276;--ok:#8ccdbf;--dark:#101516}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1850px;padding:23px clamp(15px,3.5vw,65px) 35px;background:var(--dark);color:var(--ink);font:15px/1.7 'Noto Sans CJK SC','Microsoft YaHei',sans-serif}
+h1,h2,p{margin:0}h1,h2{font-family:'Noto Serif CJK SC',STSong,serif;letter-spacing:.06em}h1{font-size:24px;font-weight:600}h2{font-size:23px;margin:6px 0 12px}
+header,nav,menu,.tools,.between{display:flex;flex-wrap:wrap;align-items:center;gap:8px}header,.between{justify-content:space-between}header{padding:0 0 14px;border-bottom:1px solid var(--rule)}
+small,.small,footer{color:var(--mute);font-size:13px}section p{max-width:42em}b,.bronze{color:var(--bronze)}strong{color:var(--cut);font-size:13px}.ok{color:var(--ok)}
+button,input,select{font:inherit;font-size:14px}button,.file,select{cursor:pointer;display:inline-block;border:1px solid var(--rule);background:transparent;color:var(--ink);padding:5px 12px;border-radius:3px}
+select{background:var(--paper)}button:hover,.file:hover,button:focus-visible{border-color:var(--bronze);color:var(--bronze)}
+button[aria-pressed=true]{background:#e0c298;color:#182225;border-color:#e0c298;font-weight:600}
+a{color:var(--bronze);text-decoration:underline;text-decoration-color:#7e7059;text-underline-offset:4px}
+input[type=number]{color:var(--ink);background:#171c1e;border:1px solid var(--rule);border-radius:3px;padding:5px;width:84px}
+nav{margin:16px 0 13px}nav button{min-width:48px}nav .group{display:flex;gap:6px;flex-wrap:wrap}.group:not(:last-child){padding-right:11px;margin-right:4px;border-right:1px solid var(--rule)}
+main{display:grid;gap:22px;grid-template-columns:minmax(0,1fr) clamp(310px,25vw,390px)}.frame{position:relative;overflow:hidden;background:#090c0d;border:1px solid #41484a;aspect-ratio:16/9;cursor:crosshair;touch-action:pinch-zoom;user-select:none}
+.frame img,.frame svg,#glass img{position:absolute;top:0;left:0;display:block;pointer-events:none;max-width:none}#mainImage,#compareImage{width:100%;height:100%;object-fit:contain}
+.frame svg{height:100%;width:100%;z-index:2}#mark{fill:none;stroke:#f0cc96;stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:8,6}#segment,#segmentShadow{vector-effect:non-scaling-stroke;stroke-width:2;stroke:#70e4da}#segmentShadow{stroke:#0b0b0c;stroke-width:4}
+#glass{position:relative;overflow:hidden;background:#0d1112;aspect-ratio:1.73;margin:0 0 11px;border:1px solid var(--rule)}#glass img{image-rendering:pixelated;transform-origin:top left}
+.gray .frame img,.gray #glass img{filter:grayscale(1)}#left{min-width:0}.tools{padding:8px 0}.tools button,.tools select{font-size:13px;padding:5px 10px}
+aside{padding:13px 17px 17px;background:var(--paper);border-top:2px solid var(--bronze)}aside p{font-size:14px;color:#dedbd2;margin-bottom:12px}menu{margin:0;padding:0}menu button{font-size:13px;padding:4px 8px}
+#findings{margin-top:12px;border-top:1px solid var(--rule);padding-top:9px}#details{min-height:3.2em;color:#eecead;font-size:14px}#dist{font-family:'DejaVu Sans Mono',monospace;font-size:13px;color:var(--ok);font-variant-numeric:tabular-nums}
+#desc{padding:11px 0 4px;color:var(--mute);font-size:14px;border-top:1px solid var(--rule)}#stage{margin-top:5px}#proof{margin-left:10px}footer{border-top:1px solid var(--rule);margin-top:20px;padding:13px 0;display:flex;gap:15px;flex-wrap:wrap;align-items:center}.gray #mono{border-color:var(--ok)}
+#left:fullscreen{background:var(--dark);display:grid;grid-template-rows:minmax(0,1fr) auto;align-content:center;padding:10px}#left:fullscreen .frame{height:auto;width:min(100%,calc((100vh - 105px)*1.777777));margin:auto}#left:fullscreen #desc,#left:fullscreen .hint{display:none}
+[hidden]{display:none!important}.rulerNote{max-width:66em;color:var(--mute);font-size:13px}.file{font-size:14px}.file input{max-width:210px}
+@media(max-width:960px){main{grid-template-columns:minmax(0,1fr)}aside{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}#findings{grid-column:1/-1}body{padding-top:13px}}
+@media(max-width:660px){h1,h2{font-size:20px}aside{display:block}header .small{display:none}.group:not(:last-child){border:none;margin:0;padding:0}nav,nav .group{gap:4px}.tools{gap:5px}.tools button,button{padding:4px 8px}nav{margin:10px 0}#proof{margin-left:0}.frame{width:100%}}
+</style>
+<header>
+  <h1>圣钟城　<span class="bronze">独立审片台</span></h1>
+  <div class="small">原稿、底片与资产复核　/　图像原件只读　/　离线使用</div>
+</header>
+<nav id="choices" aria-label="选择试稿、底片及原始参考"></nav>
+<main>
+<section id="left">
+  <div class="frame" id="stage">
+    <img alt="" id="mainImage" draggable="false">
+    <img alt="同机位原试稿" id="compareImage" draggable="false" hidden>
+    <svg id="overlay" aria-hidden="true">
+      <rect id="mark" x="0" y="0" width="0" height="0"/>
+      <line id="segmentShadow"/><line id="segment"/>
+    </svg>
+  </div>
+  <div>
+    <div class="tools">
+      <button id="mono" aria-pressed="false">灰度　G</button>
+      <button id="guides" aria-pressed="true">检查框　F</button>
+      <button id="large">全屏</button>
+      <label class="small" id="compareTool" hidden><span id="compareLabel">原试稿</span><input type="range" id="split" aria-label="左右拖动比较原试稿和底片" min="0" max="100" value="0" style="vertical-align:middle;width:95px">底片</label>
+      <button id="measure" aria-pressed="false">两点测距</button>
+      <label class="small">1 H = <input id="unit" type="number" min=".01" step=".01" placeholder="未校准"> px</label>
+      <button id="calibrate" title="将当前选段设为一个站高">以此段作 1 H</button>
+      <button id="erase">清除</button>
+    </div>
+    <div id="dist" aria-live="polite"></div>
+    <div class="rulerNote hint" id="readnote">点画面移动放大镜。对照滑块从左侧揭出旧稿，放大镜始终看当前底片。测距模式下依次点两端，单位取源图像素。跨步、蹲姿、透视缩短和遮挡不能当作站高实测。</div>
+    <div id="desc"></div>
+  </div>
+</section>
+<aside>
+  <div>
+    <div class="between"><small id="code"></small><strong id="result"></strong></div>
+    <h2 id="name"></h2>
+    <p id="state"></p>
+    <p id="reason"></p>
+  </div>
+  <div>
+    <div class="between"><label class="small" for="zoom">局部　<span id="at"></span></label><select id="zoom" aria-label="像素放大">
+      <option value="0.5">0.5 ×</option><option value="1">1 ×</option><option value="1.5">1.5 ×</option><option value="2">2 ×</option><option value="3">3 ×</option><option value="4">4 ×</option><option value="5">5 ×</option><option value="7">7 ×</option>
+    </select></div>
+    <div id="glass"><img id="detailImage" alt="局部放大" draggable="false"></div>
+    <menu id="spots" aria-label="定位疑点"></menu>
+  </div>
+  <div id="findings"><p id="details"></p>
+    <small><a id="original" target="_blank" rel="noopener">查看原图</a> <a id="proof" target="_blank" rel="noopener">横向四案与灰阶</a></small>
+  </div>
+</aside>
+</main>
+<footer>
+  <a href="01_原稿复核.md">原稿意见</a>
+  <a href="02_底片复核.md">底片意见</a>
+  <a href="02_底片抽检.csv">底片抽检 CSV</a>
+  <a href="01_原稿抽检.csv">原稿抽检 CSV</a>
+  <a href="../../14_Production_Manifest/Spatial/rooms.csv">房间登记</a>
+  <button id="chooser">检查另一张本地图</button>
+  <input id="file" type="file" hidden accept="image/png,image/webp,image/jpeg">
+  <span>本地图不上传，切换后可点「现场」返回。灰度与放大仅用于显示。</span>
+</footer>
+<script src="records.js"></script>
+<script src="updates.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), img=$('mainImage'), frame=$('stage');
+const byId=new Map([...sourceRecords,...updates].map(r=>[r.id,r]));
+const groups=[sourceRecords.slice(0,5),sourceRecords.slice(5),...new Set(updates.map(x=>x.batch))].map(g=>Array.isArray(g)?g:updates.filter(r=>r.batch===g));
+const pressed=(b,s)=>b.setAttribute("aria-pressed",s?"true":"false");
+let record=null, spot=0, pos={x:0,y:0}, pixels=1, drawing=false, a=null, b=null, localURL=null, showRect=true, version=0;
+function nav(){
+  $('choices').replaceChildren();
+  for(const arr of [...groups,...(byId.has("local")?[[byId.get("local")]]:[])]){
+    const g=document.createElement('div');g.className='group';
+    arr.forEach(r=>{
+      const btn=document.createElement('button');
+      btn.textContent=r.id==="local"?"现场":r.id==="scale"?"比例":r.id;
+      btn.title=r.name;btn.dataset.item=r.id;btn.onclick=()=>{location.hash=r.id};g.append(btn);
+    });$('choices').append(g);
+  }
+}
+function viewBox(){
+  const w=frame.clientWidth,h=frame.clientHeight, iw=img.naturalWidth,ih=img.naturalHeight;
+  const k=Math.min(w/iw,h/ih);
+  return {w,h,iw,ih,k,ox:(w-k*iw)/2,oy:(h-k*ih)/2};
+}
+function showLoupe(){
+  if(!img.naturalWidth)return;
+  const {iw,ih}=viewBox(), glass=$('glass'), sw=glass.clientWidth/pixels,sh=glass.clientHeight/pixels;
+  const clamp=(n,size,full)=>size>=full?(full-size)/2:Math.min(Math.max(0,n-size/2),full-size);
+  const x=clamp(pos.x,sw,iw),y=clamp(pos.y,sh,ih);
+  const e=$('detailImage');
+  e.style.width=iw+'px';e.style.height=ih+'px';e.style.transform='translate('+(-x*pixels)+'px,'+(-y*pixels)+'px) scale('+pixels+')';
+  Object.entries({x:Math.max(0,x),y:Math.max(0,y),width:Math.min(iw,sw),height:Math.min(ih,sh),opacity:showRect?1:0}).forEach(([k,v])=>$('mark').setAttribute(k,v));
+  $('at').textContent=Math.round(pos.x)+' , '+Math.round(pos.y);
+}
+function ruler(){
+  for(const key of ["segmentShadow","segment"]){
+    const s=$(key);
+    Object.entries({x1:a?.x||0,y1:a?.y||0,x2:b?.x??a?.x??0,y2:b?.y??a?.y??0,opacity:a?1:0}).forEach(([k,v])=>s.setAttribute(k,v));
+  }
+  if(!a||!b){
+    $('dist').textContent=drawing?(a?'请选择终点':'请选择起点'):'';
+    return;
+  }
+  const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy),u=Number($('unit').value);
+  const angle=Math.atan2(Math.abs(dy),Math.abs(dx))*180/Math.PI;
+  $('dist').textContent='Δx '+dx.toFixed(1)+'   Δy '+dy.toFixed(1)+'   /   '+d.toFixed(1)+' px   /   '+angle.toFixed(1)+'°'+(u>0?'   /   '+(d/u).toFixed(3)+' H':'');
+}
+function selectSpot(i,update=true){
+  const spots=record.spots;if(!spots.length)return;
+  spot=i>=0&&i<spots.length?i:0;const [x,y,z,tag,note]=spots[spot];
+  pos={x,y};pixels=z;$('zoom').querySelectorAll('[data-custom]').forEach(o=>o.remove());
+  if(!Array.from($('zoom').options).some(o=>Number(o.value)===z)){
+    const opt=new Option(z+' ×',z);opt.dataset.custom="";$('zoom').add(opt);
+  }
+  $('zoom').value=String(z);$('details').textContent=tag+'　'+note;
+  Array.from($('spots').children).forEach((btn,n)=>pressed(btn,n===spot));
+  if(update) history.replaceState(null,"","#"+record.id+"."+(spot+1));
+  showLoupe();
+}
+async function go(){
+  const [which,part]=decodeURIComponent(location.hash.slice(1)).split('.');
+  record=byId.get(which)||byId.get("D3");
+  const n=++version;
+  document.querySelectorAll('[data-item]').forEach(btn=>pressed(btn,btn.dataset.item===record.id));
+  for(const [id,field] of Object.entries({name:'name',code:'room',state:'beat',reason:'status',result:'type'}))$(id).textContent=record[field];
+  $('result').className=record.type.includes("基准")||record.approved?"ok":"";
+  $('unit').value=record.h||""; $('original').href=record.path;
+  $('proof').hidden=!record.proof;if(record.proof)$('proof').href=record.proof;
+  $('proof').textContent=record.proofTitle||'横向四案与灰阶';
+  const ref=byId.get(record.compare);
+  $('compareTool').hidden=!ref;$('compareImage').hidden=true;$('split').value=0;
+  if(ref){$('compareImage').src=ref.path;$('compareLabel').textContent=ref.id+' 旧稿'}
+  $('spots').replaceChildren();$('details').textContent='';
+  record.spots.forEach((s,i)=>{const btn=document.createElement('button');btn.textContent=s[3];btn.onclick=()=>selectSpot(i);$('spots').append(btn)});
+  img.alt=record.name;img.src=record.path;$('detailImage').src=record.path;
+  a=b=null;drawing=false;pressed($('measure'),false);ruler();
+  try{await img.decode()}catch(e){if(n===version)$('desc').textContent='原图未能读取，请检查相对路径。';return}
+  if(n!==version)return;
+  const {iw,ih}=viewBox();
+  $('overlay').setAttribute("viewBox","0 0 "+iw+" "+ih);
+  const stats=record.lights?'　 · 　显示灰度　P5 / P50 / P95　'+record.lights.join(" / "):'';
+  const scale=record.h?'　 · 　'+(record.exact?'组装标尺':'投影参考')+'约 '+record.h+' px/H':'　 · 　无默认站高标尺';
+  $('desc').textContent=iw+' × '+ih+stats+scale;
+  if(record.spots.length)selectSpot(parseInt(part,10)-1,false);
+  else {pos={x:iw/2,y:ih/2};pixels=2;$('zoom').value=2;showLoupe()}
+}
+function move(e){
+  const rect=frame.getBoundingClientRect(),{k,ox,oy,iw,ih}=viewBox();
+  const x=(e.clientX-rect.left-frame.clientLeft-ox)/k,y=(e.clientY-rect.top-frame.clientTop-oy)/k;
+  if(x<0||y<0||x>iw||y>ih)return;
+  pos={x,y};
+  Array.from($('spots').children).forEach(btn=>pressed(btn,false));
+  $('details').textContent="手动取景。选上方标签回到记录位置。";
+  if(drawing){if(!a||b){a=pos;b=null}else b=pos;ruler()}
+  showLoupe();
+}
+frame.addEventListener("click",move);
+$('split').oninput=()=>{const pct=Number($('split').value);$('compareImage').hidden=pct===0;
+  $('compareImage').style.clipPath='inset(0 '+(100-pct)+'% 0 0)';
+  $('split').setAttribute('aria-valuetext','旧稿占左侧 '+pct+'%，放大镜始终查看底片');};
+$('mono').onclick=()=>pressed($('mono'),document.body.classList.toggle("gray"));
+$('guides').onclick=()=>{showRect=!showRect;pressed($('guides'),showRect);showLoupe()};
+$('large').onclick=async()=>{if(document.fullscreenElement)await document.exitFullscreen();else if($('left').requestFullscreen)await $('left').requestFullscreen()};
+$('measure').onclick=()=>{drawing=!drawing;pressed($('measure'),drawing);ruler()};
+$('erase').onclick=()=>{a=b=null;ruler()};
+$('calibrate').onclick=()=>{if(a&&b&&Math.hypot(b.x-a.x,b.y-a.y)>.01){$('unit').value=Math.hypot(b.x-a.x,b.y-a.y).toFixed(2);ruler()}else{$('dist').textContent="先打开测距，点选两端。"}};
+$('unit').oninput=ruler;$('zoom').onchange=()=>{pixels=Number($('zoom').value);showLoupe()};
+$('chooser').onclick=()=>$('file').click();
+$('file').onchange=()=>{const f=$('file').files[0];if(!f)return;
+  if(localURL)URL.revokeObjectURL(localURL);localURL=URL.createObjectURL(f);
+  byId.set('local',{id:"local",name:f.name,path:localURL,room:"本地复看",type:"待审",beat:"先核时间点、在场角色、武器形态、四件契具与世界状态，再看局部造型。",status:"不会继承旧试稿的结论与标尺。若有同层站姿，可用两点测距重新校准。",spots:[]});
+  nav();if(location.hash==="#local")go();else location.hash="local";$('file').value="";
+};
+document.addEventListener("keydown",e=>{if(e.repeat||e.ctrlKey||e.metaKey||['INPUT','SELECT'].includes(document.activeElement.tagName))return;
+  if(e.key.toLowerCase()==='g')$('mono').click();if(e.key.toLowerCase()==='f')$('guides').click();
+  if(/^[1-5]$/.test(e.key))location.hash='D'+e.key;
+});
+new ResizeObserver(showLoupe).observe($('glass'));window.addEventListener('hashchange',go);
+nav();go();
+</script>
+</html>

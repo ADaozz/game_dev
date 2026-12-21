@@ -1,7 +1,7 @@
 # 《圣钟城（钟坑）》世界物理状态视觉演变与同机位对比总案（World State Visual Transitions）
 
 > **文档定位**：`12_World_State_Variations` 制作级状态视觉演变规范与同机位出图总单。直接服务于场景差分图层拆分、Godot 2D 动态照明/材质状态机配置、NPC 迁移调度、非线形叙事防穿帮校验，以及核心前后对比概念图/实机对照帧生产。  
-> **严格锚定**：[游戏剧情框架与世界观设定.md](file:///d:/GameDev/游戏剧情框架与世界观设定.md) · [银河恶魔城地图设计、能力成长与剧情联动.md](file:///d:/GameDev/银河恶魔城地图设计、能力成长与剧情联动.md) · [横版游戏场景搭建与照明规范-完整版.md](file:///d:/GameDev/横版游戏场景搭建与照明规范-完整版.md) · [Diegetic_Interactions_Bible.md](file:///d:/GameDev/Art_Preproduction/07_Props_and_Interactions/Diegetic_Interactions_Bible.md) · [审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md) · [layout.txt](file:///d:/GameDev/Art_Preproduction/01_World_Overview/data/layout.txt)。
+> **严格锚定**：[游戏剧情框架与世界观设定.md](../../游戏剧情框架与世界观设定.md) · [银河恶魔城地图设计、能力成长与剧情联动.md](../../银河恶魔城地图设计、能力成长与剧情联动.md) · [横版游戏场景搭建与照明规范-完整版.md](../../横版游戏场景搭建与照明规范-完整版.md) · [Diegetic_Interactions_Bible.md](../07_Props_and_Interactions/Diegetic_Interactions_Bible.md) · [01_原稿复核.md](../13_Reviews/D_Audit/01_原稿复核.md) · [rooms.csv](../14_Production_Manifest/Spatial/rooms.csv)。
 
 ---
 
@@ -226,7 +226,7 @@
 | **WSV-11** | **`W_OldMineWallBroken`：⑦ 西崖古封岩 & ③ 禁书院旋转书架**<br>`R731` + `R305` | **2 组×2 帧**：<br>`WSV11_A1_SealedRock.png` / `A2_BrokenRock.png`<br>`WSV11_B1_ClosedShelf.png` / `B2_OpenShelf.png` | **锚**：A 组锁原生玄武岩拱与渗雨湿线；B 组锁禁书院铁立柱地轴与地板弧槽 | **A** 乱石楔墙渗崖街雨线 → 龙 S2 撞碎滚入侧槽、雨线前移露出 `1.8H` 古梯口；**B** 高半寸整排账架与隐约地板弧痕 → 旋开靠壁显露亮黄铜弯槽、地下阴风吹蛛网与深渊黑矿灰脚印 | **红线**：古封岩上部天然岩拱独立承重绝不塌顶；③ 与 ⑦ 两端雨线物理贯通。 |
 | **WSV-12** | **S03 / G10：④ 最高桁架悬吊天车放臂前后**<br>`R438` / `R429` | **2 帧同机位**：<br>`WSV12_A_Tilted40.png`<br>`WSV12_B_LeveledRunway.png` | **锁位锚**：① 天车立塔顶巨轴 ② 塔肩承重托座 ③ 对岸雾中 ② 双钟楼与石像鬼红穗 | **A** 长 `10H` 天车臂被双粗锈链拉成 `40°` 仰角堵死跑道 → **B** 断锈链散落操作室，长臂压平坐实塔肩与 `≥3.0H` 龙栈道无缝齐平，鹭鹰龙 S2 踏臂蓄势滑翔 | **红线**：清晰区分窄小徒步操作室与宽敞骑龙冲臂跑道，杜绝人龙互斥。 |
 | **WSV-13** | **G06 / G07：⑥ 煤窑龟裂铁板 & ⑦ 母晶裂谷核心破封**<br>`R629` / `R725`–`726` | **2 组×2 帧**：<br>`WSV13_A1_IntactPlate.png` / `A2_SmashedShaft.png`<br>`WSV13_B1_PhantomBridge.png` / `B2_SolidifiedCore.png` | **锚**：A 组锁上方 `4.5H` 煤斗台与井圈四支耳；B 组锁两岸断裂石桥枕与东岸铸封钻槽 | **A** 十字铸铁盖中缝渗青雾古骨影 → 2 档重坠折断四支耳露出冷窑浅层与两侧双壁铆肋；**B** 落灰穿透的虚影残茬 → A4 辉棱照实多面暗紫晶桥（落灰第一次停积板面）+ 东岸铸封折瓣打开 | **红线**：虚影断桥两端必须绘出真实断裂石桥枕与露头锈钢筋，严禁凭空漂浮！ |
-| **WSV-14** | **报丧领针热阀卡位特写前后对照**<br>`R201` 固定外圈蒸汽总阀 | **2 帧微距同机位**：<br>`WSV14_A_ColdValve.png`<br>`WSV14_B_PinnedHotValve.png` | **锁位锚**：① 铸铁总阀壳卷边卡口 ② 八辐手轮下沿 ③ 背景祭坛外石圈角 | **A（开场/未复压）**：冷灰积水铁阀壳、表面蒙灰锈、表针归零；**B（登顶终局）**：铁壳积水全蒸干泛暗蓝退火晕、丝缕白汽微抖，**倒梯形黑铁报丧领针**严丝合缝卡死卷边，内倒梯形蜡窗透出一线稳定微红（对照高廊外廊 3 枚发黑碎针） | **红线**：外轮廓严格逐线遵循 [MHW.png](file:///d:/GameDev/MHW.png) 左下特写 1，绝不画成圆胸花或碎裂徽记！ |
+| **WSV-14** | **报丧领针热阀卡位特写前后对照**<br>`R201` 固定外圈蒸汽总阀 | **2 帧微距同机位**：<br>`WSV14_A_ColdValve.png`<br>`WSV14_B_PinnedHotValve.png` | **锁位锚**：① 铸铁总阀壳卷边卡口 ② 八辐手轮下沿 ③ 背景祭坛外石圈角 | **A（开场/未复压）**：冷灰积水铁阀壳、表面蒙灰锈、表针归零；**B（登顶终局）**：铁壳积水全蒸干泛暗蓝退火晕、丝缕白汽微抖，**倒梯形黑铁报丧领针**严丝合缝卡死卷边，内倒梯形蜡窗透出一线稳定微红（对照高廊外廊 3 枚发黑碎针） | **红线**：外轮廓严格逐线遵循 [MHW.png](../../MHW.png) 左下特写 1，绝不画成圆胸花或碎裂徽记！ |
 
 ---
 

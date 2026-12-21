@@ -1,0 +1,16 @@
+{
+  "id": "OreSky",
+  "state": "D3",
+  "room": "R4-02",
+  "kind": "environment",
+  "template": "D",
+  "brief": "Use case: precise-object-edit. Landscape 16:9 full bleed, high resolution, no UI, captions, letters or framing. Original game environment for a Victorian city in a vertical mine. Pure lateral 2.5D elevation with finite edges, no road receding into the distance. Ref 1 is the edit target. Preserve its painterly shapes, hand-laid opaque pigment and slate facets, composition, restrained values and negative space. Other images if present are for brushwork only. Produce a clean plate for a multi-layer stage. Keep the rain-dissolving far cliffs, suspension ore skips, top-left wedge of broken geology, tiny headgear towers and single low glow of the remote foundry on a ledge at upper right. Keep the same bronze bell on a stout working travelling crane in the upper-right terrace, show its crown fastened to the trolley, let the flared body overlap the rainy sky. REMOVE the entire nearer gameplay layer including the bridge, walkway, nearest piers, cables, dangling cradle, the ruined window and the people and animals. Fill the entire lower half with the view OF THE BOTTOMLESS GULF BEYOND. No ground close to camera. Cloudy middle-value quiet rain-air across the middle and lower center for the bridge that will be built later. The valley must feel unimaginably deep. No vehicles without an actual cable.",
+  "refs": [
+    "00_Art_Bible/Trials/D3.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/OreSky.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "e1a90ac8bf24ab839890c545c4e3e85e27fb3196fa12929dbd32f3985e7bb2a5"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "Hush",
+  "state": "D4",
+  "room": "R7-05",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "ONE single isolated creature cutout on true transparent background. Use the exact mount in first reference ride.png, with exact same equipment and anatomy and color separated in tapering brush shapes matching second reference. Here at the moment before rescue after an accident. Landscape frame. Left-facing pure side profile. Entire creature lying exhausted ON ITS BELLY, both of its TWO scaly bird legs folded under, two taloned feet peeking out, still with feathers, awake with head lifted a little looking to LEFT in recognition, hooked black beak at half full visible height. A deep bronze engraved sharp V brow above beak and eye with one short broken vermilion tassel on visible cheek and one intact further behind. Low head crowned with pale ice-turquoise white phosphor flame, small local tongues of same fire on breast and along very long feathered tail resting on ground at far RIGHT, no surrounding bloom. Dark layered peat brown feathers, no extra wings, two short black splinters in folded wing root. The exact ornate high-backed saddle with dusty red scalloped dull gold embroidered saddlecloth and red tassels, broken leather belly strap flops on ground, small dark plum slag lodged between toes. Overall length beak to tail roughly double height of this resting pose. No extra creatures, no human, no rider. No environment. No ground shadow. High resolution, entirety within margins with breathing room around beak, crest and tail.",
+  "refs": [
+    "ride.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "03_Characters/Atelier/Hush.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "ef07c672c53ccf729219a5b034fde8cc5b891cf507e450e08a9afd1bfdd67ecc"
+}

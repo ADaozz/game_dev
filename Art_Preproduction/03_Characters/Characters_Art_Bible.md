@@ -1,7 +1,7 @@
 # 《圣钟城（钟坑）》角色美术圣经（Characters Art Bible）
 
 > **文档级别**：Art Preproduction Master Bible（角色资产总纲 · 直接指导 2D/3D 概念原画、AI 生图 `-i` 映射、骨骼拆分与独立视觉审片）  
-> **基准锁定**：严格锚定 [MHW.png](file:///d:/GameDev/MHW.png)、[weapon.png](file:///d:/GameDev/weapon.png)、[cat.png](file:///d:/GameDev/cat.png)、[ride.png](file:///d:/GameDev/ride.png)、[比例.png](file:///d:/GameDev/比例.png)，并与 [游戏剧情框架与世界观设定.md](file:///d:/GameDev/游戏剧情框架与世界观设定.md)、[银河恶魔城地图设计、能力成长与剧情联动.md](file:///d:/GameDev/银河恶魔城地图设计、能力成长与剧情联动.md)、[横版游戏场景搭建与照明规范-完整版.md](file:///d:/GameDev/横版游戏场景搭建与照明规范-完整版.md)、[BELL_PIT_ARCHITECTURE_AND_INTERACTION_GRAMMAR.md](file:///d:/GameDev/Art_Preproduction/06_Architecture/BELL_PIT_ARCHITECTURE_AND_INTERACTION_GRAMMAR.md) 及 [审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md) 保持 100% 参数一致。
+> **基准锁定**：严格锚定 [MHW.png](../../MHW.png)、[weapon.png](../../weapon.png)、[cat.png](../../cat.png)、[ride.png](../../ride.png)、[比例.png](../../比例.png)，并与 [游戏剧情框架与世界观设定.md](../../游戏剧情框架与世界观设定.md)、[银河恶魔城地图设计、能力成长与剧情联动.md](../../银河恶魔城地图设计、能力成长与剧情联动.md)、[横版游戏场景搭建与照明规范-完整版.md](../../横版游戏场景搭建与照明规范-完整版.md)、[Diegetic_Interactions_Bible.md](../07_Props_and_Interactions/Diegetic_Interactions_Bible.md) 及 [01_原稿复核.md](../13_Reviews/D_Audit/01_原稿复核.md) 保持 100% 参数一致。
 
 ---
 
@@ -60,10 +60,10 @@
 ## 三、核心三主角母版锁死与状态演化详解
 
 ### 3.1 主角猎人（`HUNTER / 01`）—— 跨国红契法医型猎手
-* **基准母版**：`-i d:\GameDev\MHW.png`（脸型、发色、底衣、A1/A2/A3 方位、报丧领针）、`-i d:\GameDev\weapon.png`（太刀与 A4 骨鞘）、`-i d:\GameDev\比例.png`（`1.00H` 身材比例与背挂角度）。
+* **基准母版**：`-i d:\game_dev\MHW.png`（脸型、发色、底衣、A1/A2/A3 方位、报丧领针）、`-i d:\game_dev\weapon.png`（太刀与 A4 骨鞘）、`-i d:\game_dev\比例.png`（`1.00H` 身材比例与背挂角度）。
 * **绝对锁定解剖与面部细节**：
   * **脸部与神情**：椭圆形略瘦冷白脸型，肤色长期偏冷苍白（缺乏血色），**唯鼻尖、下眼睑缘与唇瓣中央带极克制的失温微红**（长期低温环境毛细血管特征，绝非少女腮红）。**灰蓝冷眸**，上眼睑自然微垂覆盖三分之一虹膜，视线永远低平专注（看断刃、看阀壳、看猎物弱点，绝不睁大眼睛惊恐或怒吼）。唇角平直放松，零情绪夸张。
-  * **发型与发色**：长度至耳下及肩的凌乱碎刘海短发（细碎刘海自然遮过眉眼），脑后束有一条短而松散的**后颈短麻花辫**。发根至主体呈冷银白偏淡银蓝（`#C2CAD0`），**脑后短辫尾端与双颊两绺发梢自然过渡出淡青黄色（`#B2BC82`–`#C4C98E`）**——源自长年接触北方行会药浴铜盐，严禁漂成纯白或改染亮绿。
+  * **发型与发色**：前额与耳侧为凌乱细碎刘海（自然遮过眉眼），脑后束有一条**及腰的长麻花辫**（垂至腰带/后腰高度，随奔跑与风向摆动；原画 `MHW.png` 中背视长辫主体隐于左肩毛领与披风后，现已按作者指示明确锁定为及腰长辫）。发根至主体呈冷银白偏淡银蓝（`#C2CAD0`），**及腰长辫尾端与双颊两绺发梢自然过渡出淡青黄色（`#B2BC82`–`#C4C98E`）**——源自长年接触北方行会药浴铜盐，严禁漂成纯白、改染亮绿，也不得画成后颈短辫。
 * **不可剥离基础底衣（裸装态完整保留，严禁开场坠落后画成换衣服或衣衫不整）**：
   1. **领口结构**：高翻象牙白亚麻内领 + 多层垂直压褶象牙白褶皱领巾（Jabot） + 两条深灰黑细缎带压边，正中别着一枚极小的**黑铁报丧领针**（高度仅 `0.045H`，外框上收下展、内嵌倒梯形感温蜡管座，详见特写 1）。
   2. **双袖与手部**：极富维多利亚剪裁识别度的**宽大象牙白棉麻灯笼蓬袖**（垂坠低褶，自带轻微磨洞补缀），小臂包覆深灰压纹细皮护腕，腕口翻出一圈精致的**小白褶花边袖口**（最穷的装备态也在！）；双手戴贴合指节的哑光黑色薄皮手套。
@@ -86,7 +86,7 @@
   * **环境协调**：在 `CanvasModulate` 压暗的七大区域中，其自身随身点光（挂点 `0.5H`，半径 `2.0H`，持 A4 为 `2.5H`）置于独立 `LightMask`，本体略提肩发轮廓冷反光但严禁做全身发光边缘描边；象牙白蓬袖与银发块在 400px 灰阶图中天然构成绝对高亮锚点。
 
 ### 3.2 随从猫（南方商路估骸猫）
-* **基准母版**：`-i d:\GameDev\cat.png`（头饰、面纱、花纹、服饰剪裁）、`-i d:\GameDev\比例.png`（`0.60H` 站高与猎人对照）。
+* **基准母版**：`-i d:\game_dev\cat.png`（头饰、面纱、花纹、服饰剪裁）、`-i d:\game_dev\比例.png`（`0.60H` 站高与猎人对照）。
 * **绝对锁定细节**：
   * **毛色与五官**：雪白胸腹毛、雪白脸颊与额头间带**对称深黑虎斑额纹**、尖锐机警的**亮翡翠绿猫眼**（上眼线黑重）、深灰毛双前臂与后腿接雪白四爪（露粉白肉垫与利爪）、蓬松灰白尖短尾。
   * **高价南方旧饰（全城最贵的颜色，主角从未替它换掉）**：
@@ -105,7 +105,7 @@
   * **冷钟结局**：落雪时伸双爪把金流苏面纱往厚毛领里缩了缩，依旧高傲务实。
 
 ### 3.3 鹭鹰龙（磷焰荒原猛禽坐骑）
-* **基准母版**：`-i d:\GameDev\ride.png`（双足猛禽解剖、褐羽覆层、青铜眼罩、猩红暗金绣鞍）、`-i d:\GameDev\比例.png`（`1.40H × 1.82H` 包围盒与骑乘比例）。
+* **基准母版**：`-i d:\game_dev\ride.png`（双足猛禽解剖、褐羽覆层、青铜眼罩、猩红暗金绣鞍）、`-i d:\game_dev\比例.png`（`1.40H × 1.82H` 包围盒与骑乘比例）。
 * **绝对锁定解剖与材质**：
   * **体型与结构**：**纯正双足大型猛禽**（绝不可画成四足狮鹫、蝙蝠翼龙或发光骨架！）。前探的长弓形颈项、锐利深黑弯钩鹰喙、覆满厚重深褐（背侧）至浅棕（腹侧）尖锐层叠羽毛的躯干、两条强壮覆粗黑角质鳞片的长鸟腿与三前三后锋利黑爪、修长向下倾斜舒展的宽大覆羽尾。
   * **冰冷青白磷焰**：并非温暖火焰，而是如深矿甲烷鬼火般的**刺骨青白色冷磷光焰（`#6EE5E8`–`#D8FFFF`）**，从头顶冠羽、颈前喉毛、腹侧羽隙及长尾羽下缘流动溢散。作为移动强光源（挂点 `0.85H`，半径 `5.2H`，疾驰残留 `8.0H` 破雾光道），严格遵循 `LightOccluder2D` 不穿墙。
@@ -242,9 +242,9 @@
 
 | 资产组别 | 强制 `-i` 参考图输入清单 | 必须锁死的结构硬锚词（Positive Locks） | 绝对一票否决负向词（Negative Bans） |
 |---|---|---|---|
-| **C01 主角（全盛 / 裸装 / 异化 / 终局）** | `-i d:\GameDev\MHW.png`<br>`-i d:\GameDev\比例.png`<br>*(带武器时追加)* `-i d:\GameDev\weapon.png` | `slim adult pale silver-bob huntress, blue-grey heavy-lidded cold eyes, slight pale yellow-green copper-salt tint ONLY at hair tips and short back braid, ivory ruffled jabot with tiny dark inverted-trapezoid iron brooch, ivory puff sleeves with white cuff frills, fitted black scale leather vest, plain tall black boots`; 按状态精准开关左肩披风 / 右腰铜筒 / 右肩 5 片棘甲与双膝护胫 / 背部 `52°` 骨鞘 | `symmetrical fur shoulders, white cape on both shoulders, glowing brooch, cross pendant, smiling face, anime blush, neon purple glow, mismatched left/right armor swap, fantasy bikini armor` |
-| **C02 随从猫（全盛 / 重逢磨损）** | `-i d:\GameDev\cat.png`<br>`-i d:\GameDev\比例.png` | `0.60H bipedal merchant cat, sharp emerald green eyes, black tabby forehead stripes, white belly, grey arms with white paws, black pointed-ear hood with antique gold embroidery and turquoise forehead chain, triangular gold-fringe face veil, dark teal cape, baggy dark harem pants, coin belt`; 重逢必加 `rough cheap brass safety pin holding torn hood corner, 3 missing coins leaving flattened wire loops, soot-stained hem` | `naked kitten, cute pet begging, glowing eyes, spotless brand-new outfit after reunion, western knight armor, quadrupedal housecat proportion` |
-| **C03 鹭鹰龙（全盛 / Stage 1 伤 / Stage 2 愈）** | `-i d:\GameDev\ride.png`<br>`-i d:\GameDev\比例.png` | `1.40H x 1.82H bipedal feathered raptor mount (STRICTLY TWO scaly bird legs, hooked black beak), bronze facial visor with crimson segmented tassels, dark brown dorsal feathers, cold cyan-white methane-like spectral flame from crest/throat/belly/tail, crimson and antique-gold embroidered saddle`; Stage 1 必加 `one missing crimson cheek tassel (uneven length), ash-covered saddle, snapped leather girth strap, dark hardened purple slag jammed between talons, black crystal thorns embedded in wing roots` | `four legs, griffin, dragon wings, bat wings, glowing skeleton, warm orange fire, symmetrical intact tassels after fall, oversized kaiju scale` |
+| **C01 主角（全盛 / 裸装 / 异化 / 终局）** | `-i d:\game_dev\MHW.png`<br>`-i d:\game_dev\比例.png`<br>*(带武器时追加)* `-i d:\game_dev\weapon.png` | `slim adult pale silver-bob huntress, blue-grey heavy-lidded cold eyes, slight pale yellow-green copper-salt tint ONLY at hair tips and short back braid, ivory ruffled jabot with tiny dark inverted-trapezoid iron brooch, ivory puff sleeves with white cuff frills, fitted black scale leather vest, plain tall black boots`; 按状态精准开关左肩披风 / 右腰铜筒 / 右肩 5 片棘甲与双膝护胫 / 背部 `52°` 骨鞘 | `symmetrical fur shoulders, white cape on both shoulders, glowing brooch, cross pendant, smiling face, anime blush, neon purple glow, mismatched left/right armor swap, fantasy bikini armor` |
+| **C02 随从猫（全盛 / 重逢磨损）** | `-i d:\game_dev\cat.png`<br>`-i d:\game_dev\比例.png` | `0.60H bipedal merchant cat, sharp emerald green eyes, black tabby forehead stripes, white belly, grey arms with white paws, black pointed-ear hood with antique gold embroidery and turquoise forehead chain, triangular gold-fringe face veil, dark teal cape, baggy dark harem pants, coin belt`; 重逢必加 `rough cheap brass safety pin holding torn hood corner, 3 missing coins leaving flattened wire loops, soot-stained hem` | `naked kitten, cute pet begging, glowing eyes, spotless brand-new outfit after reunion, western knight armor, quadrupedal housecat proportion` |
+| **C03 鹭鹰龙（全盛 / Stage 1 伤 / Stage 2 愈）** | `-i d:\game_dev\ride.png`<br>`-i d:\game_dev\比例.png` | `1.40H x 1.82H bipedal feathered raptor mount (STRICTLY TWO scaly bird legs, hooked black beak), bronze facial visor with crimson segmented tassels, dark brown dorsal feathers, cold cyan-white methane-like spectral flame from crest/throat/belly/tail, crimson and antique-gold embroidered saddle`; Stage 1 必加 `one missing crimson cheek tassel (uneven length), ash-covered saddle, snapped leather girth strap, dark hardened purple slag jammed between talons, black crystal thorns embedded in wing roots` | `four legs, griffin, dragon wings, bat wings, glowing skeleton, warm orange fire, symmetrical intact tassels after fall, oversized kaiju scale` |
 | **C04 老锁匠洛克** | **禁挂 `MHW.png`**；可挂定型笔触参考（如 `DirA/DirC` 材质母版） | `1.12H tall gaunt sixty-year-old Victorian master locksmith, weathered slate-grey wool workshop coat with patched elbows, worn leather artisan apron, single heavy forged-iron left gauntlet with worn polished palm, old dark-purple scarred wrists, calloused craftsman hands with mineral crust, compact heavy octagonal iron hammer, plain steel tuning fork in leather belt sheath, cold stoic gaze` | `giant 5m monster, tentacles, pope crown, ornate purple priest robes, bone wings, magic staff, glowing eyes, young handsome villain, anime dark lord` |
 | **C06–C09 四位契具持有者（巴顿 / 阿格尼丝 / 菲奇 / 奥斯瓦尔德）** | **禁挂 `MHW.png`**；仅在需核对单件改装契具部件轮廓时局部参考 `MHW.png`（A1/A2/A3）或 `weapon.png`（A4）并强约束「仅继承物件结构、绝不继承人物脸与服装」 | **巴顿**：`1.04H heavy boiler foreman, half-mineralized grey-purple stone legs, A1 frayed grey fur cape lashed with copper wire onto leaking steam valve (NOT worn on his body!), tin wage tallies, soot-stained face watching pressure gauge`<br>**阿格尼丝**：`0.98H austere Victorian workhouse matron, starched flat trapezoid white cornette, dark wool dress, welded iron ratchet A2 spool at hip feeding taut thin wires, worn bronze-plated bell-icon showing dark iron core`<br>**菲奇**：`1.06H emaciated mad veteran captain in frayed oversized faded navy uniform, gleaming obsolete medals, right shoulder weighed down by A3 spiked pauldron riveted with heavy crude bell-iron plates piercing his ulcerated collarbone, clutching creased yellowed tax decree`<br>**奥斯瓦尔德**：`0.95H stooped balding Victorian clerk in worn brown-grey wool three-piece suit with glossy elbows, black ink oversleeve, blue-black ink and mercury-stained fingers, copper-repaired pince-nez, clutching brass-cornered ledger chest beside adjustable brass lamp arm holding A4 bone sheath` | `black cultist robes, tentacles, giant mutated boss, demonic horns, sexy dark nun, shiny spotless plate knight, evil wizard throne, glowing purple aura enveloping body, cloning protagonist face` |
 | **C05, C10–C16 底层与教团人群** | **禁挂主角图**；仅以环境笔触母版锁定低饱和冷灰湿岩油画质感 | 严格按工种给道具与重心：低位滑轮木凳+单眼修表镜（老钟匠）；弓背+白翳盲眼+折断蘸水笔（盲抄书吏）；不合身灰麻服+水泡发白双手（年轻修女）；矿帽煤铲+青紫唇（矿工）；破麻袋蜷缩暗沟仅反光眼白（弃民）；涂白冷蜡手套+蘸醋蒙面+油布长围裙（收尸人） | `uniform beggar crowd, everyone kneeling/praying, glowing purple zombie eyes, medieval fantasy villagers, warm cozy steampunk tavern outfits, clean spotless clothing` |

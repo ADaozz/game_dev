@@ -338,7 +338,7 @@ def build():
   rs=' · '.join(rooms[id]['id'] for id in row['rooms'].split())
   roomtext='、'.join(rooms[id]['id']+' '+rooms[id]['name'] for id in row['rooms'].split())
   items.append((k,row['name'],'   /   '.join([row['map'],row['family'],rs]),path,[('归位',roomtext),('先决',row['requires']),('尺度',row['measure'])]+[(a,row[q]) for a,q in zip(('原用途','选址','支撑','远观','近看','未解','触发','完成','回访','实现','状态'),('use','place','support','far','detail','blocked','action','after','return','rig','state'))]))
-  data.append(dict(row,rooms=rs,refs='Locked_Master C-01 / '+row['doc'],path=path))
+  data.append(dict(row,rooms=rs,refs='Locked_Master D / '+row['doc'],path=path))
  writecsv(BASE/'interactions.csv',data)
  make_index(BASE/'index.html','圣钟城　城市机械与日用器物',items,'interactions.csv')
  print(len(items),'plates')

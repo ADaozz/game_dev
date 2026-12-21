@@ -1,0 +1,16 @@
+{
+  "id": "SilverWeather",
+  "state": "D5",
+  "room": "R1-14",
+  "kind": "environment",
+  "template": "D",
+  "brief": "Use case: precise-object-edit. Landscape 16:9 full bleed, high resolution, no UI, captions, letters or framing. Original game environment for a Victorian city in a vertical mine. Pure lateral 2.5D elevation with finite edges, no road receding into the distance. Ref 1 is the edit target. Preserve its painterly shapes, hand-laid opaque pigment and slate facets, composition, restrained values and negative space. Other images if present are for brushwork only. Produce a clean plate for a multi-layer stage. The frame must now be ONLY the turbulent ocean of nacreous silver, faintly rose-grey and plum-grey high altitude storm clouds BEHIND the combatants. From high up within a weather front. Remove absolutely all architecture, beam, chains, vat, props, characters, creatures, platform and floor, filling the entire frame with the sky behind them, dense painterly cloud formations in big planar masses. The cloud gap low in the middle at 2/3 image height just lighter than the rest to read a blade over it. Keep temperature and restrained value range faithful to reference 1. No objects. No horizon line, no mountains, no blue, no sky rays, no landscape, no ground.",
+  "refs": [
+    "00_Art_Bible/Trials/D5.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/SilverWeather.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "8518b9db8cf97d7265ddeaf7cbc9959c469be909c8a4b44db3372e50455cc7fe"
+}

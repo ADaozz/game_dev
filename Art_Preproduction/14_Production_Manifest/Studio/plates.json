@@ -1,0 +1,32 @@
+[
+  [
+    "Chancel",
+    "D1",
+    "R2-01",
+    "Use case: style-transfer. New finished 16:9 wide landscape painterly BACKGROUND ONLY for the first awakening in a broad round mining cathedral. First image shows the PLACEMENT ONLY. Repaint the whole vaulted BACK WALL of this one finite room in the style of references 2 and 3. Understatement, asymmetry, broken planes of dark mineral pigment. Full bleed. Stage viewed from the side. The camera is significantly further BACK. The rear wall is a gently curving sealed stone bowl of dusky weathered rose limestone. At the very top centre a single ragged torn opening in the collapsed fluted stone dome, its width one quarter of the picture, glint of diffuse pearl rain sky visible, highest broken edge touches top edge of canvas. NOTHING hanging from the rim, no tower outside yet. Under that oculus, shallow raised relief of three fine calibrated grooves ending in a clipped iron trapezoid in a tall stretch of plain limewashed wall. The most impressive feature is two physically plausible fan-shaped stone corbels like the skirts of a great upturned bell, each with three broad folded ribs, contracting INTO substantial tapering engaged stone piers with dark feet on the left and right shoulders of the room. Narrow old brass stitch plates holding one cracked rib. Pale rain light grazes flaking rosestone planes and fades to quieter dark low values across center. Each side bay contains a bank of SIX tall disused patinated brass organ tubes ascending like folded wings set well back in stone niches. Their wood housings have been patched. Low arc of dark empty back pews with a ragged gap at the center. The bottom fifth is deep umber below that line ready to receive an added platform later. In the west a low unoccupied dark work recess and on the right a small broken lancet with a dull coal-red distant reflection. No floor in front, NO altar, foreground, chains, lamps, figures, people, signs, letters, banners or effects. No corridor, no repeating arches, no central vanishing point, no white rays, no isometric. Full breadth is twenty human heights.",
+    [
+      "00_Art_Bible/Trials/D1.png",
+      "00_Art_Bible/Trials/D3.png",
+      "00_Art_Bible/Trials/D4.png"
+    ]
+  ],
+  [
+    "WestRain",
+    "D2",
+    "R3-03",
+    "Use case: precise-object-edit. Landscape 16:9 full bleed, high resolution, no UI, captions, letters or framing. Original game environment for a Victorian city in a vertical mine. Pure lateral 2.5D elevation with finite edges, no road receding into the distance. Ref 1 is the edit target. Preserve its painterly shapes, hand-laid opaque pigment and slate facets, composition, restrained values and negative space. Other images if present are for brushwork only. Produce a clean plate for a multi-layer stage. The room extends BEFORE us while the game path will run across the screen close to camera later. For now only the distant skyline beyond. Completely remove the nearest housing, projecting roofs, clothesline, huge chains, free hanging bell, platforms, characters and every foreground object from the original. Reveal a vista of this vast working-class city chiselled laterally in layers into near-vertical west cliffs on the LEFT, dwindling towards the right and DOWN into bottomless space. A sheared cross-section of a ravine with one black basalt pinnacle on the RIGHT at x=75%. Give this tiny city's architecture three fixed distant silhouettes. Near the very top over the right pinnacle: a very high horizontal trussed iron beam carried by two uneven white blade-like stone pylons (taller on left, shorter on right), one heavy enclosed inverted bell-shaped pressure vessel hanging on three chains in the middle UNDER THIS BEAM and its bottom pipes bent back into rock, a separate little broken rail overhanging on the right. Below that, at 52% image height on the same vertical axis a compact broken rose-stone dome flanked by two lopsided squat belfries on a SINGLE massive stone arch spanning two real cliff supports. Arch has a clear opening beneath, no floating center joint. Further right a ledge with a foundry, tiny working crane and ONE faint amber furnace mouth. Two miniature ore skips on a single taut service cable between cliff walls at the bottom. Leave the middle of screen wide open to rain and space. Only a handful of warm windows. Maintain the paper-thin silver rain, immense staggered purple-brown cliff facets and spare negative air of reference 2. No overbearing foreground, bridges across the entire screen, giant trees or sunbeams.",
+    [
+      "00_Art_Bible/Trials/D2.png",
+      "00_Art_Bible/Trials/D3.png"
+    ]
+  ],
+  [
+    "SilverWeather",
+    "D5",
+    "R1-14",
+    "Use case: precise-object-edit. Landscape 16:9 full bleed, high resolution, no UI, captions, letters or framing. Original game environment for a Victorian city in a vertical mine. Pure lateral 2.5D elevation with finite edges, no road receding into the distance. Ref 1 is the edit target. Preserve its painterly shapes, hand-laid opaque pigment and slate facets, composition, restrained values and negative space. Other images if present are for brushwork only. Produce a clean plate for a multi-layer stage. The frame must now be ONLY the turbulent ocean of nacreous silver, faintly rose-grey and plum-grey high altitude storm clouds BEHIND the combatants. From high up within a weather front. Remove absolutely all architecture, beam, chains, vat, props, characters, creatures, platform and floor, filling the entire frame with the sky behind them, dense painterly cloud formations in big planar masses. The cloud gap low in the middle at 2/3 image height just lighter than the rest to read a blade over it. Keep temperature and restrained value range faithful to reference 1. No objects. No horizon line, no mountains, no blue, no sky rays, no landscape, no ground.",
+    [
+      "00_Art_Bible/Trials/D5.png"
+    ]
+  ]
+]

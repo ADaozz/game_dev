@@ -1,6 +1,6 @@
 {
   "checks": {
-    "rooms_sha256": "0d2c8a03be2bbc3c2ca5eeed8aa6a880c0705754e205baf950d35a6351fc8be9",
+    "rooms_sha256": "39241ea747825e99772f0d6ac5c3e14eea2b4e6d149ee4266a397ed16815a835",
     "survey_edges": 276,
     "cutscene_edges": 3,
     "reachable_flag_sets": 1894,

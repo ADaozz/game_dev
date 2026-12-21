@@ -1,7 +1,7 @@
 # 《圣钟城（钟坑）》生态与敌对生物美术圣经（Creatures & Bestiary Art Bible）
 
 > **文档级别**：Art Preproduction Master Bible（生态、敌对生物、发条警械与暗场战斗可读性总纲）  
-> **基准锁定**：严格对齐 [横版游戏场景搭建与照明规范-完整版.md](file:///d:/GameDev/横版游戏场景搭建与照明规范-完整版.md) 第 7 节（尤以 **7.4 节“决策前可见危险”** 为最高红线）、[银河恶魔城地图设计、能力成长与剧情联动.md](file:///d:/GameDev/银河恶魔城地图设计、能力成长与剧情联动.md) 第 2 节能力边界、[BELL_PIT_ARCHITECTURE_AND_INTERACTION_GRAMMAR.md](file:///d:/GameDev/Art_Preproduction/06_Architecture/BELL_PIT_ARCHITECTURE_AND_INTERACTION_GRAMMAR.md) 四色光源宪法及 [审片底表.md](file:///d:/GameDev/Art_Preproduction/13_Reviews/审片底表.md) 第 56 行审片判据。
+> **基准锁定**：严格对齐 [横版游戏场景搭建与照明规范-完整版.md](../../横版游戏场景搭建与照明规范-完整版.md) 第 7 节（尤以 **7.4 节“决策前可见危险”** 为最高红线）、[银河恶魔城地图设计、能力成长与剧情联动.md](../../银河恶魔城地图设计、能力成长与剧情联动.md) 第 2 节能力边界、[Diegetic_Interactions_Bible.md](../07_Props_and_Interactions/Diegetic_Interactions_Bible.md) 四色光源宪法及 [01_原稿复核.md](../13_Reviews/D_Audit/01_原稿复核.md) 第 56 行审片判据。
 
 ---
 
@@ -175,7 +175,7 @@
 
 ### 6.1 `-i` 参考图映射规范
 * **禁止挂入三主角图**：所有普通敌怪与发条机械生图**严禁挂入 `MHW.png` / `cat.png` / `ride.png`**（防止 AI 污染敌怪色调或复制青白磷焰！）。
-* **尺度对照图合成**：唯在绘制「全生态尺寸队列对照表（Bestiary Lineup）」时，方可挂入 `-i d:\GameDev\比例.png` 仅锁定 `1.00H` 猎人与 `1.40H` 鹭鹰龙作灰色剪影标尺。
+* **尺度对照图合成**：唯在绘制「全生态尺寸队列对照表（Bestiary Lineup）」时，方可挂入 `-i d:\game_dev\比例.png` 仅锁定 `1.00H` 猎人与 `1.40H` 鹭鹰龙作灰色剪影标尺。
 * **风格与建筑 DNA 锁定**：
   * **B05 司钟发条警械 & B06-B 重盾矿警**：强约束 `twin-lug bell-ogee riveted cast-iron shell, inverted trapezoid cast-iron plumb counterweight, weathered matte forged iron with worn dull brass worm gears, Victorian heavy mining security machinery`；负向词死锁 `sci-fi robot, glowing red eyes, steampunk brass goggles, clean shiny chrome, cyberpunk`。
   * **B02 食腐盲虫 & B08 废窑暗穴守卫**：强约束 `eyeless subterranean cave scavenger, wet translucent pale calcified bone plates stained with black coal mud, jagged basalt-like mineral armor plates, realistic natural paleontological anatomy`；负向词死锁 `purple glowing eyes, alien xenomorph, tentacles, fleshy slime, neon bioluminescence`。
