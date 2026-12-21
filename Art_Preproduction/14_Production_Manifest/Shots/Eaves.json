@@ -1,0 +1,19 @@
+{
+  "id": "Eaves",
+  "state": "D2",
+  "room": "R3-03",
+  "kind": "scenery-layer",
+  "template": "D",
+  "brief": "Create a beautiful separate TRANSPARENT FOREGROUND LAYER of the cliff dwelling on the far LEFT in image 1. Full side elevation of a single inhabited coal monger's house on its rock slab, second image for the dense lived-in traces of clipped projecting rooms, third and fourth for brushwork only. Illustration as a game-ready 2D scenic flat, ISOLATED as if carefully cut out all around its exterior, ABSOLUTELY NO background filling the transparent areas. Narrow vertical composition 2:3. A slice of vertical coal city with two cramped floors and a third attic, running OFF TOP and LEFT edges. All the protrusions face to the right looking out over nothing. A real overhead wedge of sharply sloped patched slate and cheap nailed on tin, dripping gutter, thin double iron rain spouts, splintered sign bracket with an empty hook, one small patched timber balcony set into chipped dusty pink granite, narrow upper windows unlit. Clothes line with one patched shirt hangs on upper floor. Dark cast iron lintel cut off in three long precise incisions tapering to an inverted trapezoid. On the ground floor: small worn vertical iron door with inset hatch, at its side one amber gas lantern, narrow adjacent coal shop counter opening with cold stove and unheated kettle, coal scuttle with a broken handle and two sacks. Heavy shadows in deep dusky plum. Damp street plane completely horizontal across at 83% height. Front edge shows 17% of the weight of broken cliff below and exposed layers of rock. Room visible all the way to the street. No figures or animals, text, bright signage, letters, UI, sky, mountain, backdrop, adjacent buildings, or isolated objects floating in space. No free-standing lamp. True alpha beyond this single slice of building, quiet cold overcast.",
+  "refs": [
+    "00_Art_Bible/Locked_Master/Paintings/D2_Laundry.png",
+    "00_Art_Bible/Trials/D2.png",
+    "00_Art_Bible/Trials/D3.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/Eaves.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "96a40b5046c62f484e9f0e07a169f644a3613831dd4f8684214d5e861bb4c3c9"
+}

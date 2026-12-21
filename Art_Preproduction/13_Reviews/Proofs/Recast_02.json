@@ -1,0 +1,50 @@
+[
+  {
+    "file": "03_Characters/Atelier/SilverBraid.png",
+    "w": 2172,
+    "v": 724,
+    "box": {
+      "left": 178,
+      "top": 33,
+      "width": 413,
+      "height": 232
+    },
+    "q": [
+      23,
+      24,
+      119
+    ]
+  },
+  {
+    "file": "03_Characters/Atelier/AshPlume.png",
+    "w": 2172,
+    "v": 724,
+    "box": {
+      "left": 217,
+      "top": 310,
+      "width": 608,
+      "height": 341
+    },
+    "q": [
+      24,
+      24,
+      156
+    ]
+  },
+  {
+    "file": "03_Characters/Atelier/Coppers.png",
+    "w": 1774,
+    "v": 887,
+    "box": {
+      "left": 1237,
+      "top": 411,
+      "width": 399,
+      "height": 224
+    },
+    "q": [
+      24,
+      24,
+      167
+    ]
+  }
+]

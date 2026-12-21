@@ -1,0 +1,18 @@
+{
+  "id": "SecondWind",
+  "state": "D5",
+  "room": "R1-14",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Edit image ONE of the restored creature. Adjust the body proportions precisely to the upright long-legged standing mount of image two. Lateral profile facing RIGHT. Full length tail in the style of the resting creature in image THREE. No person. Keep original paint, fine white turquoise tendrils of tail fire. Neck and legs much longer. Create a proportionate creature of beak to tail length only 1.30 times height from crest to feet, i.e. noticeably TALLER, not stretched. Knee bends, long lean legs and alert high extended neck. See second image's height and legs at rest. Two narrow scaly legs. Tail sweeps downward. Third image for its individual sleeker lower head mask and flames. Near right cheek long red tassel, one rear tassel short. Mud-stained red-gold saddle, a TIGHT REPAIRED KNOT AT BELLY BAND of horse harness, two tiny whitish parallel scars on wing root directly behind saddle. No thorns, no trapped slag, no dangling strap. Crisp air between both feet, whole neck and flame crest in frame. Preserve transparency. No shadow, scenery, letters, background or platform. Frame subject generously in all directions so entire creature visible.",
+  "refs": [
+    "03_Characters/Atelier/CutWing.png",
+    "ride.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "03_Characters/Atelier/SecondWind.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "6004f6edf2ce70b1cd6977f6b55a870728e80b52d2e7b0c8dd8b41c90cd36f5f"
+}

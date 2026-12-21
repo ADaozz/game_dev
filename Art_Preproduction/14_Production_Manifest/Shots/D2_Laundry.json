@@ -1,0 +1,20 @@
+{
+  "id": "D2_Laundry",
+  "state": "D2",
+  "room": "R3-03",
+  "kind": "game-frame",
+  "template": "D",
+  "brief": "Repaint the cliff street overlook in Image 1 FROM SCRATCH. Images 2, 3 and 4 determine the new art direction, above all match image 2 rainy bridge: splayed wet mineral strokes, scumbled facets, spare, strong silhouettes with soft edges in the distance. Image 5 locks the cat design. Wide peaceful pause at cliff edge in heavy silver rain, dark rainy plum rocks, muted silvery green grey air. Let a VAST gulf of rain hover at center. No central hanging bell, no big chains masking the view, no clutter in the gulf. Real side-on game, fine deliberate human details. \nA tight slice of the lower class cliff dwellings fills the far LEFT quarter, cropping out above. A single deep crooked slate eave over a recessed iron door, patch of cheap tin wired over cracked cladding; small coal window, kettle, cold stove, one old gas lantern lit. Strong diagonal worn wood braces, rust spout drips onto the stone. Sagging laundry line from the shop fascia out to one crooked pole, one washed thin long sleeved shirt with a patch and one torn slip of cloth blown left. Dark wedge of inhabited foreground. \nLeft platform of wet stone cuts off sharply at 38% of frame. Its TOP horizontal at three quarters image height. Cut rocks underneath. The next separate short reachable landing extends from 50% to 65% of frame, just a tiny bit lower, held firmly by triangular blackened iron braces socketed into a narrow massive projecting shard of cliff, small winch post at its back. Gap between is clean open air and twice a person's height across. Beyond them in the rain a few hanging windows, one slender distant diagonal ore rope with motionless small buckets. The RIGHT third far off shows a SINGLE solid stone viaduct with ONE breathtaking wide clear arch anchored in both cliffs spanning abyss, on top the flaking pink-grey church of Image 1 with ruptured dome between two bells. Higher still, right behind the church, pale through rain: two jagged tapering spires, join BOTH with a thin continuous black iron truss supporting one dark riveted pressure vessel shaped like a bell on three chains with four pipes bending left from its bottom. Only the trolley line OUTSIDE RIGHT support is blasted. No flames, smoke or plumes. High towers nearly in cloud. \nOn the MAIN LEFT platform at 30% across a very SMALL standing young woman looking right and up toward the distant towers; stand height only 8.5 percent of image. Short silver-white bob, small braid, white jabot with black pin, puff sleeves, fitted black scale bodice, brown belt pouches, tall leather boots. An ash grey tattered long cape with a fur mantle over her FAR shoulder streams toward left, charred edges. Near arm exposed ivory sleeve. No spiked armor, no metal knees, no scabbard or reel. In her trailing hand a narrow dark amethyst sword one black repair band and blunt snapped tip, points diagonally DOWN LEFT behind her toward empty ground. On a knee-high curb just BEFORE left cliff edge to her RIGHT her own very small upright cat only 60 percent her height in black hood with pointed ears one copper pin, gold fringe veil, turquoise wrap, white belly, soot boots and charcoal balloon trousers. Feet planted, no overlap with blade. No other figures or animals, no bird. Reveal immense scale by quiet empty center and just three faint amber windows.",
+  "refs": [
+    "00_Art_Bible/Trials/D2.png",
+    "00_Art_Bible/Trials/D3.png",
+    "00_Art_Bible/Trials/D4.png",
+    "00_Art_Bible/Trials/D5.png",
+    "cat.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Paintings/D2_Laundry.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "96ed26c853d212f321085533a3a220c5f30085e25dc1d6c0e526a2ed6d95e6b6"
+}

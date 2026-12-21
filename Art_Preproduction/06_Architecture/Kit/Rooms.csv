@@ -1,0 +1,221 @@
+﻿房号,房名,图号,分区,图中主节点,图内时相,空间原型,原用途,交互,来源,图版
+R1-01,回井受台,1A,受台与坠梭外环,True,SB30,井座,300 年前吊运巨钟与总槽上顶的开放接收井口,G12,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L114,Plates/1A.svg
+R1-02,西檐收缆台,1A,受台与坠梭外环,False,SB30,斜坡,西侧悬崖锚固防风牵引缆的斜坡收缆台,猫,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L115,Plates/1A.svg
+R1-03,第一滑梭泊位,1A,受台与坠梭外环,False,SB30,断阶,西翼高空测风停机石台,遗骨1,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L116,Plates/1A.svg
+R1-04,验契风室,1A,受台与坠梭外环,False,SB30,壁龛,嵌于西崖壁内的早期高空风压观测窄室,碎针1,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L117,Plates/1A.svg
+R1-05,坠舱风口,1A,受台与坠梭外环,False,SB30,横缺,孤峰西北拐角承接强谷风的横跨断阶栈道,遗骨2,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L118,Plates/1A.svg
+R1-06,铅窗守望室,1A,受台与坠梭外环,False,SB30,上阁,监院监视西崖云海与城内钟塔信号的双层守望阁,碎针2,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L119,Plates/1A.svg
+R1-07,断轿东臂,1A,受台与坠梭外环,False,SB30,横缺,监院 280 年前修建的东侧「紫硝悬轿」终点停靠臂,断轿,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L120,Plates/1A.svg
+R1-08,第三滑梭石道,1A,受台与坠梭外环,False,SB30,平庭,东侧通往主钟架的仪仗石板平道,遗骨3,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L121,Plates/1A.svg
+R1-09,散热翅背面,1A,受台与坠梭外环,False,SB30,折梯,东侧输管巨型铸铁散热翅片背面的狭窄折梯检修廊,碎针3,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L122,Plates/1A.svg
+R1-10,西塔受力脚,1B,双塔钟架与铅晶总槽,False,D0,双层,支撑主钟架西半部的八角石包铁巨型承重塔墩,输管,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L123,Plates/1B.svg
+R1-11,冷凝庭,1B,双塔钟架与铅晶总槽,False,D0,双层,东塔脚与总槽之间的紫硝余热冷凝回风庭,回风,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L124,Plates/1B.svg
+R1-12,分级放压间,1B,双塔钟架与铅晶总槽,False,D0,阀龛,调控铅晶总槽内压的核心分压阀与泄压记录室,总阀,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L125,Plates/1B.svg
+R1-13,四壁锁脊,1B,双塔钟架与铅晶总槽,False,D0,平庭,主钟架南侧直通铅晶总槽的宽阔仪式与承重石脊,四晶障,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L126,Plates/1B.svg
+R1-14,铅晶总槽,1B,双塔钟架与铅晶总槽,True,D0,平庭,悬吊全城母晶总槽的主钟炉敞庭（开场 & 终局最终战场）,洛克,02_Regions/01_高廊/01_HighGallery_Art_Design.md#L127,Plates/1B.svg
+R2-01,祭坛升台,2A,中殿、祭坛与东圣器廊,True,D1,井座,300 年前蒸汽吊井主井口（被伪装为中央大祭坛）,G04/S01/G12/总阀/鸣哨,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L147,Plates/2A.svg
+R2-02,老钟匠工席,2A,中殿、祭坛与东圣器廊,False,D1,阀龛,原井口西侧蒸汽检压小阀龛,钟匠/锻刀,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L148,Plates/2A.svg
+R2-03,西破廊石阶,2A,中殿、祭坛与东圣器廊,False,D1,斜坡,大堂西侧主礼仪出入口与排雨斜阶,长梯脚,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L149,Plates/2A.svg
+R2-04,西管风琴脚,2A,中殿、祭坛与东圣器廊,False,D1,壁龛,西翼 6 根风琴排汽巨管落地基座与风箱暗廊,G01,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L150,Plates/2A.svg
+R2-05,东花栅前庭,2A,中殿、祭坛与东圣器廊,False,D1,薄栅,隔绝铸钟栈桥火星的防火铁栅门厅,G02,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L151,Plates/2A.svg
+R2-06,避风席,2A,中殿、祭坛与东圣器廊,False,D1,平庭,礼拜堂北东侧旧木长椅席位,炭盆/抄书吏/G11,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L152,Plates/2A.svg
+R2-07,铜风琴槽,2B,西风琴脚与圣水暗井,True,ORGAN,折槽,风琴风箱底层防胀裂直角泄气暗管,G01,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L153,Plates/2B.svg
+R2-08,圣水室,2B,西风琴脚与圣水暗井,False,ORGAN,井座,表面为教士洗礼圣水池，实为地下管道清沟分水井,G01,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L154,Plates/2B.svg
+R2-09,西岔登砌,2B,西风琴脚与圣水暗井,False,ORGAN,折梯,圣水室下层砖石折梯分岔枢纽,副井,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L155,Plates/2B.svg
+R2-10,东圣器廊,2A,中殿、祭坛与东圣器廊,False,D1,桥座,铸造巨钟滚入大堂的东侧大拱装货廊与断桥西岸,G02/G09/S02,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L156,Plates/2A.svg
+R2-11,南岔洗池,2B,西风琴脚与圣水暗井,False,ORGAN,薄栅,过滤圣水沟杂物的窄渠滤渣池,西上渠,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L157,Plates/2B.svg
+R2-12,补顶承重耳,2A,中殿、祭坛与东圣器廊,False,D1,吊耳,280 年前补修石穹顶时留在西侧木铁高梁上的检修吊架,A2,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L158,Plates/2A.svg
+R2-13,隐壁与高梁,2A,中殿、祭坛与东圣器廊,False,D1,折光,东侧高墙夹层隐藏的司钟监院旧档案暗壁与坍塌托石,G11,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L159,Plates/2A.svg
+R2-14,祭坛底栅,2A,中殿、祭坛与东圣器廊,False,D1,井栅,祭坛固定外圈西沿下方的配重检修井喉,G04/S01,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L160,Plates/2A.svg
+R2-15,东檐接翼面,2C,折肋扁穹与外顶,False,SB26,斜坡,教堂东侧宽阔斜坡板岩屋檐与防雪石台,G10/S03,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L165,Plates/2C.svg
+R2-16,玫瑰石破洞,2C,折肋扁穹与外顶,True,SB26,井座,伪哥特玫瑰石低穹顶外表面与开场砸出的锯齿天窗,G12,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L166,Plates/2C.svg
+R2-17,石像鬼排水口,2C,折肋扁穹与外顶,False,SB26,断阶,穹顶北西角承接屋面雨水的伪哥特石像鬼吐水断阶,流苏,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L167,Plates/2C.svg
+R2-18,西脊风旗,2C,折肋扁穹与外顶,False,SB26,斜坡,教堂西脊测风铁旗杆与斜屋面,S04,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L168,Plates/2C.svg
+R2-19,飞扶壁踏道,2C,折肋扁穹与外顶,False,SB26,斜坡,教堂南东侧宽仅 1.6H 的斜向石包铁飞扶壁维修步桥,-,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L169,Plates/2C.svg
+R2-20,铅皮檐沟,2C,折肋扁穹与外顶,False,SB26,折槽,飞扶壁与穹顶交界处的暗铅皮排水检修槽,-,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L170,Plates/2C.svg
+R2-21,玫瑰窗风帽,2C,折肋扁穹与外顶,False,SB26,折槽,北西侧假玫瑰窗顶部的铜皮防雨通风帽暗道,-,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L171,Plates/2C.svg
+R2-22,钟绳井,2D,北钟楼与总制动,False,CLAMP,双壁,北钟楼下部垂直贯通制动钢索的 2.0H 双壁竖井,制动索,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L172,Plates/2D.svg
+R2-23,轴承油道,2D,北钟楼与总制动,False,CLAMP,折槽,钟楼大轴承下方给黄铜轴瓦注油的狭矮润滑槽,-,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L173,Plates/2D.svg
+R2-24,开敞钟口,2D,北钟楼与总制动,True,CLAMP,钟室,北钟楼最高层四面透风的巨型双耳钟拱开敞机房,共鸣钟,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L174,Plates/2D.svg
+R2-25,外墙梯头,2D,北钟楼与总制动,False,CLAMP,长梯,北钟楼西外墙的卷收检修铁链长梯平台,长梯,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L175,Plates/2D.svg
+R2-26,总制动轮,2D,北钟楼与总制动,False,CLAMP,折光,容纳三链总制动棘齿大轮与 45° 反光铜镜座的平台,制动,02_Regions/02_秤砣堂/02_Cathedral_Art_Design.md#L176,Plates/2D.svg
+R3-01,南铁门平台,3A,晒衣断崖、茶栈与两层市街,False,TEA,斜坡,圣钟城西通荒原的南侧防风铁门与入城斜坡广场,南铁门,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L111,Plates/3A.svg
+R3-02,维修门两人间,3A,晒衣断崖、茶栈与两层市街,False,TEA,阀龛,城墙夹层内供两名水管工交错通行的极窄阀门检修室,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L112,Plates/3A.svg
+R3-03,晒衣断崖,3A,晒衣断崖、茶栈与两层市街,False,TEA,崖边,紧邻断崖的民居晾衣露台与煤铺边墙,钟坑全景,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L113,Plates/3A.svg
+R3-04,禁书院裂墙,3B,旧教区禁书院,True,CRACK,平庭,圣殓司禁书院临街高石墙外广场（往旧茶栈必经主巷）,G03,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L114,Plates/3B.svg
+R3-05,书架暗门,3B,旧教区禁书院,False,CRACK,壁龛,禁书院最深处遮掩初代旧矿梯口的实壁书库,G08/S06,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L115,Plates/3B.svg
+R3-06,上下两街,3A,晒衣断崖、茶栈与两层市街,False,TEA,双层,沿崖修建的复式两层阶级住宅与商铺主干街,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L116,Plates/3A.svg
+R3-07,改衣阁,3A,晒衣断崖、茶栈与两层市街,False,TEA,上阁,位于上街层、专给教区书吏改衣的老裁缝铺,裁缝,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L117,Plates/3A.svg
+R3-08,解押柜台,3A,晒衣断崖、茶栈与两层市街,False,TEA,双层,下街高防盗铁栏典当行与押物阁楼,典当,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L118,Plates/3A.svg
+R3-09,旧茶栈,3A,晒衣断崖、茶栈与两层市街,True,TEA,上阁,昔日商旅云集的豪华双层木骨大茶栈,猫/中段断晶,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L119,Plates/3A.svg
+R3-10,鱼市秤棚,3A,晒衣断崖、茶栈与两层市街,False,TEA,平庭,崖街最西端的底层干鱼黑市与拾荒交易铁棚,黑市,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L120,Plates/3A.svg
+R3-11,药店量斗,3A,晒衣断崖、茶栈与两层市街,False,TEA,阀龛,售卖铜盐洗液与紫肺抑咳草药的低矮旧药铺,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L121,Plates/3A.svg
+R3-12,报刊分送梯,3A,晒衣断崖、茶栈与两层市街,False,TEA,折梯,连接上下街的陡折石梯与拐角报刊分送亭,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L122,Plates/3A.svg
+R3-13,禁书院猫道,3B,旧教区禁书院,False,CRACK,折槽,禁书院双层石基间引风除潮的 0.42H 沉降裂槽,G03,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L127,Plates/3B.svg
+R3-14,天沟鱼骨槽,3A,晒衣断崖、茶栈与两层市街,False,TEA,折槽,旧茶栈屋檐铜皮雨沟与暗格夹槽,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L128,Plates/3A.svg
+R3-15,骰桌夹层,3A,晒衣断崖、茶栈与两层市街,False,TEA,折槽,鱼市黑市木赌桌下的暗格收钱矮槽,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L129,Plates/3A.svg
+R3-16,当票回筒,3A,晒衣断崖、茶栈与两层市街,False,TEA,折槽,典当行柜台通向后库的黄铜传递斜筒,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L130,Plates/3A.svg
+R3-17,铅字回槽,3A,晒衣断崖、茶栈与两层市街,False,TEA,折槽,报亭地下通往旧排版间的滑落铅字回收槽,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L131,Plates/3A.svg
+R3-18,防尘箱腹,3C,高位排烟副井,False,BARTON,折槽,洗灰间防煤尘滤箱底部的清灰窄腹,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L132,Plates/3C.svg
+R3-19,烟道前室,3C,高位排烟副井,False,BARTON,斜坡,承接 ② R2-09 西岔登砌入副井的倾斜入烟缓冲坡,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L133,Plates/3C.svg
+R3-20,洗灰间,3C,高位排烟副井,False,BARTON,双层,沉降烟道粗焦炭灰的双层铁栅洗灰塔,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L134,Plates/3C.svg
+R3-21,热汽过门,3C,高位排烟副井,False,BARTON,断阶,排烟道中段高压泄汽的过门断阶（冷却前后强对比房）,冷却道,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L135,Plates/3C.svg
+R3-22,工票台,3C,高位排烟副井,False,BARTON,壁龛,副井值班矿工领工票与秤煤渣的窄矮核票室,失业工人,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L136,Plates/3C.svg
+R3-23,主排烟阀,3C,高位排烟副井,True,BARTON,平庭,高位排烟副井最高压力汇流室与巨型主排烟铅阀厅,A1/巴顿,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L137,Plates/3C.svg
+R3-24,凝灰试压台,3C,高位排烟副井,False,BARTON,薄栅,紧邻主阀室出口的副压测试长廊,A1教学,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L142,Plates/3C.svg
+R3-25,高架风箱,3C,高位排烟副井,False,BARTON,双层,副井与下炉厂之间的双层巨型鼓风箱室,冷却道,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L143,Plates/3C.svg
+R3-26,灰门底槽,3C,高位排烟副井,False,BARTON,折槽,高架风箱底部的冷清灰门猫道,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L144,Plates/3C.svg
+R3-27,矿井旧夹梯,3C,高位排烟副井,False,BARTON,长梯,垂直连接高位排烟副井与 ⑥ 下炉厂的 12H 狭窄夹壁铁梯,低洼道,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L145,Plates/3C.svg
+R3-28,西闸回水间,3B,旧教区禁书院,False,CRACK,薄栅,承接崖街雨水排入 ⑤ 西上渠的薄铁栅回水小室,西闸,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L146,Plates/3B.svg
+R3-29,封印内栅,3B,旧教区禁书院,False,CRACK,薄栅,禁书院与 ⑤-B 账簿密窖之间的狭窄双人交接气锁室,G03,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L147,Plates/3B.svg
+R3-30,矿骡水槽,3D,外崖矿骡古道与屋脊出风口,False,ROOF4,斜坡,西崖矿骡古道中转饮水长石槽与拴兽大台,鸣哨,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L148,Plates/3D.svg
+R3-31,挑煤折坡,3D,外崖矿骡古道与屋脊出风口,False,ROOF4,斜坡,沿西绝壁盘旋拉升 17H 标高的宏阔矿骡折返长坡,古道,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L149,Plates/3D.svg
+R3-32,旧教区风口,3D,外崖矿骡古道与屋脊出风口,True,ROOF4,飞跃,矗立于西教区最高檐（Y = +16H）的防风起跳石屋脊,S04,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L150,Plates/3D.svg
+R3-33,禁抄本夹库,3B,旧教区禁书院,False,CRACK,折光,禁书院厚外墙内被抹平托石隐藏的密档夹库,G11,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L151,Plates/3B.svg
+R3-34,双层书脊,3B,旧教区禁书院,False,CRACK,折槽,夹库假书背之后的狭矮暗槽,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L152,Plates/3B.svg
+R3-35,风蚀屋面,3B,旧教区禁书院,False,CRACK,虚阶,旧教区屋顶因塌陷残余断梁茬的高空虚影连桥,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L153,Plates/3B.svg
+R3-36,教员遗物阁,3A,晒衣断崖、茶栈与两层市街,False,TEA,折光,藏在改衣阁顶梁之上的旧技校制图教员遗物阁楼,-,02_Regions/03_崖街与旧教区/03_CliffStreet_Art_Design.md#L154,Plates/3A.svg
+R4-01,铆工吊床道,4A,断桥、铆工床道与干廊,False,D3,横缺,悬挂在 12H 断桥正下方、供铆工悬空敲铆钉的窄铁栅检修吊道,G02,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L111,Plates/4A.svg
+R4-02,西端桥枢,4A,断桥、铆工床道与干廊,True,D3,桥座,12H 跨谷平旋钢桥东岸巨型耳轴桥墩与配重井顶,G09/S02,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L112,Plates/4A.svg
+R4-03,拾铜街口,4B,铁桥关与校阅台,False,FITCH,双层,铁桥关外侧桥头原设盘查货车的双层过街石廊,流民,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L113,Plates/4B.svg
+R4-04,税单与鞋墙,4B,铁桥关与校阅台,False,FITCH,壁龛,关防查验通行票据与张贴布告的厚石桥墩狭廊,税令,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L114,Plates/4B.svg
+R4-05,空模水塔,4C,铸钟坊与链模吊架,False,D3,钟室,铸钟工坊下游冷却巨钟外模的高大砖铁水塔圆室,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L115,Plates/4C.svg
+R4-06,空兵舍,4B,铁桥关与校阅台,False,FITCH,上阁,铁桥关驻军双层营房与枪械值班室,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L116,Plates/4B.svg
+R4-07,校阅台,4B,铁桥关与校阅台,True,FITCH,平庭,铁桥关内最高宽阔的石砌关防检阅大平庭,A3/菲奇,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L117,Plates/4B.svg
+R4-08,水冷斜撑,4A,断桥、铆工床道与干廊,False,D3,吊耳,承托栈桥主墩并架设冷却回水管的巨型黑铁斜撑空域,东闸,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L122,Plates/4A.svg
+R4-09,试音井,4A,断桥、铆工床道与干廊,False,D3,吊耳,悬挂旧废钟敲击校验铸铜音色共鸣的深石回音井,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L123,Plates/4A.svg
+R4-10,配泥搅池,4C,铸钟坊与链模吊架,False,D3,横缺,搅拌耐火黏土、稻草与炉灰制作巨钟泥芯的沉池工坊,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L124,Plates/4C.svg
+R4-11,泥芯气孔,4C,铸钟坊与链模吊架,False,D3,折槽,巨型钟模底部浇铸时排出高温水汽的 0.42H 砖砌排气暗道,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L125,Plates/4C.svg
+R4-12,锁链炉口,4C,铸钟坊与链模吊架,True,D3,吊耳,专事热锻方环青铜主链的耐火砖锻炉车间,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L126,Plates/4C.svg
+R4-13,链模吊架,4C,铸钟坊与链模吊架,False,D3,吊耳,挑高 12H 的重型链条起吊与矿渣倾泻龙门吊架厅,垂索,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L127,Plates/4C.svg
+R4-14,东栈歇马墩,4D,外栈与未铭巨钟,False,RIM,斜坡,东崖矿骡古道盘山出崖的宽阔换畜停歇大石台,鸣哨,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L132,Plates/4D.svg
+R4-15,悬崖长磅,4D,外栈与未铭巨钟,False,RIM,平庭,矿骡车队进铸钟坊前过秤铜锭与焦煤的露天长地磅栈台,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L133,Plates/4D.svg
+R4-16,旧索回轮,4D,外栈与未铭巨钟,False,RIM,断阶,东山绝壁最东端固定矿山货索的巨型生锈铸铁回转大轮台,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L134,Plates/4D.svg
+R4-17,风梭转向台,4D,外栈与未铭巨钟,False,RIM,双层,承接外崖古道转入东铸钟主桥的双层大转向石平台,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L135,Plates/4D.svg
+R4-18,吞光栈桥,4D,外栈与未铭巨钟,False,RIM,雾道,桥洞回风死角常年积聚深谷倒灌「吞光雾」的 28H 长桁架桥,浓雾,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L136,Plates/4D.svg
+R4-19,外围铸钟火道,4D,外栈与未铭巨钟,False,RIM,横缺,沿着熔铸炉外侧架设的高温出渣与运铜高架火道,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L137,Plates/4D.svg
+R4-20,未铭巨钟,4D,外栈与未铭巨钟,True,RIM,钟室,容纳全城最后一口高 9H 巨型青铜铸钟的环形耐火熔坑大厅,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L138,Plates/4D.svg
+R4-21,缆车交叉口,4D,外栈与未铭巨钟,False,RIM,斜坡,运钟外道与铸坊货缆十字交汇的斜坡高架平台,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L139,Plates/4D.svg
+R4-22,西侧压铆场,4D,外栈与未铭巨钟,False,RIM,平庭,桥西头热铆修复钢桁架板的露天压铆工场,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L140,Plates/4D.svg
+R4-23,制动塔试槽,4B,铁桥关与校阅台,False,FITCH,双壁,铁桥关地下控制全桥闸与斜轨总制动器的 11H 双壁竖塔,A3教学/桥闸,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L145,Plates/4B.svg
+R4-24,放桥绞盘,4A,断桥、铆工床道与干廊,False,D3,阀龛,驱动西端 12H 平旋钢桥起落的巨型铸铁配重绞盘机房,G09/S02,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L146,Plates/4A.svg
+R4-25,索盘防跳槽,4A,断桥、铆工床道与干廊,False,D3,折槽,绞盘底座防止钢丝绳脱槽的 0.46H 检修油槽,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L147,Plates/4A.svg
+R4-26,斜轨上站,4E,最高天车与斜轨上站,False,GLIDE,斜坡,连通 ⑥ 下炉厂的 45° 煤铁矿车斜轨上端卷扬总站,S05,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L148,Plates/4E.svg
+R4-27,链钩卸斗,4E,最高天车与斜轨上站,False,GLIDE,双层,煤铁矿车自动倾倒焦炭至铸钟炉的倾斜翻斗双层栈架,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L149,Plates/4E.svg
+R4-28,上层干检修廊,4A,断桥、铆工床道与干廊,False,D3,双壁,避开水渠水线、直通中央配重井的高位干爽铆铁双壁竖廊,干套,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L150,Plates/4A.svg
+R4-29,超载放臂闸,4E,最高天车与斜轨上站,False,GLIDE,吊耳,高耸天车立塔腰部的狭窄徒步操作室（锁住天车保险锈链）,G10/S03,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L151,Plates/4E.svg
+R4-30,塔脚试吊场,4E,最高天车与斜轨上站,False,GLIDE,双层,最高悬吊天车四脚黑铁巨塔基座与重物试吊广场,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L152,Plates/4E.svg
+R4-31,反光军需室,4B,铁桥关与校阅台,False,FITCH,折光,藏在空兵舍厚外墙夹层里的旧铁桥关军需暗库,G11,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L153,Plates/4B.svg
+R4-32,铸槽虚桥,4C,铸钟坊与链模吊架,False,D3,虚阶,跨越废弃浇铸主槽的坍塌石梁断桥与残余矿尘,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L154,Plates/4C.svg
+R4-33,印模检错缝,4C,铸钟坊与链模吊架,False,D3,折槽,检查青铜大钟内壁阴文错字的狭矮模具底缝,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L155,Plates/4C.svg
+R4-34,死角打铃台,4E,最高天车与斜轨上站,False,GLIDE,折光,天车塔侧隔栅盲区的悬吊工控信号小钟台,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L156,Plates/4E.svg
+R4-35,封顶风箱,4E,最高天车与斜轨上站,False,GLIDE,飞跃,铸钟厂最高处连通天车高架的强气流风洞跑道,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L157,Plates/4E.svg
+R4-36,悬吊钟腰,4E,最高天车与斜轨上站,False,GLIDE,钟室,天车顶轴旁悬空挂着一截半成型巨钟腰圈的高空钢台,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L158,Plates/4E.svg
+R4-37,长臂配载槽,4E,最高天车与斜轨上站,False,GLIDE,斜坡,位于天车枢轴东侧、满载百吨压舱石铁块的巨大力矩平衡配重箱顶坡,-,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L159,Plates/4E.svg
+R4-38,最高天车臂,4E,最高天车与斜轨上站,True,GLIDE,飞跃,探出深渊上空、直指西侧 ② 秤砣堂屋顶的 10H+ 钢铁桁架长悬臂,G10/S03,02_Regions/04_铸钟栈桥与铁桥关/04_FoundryViaduct_Art_Design.md#L160,Plates/4E.svg
+R5-01,圣水回流弯,5A,西上渠与沉水收容院,False,AGNES,折槽(P08-C),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L45,Plates/5A.svg
+R5-02,暗沟药绳眼,5A,西上渠与沉水收容院,False,AGNES,折槽(P08-C),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L46,Plates/5A.svg
+R5-03,蜡封回筒,5B,圣殓司账簿密窖,False,OSWALD,折槽(P05-C),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L47,Plates/5B.svg
+R5-04,报雨铜喉,5A,西上渠与沉水收容院,False,AGNES,折槽(P08-C),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L48,Plates/5A.svg
+R5-05,西上渠石堰,5A,西上渠与沉水收容院,False,AGNES,断阶(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L49,Plates/5A.svg
+R5-06,断桥药篮,5A,西上渠与沉水收容院,False,AGNES,吊耳(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L50,Plates/5A.svg
+R5-07,静病房,5A,西上渠与沉水收容院,False,AGNES,双层(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L51,Plates/5A.svg
+R5-08,院长吊索厅,5A,西上渠与沉水收容院,True,AGNES,钟室(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L52,Plates/5A.svg
+R5-09,采光竖井,5B,圣殓司账簿密窖,False,OSWALD,折梯(P05),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L53,Plates/5B.svg
+R5-10,洗墨档案柜,5B,圣殓司账簿密窖,False,OSWALD,上阁(P05),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L54,Plates/5B.svg
+R5-11,硝灯簿房,5B,圣殓司账簿密窖,True,OSWALD,阀龛(P05),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L55,Plates/5B.svg
+R5-12,闸后接篮井,5C,干涸骨龛与古渠,False,SB18,三环(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L56,Plates/5C.svg
+R5-13,中段断晶室,5C,干涸骨龛与古渠,True,SB18,吊耳(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L57,Plates/5C.svg
+R5-14,守钟人壁床,5C,干涸骨龛与古渠,False,SB18,壁龛(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L58,Plates/5C.svg
+R5-15,抄名浅阶,5C,干涸骨龛与古渠,False,SB18,折梯(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L59,Plates/5C.svg
+R5-16,浸水葬具库,5C,干涸骨龛与古渠,False,SB18,双层(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L60,Plates/5C.svg
+R5-17,空柩坡庭,5C,干涸骨龛与古渠,False,SB18,斜坡(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L61,Plates/5C.svg
+R5-18,石灰古水脉,5C,干涸骨龛与古渠,False,SB18,斜坡(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L62,Plates/5C.svg
+R5-19,东冷却闸,5D,东冷却闸与水轮台,True,ROPE,吊耳(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L63,Plates/5D.svg
+R5-20,喷淋板桥,5D,东冷却闸与水轮台,False,ROPE,横缺(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L64,Plates/5D.svg
+R5-21,低水轮台,5D,东冷却闸与水轮台,False,ROPE,双层(P08/09),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L65,Plates/5D.svg
+R5-22,下泄压力管,5D,东冷却闸与水轮台,False,ROPE,斜坡(P08/10),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L66,Plates/5D.svg
+R5-23,西闸连络窄桥,5A,西上渠与沉水收容院,False,AGNES,吊耳(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L67,Plates/5A.svg
+R5-24,干套筒下口,5E,铅水竖井与三重配重,False,WEIGHT,双壁(P09),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L68,Plates/5E.svg
+R5-25,高架活塞叉架,5E,铅水竖井与三重配重,False,WEIGHT,双壁(P09),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L69,Plates/5E.svg
+R5-26,主柱上肩,5E,铅水竖井与三重配重,False,WEIGHT,双壁(P09),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L70,Plates/5E.svg
+R5-27,祭坛下渗光口,5E,铅水竖井与三重配重,False,WEIGHT,双壁(P09),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L71,Plates/5E.svg
+R5-28,铅线校直槽,5E,铅水竖井与三重配重,False,WEIGHT,折槽(P09-C),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L72,Plates/5E.svg
+R5-29,冷却闸干套上室,5D,东冷却闸与水轮台,False,ROPE,双壁(P09),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L73,Plates/5D.svg
+R5-30,配重卡栓,5E,铅水竖井与三重配重,True,WEIGHT,双壁(P09),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L74,Plates/5E.svg
+R5-31,救页壁镜,5B,圣殓司账簿密窖,False,OSWALD,折光(P05),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L75,Plates/5B.svg
+R5-32,蓝图暗壁,5B,圣殓司账簿密窖,False,OSWALD,折光(P05),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L76,Plates/5B.svg
+R5-33,失明抄写台,5B,圣殓司账簿密窖,False,OSWALD,虚阶(P05),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L77,Plates/5B.svg
+R5-34,拨款见证席,5A,西上渠与沉水收容院,False,AGNES,虚阶(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L78,Plates/5A.svg
+R5-35,洗礼壁镜,5A,西上渠与沉水收容院,False,AGNES,折光(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L79,Plates/5A.svg
+R5-36,半淹祷坛,5A,西上渠与沉水收容院,False,AGNES,虚阶(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L80,Plates/5A.svg
+R5-37,反锁侧门,5A,西上渠与沉水收容院,False,AGNES,壁龛(P08),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L81,Plates/5A.svg
+R5-38,显纸通风道,5B,圣殓司账簿密窖,False,OSWALD,折槽(P05-C),,,02_Regions/05_淹骨渠与铅水竖井/05_OssuaryCistern_Art_Design.md#L82,Plates/5B.svg
+R6-01,初泄观察窗,6A,低洼道、旁阀与排烟架,False,FLOODED,壁龛(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L45,Plates/6A.svg
+R6-02,沉砂秤斗,6A,低洼道、旁阀与排烟架,False,FLOODED,横缺(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L46,Plates/6A.svg
+R6-03,滤砂栅背,6A,低洼道、旁阀与排烟架,False,FLOODED,折槽(P10-C),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L47,Plates/6A.svg
+R6-04,回转排水室,6A,低洼道、旁阀与排烟架,False,FLOODED,阀龛(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L48,Plates/6A.svg
+R6-05,独立旁阀,6A,低洼道、旁阀与排烟架,True,FLOODED,阀龛(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L49,Plates/6A.svg
+R6-06,排渣长坡,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,斜坡(P11),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L50,Plates/6B.svg
+R6-07,石砟翻斗堤,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,横缺(P11),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L51,Plates/6B.svg
+R6-08,渣桶下站,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,吊耳(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L52,Plates/6B.svg
+R6-09,焦灰筛底,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,折槽(P10-C),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L53,Plates/6B.svg
+R6-10,放线绞盘,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,吊耳(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L54,Plates/6B.svg
+R6-11,斜轨下站,6B,矿索、排渣坡与斜轨下站,True,B_RAIL,斜坡(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L55,Plates/6B.svg
+R6-12,干套筒上梯,6C,锅炉腹与老蒸汽主炉,False,STEAM,双壁(P09),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L56,Plates/6C.svg
+R6-13,值夜换班室,6C,锅炉腹与老蒸汽主炉,False,STEAM,壁龛(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L57,Plates/6C.svg
+R6-14,煤车转向盘,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,平庭(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L58,Plates/6B.svg
+R6-15,称重地窖,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,铁板(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L59,Plates/6B.svg
+R6-16,上煤斗,6C,锅炉腹与老蒸汽主炉,False,STEAM,双层(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L60,Plates/6C.svg
+R6-17,煤灰中庭,6C,锅炉腹与老蒸汽主炉,False,STEAM,平庭(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L61,Plates/6C.svg
+R6-18,灰膛底路,6C,锅炉腹与老蒸汽主炉,False,STEAM,断阶(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L62,Plates/6C.svg
+R6-19,炉眼窥槽,6C,锅炉腹与老蒸汽主炉,False,STEAM,折槽(P10-C),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L63,Plates/6C.svg
+R6-20,鼓风井,6C,锅炉腹与老蒸汽主炉,False,STEAM,双壁(P09),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L64,Plates/6C.svg
+R6-21,斜烟筒后架,6A,低洼道、旁阀与排烟架,False,FLOODED,斜坡(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L65,Plates/6A.svg
+R6-22,查烟吊笼,6A,低洼道、旁阀与排烟架,False,FLOODED,长梯(P09),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L66,Plates/6A.svg
+R6-23,冷凝水表房,6A,低洼道、旁阀与排烟架,False,FLOODED,阀龛(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L67,Plates/6A.svg
+R6-24,检修隔热环,6C,锅炉腹与老蒸汽主炉,False,STEAM,折梯(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L68,Plates/6C.svg
+R6-25,锅炉钟腹,6C,锅炉腹与老蒸汽主炉,False,STEAM,钟室(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L69,Plates/6C.svg
+R6-26,余压配气间,6C,锅炉腹与老蒸汽主炉,False,STEAM,阀龛(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L70,Plates/6C.svg
+R6-27,密闭煤梯,6D,底层煤窑与龟裂铁板,False,B_PLATE,双壁(P09),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L71,Plates/6D.svg
+R6-28,旧煤凿台,6D,底层煤窑与龟裂铁板,False,B_PLATE,铁板(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L72,Plates/6D.svg
+R6-29,龟裂铁板,6D,底层煤窑与龟裂铁板,True,B_PLATE,铁板(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L73,Plates/6D.svg
+R6-30,老蒸汽主炉,6C,锅炉腹与老蒸汽主炉,True,STEAM,铁板(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L74,Plates/6C.svg
+R6-31,灰样陈列龛,6D,底层煤窑与龟裂铁板,False,B_PLATE,折光(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L75,Plates/6D.svg
+R6-32,辨色烟道,6D,底层煤窑与龟裂铁板,False,B_PLATE,折槽(P10-C),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L76,Plates/6D.svg
+R6-33,停工核票所,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,壁龛(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L77,Plates/6B.svg
+R6-34,旧矿索悬厢,6B,矿索、排渣坡与斜轨下站,False,B_RAIL,虚阶(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L78,Plates/6B.svg
+R6-35,红铅表盘室,6C,锅炉腹与老蒸汽主炉,False,STEAM,折光(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L79,Plates/6C.svg
+R6-36,检漏人字架,6A,低洼道、旁阀与排烟架,False,FLOODED,虚阶(P10),,,02_Regions/06_下炉厂与矿索道/06_BoilerWorks_Art_Design.md#L80,Plates/6A.svg
+R7-01,古渠跌水口,7A,废灰沟与弃民暗沟,False,D4,吊耳(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L51,Plates/7A.svg
+R7-02,沉灰阶地,7A,废灰沟与弃民暗沟,False,D4,斜坡(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L52,Plates/7A.svg
+R7-03,煤窑下夹井,7A,废灰沟与弃民暗沟,False,D4,双壁(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L53,Plates/7A.svg
+R7-04,弃民暗沟,7A,废灰沟与弃民暗沟,False,D4,壁龛(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L54,Plates/7A.svg
+R7-05,废灰沟,7A,废灰沟与弃民暗沟,True,D4,平庭(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L55,Plates/7A.svg
+R7-06,龙爪划台,7A,废灰沟与弃民暗沟,False,D4,断阶(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L56,Plates/7A.svg
+R7-07,废弃支柱,7A,废灰沟与弃民暗沟,False,D4,横缺(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L57,Plates/7A.svg
+R7-08,第一肋拱,7A,废灰沟与弃民暗沟,False,D4,雾道(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L58,Plates/7A.svg
+R7-09,东崖矿坡口,7B,东崖矿坡与通风断骨,True,RIM,斜坡(P11),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L59,Plates/7B.svg
+R7-10,追车石槽,7B,东崖矿坡与通风断骨,False,RIM,斜坡(P11),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L60,Plates/7B.svg
+R7-11,通风断骨,7B,东崖矿坡与通风断骨,False,RIM,横缺(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L61,Plates/7B.svg
+R7-12,废棚折坡,7B,东崖矿坡与通风断骨,False,RIM,雾道(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L62,Plates/7B.svg
+R7-13,吞光前缘,7C,吞光雾与古兽胸腔,False,FOG_FOOT,雾道(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L63,Plates/7C.svg
+R7-14,古兽喉管,7C,吞光雾与古兽胸腔,False,FOG_FOOT,钟室(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L64,Plates/7C.svg
+R7-15,失重矿轨,7C,吞光雾与古兽胸腔,False,FOG_FOOT,断阶(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L65,Plates/7C.svg
+R7-16,采样盲巷,7C,吞光雾与古兽胸腔,False,FOG_FOOT,折梯(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L66,Plates/7C.svg
+R7-17,结晶胸骨,7C,吞光雾与古兽胸腔,True,FOG_FOOT,钟室(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L67,Plates/7C.svg
+R7-18,腐食虫潮,7C,吞光雾与古兽胸腔,False,FOG_FOOT,雾道(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L68,Plates/7C.svg
+R7-19,骨髓空腔,7C,吞光雾与古兽胸腔,False,FOG_FOOT,折槽(P12-C),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L69,Plates/7C.svg
+R7-20,断梁回声谷,7C,吞光雾与古兽胸腔,False,FOG_FOOT,横缺(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L70,Plates/7C.svg
+R7-21,旧矿风口,7C,吞光雾与古兽胸腔,False,FOG_FOOT,斜坡(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L71,Plates/7C.svg
+R7-22,钻探棚,7C,吞光雾与古兽胸腔,False,FOG_FOOT,壁龛(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L72,Plates/7C.svg
+R7-23,脊骨背坡,7C,吞光雾与古兽胸腔,False,FOG_FOOT,斜坡(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L73,Plates/7C.svg
+R7-24,净风岩袋,7C,吞光雾与古兽胸腔,False,FOG_FOOT,平庭(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L74,Plates/7C.svg
+R7-25,虚影断桥,7D,母晶裂谷与逆风跃谷,True,PHANTOM,虚阶(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L75,Plates/7D.svg
+R7-26,母晶裂谷,7D,母晶裂谷与逆风跃谷,False,PHANTOM,铁板(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L76,Plates/7D.svg
+R7-27,逆风跃谷,7D,母晶裂谷与逆风跃谷,False,PHANTOM,飞跃(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L77,Plates/7D.svg
+R7-28,残骨跳台,7D,母晶裂谷与逆风跃谷,False,PHANTOM,飞跃(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L78,Plates/7D.svg
+R7-29,掘进尽头,7D,母晶裂谷与逆风跃谷,False,PHANTOM,崖边(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L79,Plates/7D.svg
+R7-30,旧掘孔,7D,母晶裂谷与逆风跃谷,False,PHANTOM,折槽(P12-C),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L80,Plates/7D.svg
+R7-31,古封岩,7E,古封岩与西崖旧矿梯,True,ROCK,岩封(P12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L81,Plates/7E.svg
+R7-32,旧矿古梯,7E,古封岩与西崖旧矿梯,False,ROCK,长梯(P09/12),,,02_Regions/07_冷窑/07_ColdKiln_Art_Design.md#L82,Plates/7E.svg

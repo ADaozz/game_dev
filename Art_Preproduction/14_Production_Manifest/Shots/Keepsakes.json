@@ -1,0 +1,17 @@
+{
+  "id": "Keepsakes",
+  "state": "SB25",
+  "room": "R2-06",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "A production cast sheet of three individual people for a side-view Victorian game, exactly three separate non-overlapping silhouettes on transparent background. Each shown whole head to foot in their pose, horizontal row with wide spaces as reference 1. Ref 2 supplies the demeanor of the people at the far LEFT edge peeking in darkness. No other figures. \nFirst figure, left: gaunt elderly BLIND LEDGER COPYIST hunchback STANDING with spine bent like a question mark, face turned three quarters right, bleached grey shirt, wrinkled waistcoat with loose patches, permanent ink stains on his three right fingertips. Red-rimmed hurt eyelids closed. Both hands guarding a pale oilcloth roll of ledger sheets clutched to chest, broken quill in waistcoat. Worn charcoal wool trousers, worn out pointed laced boots. Small and human, no extra props. \nSecond and third, two destitute adult outcasts from the mine bottom, sooty flaking skin, hair hiding their faces, torn dull shredded tar-coloured burlap blankets sewn into improvised capes, patched trousers, wrapped feet. Crouching in TWO distinctive LOW positions, each SILHOUETTE ONLY HALF AS TALL as the standing man. One is hugging his knees with a skeletal mottled hand, old flattened mine hat. The other looks to right with head raised, exhausted, hollow eyes, right hand reaching out blindly. Minute cold highlights. These are real survivors. No weapons, no magic, no glowing eyes, no red, no effects. Dark peat and soot, earthy values. \nThree distinct cutouts, space between, transparent background. Full isolated persons, no cast shadow, no other objects, ground or text.",
+  "refs": [
+    "03_Characters/Atelier/BenchHands.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "03_Characters/Atelier/Keepsakes.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "20cd23ccf9477a4cb0c3951ad575769160ad8cbcb5f763c856ccec0a6f467813"
+}

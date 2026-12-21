@@ -18,6 +18,13 @@ def side(mask,face=1,steel=False,plain=False):
  place(6,'coat',coat)
  place(7,'sleeve',p('M-12 -77Q-12 -86 -3 -83Q1 -82 0 -76L-1 -71Q0 -65 -2 -60L-7 -56L-15 -62L-10 -71Z','@fur',K,.35)+p('M-13 -60L-3 -61L-5 -51L0 -46L-1 -43L-4 -45L-5 -41L-10 -49Z','@black',I,.45)+p('M-9 -76L-8 -63 M-3 -72L-6 -62',N,A,.5))
  head=p('M-5 -95Q-3 -101 5 -97L7 -92L8 -90L7 -89L7 -85L3 -85L4 -82L-3 -82Z','#B7A89B',K,.25)+p('M-7 -93Q-5 -100 1 -100Q7 -100 8 -94L5 -96L4 -89L3 -93L0 -86L0 -91L-3 -86L-10 -80L-8 -87L-11 -85Z','@fur',I,.32)+p('M-6 -93Q-4 -98 4 -98 M-5 -87L0 -95',N,W,.34)+ln(4,-91,6,-91,K,.32)+p('M-2 -85L7 -85L9 -82L6 -81L9 -76L1 -81L-1 -82Z',P,K,.3)
+ # Four sections descend from the nape to the original belt (y=-62).
+ # When A1 is present the long plait is mostly concealed by the fur.
+ braid=p('M-6 -90 Q-15 -87 -16 -76 L-18 -66 L-15 -65 L-12 -75 L-7 -87Z','@fur',I,.34)
+ for j in range(4):
+  braid+=g(p('M0 0 Q-3.6 1.1 -1.6 3.8 L1.1 6.1 Q3.9 3.2 1.8 1.5Z','@fur',I,.33)+ln(-1,1.1,1.1,3.7,P,.29),-11-1.7*j,-87+5.1*j,1,-11 if j%2 else 18)
+ braid+=p('M-18 -68 L-15 -68 L-16 -64 L-20 -61 L-19 -64 L-21 -63 Z','#B4BE89',I,.3)+ln(-18,-67.5,-15.3,-67,B,.75)
+ place(-20 if mask&1 else 8,'braid',braid)
  place(13,'head',head)
  if not plain:place(19,'pin',g(pin(1),7.4,-82,.08))
  if mask&1:
@@ -31,7 +38,7 @@ def deliver(emit,base):
  code='R-1'
  b=frame('挂点与立尺',code,'1 H = 100 px    /    常规镜头','单位 H 以靴底为零。图上为技术侧影，脸部、衣料和材质以五张原始参考图为准。','RED CONTRACT    /    FITTING SCALE')
  b+=bigpanel(48,173,981,646)+bigpanel(1050,173,702,646)+sub(79,217,'背挂正投影    /    4.7 倍检查',21,W)+sub(1082,217,'站立线    /    常规镜头 100 px',21,W)
- # 1H=430 in this panel. Use only blade handle section via clipping to avoid changing the silhouette.
+ # 1H=470 in this panel. Use only blade handle section via clipping to avoid changing the silhouette.
  y=769;x=498;k=4.7
  b+=ln(90,y,998,y,P,1.4)
  b+='<defs><clipPath id="grip"><rect x="-3" y="-110" width="458" height="220"/></clipPath></defs>'
@@ -54,7 +61,7 @@ def deliver(emit,base):
  b+=sub(75,882,'背鞘',20,B)+para(75,931,'口高 0.84 H，尾高 0.131 H。水平投影 0.554 H，柄尖高 1.195 H。',26,19,32)
  b+=sub(641,882,'解剖侧与前后序',20,B)+para(641,931,'右向时棘肩在近侧，披风在远侧。左向时分别改挂远、近侧，左右手不交换。',26,19,32)
  b+=sub(1204,882,'骑乘与变焦',20,B)+para(1204,931,'拉远 1.3 倍，站高约 76.9 像素。刀和鞘按同一倍率投影，靴底与接触影不漂移。',26,19,32)
- emit(code,'挂点与立尺',ctx,b,[('说明','立尺使用正投影。48° 是左向近肩遮挡的局部网格修正，不改真实鞘长与口尾锚点。')])
+ emit(code,'挂点与立尺',ctx,b,[('说明','立尺示意为双箍改装与终局去装。及腰长辫在有披风时多被遮住。48° 为近肩局部遮挡修正。')])
  code='R-2'
  b=frame('背负与卸下',code,'16 种组合    /    32 个朝向样本','四位掩码从左至右依次表示 A4 骨鞘、A3 棘肩与双胫、A2 绞筒、A1 披风。1 表示穿戴。','RED CONTRACT    /    SLOT TEST')
  for z in range(16):
@@ -65,5 +72,5 @@ def deliver(emit,base):
   b+=tx(x+378,y+31,f'{z:02}',14,G,fe,'end')
  emit(code,'背负与卸下','16 × 2   /   四件任序',b,[('掩码','工程组合校验包含不可在正常流程中同时出现的搭配。剧情上 A1 先取，A2、A3、A4 可任序，终局可任序舍弃。')])
  slots={'A1':('shoulder','left',-18,26),'A2':('hip','right',22,-12),'A3':('shoulder','right',28,-14),'A4':('back','both',-8,-8),'A3K':('knee','both',16,-6)}
- manifest={'schema':'1.0','scale':'100 px/H','blade':{'full':1.35,'tail':.67,'tip':.33,'mid':.35,'front':.68,'grip':.45,'back':.9,'mouth_y':.84,'angle_deg':52,'projected_tip_y':.84-.9*sin(radians(52)),'grip_y':.84+.45*sin(radians(52))},'slots':{k:dict(slot=m,anatomy=q,z_right=r,z_left=l) if k!='A3K' else dict(slot=m,anatomy=q,z_near=r,z_far=l) for k,(m,q,r,l) in slots.items()},'return_orders':[['A1']+list(o) for o in permutations(['A2','A3','A4'])],'wedge_orders':[list(o) for o in permutations(['A1','A2','A3','A4'])]}
+ manifest={'schema':'1.1','scale':'100 px/H','hair':dict(type='及腰长辫',segments=4,tail='淡青黄',belt_y=.62,under='A1'),'blade':{'full':1.35,'tail':.67,'tip':.33,'mid':.35,'front':.68,'grip':.45,'back':.9,'mouth_y':.84,'angle_deg':52,'projected_tip_y':.84-.9*sin(radians(52)),'grip_y':.84+.45*sin(radians(52))},'slots':{k:dict(slot=m,anatomy=q,z_right=r,z_left=l) if k!='A3K' else dict(slot=m,anatomy=q,z_near=r,z_far=l) for k,(m,q,r,l) in slots.items()},'return_orders':[['A1']+list(o) for o in permutations(['A2','A3','A4'])],'wedge_orders':[list(o) for o in permutations(['A1','A2','A3','A4'])]}
  (base/'rig.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))

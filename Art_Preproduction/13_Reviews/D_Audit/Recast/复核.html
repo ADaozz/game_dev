@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圣钟城 · D 重绘复核</title>
+<style>
+:root{color-scheme:dark;--ink:#e7ddd0;--bone:#cdb999;--faint:#aaaba6;--line:#403e3d;--slate:#172024;--mist:#a9d5c9;--rust:#edb08f}
+*{box-sizing:border-box}
+body{margin:0;background:#141619;color:var(--ink);font:15px/1.6 system-ui,"Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+body.grey img{filter:grayscale(1)}
+body.light{--slate:#d6d0c9}
+button{appearance:none;color:inherit;background:none;cursor:pointer;font:inherit;border:1px solid transparent;padding:6px 11px;line-height:1.6;border-radius:3px}
+button[aria-pressed="true"],button:hover,button:focus-visible{border-color:#887153;background:#342d25;color:#ffe6c2}
+a{color:var(--bone);text-decoration:none;border-bottom:1px solid #7b6c58}
+a:hover{color:#ffefd8}
+h1,h2,h3,p{margin:0}
+header,footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px;padding:14px 0;border-bottom:1px solid var(--line)}
+header b{font:600 17px "Noto Serif CJK SC",serif;letter-spacing:.18em}
+header span{color:var(--faint);letter-spacing:.08em;font-size:13px}
+body>div{max-width:1590px;margin:auto;width:95%}
+main{display:grid;grid-template-columns:194px 1fr;gap:34px;padding:24px 0 32px}
+aside{display:flex;flex-direction:column;gap:5px}
+aside button{text-align:left;display:flex;flex-direction:column;gap:2px}
+aside button small,dt{font:11px/1.45 ui-monospace,monospace;letter-spacing:.035em;color:var(--faint)}
+aside h3{color:var(--bone);font-size:12px;letter-spacing:.12em;font-weight:500;padding:3px 11px}
+section{min-width:0}
+.title{display:flex;flex-wrap:wrap;align-items:center;gap:5px 20px}
+h1{font:600 clamp(26px,3vw,37px)/1.4 "Noto Serif CJK SC",serif;letter-spacing:.06em}
+#stage{font:13px/1.6 ui-monospace,monospace;letter-spacing:.03em;color:var(--bone)}
+#status{font-size:14px;color:var(--rust)}
+#status.ok{color:var(--mist)}
+#sub{color:var(--faint);margin-top:4px;font-size:14px}
+#note{max-width:70em;margin:12px 0 17px;color:#d1cbc1}
+#subnav{display:flex;gap:5px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding:11px 0}
+#subnav button{padding:4px 8px;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+article{min-width:0;border:1px solid var(--line)}
+article h2,article dl{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:10px 15px;margin:0;font-size:13px;font-weight:400;color:#c4c0b5}
+article h2 em{font:12px ui-monospace,monospace;color:var(--faint)}
+article dl{align-items:start;padding:10px 15px 11px}
+dl>div{min-width:80px}
+dd{margin:3px 0 0;font:13px/1.25 ui-monospace,monospace;color:#dee0d9}
+.window{height:clamp(250px,25vw,420px);display:grid;place-items:center;overflow:hidden;background:var(--slate);cursor:zoom-in;position:relative}
+.crop{position:absolute;overflow:hidden}
+.crop img{display:block;position:absolute;max-width:none;pointer-events:none}
+.window.entered{cursor:zoom-out}
+.readout{position:absolute;bottom:4px;left:6px;background:#101114cc;color:white;pointer-events:none;padding:3px 7px;font:12px ui-monospace,monospace;display:none}
+.window:hover .readout:not(:empty){display:block}
+section>div.info{display:grid;grid-template-columns:116px 1fr;gap:10px;border-left:2px solid var(--bone);padding:0 0 0 17px;margin-top:21px}
+h3#pt{font-size:15px;color:var(--bone)}
+#remark{max-width:60em}
+.tiny{color:var(--faint);font-size:12px;margin-top:18px}
+footer{border-top:1px solid var(--line);border-bottom:0;color:var(--faint);padding:15px 0 25px;font-size:13px}
+#links{display:flex;gap:14px;flex-wrap:wrap}
+@media(max-width:960px){
+ main{grid-template-columns:1fr;gap:17px;padding-top:12px}
+ aside{flex-direction:row;overflow-x:auto;scrollbar-width:thin}
+ aside h3{display:none}aside button{display:inline-flex;white-space:nowrap;font-size:13px;padding:4px 7px}
+ #note{font-size:14px}#sub{font-size:13px}
+}
+@media(max-width:680px){
+ header b{font-size:15px}header span{display:none}header{padding:10px 0}
+ .grid{grid-template-columns:1fr}
+ .window{height:clamp(205px,54vw,300px)}
+ header button{font-size:13px;padding:4px 8px}section>div.info{grid-template-columns:1fr}
+}
+</style>
+<div>
+<header>
+<div><b>圣钟城　／　D 重绘复核</b>　<span>局部、灰度与时间点</span></div>
+<div><button id="grey" aria-pressed="false">灰度 G</button> <button id="light" aria-pressed="false">浅底 B</button> <button id="all" aria-pressed="false">整图 F</button></div>
+</header>
+<main>
+<aside><h3>图层与镜头</h3></aside>
+<section>
+<div class="title"><span id="stage"></span><h1></h1><span id="status"></span></div>
+<p id="sub"></p>
+<p id="note"></p>
+<nav id="subnav"></nav>
+<div class="grid"></div>
+<div class="info"><h3 id="pt"></h3><p id="remark"></p></div>
+<p class="tiny">点图放大两倍，移动指针检查坐标，箭头切换局部。左右图各自等比取景。亮度按 8 位显示值统计，忽略 Alpha 低于 128 的像素，明暗底切换不参与取样。</p>
+</section>
+</main>
+<footer><span id="stats"></span>
+<div id="links"><a href="复核意见.md">审查记录</a><a href="取样.csv">窗口取样</a><a href="参考.sha256">原图指纹</a><a href="../审片台.html">早期试稿</a></div></footer>
+</div>
+<script src="plates.js"></script><script src="measurements.js"></script>
+<script>
+const el=s=>document.querySelector(s), cards=[], toggles=['grey','light','all']
+const truth=e=>e.getAttribute('aria-pressed')==='true'
+const setPressed=(e,b)=>e.setAttribute('aria-pressed',String(b))
+let n=0,k=0
+for(let i=0;i<2;i++){
+ const card=document.createElement('article')
+ card.innerHTML='<h2><span></span><em></em><a target="_blank" rel="noopener">原图 ↗</a></h2><div class="window" role="button" tabindex="0" aria-label="局部放大"><div class="crop"><img alt=""></div><span class="readout"></span></div><dl></dl>'
+ el('.grid').append(card)
+ let viewport=card.querySelector('.window'),crop=card.querySelector('.crop'),img=crop.querySelector('img')
+ const data={card,viewport,crop,img,zoom:1,X:.5,Y:.5};cards.push(data)
+ viewport.addEventListener('click',()=>{data.zoom=data.zoom===2?1:2;data.X=data.Y=.5;fit(data)})
+ viewport.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();viewport.click()}}
+ viewport.onpointermove=ev=>{
+   let b=viewport.getBoundingClientRect(),u=(ev.clientX-b.left)/b.width,v=(ev.clientY-b.top)/b.height
+   data.X=u;data.Y=v
+   if(data.zoom===2)fit(data)
+   let i=img.getBoundingClientRect(),r=crop.getBoundingClientRect()
+   const inside=ev.clientX>=r.left&&ev.clientX<=r.right&&ev.clientY>=r.top&&ev.clientY<=r.bottom
+   card.querySelector('.readout').textContent=inside?'x '+Math.floor((ev.clientX-i.left)/data.ratio)+'   y '+Math.floor((ev.clientY-i.top)/data.ratio):''
+ }
+}
+function fit(b){
+ if(!b.rect)return
+ const {w,h}=metrics[b.id],view=b.viewport,frame=b.crop,image=b.img,[x,y,u,v]=b.rect
+ const sc=b.ratio=Math.min(view.clientWidth/u,view.clientHeight/v)*b.zoom,
+ fv=Math.min(v*sc,view.clientHeight),fu=Math.min(u*sc,view.clientWidth)
+ view.classList.toggle('entered',b.zoom===2)
+ Object.assign(frame.style,{width:fu+'px',height:fv+'px',left:(view.clientWidth-fu)*.5+'px',top:(view.clientHeight-fv)*.5+'px'})
+ Object.assign(image.style,{width:w*sc+'px',height:h*sc+'px',left:(-x*sc-(u*sc-fu)*b.X)+'px',top:(-y*sc-(v*sc-fv)*b.Y)+'px'})
+}
+function show(b,id,rect,tag,side){
+ const {w,h,marks}=metrics[id],card=b.card
+ b.id=id;b.zoom=1;b.X=b.Y=.5
+ const whole=truth(el('#all'))
+ b.rect=whole?[0,0,w,h]:rect
+ const [x,y,u,v]=b.rect,[count,p5,p50,p95,gap]=marks[whole?'全图':tag]
+ card.querySelector('h2 span').textContent=side+'　'+targets[id][1]
+ card.querySelector('h2 em').textContent=id
+ card.querySelector('h2 a').href=targets[id][0]
+ b.img.src=targets[id][0];b.img.alt=targets[id][1]
+ card.querySelector('dl').innerHTML=[['原片左上',x+' , '+y],['取样范围',u+' × '+v],['亮度 5 / 50 / 95',p5+' / '+p50+' / '+p95],['通道差中位',gap]].map(pair=>'<div><dt>'+pair[0]+'</dt><dd>'+pair[1]+'</dd></div>').join('')
+ fit(b)
+}
+checks.forEach((a,index)=>{
+ let btn=document.createElement('button')
+ btn.innerHTML='<small>'+a.id+'</small>'+a.title;btn.onclick=()=>select(index,0)
+ el('aside').appendChild(btn)
+})
+function select(i,p){
+ n=i;k=p
+ let a=checks[i],s=a.list[p],tag=a.id+'·'+s[0]
+ el('#stage').textContent=a.stage;el('h1').textContent=a.title
+ el('#sub').textContent=a.sub;el('#note').textContent=a.note
+ el('#status').textContent=a.status;el('#status').classList.toggle('ok',a.status.startsWith('可装配'))
+ el('#remark').textContent=s[4];el('#pt').textContent=s[0]
+ document.querySelectorAll('aside button').forEach((b,q)=>setPressed(b,i===q))
+ el('#subnav').replaceChildren()
+ a.list.forEach((s,l)=>{
+  let b=document.createElement('button');b.textContent=s[0]
+  setPressed(b,p===l);b.onclick=()=>select(i,l)
+  el('#subnav').append(b)
+ })
+ show(cards[0],s[1],s[2],tag+'·参照','对照')
+ show(cards[1],a.id,s[3],tag,'复核')
+ const dest='#'+a.id+'.'+(p+1)
+ if(location.hash!==dest)history.replaceState(null,'',dest)
+}
+for(let id of toggles){
+ let button=el('#'+id)
+ button.onclick=()=>{
+  setPressed(button,!truth(button));document.body.classList.toggle(id,truth(button))
+  if(id==='all')select(n,k)
+ }
+}
+window.onkeydown=ev=>{
+ if(ev.metaKey||ev.ctrlKey||ev.altKey)return
+ let choice={g:'grey',b:'light',f:'all'}[ev.key.toLowerCase()]
+ if(choice){el('#'+choice).click();return}
+ if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){
+  ev.preventDefault()
+  const u=checks[n].list.length
+  select(n,(k+(ev.key==='ArrowLeft'?-1:1)+u)%u)
+ }
+}
+window.onresize=()=>cards.forEach(fit)
+window.onhashchange=()=>{
+ let [rid,num]=location.hash.slice(1).split('.'),i=Math.max(0,checks.findIndex(a=>a.id===rid))
+ let j=Math.max(0,Math.min((Number(num)||1)-1,checks[i].list.length-1))
+ select(i,Math.round(j))
+}
+el('#stats').textContent=checks.length+' 张复核稿 · '+checks.reduce((a,t)=>a+t.list.length,0)+' 组对照 · '+Object.values(metrics).reduce((a,t)=>a+Object.keys(t.marks).length,0)+' 个取样窗'
+window.onhashchange()
+</script>
+</html>

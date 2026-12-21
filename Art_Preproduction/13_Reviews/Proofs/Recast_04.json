@@ -1,0 +1,50 @@
+[
+  {
+    "file": "03_Characters/Atelier/ColdIron.png",
+    "w": 1774,
+    "v": 887,
+    "box": {
+      "left": 914,
+      "top": 63,
+      "width": 514,
+      "height": 289
+    },
+    "q": [
+      24,
+      24,
+      102
+    ]
+  },
+  {
+    "file": "03_Characters/Atelier/BenchHands.png",
+    "w": 2172,
+    "v": 724,
+    "box": {
+      "left": 115,
+      "top": 215,
+      "width": 452,
+      "height": 254
+    },
+    "q": [
+      24,
+      24,
+      120
+    ]
+  },
+  {
+    "file": "03_Characters/Atelier/CutWing.png",
+    "w": 1774,
+    "v": 887,
+    "box": {
+      "left": 1015,
+      "top": 274,
+      "width": 648,
+      "height": 364
+    },
+    "q": [
+      24,
+      24,
+      159
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "03_Characters/Atelier/SecondWind.png",
+    "w": 1536,
+    "v": 1024,
+    "box": {
+      "left": 840,
+      "top": 367,
+      "width": 584,
+      "height": 328
+    },
+    "q": [
+      24,
+      24,
+      155
+    ]
+  },
+  {
+    "file": "03_Characters/Atelier/Keepsakes.png",
+    "w": 2172,
+    "v": 724,
+    "box": {
+      "left": 184,
+      "top": 29,
+      "width": 413,
+      "height": 232
+    },
+    "q": [
+      24,
+      24,
+      108
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Locked_Master/Plates/BackPews.png",
+    "w": 2172,
+    "v": 724,
+    "box": {
+      "left": 752,
+      "top": 203,
+      "width": 695,
+      "height": 390
+    },
+    "q": [
+      24,
+      24,
+      87
+    ]
+  }
+]

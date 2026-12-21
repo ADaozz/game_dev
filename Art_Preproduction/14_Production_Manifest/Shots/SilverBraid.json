@@ -1,0 +1,17 @@
+{
+  "id": "SilverBraid",
+  "state": "D1",
+  "room": "R2-01",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Edit the first image of three unarmed base poses very carefully, with the updated design from the art director. Three isolated full bodies side by side, completely transparent surroundings, no floor. Same adult woman, exact proportions, outfits, orientation of all three, preserve her face and gestures. Only small but critical corrections.\nEach pose MUST show a distinct LONG BRAID draping all the way from nape to waist belt level. Slight gentle curve and weight, space between braid and her back so it reads as a braid. The full plait is silvery dusty white with a subtle straw-green tint only in the last lock. Keep the original cropped fringe around her eyes. \nOn the dark tight leggings add TWO buckled narrow brown thigh straps horizontally around each upper thigh, with a small flat dark leather pouch secured to outer thigh, distinct from the brown bag immediately below the pale belt. Tiny vertical strip of dirty ivory between the black scale tassets at front. Dark boots, subtle ankle strap with old brass buckle. Keep generous ivory puff sleeves and small white frills at bracer cuffs, layered ruffle jabot, gloves, fitted near-black fishscale waist and alternating light dark. Same nearly closed fists for separate weapon layer. Look up, stride, and crouched lunge facing RIGHT as shown, separated by generous space. All three in profile, standing on same baseline, 5% padding. Reference 2 only defines FACE AND UNDERCLOTHES. Remove all outer equipment. NO metal shoulders, armored knees, fur, cloak, blade, scabbard, or collar pin in this layer. No letters, line, shadow or objects. Wide 3:1, alpha transparent.",
+  "refs": [
+    "03_Characters/Atelier/Huntress.png",
+    "MHW.png"
+  ],
+  "png": "03_Characters/Atelier/SilverBraid.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "4ae1b15f10a9828544593f02b7b34788460b01c282bd6c7f93ab4b9ad18fe32b"
+}

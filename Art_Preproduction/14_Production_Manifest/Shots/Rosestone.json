@@ -1,0 +1,19 @@
+{
+  "id": "Rosestone",
+  "state": "D1",
+  "room": "R2-01",
+  "kind": "environment",
+  "template": "D",
+  "brief": "Edit the first scene interior into an EMPTY SCENIC SET layer ready to place the hunter, actors, chains, and interactive machines separately. Retain the entire hand painted material and composition with these precise changes only. Image 2 gives the buttress designs and backdrop proportions. Images 3 and 4 for paint finish. Monumental, readable, not photoreal. Full width 16:9 side elevation.\nMove the opening inward: the hole above the wall in broken rose stone is centered EXACTLY at the horizontal center line and must be ONLY 25% of frame width, with uneven backlit chipped teeth. Inside that hole just blank pale cloudy sky: OMIT the far building. Remove ALL CHAINS AND BRACKETS completely. Remove all figures, tools and ALL objects from the floor, including small bowls, the round altar, door hatch, clockmaker, playable character, desk, lamp, gate, vent, lever. Keep the guttering worn floor of broken wet rose limestone as an unbroken clear horizontal ledge at 82% height. Jagged stone dark cross section under the limestone edge and far left receding steps. \nTwo massive piers like folded, tapered skirts transmit weight all the way down and two opposing banks of SIX dull brass organ pipes set in old wooden choir lofts in the side alcoves. Clear shallow pitch-dark empty workshop recess underneath left pipe bank with its arch, large dark side chamber recess under right pipe bank with one very small red ember-coloured light deep within. Middle of the back wall is clean, almost empty expanse of dusky pink-grey limestone, ONLY THREE vertical incised grooves ending in one very shallow cut-off inverted trapezoid. Broad slightly slanting patch of pale reflected broken light on floor reaches to the LEFT, no shafts of light. A scattering of masonry chips near the base of piers and tiny mist-green damp traces. No figures, machine, loose objects, chain, lettering or UI. The space is a single low circular apse. No matching rows of pillars. Preserve full-bleed.",
+  "refs": [
+    "00_Art_Bible/Locked_Master/Paintings/D1_Wake.png",
+    "00_Art_Bible/Locked_Master/Plates/Chancel.png",
+    "00_Art_Bible/Trials/D3.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/Rosestone.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "f713b2726478a6d16a4d19555900838b758044d077cb75a5640d1c9ac0c24835"
+}

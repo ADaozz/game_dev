@@ -1,6 +1,13 @@
 {
-  "schema": "1.0",
+  "schema": "1.1",
   "scale": "100 px/H",
+  "hair": {
+    "type": "及腰长辫",
+    "segments": 4,
+    "tail": "淡青黄",
+    "belt_y": 0.62,
+    "under": "A1"
+  },
   "blade": {
     "full": 1.35,
     "tail": 0.67,

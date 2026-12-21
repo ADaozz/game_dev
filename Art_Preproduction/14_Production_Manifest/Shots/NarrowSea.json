@@ -1,0 +1,19 @@
+{
+  "id": "NarrowSea",
+  "state": "D2",
+  "room": "R3-03",
+  "kind": "environment",
+  "template": "D",
+  "brief": "Edit image 1 into a much more memorable epic vista of the RAINY BELL PIT, a distant painted backdrop in the wet grey light of image 3, full-bleed 16:9 horizontal. Preserve the mineral silvery atmospheric gouache. It is a vertically inhabited Victorian mining metropolis at the brink of ruin. One small definite rose dome with a jagged bite broken out and two open belfries with tiny bells on a single massive grounded stone arch spanning the tributary canyon in the RIGHT third at 65% height. Keep the two ends structurally anchored to the rock. Retain where it stands, red brown scar under stone. Far above this dome and nearly vertically aligned with it, two monumental blade-like stone peaks thrust up into the cloud, WEST one significantly taller, EAST one shorter, BOTH supporting a single intact iron truss between them, on three real chains one tiny hanging blackened industrial vessel like a closed bell, four curved pipes run to the western pier. The severed upper rail ruins are outside the east pier. Image 2 shows the end points to join and shape of this apex. Hundreds of FEET between dome and vessel, separate in height with cliff in between.\nMost important change: life and scale. Far rock strata sharply defined below the high mist. In the left third a great stepped city of DRAWER-LIKE STACKED ROOMS and patched Victorian workshops seen across the gulf, precariously built into each receding terrace, staggered pitched charcoal metal roofs, narrow walkways glued to vertical stone, thin pipes follow rock faults, thin lifting scaffold silhouettes, a few mean flickering ember windows. Much smaller and paler echoes of houses on the far RIGHT edge. One extremely thin ore cable with 3 very small buckets leads the eye from middle-low left to a socket UNDER the church over the lower right precipice. Deep chasm dissolves beneath. The luminous cold grey rift between the cities must remain a very broad quiet expanse, the image breathes. Painterly overcast rain, no godrays, no fantasy flourishes, NO steam. NO FOREGROUND entire player layer including house and ledges in image 2 is to be omitted; nothing close to camera, no people, no floating stages or text.",
+  "refs": [
+    "00_Art_Bible/Locked_Master/Plates/WestRain.png",
+    "00_Art_Bible/Locked_Master/Paintings/D2_Laundry.png",
+    "00_Art_Bible/Trials/D3.png",
+    "00_Art_Bible/Trials/D5.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/NarrowSea.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "2ad4703ce5b8355f574e807274ca0662714292f349ee1390f1a3d675e3dd5c47"
+}

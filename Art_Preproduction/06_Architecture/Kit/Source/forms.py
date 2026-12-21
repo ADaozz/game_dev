@@ -107,11 +107,11 @@ def truss(x,y,w,h,n=5,deck=True,open=False):
  return s
 def post(x,y,w,h,f='@rail',bands=3):
  b=box(x-w/2,y,w,h,f,SK,1.7)+shade_box(x-w/2,y,w,h,.28,2)
- b+=rep(lambda j:mold(x-w*.61,y+(h-w*.23)*j/(bands-1),w*1.22,w*.23,'@plate',3),bands)
+ b+=rep(lambda j:mold(x-w*.61,y+(h-w*.23)*j/max(1,bands-1),w*1.22,w*.23,'@plate',3),bands)
  return b
 def piers(x,y,w,h,stone=1,bands=2):
  b=stones(x-w/2,y,w,h,stone,True,6)+box(x+w*.25,y,w*.25,h,'@masonry',N)+shade_box(x+w*.25,y,w*.25,h,.45)
- b+=rep(lambda j:mold(x-w*.61,y+(h-14)*j/(bands-1),w*1.22,14,'@block',0),bands)
+ b+=rep(lambda j:mold(x-w*.61,y+(h-14)*j/max(1,bands-1),w*1.22,14,'@block',0),bands)
  b+=box(x-w*.44,y+10,w*.09,h-20,'@rail',K,.55)
  return b
 def hollow(x,y,w,h,sw=12,glass=SK,split=False):
@@ -173,7 +173,8 @@ def conduit(pts,w=12,kind='@rail',seams=2):
    f=(j+1)/(seams+1);b+=g(mold(-w*.71,-w*.21,w*1.42,w*.42,'@tin' if kind=='@rail' else '@plate',2),x+(X-x)*f,y+(Y-y)*f,1,a-90)
  return b
 def figure(x,y,h,face=1):
- return g(el(0,0,17,1.5,SK,N)+p('M-2 -84Q-12 -90 -4 -98L4 -100L8 -90L6 -86L10 -80L8 -66L12 -49L7 -46L9 -24L10 -3L15 0H5L0 -29L-4 -12L-6 0H-15L-11 -5L-8 -36L-11 -55L-8 -72L-12 -79Z',lip,dark,1)+p('M-8 -79Q-12 -31 -24 -18L-2 -31L2 -60Z',skin,K,1.2),x,y,f'{h*.01*face} {h*.01}')
+ # A staff is an engineering scale, never a character or a story asset.
+ return g(box(-5,-100,10,100,SK,SK,3)+rep(lambda j:box(-4,-100+j*10,8,10,W if j%2==0 else R,N),10)+rep(lambda j:ln(-12,-50*j,12,-50*j,W,2.4),3),x,y,h/100)
 def levels(y=420):
  return rep(lambda j:ln(15,y-j*30,29 if j%5 else 41,y-j*30,G,1.1),14)
 def floor(x,y,w,t=22):

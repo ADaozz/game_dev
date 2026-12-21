@@ -1,0 +1,18 @@
+{
+  "id": "BackPews",
+  "state": "SB13",
+  "room": "R2-01",
+  "kind": "scenery-layer",
+  "template": "D",
+  "brief": "Isolated transparent wide hand-painted scenic element. A single shallow arc of DISUSED CHOIR STALLS for the back edge of a ruined circular church as seen from the front in the FIRST image. Render just the stalls: a very low wide band of ancestral worn dark walnut wooden seating: two unequal sections with a ragged gap in the middle, curved just slightly AROUND the camera. Booths show their front and reveal a sliver of seat. All the seats are UNoccupied. On left 5 wide, tall backed choir stalls and 3 on right, on the broken inner ends planks and turned wood are missing and an old workman's patch of tin has been hammered on. Heavy triangular tapering armrests. Each has three narrow incisions ending in a small dark bronze trapezoid as seen on the masonry in first image. Canted dark iron candlesticks attached sporadically to seat dividers with soft bone wax drippings, all are unlit, no flames. One wax taper burned down nearly to bronze. Lateral cold sky above barely skims top edges. Plum dark, matte, chipped accents on profile. Lower section in deep shadow, unintrusive. Completely transparent outside silhouette and THROUGH THE GAP. Strict level side-scrolling elevation, no centre vanishing point. Wide 3:1 entire piece framed with padding. JUST wooden pews, no people, no floor, no narrative items, NO wall, door, altar, chains, other elements, text or sky. True alpha.",
+  "refs": [
+    "00_Art_Bible/Locked_Master/Paintings/D1_Wake.png",
+    "00_Art_Bible/Locked_Master/Plates/Rosestone.png",
+    "00_Art_Bible/Trials/D3.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Plates/BackPews.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "c999ec2104858c4116c68ffcfcb0da985284528841181d6503397c2a544eccc3"
+}

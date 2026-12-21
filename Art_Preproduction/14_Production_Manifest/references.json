@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "id": "D1",
+      "role": "layout",
+      "userImage": 2,
+      "use": "上传图二，破顶、钟匠和东门的相对构图。重绘，原几何作废。",
+      "file": "00_Art_Bible/Trials/D1.png",
+      "sha256": "949249fe7506579b6002a113998601ee801f4ad833a112294d5686e66856d11b"
+    },
+    {
+      "id": "D2",
+      "role": "layout",
+      "userImage": 3,
+      "use": "上传图三，屋檐近景与城之远眺。重绘，原几何作废。",
+      "file": "00_Art_Bible/Trials/D2.png",
+      "sha256": "c56bdad0dcc0160b579c499f7661db3817521db2eca41ec8fd96835f99db6e69"
+    },
+    {
+      "id": "D3",
+      "role": "paint",
+      "userImage": null,
+      "use": "雨中叠色、断崖斜势、钢桥干笔边。",
+      "file": "00_Art_Bible/Trials/D3.png",
+      "sha256": "96b918b8a3a45417249ebab165164b72f328316a9202bb54e4955afb026a75ba"
+    },
+    {
+      "id": "D4",
+      "role": "paint+mount",
+      "userImage": 1,
+      "use": "上传图一，鹭鹰龙的伏姿、钩喙、长尾、褐羽、红鞍和青白磷焰为造型及光色依据。动作取其神态，伤情取 M0，绝对尺寸按原比例图。",
+      "file": "00_Art_Bible/Trials/D4.png",
+      "sha256": "0155d84998a8838348be4fa08252effcd161b0c68a9783eaa89e08caf66246f9"
+    },
+    {
+      "id": "D5",
+      "role": "paint",
+      "userImage": null,
+      "use": "云隙、湿铁与双人之间的留空。",
+      "file": "00_Art_Bible/Trials/D5.png",
+      "sha256": "e15c510671e2c1d9718682090b8e0f7185f1d7b2f0b6bcf7b25934c190ca5f10"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>圣钟城 · 角色检索与镜头连续性</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:16px}body{background:#17191a;color:#e5ded1;margin:0;font:15px/1.72 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;--ink:#eee6d6;--dim:#b9b1a3;--em:#d6b686;--pat:#aacbc8;--line:#494741;--paper:#222425;--serif:"Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;--mono:"Consolas","Liberation Mono",monospace}a{color:var(--em);text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:#826a4c}a:hover{color:#fff4df;text-decoration-color:currentColor}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--pat);outline-offset:4px}a,button,summary,select,input{touch-action:manipulation}button,input,select{font:inherit;background:#262929;color:var(--ink);padding:8px 12px;border:1px solid #5c584e;border-radius:1px;max-width:100%}select,input{min-height:42px}summary,button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#423b30;border-color:var(--em);color:#fff}button.cite{background:transparent;padding:2px 7px;font:13px/1.6 var(--mono);border:1px solid #605646;color:var(--em)}button.cite:hover{color:white;border-color:var(--em)}.wrap{width:min(1330px,92%);margin:auto}header{background:#121414;border-bottom:1px solid var(--line)}.top,.row,.nav,.tabs,.chips,.foot,.spread{display:flex;align-items:center;gap:13px;flex-wrap:wrap}.top{padding:19px 0;justify-content:space-between}.row{gap:16px}.spread{justify-content:space-between}.nav{gap:2px}.nav a,.tabs a,.jump,.jump:visited{display:inline-flex;text-decoration:none;align-items:center;gap:7px;justify-content:center;color:var(--dim);padding:6px 11px;border:1px solid transparent;line-height:1.65}.nav a.on,.tabs a.on,.jump:hover,.nav a:hover,.tabs a:hover{color:var(--ink);border-color:#71624b;background:#2b2823}.tabs,.chips{gap:7px}.jump,.tabs a{border-color:#4c4940;font-size:14px}.jump b,.tabs b{color:var(--em);font:13px/1.45 var(--mono);letter-spacing:.035em}.mark{display:flex;align-items:center;gap:14px;color:var(--ink);font:600 19px/1.5 var(--serif);letter-spacing:.1em;text-decoration:none}.mark small,.eyebrow,.num{display:block;color:var(--em);font:12px/1.5 var(--mono);letter-spacing:.14em}.sheet{margin:21px auto 65px}.tabs{padding-bottom:17px;border-bottom:1px solid var(--line)}h1,h2,h3,h4,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:.045em;line-height:1.3}h1{font-size:clamp(26px,3.1vw,46px);margin:11px 0 19px}h2{font-size:24px}h3{font-size:20px;margin:6px 0 11px}h4{font-size:15px}.dim,small,figcaption,.sub,.mono{color:var(--dim)}.sub,figcaption,small{font-size:13px;line-height:1.72}.mono{font:13px/1.5 var(--mono);overflow-wrap:anywhere}.lead{font-size:17px;line-height:1.92;letter-spacing:.02em;max-width:42em}.quiet{color:var(--pat)}.warn{border-left:2px solid #b9866e;color:#dbb8a5;padding:0 0 0 14px;margin-top:17px}.eyebrow{letter-spacing:.09em}.heading{margin:32px 0 15px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}.intro{margin:37px 0 24px}.stage{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:4%;margin-top:25px}.stage .chips,.intro .chips,.push{margin-top:15px}figure{margin:0;min-width:0}figcaption{margin-top:8px}img,svg{max-width:100%;display:block}figure>a{display:block;text-decoration:none}.art{display:flex;align-items:center;justify-content:center;min-height:140px;padding:12px;background:radial-gradient(ellipse at 54% 53%,#40403b 0%,#303132 55%,#232526 100%);border:1px solid #45443d;overflow:hidden}.art img,.art svg{width:100%;max-height:280px;object-fit:contain}.art.proof img,.art.proof svg{max-height:202px}.art.proof{padding:8px;min-height:94px}.art.sheetimg{padding:0}.art.sheetimg img{max-height:390px}.art.plate{padding:0}.art.plate img{max-height:410px}.art.actor{height:204px;min-height:0;margin-bottom:15px}.art.actor img,.art.actor svg{max-height:184px}.art.focus{padding:0}.art.focus img{max-height:320px}.stage .art.focus{background:#1d1e1d}.duo,.trio,.four,.rack,.wide,.ledger{display:grid;gap:14px}.duo,.wide{grid-template-columns:1fr 1fr}.trio{grid-template-columns:repeat(3,minmax(0,1fr))}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.rack{grid-template-columns:repeat(auto-fill,minmax(min(100%,324px),1fr))}.duo>*,.wide>*,.stage>*,.trio>*,.four>*,.rack>*{min-width:0}.panel{border:1px solid var(--line);background:var(--paper);padding:17px 19px;overflow-wrap:anywhere}.panel p+p,.panel p+.chips,.panel details,.panel .sub+.chips{margin-top:10px}.panel p{line-height:1.82}.panel h3 a{color:inherit;text-decoration:none}.panel h3 a:hover{color:var(--em)}.bar{display:flex;align-items:center;gap:7px;margin:11px 0 13px}.bar i{display:block;min-width:30px;height:10px;box-shadow:inset 0 0 0 1px #ffffff1e}.sides{display:grid;grid-template-columns:1fr 1fr;gap:24px}.divider{border-top:1px solid var(--line);padding-top:11px;margin-top:10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);background:#1e2121;border:1px solid var(--line);margin-top:19px}.stats div{padding:15px 19px;border-left:1px solid var(--line)}.stats div:first-child{border-left:none}.stats b{display:block;font-size:17px;font-weight:500;color:var(--ink);line-height:1.55}.stats em{font-style:normal;color:var(--dim);font-size:13px}.frame{padding:3px 0 9px;display:flex;flex-wrap:wrap;gap:9px}.frame a{flex:1 0 min(100%,170px);display:block;text-decoration:none;padding:14px;background:var(--paper);border-top:1px solid #776750}.frame a span{display:block;line-height:1.6;color:var(--dim)}.frame a:hover{background:#303332}.frame a.now{background:#353028;border-color:var(--em)}.frame a.now span{color:var(--ink)}.tag{padding:2px 8px;color:var(--pat);border:1px solid #415651;font:13px/1.7 var(--mono)}.tag.off{color:#b1a89b;border-color:#534c41}.name{color:var(--em);letter-spacing:.025em}.ledger{gap:0;margin:0}.ledger>div{display:grid;grid-template-columns:minmax(75px,25%) 1fr;gap:12px;border-bottom:1px solid #3e413e;padding:10px 0}.ledger dt,.ledger dd{margin:0;overflow-wrap:anywhere}.ledger dt{color:var(--dim)}.ledger.short>div{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);font:13px/1.54 var(--mono)}.ledger.short dd{text-align:right}.yes{color:var(--pat)}.no{color:#aaa092}.filter,.order{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:19px 0}.filter input{flex:1;min-width:min(215px,100%)}details{border-top:1px solid var(--line);padding:13px 0}summary{color:var(--em)}summary:hover{color:white}summary+*{margin-top:12px}.pills{display:flex;flex-wrap:wrap;gap:8px}.pills li{font-size:14px;list-style:none;background:#222727;padding:8px 12px;border:1px solid #414945}.pills{padding:0;margin:11px 0}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.57}th,td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#242727;color:var(--dim);font-weight:500}td:first-child{font:14px/1.65 var(--mono);white-space:nowrap}table a{text-decoration:none}tbody tr:hover{background:#262828}.foot{font-size:13px;border-top:1px solid var(--line);padding:25px 0 48px;gap:24px}.foot a{color:var(--dim)}dialog{background:#232526;border:1px solid #81715a;color:var(--ink);padding:24px;width:min(790px,94%);max-height:85vh}dialog::backdrop{background:#090c0da8}dialog ol{margin:20px auto;max-height:55vh;overflow:auto;padding:0 8px 0 55px;word-break:break-word}dialog li{padding:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}dialog li::marker{color:var(--em);font-size:13px;font-family:var(--mono)}.mono,.num,.eyebrow{font-variant-numeric:tabular-nums}.smalltitle{letter-spacing:.07em;color:#d9c1a5;font:17px/1.6 var(--serif)}.zero{padding:40px 0;color:var(--dim)}[hidden]{display:none!important}
+@media(max-width:950px){.stage,.wide{grid-template-columns:1fr;gap:20px}.four,.trio,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border-bottom:1px solid var(--line)}.top{gap:13px}.nav{gap:1px}.mark{font-size:17px}.stage .art.focus img{max-height:420px}.top .nav a{padding:6px 10px}.tabs a{font-size:13px;padding:5px 8px}}
+@media(max-width:650px){.wrap{width:91%}.stage{margin-top:18px}.duo,.trio,.four,.sides{grid-template-columns:1fr;gap:12px}.sheet{margin-top:15px}.tabs{display:grid;grid-template-columns:repeat(3,1fr)}.tabs a{padding:5px 2px}.stats div{padding:12px}.stats b{font-size:15px}.lead{font-size:15px}.top{padding:14px 0}.top .nav a{padding:5px 6px;font-size:14px}.panel{padding:15px}.bar{margin-bottom:10px}.heading{gap:9px;margin-top:24px}.frame a{flex-basis:134px;padding:10px}.heading h2{font-size:22px}.foot{gap:12px}.sub{font-size:13px}.scroll table{min-width:670px}.jump{padding:6px 8px}.filter input,.filter select{width:100%}.art.proof{min-height:100px}.sides{gap:24px}.ledger>div{grid-template-columns:minmax(65px,26%) 1fr}}
+@media print{header,.foot,.nav,.tabs,.filter,dialog,.order,.printoff{display:none}body,.panel,.stats,.frame a,.art{background:white!important;color:#222!important}body{font-size:11px;--ink:#111;--dim:#555;--em:#6d4e29;--line:#ccc;--pat:#2d5e5e}.wrap{width:100%}.panel,figure,tr{break-inside:avoid}.sheet{margin:0}.warn{color:#7d3d29}.scroll{overflow:visible}.stage{grid-template-columns:1fr 1fr}.duo,.rack,.four,.trio{grid-template-columns:1fr 1fr}.heading{break-after:avoid}.pills li{background:white}.art img{max-height:150px}.mono{font-size:10px}.lead{font-size:13px}}
+</style>
+<header><div class="wrap top">
+<a href="#D4" class="mark"><svg aria-hidden="true" width="32" height="49" viewBox="0 0 32 49"><path d="M3 3v30m8-30v30m10-30v30m8-30v30M1 33h30l-6 12H7z" fill="none" stroke="#c4a373" stroke-width="1.4"/><path d="M2 36h28" stroke="#c4a373"/></svg><span>圣钟城 · 角色册<small>THE BELL-PIT &nbsp; / &nbsp; 03</small></span></a>
+<nav id="nav" class="nav" aria-label="章节"></nav></div></header>
+<main id="page" class="wrap sheet"><noscript>请启用浏览器脚本。也可以在制片目录中直接读取 timeline.csv 和 cast.csv。</noscript></main>
+<footer class="wrap foot"><span class="dim">圣钟城 · 美术预制作</span><a href="../../14_Production_Manifest/Continuity/timeline.csv">导出镜头表</a><a href="../../14_Production_Manifest/Continuity/cast.csv">导出名册</a><a href="../../14_Production_Manifest/Continuity/states.json">完整状态</a><a href="../../14_Production_Manifest/Continuity/README.md">编译与核验</a><a href="#top" id="up">回页首 ↑</a></footer>
+<dialog id="evidence" aria-labelledby="citation"><form method="dialog" class="spread"><h2 id="citation"></h2><button autofocus>关闭</button></form><div id="body"></div></dialog>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('data').textContent), S=D.scenes, A=D.assets, I=D.alt, C=D.cast, G=D.gear;
+const $=x=>document.getElementById(x), h=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), get=k=>S[I[k]||k], keys=Object.keys, vals=Object.values, entries=Object.entries;
+const asset=(key,title,cl='')=>'<a target="_blank" rel="noopener" class="'+cl+'" href="'+h(A[key])+'">'+h(title)+' ↗</a>';
+const title=(name,hint='')=>'<div class="heading"><h2>'+h(name)+'</h2><span class="sub">'+h(hint)+'</span></div>';
+const link=(k,txt,cl='jump')=>'<a href="#'+h(k)+'" class="'+cl+'"><b>'+h(k)+'</b>'+h(txt??get(k)?.title)+'</a>';
+const chips=(list,fn=k=>link(k))=>'<div class="chips">'+list.map(k=>fn(k)).join('')+'</div>';
+const cite=k=>'<button class="cite" data-cite="'+h(k)+'">'+h(k)+'</button>', cites=list=>chips(list,cite);
+const pageIntro=(no,caption,text)=>'<div class="intro"><span class="eyebrow">'+h(no)+'</span><h1>'+h(caption)+'</h1><p class="lead dim">'+h(text)+'</p></div>';
+const tags=(v)=>'<span class="tag">'+h(v)+'</span>', pane=x=>'<div class="panel">'+x+'</div>';
+const heading=(label,val)=>'<span class="eyebrow">'+h(label)+'</span><h3>'+h(val)+'</h3>';
+const badges=list=>'<ul class="pills">'+list.map(x=>'<li>'+h(x)+'</li>').join('')+'</ul>';
+const art=(key,label,style='',crop=null)=>'<figure><a href="'+h(A[key])+'" title="打开原图" target="_blank" rel="noopener"><div class="art '+style+'">'+(crop?'<svg role="img" aria-label="'+h(label)+'" viewBox="'+crop.slice(0,4).join(' ')+'"><image href="'+h(A[key])+'" width="'+crop[4]+'" height="'+crop[5]+'"/></svg>':'<img src="'+h(A[key])+'" alt="'+h(label)+'">')+'</div></a><figcaption>'+h(label)+' ↗</figcaption></figure>';
+const ledger=(vals,cl='')=>'<dl class="ledger '+cl+'">'+entries(vals).map(([k,v])=>'<div><dt>'+h(k)+'</dt><dd class="'+(v===true?'yes':v===false?'no':'')+'">'+h(v===true?'是':v===false?'否':v===null?'序章未写入':v)+'</dd></div>').join('')+'</dl>';
+const frames=(ks,active='')=>'<div class="frame">'+ks.map(k=>'<a href="#'+k+'" class="'+(k===active||I[k]===active?'now':'')+'"><small class="mono">'+k+' · '+get(k).room+'</small><span>'+h(get(k).title)+'</span></a>').join('')+'</div>';
+const details=(head,body,open=false)=>'<details '+(open?'open':'')+'><summary>'+h(head)+'</summary>'+body+'</details>';
+const grid=(cl,...parts)=>'<div class="'+cl+'">'+parts.join('')+'</div>';
+const zone=id=>h(id+' '+D.names[id]), code=(id,txt)=>'<a href="#gear/'+id+'">'+h(txt||id)+'</a>';
+const names=['满装','苏醒','崖街','栈桥','冷窑','凡铁'];
+function topTabs(k){return '<nav class="tabs" aria-label="六个镜头">'+keys(I).map((v,i)=>link(v,names[i],k===v||I[v]===k?'on':'')).join('')+'</nav>'}
+function opening(k,s){
+ const v=I[k]?k:keys(I).find(q=>I[q]===k);
+ const shot=I[k]||k, solo=s.visible.includes('猎人');
+ if(v==='D4'||shot==='B_DARK')return art('D4','用户图一 · 鹭鹰龙设定参照。取伏姿、钩喙、红鞍与冷焰，整幅不作装备和尺寸验收。','focus');
+ if(v==='D0')return art('MHW','MHW · 序章原始服装与面部。武器与伙伴另见下方原图。','focus');
+ if(v==='D1')return art('D1_Wake','D1_Wake · 破顶中殿绘画试版。站线、比例及穿戴仍按本拍表核对。','focus');
+ if(v==='D2')return art('D2_Laundry','D2_Laundry · 晒衣断崖绘画试版。此处是回访，第一次看见钟坑见 SB14。','focus');
+ if(v==='D3')return art('D3','D3 · 看雨中叠色、钢桥干笔与崖体斜势。图版仅供绘画参考。','focus');
+ if(v==='D5'||shot==='SB33')return art('D5','D5 · 看云隙、湿铁与对峙留空。接锤时机与兵器长度按本拍表核对。','focus');
+ if(s.mount.visible&&s.mount.stage==='M0')return art('AshPlume','AshPlume · 清趾、结带前的伏姿底图。依本拍更新趾缝和肚带。');
+ if(s.visible.includes('洛克'))return s.npc['洛克'].includes('围裙和压力盒已卸')||s.npc['洛克'].includes('倒下')||s.npc['洛克'].includes('触箍')?art('ColdIron','ColdIron · 凡铁阶段姿态试版。保留左铁护手，事件动作另按本拍。','',[796,0,978,887,1774,887]):art('ColdIron','ColdIron · 洛克的围裙与体态试版。铁护手须在解剖左侧，画面角度另核。','',[50,0,594,887,1774,887]);
+ if(s.visible.includes('老钟匠')&&s.visible.includes('矿工'))return art('BenchHands','BenchHands · 左列为钟匠，其余为失业工人。人物各自取样，坐姿比例单独核准。');
+ if(s.visible.includes('老钟匠'))return art('BenchHands','BenchHands · 钟匠工位动作试版。坐高 0.58H，左膝支具另核。','',[40,0,624,724,2172,724]);
+ if(s.visible.includes('矿工')&&s.npc['矿工'].startsWith('R2-06'))return art('BenchHands','BenchHands · 迁堂后矿工坐姿试版。','',[768,0,1404,724,2172,724]);
+ if(s.mount.visible&&s.mount.stage==='M1')return art('D4','图一 · 取眼罩、褐羽和鞍色。拍鞍后已起身，伏姿不沿用。','proof',[914,593,749,249,1672,941]);
+ if(s.mount.visible&&s.mount.stage==='M2')return art('CutWing','CutWing · 站姿试版。长度按比例图、伤痕按本拍核准。');
+ if(s.mount.visible&&s.mount.stage==='原装')return art('ride','ride · 以原装双颊饰、喙、眼罩和鞍具为准。');
+ if(shot==='SB23')return art('D4','对照 · SB21 的冷焰还在。此拍 SB23 须移除龙与光源，暗沟恢复黑暗。','focus',[0,628,445,304,1672,941]);
+ if(s.cat.visible&&!solo||['SB15','SB15a','WEST','LIB','C_LIB','C0_LIB'].includes(shot))return art('Coppers','Coppers · 左为原装，右为补针缺币。洗墨粉随禁书院事件叠加。');
+ if(s.blade.code==='B-01'&&solo)return art('MHW','MHW · 序章服装原稿。武器、伙伴和姿态须另按本拍。','focus');
+ if(solo)return art('SilverBraid','SilverBraid · 及腰长辫与身体动作底层。镜中契具、领针、太刀另装。');
+ return art('比例','统一立尺 · 主角与伙伴是否入镜由本拍决定。','sheetimg')
+}
+function ancestry(s){let l=[];for(let p=s;p;p=S[p.prev])l.unshift(p.id);return l}
+function moduleSheet(s){
+ const M=s.mount,T=s.cat, mk=t=>(t.joined?'在队':'未在队')+' · '+(t.visible?'入镜':'画外');
+ const artOf=(f,crop,comment)=>art(f,comment,'proof',crop);
+ const elder=M.stage==='原装'||M.stage==='失散';
+ let bird=elder?artOf('ride',null,'原图 · 双颊朱穗完好，失散后再依抓痕更新。'):M.stage==='M0'?artOf('AshPlume',null,'M0 受伤底图 · 先除趾渣，后结肚带。'):M.stage==='M2'?artOf('CutWing',null,'M2 立姿试版 · 尺度须回到原始比例图。'):artOf('D4',[914,593,749,249,1672,941],'图一 · 取羽束和鞍色。M1 已起身，翅根留刺。');
+ return grid('trio',
+ pane(heading('C01   /   1.00 H','猎人 · '+(s.visible.includes('猎人')?'入镜':'画外'))+(s.blade.code==='B-01'?artOf('MHW',null,'开场人物原稿 · 背负与刃长另看比例图。'):artOf('SilverBraid',null,'动作底层 · 不含武器与可拆契具。'))+'<p class="push">'+h(s.hunter)+'</p><p class="quiet">'+h(s.pin)+'</p>'),
+ pane(heading('C02   /   0.60 H','猫 · '+T.stage)+artOf('Coppers',(T.stage==='原装'||T.stage==='西檐脱队'?[107,0,639,887]:[1001,0,674,887]).concat([1774,887]),'金帘、松石、帽角与腰币参照。')+'<p class="push quiet">'+h(mk(T))+'</p><p>'+h(T.note)+'</p><p class="sub">'+h(T.location)+'</p>'),
+ pane(heading('C03   /   1.40 × 1.82 H','鹭鹰龙 · '+M.stage)+bird+'<p class="push quiet">'+h(mk(M))+'</p><p>'+h(M.note)+'</p><p class="sub">'+h(M.location+' · '+M.pose)+'</p>'))
+}
+function shotPage(k){
+ const s=get(k), id=s.id, t=s.blade, m=s.mount, chapter=keys(I).find(v=>I[v]===id);
+ const p=ancestry(s);
+ const cue=({D0:'剥离之前 · 完整原装',D1:'十日后 · 钟匠仍在西壁',D2:'副井熄灭后 · 回访',D3:'先走铁桥关 · 路线 B',D4:'先走沉水收容院 · 路线 A',D5:'四楔俱毁 · 接锤前'})[chapter]||s.review;
+ const nav=[...(s.prev?[link(s.prev,'← '+get(s.prev).title)]:[]),...s.nextNodes.map(n=>link(n,get(n).title+' →'))].join('');
+ let body=topTabs(k)+grid('stage','<div><span class="eyebrow">'+h((chapter?chapter+' / ':'')+id+'　'+zone(s.room))+'</span><h1>'+h(s.title)+'</h1><p class="smalltitle">'+h(cue)+'</p><p class="lead push">'+h(s.action)+'</p><p class="warn">'+h(s.avoid)+'</p>'+cites(s.sources)+'</div>',opening(k,s));
+ body+=grid('stats',...[
+  ['穿戴',s.wear.join(' · ')||(s.slots.A1.mode==='楔毁'?'四楔已毁':'四件离身')],['太刀',t.code+'　'+t.lengthH.toFixed(2)+' H'],['随从猫',s.cat.stage+(s.cat.visible?' · 入镜':' · 画外')],['鹭鹰龙',m.stage+(m.joined?' · 在队':' · 未在队')+(m.visible?' · 入镜':' · 画外')]
+ ].map(([a,b])=>'<div><em>'+a+'</em><b>'+h(b)+'</b></div>'));
+ body+='<div class="chips push">'+nav+'</div><p class="sub push">本拍入镜　'+h(s.visible.join('　/　'))+'</p><p class="sub">相关位置　'+s.rooms.map(zone).join('　/　')+'</p>';
+ if(['D3','D4'].includes(chapter))body+='<p class="quiet">D3 与 D4 来自不同存档。栈桥先取 A3，古渠先取 A2。两个镜头的穿戴和水位不能相加。</p>';
+ if(['D1','D2'].includes(chapter))body+='<p class="dim push">本页核对剧情条件。试版不作为可玩关卡图。　'+asset('audit','查看独立复核')+'</p>';
+ if(m.visible&&m.stage==='M0')body+=title('废灰沟 · 受伤与重逢','图一控制羽形、姿态与光色。绝对尺度按比例图。')+
+ grid('duo',art('D4','图一局部 · 伏低的胸腹、深色钩喙与铺地焰尾。','proof',[906,581,765,262,1672,941]),art('AshPlume','AshPlume · R7-05 初见时的背刺、断带与趾渣。','proof'))+
+ '<p class="sub push">此处比较不同尺寸的原图局部。图一的其他角色、装备与尾端光迹不参与测高。</p>'+
+ frames(id==='B_DARK'?['B_DARK','B_M1','B_LEAVE']:['D4','SB22a','SB22b','SB22','SB23'],id)+cites(['剧44-47','图160','图192-193']);
+ body+=title('随行与画外','出镜由镜头决定，伤情和归队按前件保留。图中各层独立取样。')+moduleSheet(s);
+ body+=title('四件契具','左右均以猎人自身为准。点击编号打开对应器具图版。');
+ body+=grid('four',...entries(s.slots).map(([key,v])=>{
+  const idx=({'制式穿戴':'01','松脱仍挂':'03','离身':'04','十日改装':'06','当地使用':'07','改装穿戴':'08','楔毁':'11'})[v.mode];
+  return pane('<div class="spread">'+code(key+'.'+idx,key)+tags(v.mode)+'</div><h3 class="push">'+h(v.body)+'</h3><p>'+h(v.at)+'</p><p class="dim">'+h(v.trace)+'</p><p class="divider quiet">'+h(v.skill)+'</p>')
+ }));
+ body+=grid('wide push',
+ pane('<div class="spread">'+code(t.code)+'<span class="mono">手持 '+t.lengthH.toFixed(2)+'H　攻距 '+t.reachH.toFixed(2)+'H</span></div><h3 class="push">'+h(t.note)+'</h3><p class="dim">'+h(t.color)+'</p>'+ledger({'中段 0.35H':t.middle,'锋尖 0.33H':t.tip,'手中 / 总箍':t.permanentBandsOnHand+' / '+t.bands,'离手前刃':t.detachedH?t.detachedH+' H':'无'})+cites(['图166-170',G[t.code].ref])),
+ pane(heading('本拍动作条件','能力与光距')+badges(s.abilities)+'<p class="sub">猎人 '+s.lights.hunterH+'H　猫 '+s.lights.catH+'H　磷焰 '+s.lights.birdH+'H　棱光 '+s.lights.prismH+'H</p><p class="sub">'+h(s.lights.note)+'</p>'+cites(['图157','图159','图160'])));
+ if(s.camera.cameraGroup)body+=title('高廊交手','1600 × 900　/　'+s.camera.beat)+
+ '<p>进场足点横坐标 650 与 869 px。每 H 约 76.92 px，间距约 2.85H。'+(s.camera.contact?'此拍已经接锤，接触位置需按位移计算。':'维持两人之间的空隙，刀锤均未接触，无火星。')+'</p>'+frames(['BARRIERS','SB32','D5','SB33','SB34'],id);
+ body+=title('本拍留痕','画外位置供对戏与回访核对。')+grid('sides','<section><h3>人物所在</h3>'+ledger(s.npc)+'</section>','<section><h3>建筑与机关</h3>'+ledger(s.world)+'</section>');
+ body+=title('前件与复核','按上一拍追溯。新增事件与入镜人员分别登记。');
+ body+=details('完整前件 · '+(p.length-1)+' 拍　／　本拍增量 '+(s.delta.join(' · ')||'无'),chips(p)+'<p class="sub push">支线试走在当前拍结束时，可从前件回到别的分支。镜头编号不表示必经顺序。</p>');
+ body+=details('世界、知识与同行状态 · W / K / C',grid('duo',ledger(s.W,'short'),ledger({...s.K,...s.C},'short'))+cites(['图400-413']));
+ body+=details('门与捷径 · G01–G12 / S01–S06','<p class="sub">记录本存档的开启动作或已满足条件。门后的雾、水位和临时锁闭仍看建筑栏。G12_mechanical 是三机关，G12_pin_sequence 加上领针知识，G12 表示已经登台。</p>'+grid('duo',ledger(Object.fromEntries(entries(s.links).filter(([k])=>k[0]==='G')),'short'),ledger(Object.fromEntries(entries(s.links).filter(([k])=>k[0]==='S')),'short'))+cites(['图437-442','图468-479']));
+ body+=title('原始依据','图一另锁鹭鹰龙伏姿。五张基础稿分别控制原装与立尺。')+grid('chips',...['MHW','weapon','cat','ride','比例','D4'].map(n=>asset(n,n==='D4'?'图一 · 鹭鹰龙':n+'.png','jump')))+
+ '<div class="chips push">'+asset('R-1','挂点立尺')+asset('R-2','穿戴与朝向')+asset('B-4','退销结构')+asset('audit','绘画试版复核')+'</div>';
+ $('page').innerHTML=body;
+}
+const portraits={
+ C01:['SilverBraid','及腰长辫 · 动作底层',[295,0,259,724,2172,724]],
+ C02:['Coppers','茶栈补针与缺币',[1000,0,672,887,1774,887]],
+ C03:['AshPlume','M0 · 初见伏姿'],
+ C04:['ColdIron','两期姿态试版 · 方向和手别另核'],
+ C05:['BenchHands','西壁矮工位 · 试版',[40,0,624,724,2172,724]],
+ C12:['BenchHands','迁堂后烤手 · 试版',[1430,0,727,724,2172,724]]
+};
+function castPage(filter){
+ const groups=[...new Set(vals(C).map(c=>c.group))], selected=C[filter];
+ $('page').innerHTML=pageIntro('01    /    DRAMATIS PERSONAE','人物、工位与生物','同一个人从一个地方消失，常会在另一处留下痕迹。先看动作，再查镜头。入镜记录直接对应画面，工位与生态参照只给出线索。')+
+ '<div class="filter"><input type="search" id="find" aria-label="检索角色" placeholder="姓名、编号、房号或随身物"><select aria-label="角色组别" id="group"><option value="">所有组别</option>'+groups.map(g=>'<option>'+h(g)+'</option>').join('')+'</select><span id="count" class="mono"></span><button id="clear">显示全部</button></div><div id="list"></div>';
+ function show(){
+  const q=$('find').value.trim().toLowerCase(),g=$('group').value;
+  const rows=vals(C).filter(c=>(!g||c.group===g)&&(!q||[c.id,c.name,c.group,c.place,c.note,c.keys.join(' '),c.keys.map(k=>get(k).rooms.map(zone).join(' ')).join(' ')].join(' ').toLowerCase().includes(q)));
+  $('count').textContent=rows.length+' / '+keys(C).length;
+  $('list').innerHTML=groups.map(gr=>{
+   const block=rows.filter(c=>c.group===gr);
+   return block.length?title(gr,block.length+' 项')+grid('rack',...block.map(c=>pane('<div class="spread"><span class="eyebrow">'+c.id+'</span>'+tags(c.kind)+'</div><h3 class="push"><a href="#cast/'+c.id+'">'+h(c.name)+'</a></h3><p class="sub">'+h(c.h+'　/　'+c.place)+'</p>'+ (c.tones.length?'<div class="bar">'+c.tones.map(t=>'<i style="background:'+t+'" title="'+t+'"></i>').join('')+'</div>':'')+(portraits[c.id]?art(...portraits[c.id].slice(0,2),'actor',portraits[c.id][2]):'')+'<p class="push">'+h(c.note)+'</p><p class="divider sub">'+(c.kind==='生态参照'?'相关环境，镜中未指定此敌人':c.kind==='痕迹'?'只见工位物品':'实际入镜节点')+'</p>'+chips(c.keys,k=>link(k,''))+cites(c.refs)))):''
+  }).join('')||'<p class="zero">没有相符项。换用编号或点击显示全部。</p>';
+ }
+ if(selected)$('find').value=selected.id;
+ $('find').oninput=$('group').onchange=show;
+ $('clear').onclick=()=>{if(filter){location.hash='cast';return}$('find').value=$('group').value='';show()};
+ show()
+}
+function timeline(){
+ $('page').innerHTML=pageIntro('02    /    SCENES','镜头与路线','沿着镜头前件辨别第一次到访和后来折返。表中每行代表一个可独立核对的时刻。D0 至 D5 只是六个入口。')+
+ '<div class="filter"><input id="find" type="search" aria-label="镜头检索" placeholder="例如 R7-05、盲抄书吏、A2、B-04"><select id="region" aria-label="区域"><option value="">全部区域</option>'+['高廊','秤砣堂','崖街与旧教区','铸钟栈桥','淹骨渠','下炉厂','冷窑'].map((n,i)=>'<option value="R'+(i+1)+'-">'+n+'</option>').join('')+'</select><select id="vis" aria-label="伙伴镜头筛选"><option value="">全部镜头</option><option value="alone">双伴均在画外</option><option value="cat">猫入镜</option><option value="bird">鹭鹰龙入镜</option><option value="lost">龙入镜但未在队</option><option value="sb">剧情分镜</option></select><span id="count" class="mono"></span></div><div id="list"></div>';
+ function show(){
+  const q=$('find').value.trim().toLowerCase(),v=$('vis').value,r=$('region').value;
+  const rows=vals(S).filter(s=>s.rooms.some(i=>i.startsWith(r))&&(!v||({alone:!s.cat.visible&&!s.mount.visible,cat:s.cat.visible,bird:s.mount.visible,lost:s.mount.visible&&!s.mount.joined,sb:s.id.startsWith('SB')})[v])&&[s.id,s.rooms.map(zone),s.title,s.visible,s.action,s.wear,s.blade.code,s.delta,s.mount.stage].join(' ').toLowerCase().includes(q));
+  $('count').textContent=rows.length+' / '+keys(S).length;
+  $('list').innerHTML=rows.length?'<div class="scroll"><table><thead><tr><th>节点</th><th>镜头 / 主房</th><th>穿戴</th><th>刀型 / H</th><th>本拍入镜</th><th>前拍</th></tr></thead><tbody>'+rows.map(s=>'<tr><td><a href="#'+s.id+'">'+s.id+'</a></td><td><a href="#'+s.id+'">'+h(s.title)+'</a><br><small>'+zone(s.room)+'</small></td><td>'+h(s.wear.join(' ')||'—')+'</td><td class="mono">'+s.blade.code+' / '+s.blade.lengthH.toFixed(2)+'</td><td>'+h(s.visible.join('、'))+'</td><td>'+(s.prev?'<a href="#'+s.prev+'">'+s.prev+'</a>':'—')+'</td></tr>').join('')+'</tbody></table></div>':'<p class="zero">没有相符的镜头。</p>'
+ }
+ $('find').oninput=$('vis').onchange=$('region').onchange=show;show()
+}
+function gearPage(which){
+ const selected=G[which]||G['A1.01'], g=selected.id.match(/^A\d|^\w/)[0];
+ const series={A1:'灰毛残披风',A2:'骨丝绞筒',A3:'黑铁棘肩与护胫',A4:'紫晶骨鞘',B:'太刀与断晶',P:'报丧领针',F:'退卯音叉'};
+ const group=vals(G).filter(r=>r.id.startsWith(g));
+ const tabs=entries(series).map(([l,n])=>'<a class="'+(g===l?'on':'')+'" href="#gear/'+(l[0]==='A'?l+'.01':l+'-01')+'"><b>'+h(l)+'</b>'+h(n)+'</a>').join('');
+ const choice=(id,list,label)=>'<label class="sub">'+label+'　<select id="'+id+'">'+list.map(z=>'<option value="'+z+'">'+z.split(' ').join(' → ')+'</option>').join('')+'</select></label>';
+ const table=group.map(r=>'<tr><td>'+code(r.id)+'</td><td>'+h(r.stage)+'<br><small>'+h(r.place)+'</small></td><td>'+h(r.note)+'</td><td>'+chips(r.keys,k=>link(k,''))+'</td><td><a target="_blank" rel="noopener" href="'+h(r.url)+'">图版 ↗</a></td></tr>').join('');
+ $('page').innerHTML='<nav class="tabs" aria-label="器具类别">'+tabs+'</nav>'+
+ grid('stage','<div>'+heading(selected.id+'　/　'+selected.label,series[g]+' · '+selected.stage)+'<p class="lead">'+h(selected.note)+'</p><p class="dim push">'+h(selected.spec)+'</p><p class="sub push">位置　'+h(selected.place)+'</p>'+chips(selected.keys)+cites([selected.ref])+'</div>',
+ '<figure><a target="_blank" rel="noopener" href="'+h(selected.url)+'"><div class="art plate"><img alt="'+h(series[g])+' 结构图" src="'+h(selected.url.split('#')[0])+'"></div></a><figcaption>打开可放大的矢量原图 ↗　同版各格分属不同阶段。</figcaption></figure>')+
+ title(series[g],group.length+' 项　/　选择编号查看本项依据')+'<div class="scroll"><table><thead><tr><th>编号</th><th>阶段</th><th>留痕</th><th>对应拍</th><th>原图</th></tr></thead><tbody>'+table+'</tbody></table></div>'+
+ '<p class="sub push">B-05 只表示取回锋尖并收袋。刃长在钟匠动锤后改变。拆装、组合与坠落处的特写以关联拍为时间依据，主镜头不一定拍到这些部位。</p>'+
+ title('任意回收与主动舍弃','6 种回收顺序 × 24 种楔毁顺序。切换下拉框，检查任一步的穿戴、刀型和操作。')+
+ '<div class="order">'+choice('obtain',D.orders,'取回')+choice('wedge',D.variants,'楔毁')+'</div><div id="compare"></div>'+
+ '<p class="sub push">上列只比较契具。太刀锻造有独立条件。下列以太刀已重塑、领针已卡阀、四件均已改装的总槽 P2 为起点。计算结果用于装配核对，不会改写镜头的存档顺序。</p>'+
+ '<div class="chips push">'+cite('图162')+cite('图486')+cite('图487')+cite('装151-155')+link('BARRIERS')+link('W4_FIRST')+link('D5')+'</div>'+
+ title('原图与技术图版')+'<div class="chips">'+['R-1','R-2','B-4','equipment','atlas','weapon','比例'].map((k,i)=>asset(k,['立尺','16 种穿戴与朝向','退销与钢缆','器具册','整册 PDF','原刀与骨鞘','比例图'][i],'jump')).join('')+'</div>';
+ function compare(){
+  const order=$('obtain').value.split(' '), wedge=$('wedge').value.split(' '), all=['A1','A2','A3','A4'];
+  $('compare').innerHTML=grid('four',...order.map((k,i)=>pane(heading('0'+(i+1)+'   /   取回 '+k,series[k])+'<p>'+h(G[k+'.08'].note)+'</p><p class="mono">'+h(order.slice(0,i+1).join(' · '))+'</p>')))+
+  '<div class="scroll push"><table><thead><tr><th>动作</th><th>剩余</th><th>穿戴掩码</th><th>铁箍刀</th><th>当次新增动作</th></tr></thead><tbody>'+['',...wedge].map((k,i)=>{
+    const wear=all.filter(key=>!wedge.slice(0,i).includes(key)),mask=all.slice().reverse().map(x=>+wear.includes(x)).join('');
+    return '<tr><td>'+(i?'楔 '+k:'总槽前')+'</td><td>'+(wear.join(' ')||'全部卸下')+'</td><td class="mono">'+mask+'</td><td>'+(wear.includes('A4')?'B-06　紫晶':'B-09　熄紫')+'</td><td>'+h(D.after[k]||'四件仍可用')+'</td></tr>'
+  }).join('')+'</tbody></table></div>';
+ }
+ $('obtain').onchange=$('wedge').onchange=compare;compare()
+}
+document.addEventListener('click',e=>{
+ const n=e.target.closest('[data-cite]');if(!n)return;
+ const t=n.dataset.cite, start=parseInt(t.slice(1)), src=D.files[t[0]],raw=D.cites[t];
+ $('citation').textContent=t+'　原文';
+ $('body').innerHTML='<p class="push"><a target="_blank" rel="noopener" href="'+h(src.url)+'">'+h(src.name)+' ↗</a></p><ol start="'+start+'">'+raw.split('\n').map(x=>'<li>'+h(x)+'</li>').join('')+'</ol><p class="sub">行号按工作区文件计算。摘录保留原文标记。</p>';
+ $('evidence').showModal()
+});
+$('up').onclick=e=>{e.preventDefault();window.scrollTo(0,0)};
+function render(){
+ const [name,sub]=location.hash.substring(1).split('/'), isShot=get(name)&&Object.hasOwn(S,get(name).id), pick=isShot?name:'D4';
+ const active=['cast','gear','timeline'].includes(name)?name:'shot';
+ $('nav').innerHTML=[['shot','镜头',isShot?name:'D4'],['cast','角色名册','cast'],['gear','器具演化','gear'],['timeline','完整索引','timeline']].map(([k,label,route])=>'<a class="'+(k===active?'on':'')+'" href="#'+route+'">'+label+'</a>').join('');
+ if($('evidence').open)$('evidence').close();
+ if(active==='cast')castPage(Object.hasOwn(C,sub)?sub:null);
+ else if(active==='gear')gearPage(Object.hasOwn(G,sub)?sub:null);
+ else if(active==='timeline')timeline();
+ else shotPage(pick);
+ document.title=(active==='shot'?pick+' · '+get(pick).title:{cast:'角色名册',gear:'器具演化',timeline:'完整索引'}[active])+' ｜ 圣钟城';
+ window.scrollTo(0,0)
+}
+window.addEventListener('hashchange',render);render();
+</script>
+</html>

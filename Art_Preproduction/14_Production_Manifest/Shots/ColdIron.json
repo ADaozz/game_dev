@@ -1,0 +1,17 @@
+{
+  "id": "ColdIron",
+  "state": "D5",
+  "room": "R1-14",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Transparent character layer. Two full-body separate drawings of the SAME man in two story states. The elderly locksmith in the reference, the hammer-wielding human on the right, twice. Nothing else. He is a tall LEAN weathered master locksmith, 78 years old and sinewy. Angular narrow ashen face, coarse short wind-tossed gray hair and white-gray beard stubble, pale scar across his left eyebrow. Neck stooped in habit of precise work. Heavy calluses, cracks and old scars on exposed wrists. Dark gray wool knee-length work coat with black elbow patches, rolled up sleeves, salt and oil stains, faded charcoal trousers pleated into old boots. Only LEFT hand and wrist (closer to viewer) encased in thick, battered soot-black riveted iron locking gauntlet with worn bright palm. The RIGHT hand is bare . Each figure faces LEFT, human proportions, no hats, no fantasy armor.\nLeft figure, prologue waiting at rest on his feet, legs planted, half length thick battered tan leather tool apron from waist to above knees with meter box, file and calipers, little steel two-pronged tuning fork on far hip, compact octagonal flat-faced smith's hammer with short rope-wrapped handle hanging in a hoop from near hip. His gauntleted left hand held open in front of him, ready.\nRight figure, endgame duel, same man facing left now without apron, box or tools, exact coat windblown, legs in a powerful wide lunge. His bare RIGHT hand (far side) raises a short heavy practical locksmith hammer above head ready to strike down to the LEFT. Thick black iron left gauntlet held down on the near side. Compact hammer's wood handle the length of his forearm, small worn octagonal flat head of black steel. Full-figure action, restrained and very human.\nShow both entire bodies at equal scale with plenty of clear separation, top of hammer to bottom of boots with margins. No floor, scenery, text, frames, cast shadows, floating objects, other people or background. Pale rim from upper left, authentic worn cloth and brass, inky silhouette. Wide landscape isolated on TRANSPARENT.",
+  "refs": [
+    "00_Art_Bible/Trials/D5.png",
+    "00_Art_Bible/Trials/D3.png"
+  ],
+  "png": "03_Characters/Atelier/ColdIron.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "7d0b162b7f0535d75844b77e656a2b37284935caf68a10e03622b4f0b68ed4f1"
+}

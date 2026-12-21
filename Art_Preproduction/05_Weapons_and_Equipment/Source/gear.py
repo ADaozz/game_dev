@@ -4,7 +4,7 @@ BASE=Path(__file__).resolve().parent.parent
 OUT=BASE/'Plates'
 OUT.mkdir(exist_ok=True)
 src=next(BASE.glob('Equipment*.md')).read_text()
-refs='MHW.png / weapon.png / 比例.png / Locked_Master D'
+refs='MHW.png / weapon.png / 比例.png / 14_Production_Manifest/Prompts/D.txt'
 def plain(s):
  s=s.replace('<br>',' ').replace('**','').replace('*','').replace('`','').replace('；','。')
  return s.strip().strip('• ')
@@ -183,13 +183,21 @@ def emit(i,name,context,body,pairs):
 equip=['','灰毛残披风','骨丝绞筒','黑铁棘肩与护胫','紫晶骨鞘']
 bear=['','左肩   /   灰白兽毛与旧提花呢','右腰   /   盘绳铜筒与导线环','右肩与双膝   /   五片黑铁叠瓦','背部   /   长 0.90 H    ·    倾角 52°']
 rooms=['','R3-23','R5-08','R4-07','R5-11']
+drops=['','R3-23','R5-06','R4-07','R5-09']
+testrooms=['','R3-24','R5-12','R4-23','R5-31']
+def location(a,n):
+ if n==5:return drops[a]
+ if n==9:return testrooms[a]
+ if n in (6,7,8):return rooms[a]
+ if n==11:return 'R1-14 R1-13'
+ return 'R1-14' if n in (1,4) else '多区'
 owners=['','炉监巴顿','阿格尼丝院长','关防上尉菲奇','司簿执事奥斯瓦尔德']
 beats=['制式','拆装','暗卯','剥离','坠损','改装','当地使用','重获','激活','组合','破障楔']
 notes=[[],[
 '左肩铁托托住兽毛，旧呢一直落至小腿。','三股导压银丝夹在两层提花毛呢中。','弧托内面有弹簧双舌，合拢时压住肩扣。','退卯后两舌外缩，洛克单手从领缘揪走披风。','兜风落进高位烟井，布面擦出焦痕。','巴顿用废铜丝把布钉入阀口，焦灰压死空腔。','法兰漏口靠它顶住三磅压力。拆下后整井停炉。','留住焦硬的黑边、断铜丝和洗不去的煤灰。','水平 2.6 H。灰影凝在起点 2.2 秒，回溯限 6 H。','与棱叠出 3.9 H 长掠，或配合重坠后回身。','扯下热布塞入裂口。松开左肩，零前摇凡身疾闪。'],[
 '铜筒竖挂在右腰皮包外侧，细丝末端打小圆结。','涡卷盘、减压轴、6 H 芯筒和防缠导线环。','底盖背面是三爪卡簧，同频时三爪向轴心收缩。','腰带绳环脱扣，白线松出半股，铜筒从胯侧落下。','在石梁上撞凹，顺泥滩滑到断桥脚。','院长命人焊上单向铁棘轮，灰黑焊珠压住旋盖。','药篮绳与床架支丝同时受制，主骨丝锁住水门。','留下粗齿和焊圈。转动时现在能听见卡齿。','稳定牵引 5.5 H。蓄力 0.8 秒后咬死单向棘轮。','一次套住辉棱上拉 3.2 H，或从钉刃尾榫回收。','整轮绞进晶障。猫接管铃索拉扯与油罐快投。'],[
 '右肩五片上翘棘甲，两胫各有独立的尖拱护膝。','皮衬、活动铆轴、背带和双膝弹性钢片各自承力。','展示第二片夹层的共振销，膝侧铰链也有一副。','肩片松垂，膝侧弹销脱出，逐件落在砖上。','棘尖缺了一角，胫甲着地处漆面大块擦脱。','菲奇加铆两道钟片，另以旧军装宽带束住护胫。','加重的右肩向下坠。上尉仍强行抬胸站直。','原五片外永久加两弧片，保留大帽热铆。','暗刺伸出 0.04 H。蓄力 0.5 秒壁弹 4.5 H。','重坠撞棱放大震波。或蹬墙两次，再借勾索续攀。','甲片重砸入底座，换轻身空战和龙背俯冲坠斩。'],[
-'双翼鞘口、菱晶和第二开窗，双索笼包住暗紫芯。','内轨留给刃背阶刺，外扭笼承力，背环倾 52°。','鞘口与扭笼交点的两杆共轴，转动时一同脱环。','背挂失位，鞘尾沿左腿滑下，落到高廊地面。','擦过斜檐，外笼留下两条细缝，采光井内留划痕。','执事用两钳夹上灯臂，汞液与蜡垢留下双裂面。','灯头直照薄账，遮住隐墨的刮痕开始显出。','常备微光 2.5 H。暗银汞斑凝在鞘翼内面。','首程 6.5 H，转向续飞 4.5 H，棱停 5 秒。','钉刃借作临时镜。向披风残影投棱可引爆强闪。','整鞘直刺。刀光熄灭，龙焰破雾，铁棘架刀保留。']]
+'双翼鞘口、菱晶和第二开窗，双索笼包住暗紫芯。','内轨留给刃背阶刺，外扭笼承力，背环倾 52°。','鞘口与扭笼交点的两杆共轴，转动时一同脱环。','背挂失位，鞘尾沿左腿滑下，落到高廊地面。','擦过斜檐，外笼留下两条细缝，采光井内留划痕。','执事用两钳夹上灯臂，汞液与蜡垢留下双裂面。','灯头直照薄账，遮住隐墨的刮痕开始显出。','常备微光 2.5 H。暗银汞斑凝在鞘翼内面。','首程 6.5 H，转向续飞 4.5 H，棱停 5 秒。','钉刃借作临时镜。向披风残影投棱可引爆强闪。','任一顺位楔入 A4 当下熄紫。龙焰破雾，铁棘架刀。']]
 def item_context(a,state):
  b=''
  if state==7:
@@ -213,7 +221,8 @@ def make_a():
   for page,seq in enumerate(([1,2,3,4,5],[6,7,8,9,10,11])):
    code=f'A{a}-'+('I' if not page else 'II')
    phase=('行会制式与退卯','下城改装与终局')[page]
-   context=f'{rooms[a]}   /   {owners[a]}   ·   {phase}'
+   context=(f'R1-14   /   剥离     →     {drops[a]}   /   落点' if not page else
+            f'{rooms[a]}   /   {owners[a]}与回收    ·    {testrooms[a]}   /   试用    ·    R1-14 与 R1-13   /   楔入')
    body=frame(equip[a],code,bear[a],context,'RED CONTRACT    /    FITTINGS')
    pairs=[]
    for j,n in enumerate(seq):
@@ -222,7 +231,7 @@ def make_a():
     body+=g(item_context(a,n),x+275,y+192,.94,name=f'part-{a}-{n}')
     body+=para(x+24,y+374,notes[a][n-1],26,18,28,P)
     pairs.append((f'{n:02}  {beats[n-1]}',matrix_a[n-1][a]))
-    rows.append(dict(id=f'A{a}.{n:02}',item=equip[a],stage=beats[n-1],room=rooms[a] if n in [5,6,7,8,9] else ('R1-14' if n in (1,4,11) else '多区'),notes=notes[a][n-1],spec=matrix_a[n-1][a],refs=refs,path=f'Plates/{code}.svg#part-{a}-{n}'))
+    rows.append(dict(id=f'A{a}.{n:02}',item=equip[a],stage=beats[n-1],room=location(a,n),notes=notes[a][n-1],spec=matrix_a[n-1][a],refs=refs,path=f'Plates/{code}.svg#part-{a}-{n}'))
    if not page:
     x,y=1194,616
     body+=bigpanel(x,y,552,425)+sub(x+22,y+40,'内壁校验    /    啮合与退出',20,W)+g(socket(a),x+135,y+200,1.32)+g(socket(a,True),x+405,y+200,1.32)+tx(x+135,y+339,'静止',18,G,fb,'middle')+tx(x+405,y+339,'共振',18,G,fb,'middle')+tx(x+23,y+395,'初代工印落在内壁盲区，佩戴时被接触面遮住。',18,P)
@@ -245,7 +254,7 @@ def make_b():
    if n not in (7,8):
     body+=g(gem(0,0,1.4,n==9) if n!=3 else pin(2),1611,y+151,2.35)
    pairs.append((labels[n-1],matrix_b[n-1][3]+' '+matrix_b[n-1][4]))
-   rows.append(dict(id=f'B-{n:02}',item='紫晶骨刃太刀',stage=labels[n-1],room=['R1-14','R1-14','R2-02','R3-09 R2-02','R5-13','R2-02','多区','多区','R1-14'][n-1],notes=captions[n-1],spec=' '.join(matrix_b[n-1][2:]),refs=refs,path=f'Plates/{code}.svg#blade-{n}'))
+   rows.append(dict(id=f'B-{n:02}',item='紫晶骨刃太刀',stage=labels[n-1],room=['R1-14','R1-14','R2-02 R2-01','R3-09 R2-02','R5-13','R2-02','多区','多区','R1-14 R1-13'][n-1],notes=captions[n-1],spec=' '.join(matrix_b[n-1][2:]),refs=refs,path=f'Plates/{code}.svg#blade-{n}'))
   emit(code,name,'太刀 · 0.67 + 0.35 + 0.33 H',body,pairs)
 def special():
  code='B-4'
@@ -258,7 +267,7 @@ def special():
   tip=p('M-93 -13H-23V-44L168 -24V24L-23 44V13H-93Z','@iron',K,2.5)+g(p('M0 -21L165 -13V13L0 27Z','@crystal',K,1),-13)
   body+=g(tail+p('M-164 0H-52L96 0',N,G,3)+g(tip,dx,0)+g(p('M-61 -63H-39V24H-61Z','@brass',K,2)+fl(-69,-70,39,18,'@brass',2),0,-54 if i else 0),x+253,827,.94)
   body+=para(x+24,953,['拇指拨片沿护手内侧牵销，锁舌穿榫。薄黑铁箍限制两侧张口。','拇指退销接重劈。钢缆从后段鼓芯放出，第一箍留在残柄。','沿槽轴拉回。前刃入底才弹锁，接缝只迸短促冷白火星。'][i],26,18,29)
- emit(code,'退销、钢缆与骨鞘','R2-02   /   B-06 至 B-08',body,[('接口','两道箍在刀背肋缝留出通行余量，鞘内双轨从两侧导正。')])
+ emit(code,'退销、钢缆与骨鞘','R2-02 组装   /   B-06 至 B-08 跨区操作',body,[('接口','两道箍在刀背肋缝留出通行余量，鞘内双轨从两侧导正。')])
  code='P-1'
  body=frame('一线红蜡',code,'报丧领针     /     0.045 × 0.038 H','外框上收下展，内座倒梯。双背钩受力，石英感温管悬在两道筋内。','RED CONTRACT    /    THERMAL SEAL')
  names=['领口余温','十日微晶假死','柄针轻解背扣','东阀卷边','旧猎人的碎针']
@@ -284,4 +293,8 @@ if __name__=='__main__':
  deliver(emit,BASE)
  writecsv(BASE/'gear.csv',rows)
  make_index(BASE/'index.html','圣钟城　契具与骨刃',items,'gear.csv')
+ # Preserve the standalone SVG/CSV workflow without requiring Cairo.
+ if '--pdf' in __import__('sys').argv:
+  from render import execute
+  execute([str(BASE/item[3]) for item in items],str(BASE/'Atlas.pdf'),1100)
  print(len(items),len(rows))

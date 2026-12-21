@@ -1,4 +1,4 @@
-"""统一目录、正文切片及确定性写入。只操作本目录产物。"""
+"""统一目录、正文切片及确定性写入。仅写入本目录及角色册。"""
 import csv
 import hashlib
 import html
@@ -11,6 +11,8 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 ART = BASE.parents[1]
 ROOT = ART.parent
+REGISTER = ART / '03_Characters/Register'
+GEAR = ART / '05_Weapons_and_Equipment'
 SURVEY = ART / '01_World_Overview/Survey'
 ROOM_FILE = BASE.parent / 'Spatial/rooms.json'
 ROOMS = {int(r['number']): r for r in json.loads(ROOM_FILE.read_text(encoding='utf8'))}
@@ -40,7 +42,11 @@ def verify_source_hashes():
     checked = {}
     for row in (BASE.parent / 'sources.sha256').read_text(encoding='utf-8-sig').splitlines():
         digest, name = row.split(maxsplit=1)
-        actual = hashlib.sha256((ROOT/name).read_bytes()).hexdigest()
+        raw = (ROOT/name).read_bytes()
+        actual = hashlib.sha256(raw).hexdigest()
+        if name.endswith('.md') and actual != digest:
+            # A WSL checkout can change only CRLF. Do not fold any other whitespace.
+            actual = hashlib.sha256(raw.replace(b'\r\n', b'\n')).hexdigest()
         check(digest == actual, f'根目录依据发生变化，请复核 {name}')
         checked[name] = digest
     check(set(checked) == set(IMAGES) | {SOURCES[k].name for k in '剧图光'}, '8 份权威依据不全')
@@ -61,11 +67,19 @@ def read_cite(token):
 
 def put(path, text):
     path = Path(path)
-    check(path.resolve().is_relative_to(BASE), f'越界写入 {path}')
+    check(any(path.resolve().is_relative_to(root) for root in (BASE, REGISTER)), f'越界写入 {path}')
     binary = text.encode('utf8')
     if not path.exists() or path.read_bytes() != binary:
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(binary)
+        from tempfile import NamedTemporaryFile
+        with NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+            tmp.write(binary)
+        try:
+            os.chmod(tmp.name, path.stat().st_mode & 0o777 if path.exists() else 0o644)
+            os.replace(tmp.name, path)
+        finally:
+            if Path(tmp.name).is_file():
+                Path(tmp.name).unlink()
 
 
 def save_json(path, data):

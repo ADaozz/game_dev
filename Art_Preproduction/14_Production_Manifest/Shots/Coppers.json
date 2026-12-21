@@ -1,0 +1,18 @@
+{
+  "id": "Coppers",
+  "state": "D2",
+  "room": "R3-03",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Two separately usable full body character assets of the same companion on true transparent background, a side by side pair. Left is intact before accident and right is the repaired creature after rescue in tea shop. Exact costume, anatomy, facial features and colors from first reference. Use the cut-paper brush planes and matte loveliness of second reference for brushwork, third shows animation scale but keep detailed. A small stout bipedal grey cat in very specific ornate black ear-shaped hood, turquoise stones and chains, green slit eyes, white forehead streak with charcoal stripes, triangular long downward hanging veil of gold thread with a row of round beads framing eyes, long patinated deep teal open mantle, naked white furry belly, gray furry arms with white paws, old gold and turquoise bracelets at small belt with dangling coins, voluminous dark brown charcoal harem trousers under sash, bare white paws and curled pale tipped grey tail. No additions. Upright, shoulders relaxed. Heads turned three quarters toward the RIGHT, one paw cautiously reaching out slightly. \nLeft, pristine with complete coin belt. Right, same cat in a walking step, still upright, but tear on NEAR pointed hood ear visibly secured by ONE coarse copper safety pin, missing three belt coins with empty rings, a touch of soot on ragged cape hem, tired look of recognition. Both full body and same size, large gap between them. Art production assets of ONE cat at two different times. No scenery ground, other people, props or labels. Transparent.",
+  "refs": [
+    "cat.png",
+    "00_Art_Bible/Trials/D4.png",
+    "00_Art_Bible/Trials/D3.png"
+  ],
+  "png": "03_Characters/Atelier/Coppers.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "0dddb570f32da8760df4188bcf84e65452942c17f4ae59dc54c103ee46857e78"
+}

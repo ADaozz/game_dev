@@ -1,0 +1,20 @@
+{
+  "id": "D1_Wake",
+  "state": "D1",
+  "room": "R2-01",
+  "kind": "game-frame",
+  "template": "D",
+  "brief": "Fresh full repaint of Image 1, the church after a fall. Images 2 (rainy bridge), 3 (ancient rib in a cave) and 4 (cloud and metal) prescribe the ONLY paint handling: match their economical dry chipped pigment shapes, big quiet planes, human weights. #5 is the heroine base, first pose. New drawing from scratch with a different, pulled back composition. Rebuild this scene as a monumental low circular apse in a single screen wide enough for twenty standing people end to end. Keep the emotion: tiny hunter quietly looks up towards where she fell from, one pool of amber worklight and miles of cold ash air. No CGI, no pixel blocks, no airbrush, no smoke filling hall. \nUp high in the middle a single jagged broken rose limestone dome with one ragged open skylight a quarter of image width. Storm rain light. Through it a tiny high far parapet with two needle piers linked by a continuous beam suspending a dark bell-shaped tank. THREE distinct lengths of snapped heavy iron chain hang from three actual iron anchors firmly bolted into the near lip, unequal lengths, each ends torn against plain mineral plum-grey plaster. Two sweeping splayed stone fans actually feed into thick tapering buttresses like the skirts of an upturned bell. A shallow blind panel with three scored lines ending in a cut-off trapezoid. Patched silent pipes of an organ recessed at each flank, six broad pipes each. Broad quiet concave rear wall. Empty pews.\nWalkway at 82% height, clean horizontal continuous cap of wet limestone, heavy jagged dark foundation below. At 50% width a SEALED circular altar, solid pale worn stone almost flush with floor, wide as only four standing women are tall, shallow ellipse and fine bronze rim. No grating or shaft at the center. Separate small CLOSED square hatch just to its LEFT. West steps descend left. Tiny hunched old clock repairer sitting on low stool at cluttered wood bench by oil lamp far left beneath organ. Beside his desk a knee-high square brass duct at floor level. Narrow black barred service gate across right passage, seen edge on with tiny trace of distant coal-red beyond and separate lever to its right. No steam. \nONLY one slim young adult huntress tiny at 30% across, stand height less than ONE TENTH of frame, shown in profile facing up to the right. Silver-white short hair with pale braid tip, black pin at ivory ruffle cravat, ivory puff sleeves, dark leather gloves and fitted scale corset, hip bags, narrow tall leather boots. Naked shoulders of blouse. In her near hand a broken long hilt of amethyst thorn sword tilted back and down, stubby irregular blade crudely wired on, total two thirds her height. At her heel three tiny stacked chipped eating bowls. No cat, no mount, no cape, no shoulder armor, no greaves, no scabbard, no long blade. Only her and the old man. Quiet cold grey shadow with one dry angled slice of pearly sky light on the stone floor. Avoid floating parts, avoid symmetrical corridor.",
+  "refs": [
+    "00_Art_Bible/Trials/D1.png",
+    "00_Art_Bible/Trials/D3.png",
+    "00_Art_Bible/Trials/D4.png",
+    "00_Art_Bible/Trials/D5.png",
+    "03_Characters/Atelier/Huntress.png"
+  ],
+  "png": "00_Art_Bible/Locked_Master/Paintings/D1_Wake.png",
+  "alpha": false,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "e0c17506b2b2aeae13d0e068030008b96a6c9fb8f8731ebb6f297bd6422c1e7e"
+}

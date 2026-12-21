@@ -6,7 +6,7 @@ def init(z):
  dark,base,skin,lip,ore,stain=PAL[z]
  return make_defs(z)
 def stairs(x,y,n,w=28,h=15,rev=False):
- s=rep(lambda j:stones(j*w,j*h,w+2,h+9,0)+ln(j*w,j*h,j*w+w+1,j*h,lip,1),n)+p(f'M0 21L{n*w} {n*h+20}v27L0 52Z','@plate',K,2)+rep(lambda j:stud(j*w+7,j*h+31,2.5),n)
+ s=rep(lambda j:stones(j*w,j*h,w+2,abs(h)+9,0)+ln(j*w,j*h,j*w+w+1,j*h,lip,1),n)+p(f'M0 21L{n*w} {n*h+20}v27L0 52Z','@plate',K,2)+rep(lambda j:stud(j*w+7,j*h+31,2.5),n)
  return mirror(s,x,y) if rev else g(s,x,y)
 def spine(x,y,w,h,lean):
  s=poly([(x-w/2,y+h),(x-w*.36,y+h*.57),(x+lean*w*.29,y),(x+w*.40,y+h*.38),(x+w*.54,y+h)],'@masonry',SK,2)+poly([(x-w/2+3,y+h-4),(x-w*.33,y+h*.57),(x+lean*w*.29,y+8),(x+w*.10,y+h*.45),(x+w*.03,y+h)],'@bond4',I,1.3)
@@ -255,7 +255,11 @@ def works(i):
   b=truss(112,83,951,45,8,False)+post(285,82,38,371)+post(876,76,42,399)+beam(287,238,414,130,22)+beam(745,134,868,244,23)+truss(82,445,1007,61,10,False)
   c=floor(54,421,1079)+mold(463,403,311,22,'@plate',11)+rail(79,420,192,23,5)
   c+=beam(163,331,350,307,10,'@rail')+weight(177,372,.69)+post(316,315,15,105)
-  d=bell(610,275,1.30,'@tin',True)+chain(581,121,39,.63)+chain(638,121,39,.63)+hook(419,142,.86)+figure(787,421,40,-1)
+  # At 30 px/H a 9 H casting from the still-joined sprue down to the lip.
+  d=bell(610,294,1.54,'@tin',True)+chain(574,120,31,.59)+chain(645,120,31,.59)+hook(419,142,.86)+figure(811,421,30,-1)
+  d+=mold(595,133,30,41,'@tin',3)
+  d+=p('M399 417L422 354L448 329L476 277L486 281L495 264L507 277L499 294L486 311L500 335L498 388L534 417Z M702 419L724 386L710 367L714 305L723 294L734 304L746 294L761 332L803 419Z','@bond2',K,2)
+  d+=p('M492 289L461 344L467 361L438 404M735 309L748 335L744 352L762 396',N,K,2.4)+dim(352,403,352,133,'9 H',W,15)
   d+=conduit([(900,362),(947,362),(964,380),(964,423)],14,'@tin')+wear(556,232,119,86,27,stain)
  if i=='4E':
   # Tip X19 to ear X30 = 11 H including an outboard 1H run-off. Counter-jib 6H.
@@ -266,7 +270,8 @@ def works(i):
   b+=truss(213,202,511,39,9,False)+beam(551,75,215,198,8,'@tin',7)+beam(552,78,702,196,9,'@tin')+beam(555,68,947,128,9,'@rail',7)
   c=floor(418,459,634)+mold(209,185,543,14,'@plate',19)+mold(181,183,33,22,'@plate',2)+rail(227,182,484,16,10,True)+wheel(544,201,30,10)+ladder(670,262,183,24)
   c+=beam(942,510,1130,322,22)+beam(925,493,1113,305,10,'@tin')+wheel(1107,319,23,7)+bracket(1112,350,67,80,True)
-  d=weight(730,264,.95)+chain(731,238,33,.44)+wheel(611,401,50,11)+chain(587,251,99,.54)+chain(646,251,100,.54)+figure(338,185,33)+rail(900,454,110,21,5)
+  d=weight(730,272,.95)+chain(731,230,17,.44)+wheel(611,401,50,11)+chain(587,239,37,.54)+chain(646,239,53,.54)+chain(587,317,37,.54)+chain(646,335,23,.54)+figure(338,185,33)+rail(900,454,110,21,5)
+  d+=mold(576,355,77,8,'@rail',4)+stud(587,269,2)+stud(646,285,2)+beam(577,359,611,401,6)+beam(651,359,611,401,6)
   d+=dim(181,146,544,146,'10 + 1 H',G,14)+dim(544,146,742,146,'6 H',G,14)+studplate(545,71,.82)
  if not a:return []
  return [a,b,c,d]
@@ -318,7 +323,7 @@ def waterbank(i):
   b+=beam(96,171,1092,171,10,'@rail',19)
   c=stairs(82,361,8,48,15)+floor(415,471,382)+stairs(1121,361,8,48,15,True)+pool(252,468,680,41)
   c+=wear(104,305,1007,110,53,H)+ln(115,298,1082,298,mix(stain,lip,.47),3.4)
-  d=g(p('M-63 -27H61L39 23H-43Z','@tin',K,1.4)+rep(lambda j:ln(-51+9*j,-21,-35+6*j,18,K,1.2),12)+mold(-62,-31,122,8,'@rail',6)+p('M-38 -19L19 -21L-7 -9L-34 -8Z',U,P,.92),197,342,1,-17)
+  d=g(p('M-63 -27H61L39 23H-43Z','@tin',K,1.4)+rep(lambda j:ln(-51+9*j,-21,-35+6*j,18,K,1.2),12)+mold(-62,-31,122,8,'@rail',6)+p('M-26 -19L-8 -21L-15 -16L-23 -15Z',U,P,.92),197,342,1,-17)
   d+=hook(434,174,.7)+hook(725,175,.71)+figure(497,469,56)
  if i=='5D':
   a=stones(68,103,307,344,1,True,29)+hollow(114,184,171,258,23,'@glass')+pipewall(891,86,202,368,4)
@@ -388,7 +393,7 @@ def foundry(i):
   b+=truss(121,409,329,54,4,False)+truss(743,408,346,53,4,False)+mold(431,403,26,113,'@rail',4)+mold(744,406,26,111,'@rail',4)
   c=floor(94,390,354)+floor(756,390,363)+floor(306,177,255)+ladder(353,197,196,30)
   c+=mold(449,390,310,27,'@plate',11)+mold(565,378,74,46,'@rail',5)+p('M500 392L550 391L576 405L596 388L616 401L637 389L676 410',N,SK,3)
-  d=figure(506,177,47)+lever(849,379,78,-41)+rep(lambda j:use('flake',763+41*j,380,.6,j*11),6)+dim(703,390,703,177,'4.50 H',G,13)
+  d=figure(506,177,47.333333333)+mold(829,378,40,12,'@rail',3)+lever(849,379,78,-41)+rep(lambda j:use('flake',763+41*j,380,.6,j*11),6)+dim(703,390,703,177,'4.50 H',G,13)
   d+=p('M463 424L558 429L596 418L648 423L739 421L735 426L600 430L570 433Z',stain,N)
  if not a:return []
  return [a,b,c,d]

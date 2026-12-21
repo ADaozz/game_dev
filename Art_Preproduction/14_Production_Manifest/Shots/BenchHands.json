@@ -1,0 +1,17 @@
+{
+  "id": "BenchHands",
+  "state": "SB17",
+  "room": "R2-06",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Transparent character sheet of the people living in an abandoned miner's church, very carefully observed small figures against transparency. Match the matte opaque planes and layered brush handling in reference 1 and reference 2, three ISOLATED seated men of differing ages and silhouettes, equidistant on a single broad landscape page, wide gaps between, all separately usable. From left to right: (1) A compact very old balding CLOCKMAKER in profile facing LEFT hunched over a brass escapement between his hands at an invisible table at chest level. Magnifying lens on forehead, heavy slender fingers stained with black lead, rolled striped shirt, thick worn brown sleeveless canvas vest, worn iron brace on his left knee, sitting on an adapted wooden stool with iron casters. Show stool, feet, NO desktop or lamp. Light from the left. (2) A tired young unemployed MINER in sooty buttoned wool work jacket, compact folded silhouette with elbows on knees in flattened oilskin pit helmet with unlit brass lamp, facing right, lips tinge slate from disease, blowing with cupped fingers over an imagined brazier to his right, slumped. (3) A stockier older dark-skinned miner in different rumpled cap, sleeves rolled, coarse work trousers, thick grey moustache. Hunched, visible in left facing three quarter view, looking down with his rough HANDS extended open warming by the imagined fire on the left. Extremely faint warm accents on their knuckles only. Both miners seated as though on an invisible bench on the same horizontal level, no bench itself. Cold mineral grays, warm brown, clothing shows mending and soot, full believable anatomy even at the small scale. No light source drawn. All complete from their heads to soles with plenty of space around each. No other props, no scene, no lettering, no drop shadow or backdrop, all truly transparent outside silhouettes, only these THREE distinct people, wide 3:1 ratio.",
+  "refs": [
+    "00_Art_Bible/Locked_Master/Paintings/D1_Wake.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "png": "03_Characters/Atelier/BenchHands.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "8d6dd4b5b948c1bfa57c77454d188bd35a0784b22532f24b67ee303593e3d4f7"
+}

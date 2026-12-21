@@ -1,0 +1,19 @@
+{
+  "id": "CutWing",
+  "state": "D5",
+  "room": "R1-14",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "A single game character layer transparent. Full standing pose of the same creature after his recovery. See image 1 for the precise individual, color and silhouette WHILE LYING DOWN. Now he STANDS, facing RIGHT like the leftmost trailing non-human figure of image 2. Wear and equipment from image 3. Reference 4 is exact anatomy and tack. Entire body in a side view from long wisps of tail to beak, from top of crest to both feet not cut. Portrait of an alert, tired but fully healed adult pack raptor that has been through a disaster with his rider. A lean, noble, flightless biped with exactly TWO long sturdy scaly bird legs, three toes and one back talon each, subtle heel scars, no slag. Back horizontal. Slender long upright feathered neck like a heron. Small head with engraved bronze V eye-guard against right facing hooked black beak. Two thin red tassels, the far one snapped short, only the near one a long double tassel. Quiet pale luminous ice blue-white wisps of fire at throat and along long feathered tapering tail. Brown dark feather mantle. Scarlet silk and gilt embroidered saddle with rope edge and leather straps and red tassels; the belly strap now retied with a visible knot behind fore edge of the saddle-girth and tarnished buckle. No dark thorns or injury beyond two shallow marks at wing root. Keep all equipment with NO rider. Standing height with wispy crest is about 77% of its beak to tail length. No overly high crest. Two feet planted apart. No ground shadow, no other elements around it, no scenery, no other characters, no letters, real transparent background.",
+  "refs": [
+    "00_Art_Bible/Trials/D4.png",
+    "00_Art_Bible/Trials/D5.png",
+    "03_Characters/Atelier/AshPlume.png",
+    "ride.png"
+  ],
+  "png": "03_Characters/Atelier/CutWing.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "b9bd06752e0e4a628f772d85f073f3d97dc26168d1a06d98f67e5cff390c0f9b"
+}

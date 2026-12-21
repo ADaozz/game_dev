@@ -1,0 +1,50 @@
+[
+  {
+    "file": "00_Art_Bible/Locked_Master/Plates/Eaves.png",
+    "w": 1024,
+    "v": 1536,
+    "box": {
+      "left": 73,
+      "top": 829,
+      "width": 461,
+      "height": 259
+    },
+    "q": [
+      24,
+      50,
+      124
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Locked_Master/Plates/NarrowSea.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 1184,
+      "top": 13,
+      "width": 428,
+      "height": 241
+    },
+    "q": [
+      87,
+      138,
+      162
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Locked_Master/Plates/Rosestone.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 617,
+      "top": 0,
+      "width": 435,
+      "height": 245
+    },
+    "q": [
+      48,
+      90,
+      142
+    ]
+  }
+]

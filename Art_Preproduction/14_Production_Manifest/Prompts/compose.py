@@ -51,7 +51,7 @@ def job(name, proof=False):
     for f in j['refs']:
         check((ART/f).is_file() or (ROOT/f).is_file(),name+' 缺 '+f)
     if j['status']=='generated' and proof: check(sha(ART/j['png'])==j['sha256'],name+' 输出校验失败')
-    return join(j['template'],j['brief'])
+    return join(j['template'], *(([(P/'Frame.txt').read_text('utf-8').strip()] if j['kind']=='game-frame' else [])+[j['brief']]))
 def test():
     check(cfg['master']=='D' and cfg['reference']==['D3','D4','D5'],'母版偏离')
     check([x for x,v in cfg['styles'].items() if v['scope']=='production']==['D'],'只能有一份生产模板')

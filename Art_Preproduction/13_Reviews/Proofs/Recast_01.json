@@ -1,0 +1,66 @@
+[
+  {
+    "file": "00_Art_Bible/Locked_Master/Paintings/D1_Wake.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 313,
+      "top": 604,
+      "width": 351,
+      "height": 197
+    },
+    "q": [
+      49,
+      92,
+      154
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Locked_Master/Paintings/D2_Laundry.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 293,
+      "top": 475,
+      "width": 334,
+      "height": 187
+    },
+    "q": [
+      55,
+      126,
+      159
+    ]
+  },
+  {
+    "file": "03_Characters/Atelier/Hush02.png",
+    "w": 1774,
+    "v": 887,
+    "box": {
+      "left": 84,
+      "top": 501,
+      "width": 470,
+      "height": 264
+    },
+    "q": [
+      24,
+      24,
+      174
+    ]
+  },
+  {
+    "file": "03_Characters/Atelier/DayOne.png",
+    "w": 1254,
+    "v": 1254,
+    "box": {
+      "left": 445,
+      "top": 220,
+      "width": 489,
+      "height": 274
+    },
+    "q": [
+      24,
+      24,
+      184
+    ]
+  }
+]

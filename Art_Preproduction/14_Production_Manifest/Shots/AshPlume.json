@@ -1,0 +1,18 @@
+{
+  "id": "AshPlume",
+  "state": "D4",
+  "room": "R7-05",
+  "kind": "actor-layer",
+  "template": "D",
+  "brief": "Create a definitive full-resolution transparent character painting of exactly the resting bird creature at the right in image 1. Isolate it, keep its low lyrical silhouette exactly as in image ONE, side-on looking LEFT. This first reference has priority. Full creature length to total height 3.25 to 1, from beak to last flame, entire in frame. Wide panoramic 3:1. Copy the silhouette, low slim ice flame crest, slightly raised head, very long elegant thin neck with sunken breast, fine hooked beak, expression of weariness, small bronze mask, the actual gold-embroidered dark red saddle on arched tree, two tucked scaly black bird legs with talons, near-horizontal long fanned charcoal-brown plumage of low trailing tail with slender tapering strands of translucent cold ivory and luminous pale green-white phosphor blowing like wisps of hair over the ground and barely licking up. Tail after the saddle takes up more than half the length. Intimate, injured, noble, remembers its rider. As quiet and dusty as in image 1. No saturated color except traces of crimson and cold white. Image 2 is ONLY to explain exact injuries: nearer left cheek tassel is snapped very short and frayed, tassel further behind beak is intact and long. Broken leather belly girth and brass buckle trail on the ground. Small dull dark purple clinker rocks wedged between claws. Exactly two tiny sharp black splinters in wing root. Soot on saddle. Third image informs materials and fittings only. No background, no ground, no panels, nobody else, no floating bits, no text. Actual alpha.",
+  "refs": [
+    "00_Art_Bible/Trials/D4.png",
+    "03_Characters/Atelier/Hush02.png",
+    "ride.png"
+  ],
+  "png": "03_Characters/Atelier/AshPlume.png",
+  "alpha": true,
+  "tool": "image_gen",
+  "status": "generated",
+  "sha256": "e41f7c35414c9809796221ee8be97cdf3693108a776939f3dcc33ed8d3cf9f99"
+}
