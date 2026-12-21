@@ -1,0 +1,66 @@
+[
+  {
+    "file": "00_Art_Bible/Trials/A3.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 243,
+      "top": 344,
+      "width": 518,
+      "height": 290
+    },
+    "q": [
+      46,
+      98,
+      155
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Trials/B3.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 243,
+      "top": 344,
+      "width": 518,
+      "height": 290
+    },
+    "q": [
+      34,
+      128,
+      197
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Trials/C3.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 243,
+      "top": 344,
+      "width": 518,
+      "height": 290
+    },
+    "q": [
+      30,
+      74,
+      132
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Trials/D3.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 243,
+      "top": 344,
+      "width": 518,
+      "height": 290
+    },
+    "q": [
+      59,
+      107,
+      166
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "id": "FirstLook",
+  "prompt": "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. Panoramic cinematic establishing view with character, a new outdoor location shot on the WEST RESIDENTIAL CLIFF of the supplied W01 world. A low wide lens at the end of a finite stone laundry terrace. The city comes as a shock. Put ALL OF THE HUMAN STORY on just the left 26 percent: low battered iron door open below a fine leaded window, broken pantile roof, plies of slate, a tin patch over a missing pane, a dry unlit brass supply distributing pipe with a riveted clamp, an abandoned teapot and ONE half-hidden seamstress seen seated in a shop window. One line of nearly white patched frayed work trousers and shirts blows sharply to the LEFT. Fragile adult silver bob huntress with her back to us, profile tilted up, one boot almost on the broken edge; only 17 percent frame height. She wears the same ivory upper sleeves, white jabot, black scale cuirass and tight trousers, battered boots and belt pouches as reference, holds ONLY A SHORT SNAPPED HILT the length of her thigh, no arms drawn. It is the first time out after defeat so BOTH shoulders bare of all armor, NO CAPE, no fur, no long sword, no cat, no animal. Her hair and laundry whipped by the same cold drizzle. Lower right just dizzying layered emptiness over tiny lights of homes in the rift. Huge vertical chain drops OUT OF FRAME close to viewer to one side. A single distant ore skip along a line and the one great arch of the damaged pink dome chapel with twin short belfries halfway down the opposite rim. And at upper right on highest distant spur beyond layer of rain the terrible unequal thin high needles of W01, west higher, suspended iron funnel under the crosspiece visible against dawn-cold lead sky. A moment with nothing to do but look. Omit gameplay ledge on right.",
+  "refs": [
+    "01_World_Overview/W01.png",
+    "MHW.png",
+    "00_Art_Bible/Trials/C2.png",
+    "00_Art_Bible/Trials/D2.png"
+  ],
+  "dir": "02_Regions/03_崖街与旧教区/Paintings",
+  "meta": {
+    "room": "R3-03",
+    "kind": "cinematic",
+    "version": 1,
+    "beat": 14
+  },
+  "png": "02_Regions/03_崖街与旧教区/Paintings/FirstLook.png"
+}

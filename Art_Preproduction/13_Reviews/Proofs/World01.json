@@ -1,0 +1,34 @@
+[
+  {
+    "file": "01_World_Overview/W01.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 520,
+      "top": 388,
+      "width": 395,
+      "height": 221
+    },
+    "q": [
+      29,
+      77,
+      167
+    ]
+  },
+  {
+    "file": "01_World_Overview/W01.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 402,
+      "top": 29,
+      "width": 400,
+      "height": 224
+    },
+    "q": [
+      29,
+      77,
+      167
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "id": "LittleFire",
+  "prompt": "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. Cinematic still, much closer, an act of repair not an epic pose. Medium-wide low 35mm view perpendicular to the two faces almost touching. The only principal light is the gentle cold-white phosphorescent feather undersides of an injured two-legged running bird, which allow us to glimpse the impossibly colossal fossil behind; density of Blacks 70%. The great hooked bronze BEAK leans left to touch the silver hair. The bird with the exact appearance and proportions of the ride reference bows and folds its two dark long legs under it on the RIGHT of a coal slope. It is the size of a small horse (at full standing height only 1.4 times the woman, beak to tail under twice her standing height) not gigantic. Overlapping brown feathered wings tucked, low empty red saddle with a broken leather belly band, a single remaining dark red tassel, blue-white flickers only on crown, throat, tail and chest. The supplied silver bob huntress KNEELING left, profile facing right in ivory puff sleeves, fitted dark scale-leather, left shoulder reclaimed torn grey fur cloak, right shoulder has no armor, reaches out a dusty gloved hand to pick a little dark slag shard from between its two talons. The light of its throat skims her face and her knuckles. No weapon in her hand. Small white cat in pointed black and gold hood, turquoise shawl barely visible in shadow much further back left, watching. At the very far left in the darkness a rag-wrapped human hand almost a rock. A single ancient honeycombed bone scarp descends diagonally from upper left across a yawning tar-black abyss, a rotten wooden prop the only human scale clue. Enormous area of actual almost black. Thin pale reflected line in an ash puddle at their knees. No violet cave, no exuberant magic, no external light. Retain the specific human face of the last reference.",
+  "refs": [
+    "MHW.png",
+    "ride.png",
+    "cat.png",
+    "02_Regions/02_秤砣堂/Paintings/Ferrule02.png",
+    "00_Art_Bible/Trials/C4.png",
+    "00_Art_Bible/Trials/D4.png"
+  ],
+  "dir": "02_Regions/07_冷窑/Paintings",
+  "meta": {
+    "room": "R7-05",
+    "kind": "cinematic",
+    "version": 1,
+    "beat": 22
+  },
+  "png": "02_Regions/07_冷窑/Paintings/LittleFire.png"
+}

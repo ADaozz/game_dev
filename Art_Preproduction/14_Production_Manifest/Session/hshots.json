@@ -1,0 +1,33 @@
+[
+  [
+    "Hearth",
+    "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. CINEMATIC intimate character/environment painting. Steep low ground-level 28mm camera in the right recess of the ruined round hoist chapel looking ACROSS the fire bowl towards the altar. The 2 supplied sanctuary images show the definitive location from farther back. NO PROTAGONIST this time. In focus at right foreground a solitary human out-of-work 50-year-old coal miner in damp, worn tarred wool and flattened miner's cap slumps forward on a turned low pew, his enormous soot hands almost embracing an iron brazier holding a pitiful number of red-orange coals. Earnest haggard handsome face in 3/4, breath cold, eyes emptied, collar unbuttoned, punched iron shift tag on string, fingers around an unclaimed brass bread token. His shovel has been turned to reflect warmth. Low at our feet LEFT foreground exactly three little chipped, mismatched, stacked rough white soup bowls with a dried ochre tide line, no food. Counterpoint to this private moment: the much lighter background spans the enormous pale round stone altar. A broken length of cladding reveals the incredible dark mass of fluted gunmetal piston and locking shoulder below it. Six burnished flared organ windpipes rise up into fluted fan ribs overhead, one dim amber bench in the deep left apse. Colossal punched vertical scale, not a room full of junk, high cold ambient silver from tear in ceiling out of frame grazing cheek and benches. Against all that ruined weight, only a palmful of fire. A theatrical off-centre silhouette like a master social realist oil in the material language of the plates. Let his gaze and the empty space make the picture.",
+    [
+      "00_Art_Bible/Trials/C1.png",
+      "00_Art_Bible/Trials/D1.png"
+    ],
+    "02_Regions/02_秤砣堂/Paintings",
+    {
+      "room": "R2-01",
+      "kind": "cinematic",
+      "version": 1,
+      "beat": 17
+    }
+  ],
+  [
+    "Ferrule",
+    "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. Tight, cinematic, oblique over-workbench medium shot, a whole dramatic illustration of the disabled clockmaker cold-forming the second thin black ferrule on the repaired long sword. One long dark amethyst *crystal katana exactly like reference* occupies lower third horizontally, purple edge barely catches the bench oil light; full tang, slender curvature, decorated hooked ribcage guard LEFT, on right TWO short hair-thin riveted black retaining bands wrap two transverse fractures at one-quarter and two-thirds of blade. NO magic glow. A vise and leather pads secure blade, a drift and a worn clockmaker's little steel hammer poised above a hoop. A wizened, short, compact visibly old man with unruly balding white sidewhiskers, small brass monocular loupe projecting like a little barrel above right eye, faded striped work shirt, oil brown canvas apron, grime in the joints, folded on his low bench in upper left, the craft consumes all attention. Opposite at right in half profile, in shadow, pale silver bob-haired huntress exactly face and clothing of supplied source, without the iron right shoulder (no shoulder plate, ivory sleeve visible), ash patched fur on left, bending in close to observe his hands intently. Background is the west organ recess of the chapel reference. Ancient organ pipe mouths glint against darkness. No crowds, nothing breaks that thin bright line. Show three sets of textures in living contact: parchment skin, bitten crystal, cold black steel.",
+    [
+      "weapon.png",
+      "MHW.png",
+      "00_Art_Bible/Trials/C1.png"
+    ],
+    "02_Regions/02_秤砣堂/Paintings",
+    {
+      "room": "R2-04",
+      "kind": "cinematic",
+      "version": 1,
+      "beat": 24
+    }
+  ]
+]

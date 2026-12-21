@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圣钟城 / 通路检视</title>
+<style>
+:root{color-scheme:dark;--fg:#dad6cc;--txt:#c4c1b8;--ink:#14191d;--smoke:#1e272b;--j:#98b6ad;--br:#d6b77f;--steel:#445056;--red:#d58773}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--fg);font:14px/1.6 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}button,select,input{font:inherit;color:inherit;background:transparent;border:1px solid var(--steel);border-radius:2px;padding:.36em .72em;cursor:pointer}button:hover,select:hover,a:hover{border-color:var(--j);color:var(--j)}select{background:var(--smoke);max-width:100%}button.active{color:var(--ink);background:var(--br);border-color:var(--br)}a{color:var(--br);text-decoration:none;border-bottom:1px solid #806643}small{font:13px/1.6 "Microsoft YaHei",sans-serif;color:var(--j)}main{width:min(1760px,97%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ae9060;margin-bottom:13px;padding:19px 0 12px;gap:12px;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:SimSun,serif}h1{font-size:28px;letter-spacing:.08em}h2{font-size:25px}h3{font-size:19px}label{color:var(--j)}#total{font:28px Georgia;color:var(--br)}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}nav{display:flex;gap:6px;flex-wrap:wrap}#stage button,#area button{flex:auto}#stage{margin:7px 0 15px}#phase{width:clamp(140px,22vw,435px);accent-color:var(--br)}#event{flex:1;min-width:260px}#area{margin:16px 0 12px}.grid{display:grid;grid-template-columns:minmax(630px,1fr) minmax(370px,28%);gap:17px}.canvas{background:#101519;border:1px solid #344147;padding:10px 14px}.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}.side{padding:19px;background:var(--smoke)}.side p{margin:9px 0 19px;color:var(--txt)}.sep{border-top:1px solid var(--steel);padding-top:15px;margin-top:17px}#graph{display:block;width:100%;max-height:67vh;min-height:310px}svg text{fill:var(--txt);font:16px Georgia}svg g{cursor:pointer}svg g:hover rect{stroke:var(--br);stroke-width:2}.jump{font:16px Georgia;padding:5px 6px}.legs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.path{display:flex;align-items:flex-start;gap:10px;padding:12px 0;border-bottom:1px solid #39444a}.path button{flex:none}.path strong{color:var(--br);font:16px Georgia}.lock{opacity:.68}.hint{color:var(--red)}footer{padding:15px 0 32px;border-top:1px solid var(--steel);margin:20px 0;color:#a2aaa8}#route{line-height:2}code{color:var(--br)}.legend i{width:9px;height:9px;display:inline-block;background:currentColor}#routeInfo{padding:12px 0 0;color:var(--j)}.line{flex:auto}#origin,#finish{max-width:280px}#flags{color:var(--j)}@media(max-width:1030px){.grid{display:block}.side{margin-top:12px}#graph{max-height:none}main{width:96%}}@media(max-width:600px){.canvas{overflow:auto}#graph{min-width:745px}#event{min-width:100%}h1{font-size:24px}#origin,#finish{max-width:160px}}
+</style>
+<main>
+<header><div><small>圣 钟 城　/　城 市 测 绘 卷　·　C 02</small><h1>220 房通路检视</h1></div>
+<div><span id="total"></span>　当前可达　 <span id="wet"></span></div>
+<nav><a href="圣钟城_世界测绘卷.pdf">41 页测绘卷</a>　<a href="C01_世界拓扑.svg">全城线路</a>　<a href="data/routes.csv">通路表</a></nav></header>
+<div class="row"><label>探索顺序　<select id="order"></select></label><button id="prev">上一步</button><input type="range" id="phase" min="0" aria-label="事件进度"><button id="next">下一步</button><span id="event"></span></div>
+<nav id="stage"></nav><div id="flags"></div>
+<nav id="area"></nav>
+<div class="grid">
+<div>
+<div class="canvas">
+<div class="bar"><div><h3 id="current"></h3><small>只显示同区门线。方向箭头为单向，跨区去向见房间明细。</small></div><nav><button id="xy">侧剖 X Y</button><button id="xz">俯视 X Z</button></nav></div>
+<svg id="graph" viewBox="0 0 1110 645" aria-label="选择编号查看房间的坐标、开门条件与方向"></svg>
+<div class="bar"><div class="row legend"><span style="color:var(--br)"><i></i> 已选</span><span style="color:var(--j)"><i></i> 可达</span><span style="color:#879196"><i></i> 待解锁</span><span style="color:var(--red)"><i></i> 暂淹</span></div><small>线位作阅读展开，比例和承重请看双投影图。</small></div>
+</div>
+<div class="row"><select id="origin" aria-label="起点"></select><button id="flip" title="反向试走">⇄</button><select id="finish" aria-label="终点"></select><button id="setStart">从当前房出发</button><button id="setEnd">到当前房</button></div>
+<div id="routeInfo"></div><div id="route" class="legs"></div>
+</div>
+<aside class="side">
+<div class="bar"><small id="section"></small><select id="room" aria-label="按房号查阅"></select></div>
+<h2 id="roomName"></h2><p id="measure"></p>
+<nav id="links"></nav>
+<div class="sep"><h3>相接的房间</h3><div id="neighbors"></div></div>
+</aside>
+</div>
+<footer>从祭坛 R2-01 计算每个事件后的有向可达集合。所有口袋房、暗格与 27 条猫道均计入，猫道只由随从进入。路线按通过的门数取最少，不估算秒数、操作难度或引擎碰撞。开场坠落只算演出。看完一次全通，再拖回排水前后对照 601 至 604 是否暂淹。</footer>
+</main>
+<script>
+const DB=/*DATA*/;
+const $=id=>document.getElementById(id),R=DB.room,all=Object.keys(R).map(Number),names=Object.keys(DB.orders);
+let m=201,area=2,axis='X',flags=new Set(),nodes=new Set(),edges=[],route=[];
+const fmt=n=>R[n].id+'　'+R[n].caption;
+const words={A1:'披风',A2:'绞筒',A3:'棘肩',A4:'骨鞘',M1:'初逢龙',M2:'龙复翼',DRAIN:'已退水',CAT:'随从猫',COOL:'副井冷却',GATE:'总闸已破',BRIDGE:'钢桥已放',LIFT:'翻栅已开',FREE:'配重复位',BRAKE:'制动已松',STEAM:'主炉复压',PLATE:'铁板已破',ARM:'放臂',ARCH:'档案门开',LIB:'外裂墙解扣',ORG:'风琴解扣',EAST:'东门已开',SOUTH:'南栅已开',MINE:'古岩已破',SHELF:'书架已开',DARK:'密窖熄灯',NEEDLE:'已知针规',BOARD:'升井',MID:'刀身中段',TIP:'刀尖',DOME:'看见破顶',BLUE:'已读蓝图',B1:'一箍',B2:'二箍',ROPE:'读过床刻'};
+const gate=s=>s=='-'||s.split('|').some(e=>e.split('+').every(f=>f.startsWith('!')?!flags.has(f.slice(1)):flags.has(f)));
+const locked=s=>s=='-'?'常通':s.split('|').map(g=>g.split('+').map(f=>f[0]=='!'?'未'+words[f.slice(1)]:words[f]||f).join(' ＋ ')).join(' 或 ');
+const flood=n=>n>=601&&n<=604&&flags.has('DRAIN')&&!flags.has('STEAM');
+const valid=l=>!flood(l.a)&&!flood(l.b)&&gate(l.req);
+const nextList=n=>edges.filter(l=>l.a==n||(l.bi&&l.b==n)).map(l=>l.a==n?l.b:l.a);
+function bfs(start){
+ let q=[start],parents=new Map([[start,null]]);
+ for(let i=0;i<q.length;i++)for(let n of nextList(q[i]))if(!parents.has(n)){parents.set(n,q[i]);q.push(n)}
+ return parents
+}
+function turn(k){$('phase').value=Math.max(0,Math.min(+$('phase').max,k));update()}
+function order(k){$('order').value=k;$('phase').max=DB.orders[k].length;turn(+$('phase').max)}
+function setRoom(n){m=+n;area=R[n].region;draw()}
+function update(){
+ const es=DB.orders[$('order').value],step=+$('phase').value;
+ flags=new Set(es.slice(0,step).flatMap(e=>e[1].split('+')));
+ edges=DB.routes.filter(valid);nodes=new Set(bfs(201).keys());
+ if(step&&nodes.size!==es[step-1][3])throw Error('事件与通路表不同步');
+ $('total').textContent=nodes.size+' / 220';
+ $('wet').innerHTML=flood(601)?'<span class="hint">低洼 4 房暂淹</span>':flags.has('STEAM')?'<small>主炉在压</small>':'';
+ $('event').innerHTML=step?step+' / '+es.length+'　<button class="jump" onclick="setRoom('+es[step-1][2]+')">'+es[step-1][2]+'</button>　'+es[step-1][0]:'苏醒前的基础通路';
+ $('prev').disabled=step==0;$('next').disabled=step==es.length;
+ $('flags').textContent=['CAT','A1','A2','A3','A4','M1','M2','DRAIN','GATE','DARK','STEAM','FREE','BRAKE','NEEDLE'].map(f=>flags.has(f)?words[f]:'').filter(Boolean).join('　 /　 ')||'持残柄步行';
+ $('stage').innerHTML=DB.labels.map((t,i)=>'<button class="'+($('order').value=='基准'&&step==DB.offsets[i]?'active':'')+'" onclick="baseline('+i+')">'+i+'　'+t+'</button>').join('');
+ draw()
+}
+function baseline(i){$('order').value='基准';$('phase').max=DB.orders['基准'].length;turn(DB.offsets[i])}
+function path(){
+ let a=+$('origin').value,b=+$('finish').value;
+ let seen=bfs(a);route=[];let str='';
+ if(!nodes.has(a)||!nodes.has(b))str='起点或终点在当前状态下未开放。';
+ else if(!seen.has(b))str='没有可行方向。';
+ else{
+  for(let k=b;k!==null;k=seen.get(k))route.unshift(k);
+  str='最少 '+(route.length-1)+' 道门。选编号查看通路，铜色线标出当前区段。';
+ }
+ $('routeInfo').textContent=str;
+ $('route').innerHTML=route.map(n=>'<button class="jump" title="'+fmt(n)+'" onclick="setRoom('+n+')">'+n+'</button>').join(' → ')
+}
+function graph(){
+ const list=all.filter(n=>R[n].region==area);
+ const at=n=>R[n].phase[axis];
+ let s='<defs><pattern id="mesh" width="65" height="65" patternUnits="userSpaceOnUse"><path d="M0 65 V0 H65" stroke="#222f34" stroke-width="1.2" fill="none"/></pattern></defs><rect width="1110" height="645" fill="url(#mesh)"/>';
+ for(const l of DB.routes){
+  let u=l.a,v=l.b;if(R[u].region!=area||R[v].region!=area)continue;
+  let [x,y]=at(u),[a,b]=at(v),open=valid(l)&&nodes.has(u),i=route.indexOf(u),direct=i>=0&&(route[i+1]==v||route[i-1]==v)&&open;
+  let color=direct?'#d6b77f':open?l.kind=='C'?'#cd9388':'#6f938c':'#3d494e',width=direct?4:open?2.1:1.2;
+  s+='<path stroke="'+color+'" stroke-width="'+width+'" d="M'+x+' '+y+' L'+a+' '+b+'" stroke-dasharray="'+(open?['B','C','M'].includes(l.kind)?'6 4':'none':'3 5')+'"/>';
+  if(!l.bi)s+='<path d="M-8 -5 L5 0 L-8 5Z" fill="'+color+'" transform="translate('+((x+a)/2)+' '+((y+b)/2)+') rotate('+(Math.atan2(b-y,a-x)*180/Math.PI)+')"/>'
+ }
+ for(const n of list){
+  let [x,y,a,b]=at(n);
+  s+='<path d="M'+x+' '+y+' L'+a+' '+b+'" stroke="#788b91"/><circle cx="'+x+'" cy="'+y+'" r="4" fill="'+(nodes.has(n)?'#c4c1b8':'#68767a')+'"/>'
+ }
+ for(const n of list){
+  let [x,y,a,b]=at(n),c=n==m||route.includes(n)?'#d6b77f':flood(n)?'#d58773':nodes.has(n)?'#98b6ad':'#849094';
+  s+='<g tabindex="0" role="button" aria-label="'+fmt(n)+'" onclick="setRoom('+n+')" onkeydown="if(event.key===\'Enter\')setRoom('+n+')"><title>'+fmt(n)+'</title><rect x="'+(a-27)+'" y="'+(b-14)+'" width="54" height="28" fill="'+(m==n?c:'#14191d')+'" stroke="'+c+'"/><text x="'+a+'" y="'+(b+5)+'" text-anchor="middle" style="fill:'+(m==n?'#14191d':c)+'">'+n+' '+R[n].scale+'</text></g>'
+ }
+ $('graph').innerHTML=s;
+ $('xy').className=axis==='X'?'active':'';$('xz').className=axis==='Z'?'active':'';
+ $('current').textContent=R[m].region_name+'　'+list.filter(n=>nodes.has(n)).length+' / '+list.length;
+}
+function draw(){
+ path();graph();
+ $('area').innerHTML=Array.from({length:7},(_,i)=>'<button class="'+(i+1==area?'active':'')+'" onclick="setRoom('+((i+1)*100+1)+')">0'+(i+1)+'　'+R[(i+1)*100+1].region_name+'</button>').join('');
+ $('room').value=m;let r=R[m];
+ $('section').textContent='E0'+r.group+'　'+r.groupName;
+ $('roomName').textContent=fmt(m);
+ $('measure').innerHTML='<span style="color:var(--br)">'+(nodes.has(m)?'可达':flood(m)?'已淹没':'待解锁')+'</span>　'+({D:'宏大空间',F:'徒步',C:'仅伏猫'})[r.scale]+'　首达阶段 '+r.stage+'<br>门槛 X Y Z　'+[r.x,r.y,r.z].join('　')+' H<br>长高深　'+[r.length,r.height,r.depth].join(' × ')+' H　门 '+r.door+' H';
+ $('links').innerHTML='<a href="'+r.sheet+'" target="_blank">分区双投影图 ↗</a>　<a href="'+r.file+'" target="_blank">本房侧剖图 ↗</a>';
+ $('neighbors').innerHTML=DB.routes.filter(l=>l.a==m||l.b==m).map(l=>{
+  let a=m==l.a,b=a?l.b:l.a,s=l.bi?'↔':a?'→':'←',ok=valid(l)&&nodes.has(l.a);
+  return '<div class="path '+(ok?'':'lock')+'"><button class="jump" onclick="setRoom('+b+')">'+s+' '+b+'</button><div><b>'+R[b].caption+'</b>　'+(l.ref=='-'?'':l.ref)+' <small>'+DB.tags[l.kind]+'</small><br>'+l.msg+'<br><small>'+(flood(l.a)||flood(l.b)?'退水后复通':locked(l.req))+'</small></div></div>'}).join('')
+}
+$('order').innerHTML=names.map(n=>'<option>'+n+'</option>').join('');
+$('order').onchange=()=>order($('order').value);
+let options=all.map(n=>'<option value="'+n+'">'+fmt(n)+'</option>').join('');
+for(let key of ['room','origin','finish'])$(key).innerHTML=options;
+$('room').onchange=()=>setRoom(+$('room').value);$('phase').oninput=update;
+$('prev').onclick=()=>turn(+$('phase').value-1);$('next').onclick=()=>turn(+$('phase').value+1);
+$('origin').value=201;$('finish').value=114;
+$('origin').onchange=$('finish').onchange=draw;
+$('setStart').onclick=()=>{$('origin').value=m;draw()};
+$('setEnd').onclick=()=>{$('finish').value=m;draw()};
+$('flip').onclick=()=>{let t=$('origin').value;$('origin').value=$('finish').value;$('finish').value=t;draw()};
+$('xy').onclick=()=>{axis='X';draw()};$('xz').onclick=()=>{axis='Z';draw()};
+order('基准');
+</script>
+</html>

@@ -1,0 +1,435 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="2410" viewBox="0 0 2800 2410">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0M-2 2L2 -2M6 10L10 6" stroke="#50595C" stroke-width="1.2"/></pattern>
+<pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><path d="M0 8L8 0M-2 2L2 -2M6 10L10 6" stroke="#AE9060" stroke-width="1.25"/></pattern>
+<pattern id="wave" width="12" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H7M7 4H12" stroke="#789993" stroke-width=".8"/></pattern>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#303A3F"/><stop offset=".46" stop-color="#212A2F"/><stop offset="1" stop-color="#14191D"/></linearGradient>
+<linearGradient id="iron" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#50595C"/><stop offset=".48" stop-color="#14191D"/><stop offset="1" stop-color="#303A3F"/></linearGradient>
+<linearGradient id="shaft" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0E1316"/><stop offset=".62" stop-color="#212A2F"/><stop offset="1" stop-color="#303A3F"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="2800" height="2410" rx="0" fill="#14191D" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="62" y="60" fill="#D6B77F" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">圣 钟 城     /     B E L L   P I T       •       城 市 测 绘 卷</text>
+<path d="M62,82L2738,82" fill="none" stroke="#AE9060" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="61" y="148" fill="#E2DFD4" font-family="SimSun" font-size="50" font-weight="bold" text-anchor="start" letter-spacing="3">从四面回到一座祭坛</text>
+<text x="62" y="189" fill="#829091" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">主线与捷径索引    /    折线表示房组间的通行方向，交叉处无站点即无门。逐门版见各区双投影与 routes.csv。</text>
+<text x="2738" y="58" fill="#D6B77F" font-family="Georgia" font-size="25" font-weight="normal" text-anchor="end" letter-spacing="0">C   /   01      ·      TRANSIT</text>
+<text x="2738" y="143" fill="#E2DFD4" font-family="Georgia" font-size="36" font-weight="normal" text-anchor="end" letter-spacing="0">H</text>
+<text x="2738" y="181" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="end" letter-spacing="0">1 H  =  猎人立高  =  100 世界单位</text>
+<rect x="60" y="229" width="2680" height="166" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="93" y="293" fill="#E2DFD4" font-family="SimSun" font-size="40" font-weight="bold" text-anchor="start" letter-spacing="0">01    高廊</text>
+<text x="95" y="349" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="21" font-weight="normal" text-anchor="start" letter-spacing="0">开场    114  →  101  →  216  →  201    仅演出      /      再访沿西泊台检查遗骨，再回主钟炉。</text>
+<text x="120" y="523" fill="#E2DFD4" font-family="SimSun" font-size="30" font-weight="bold" text-anchor="start" letter-spacing="0">03    崖街与旧教区</text>
+<text x="1250" y="665" fill="#E2DFD4" font-family="SimSun" font-size="31" font-weight="bold" text-anchor="start" letter-spacing="0">02    秤砣堂</text>
+<text x="1940" y="670" fill="#E2DFD4" font-family="SimSun" font-size="30" font-weight="bold" text-anchor="start" letter-spacing="0">04    铸钟栈桥</text>
+<text x="656" y="1350" fill="#E2DFD4" font-family="SimSun" font-size="25" font-weight="bold" text-anchor="start" letter-spacing="0">05    淹骨渠</text>
+<text x="1935" y="1553" fill="#E2DFD4" font-family="SimSun" font-size="30" font-weight="bold" text-anchor="start" letter-spacing="0">06    下炉厂与矿索道</text>
+<text x="930" y="1836" fill="#E2DFD4" font-family="SimSun" font-size="30" font-weight="bold" text-anchor="start" letter-spacing="0">07    冷窑</text>
+<path d="M1400,311L1730,311L2060,311L2410,311" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,311L1730,311L2060,311L2410,311" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,785L1400,311" fill="none" stroke="#14191D" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,785L1400,311" fill="none" stroke="#D6B77F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,738L1394.419,725.16L1405.581,725.16Z" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,358L1405.581,370.84L1394.419,370.84Z" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1424" y="447" fill="#D6B77F" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">G12    原洞升井</text>
+<text x="1424" y="473" fill="#D6B77F" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">复压 ＋ 解锁 ＋ 释闸</text>
+<text x="1424" y="641" fill="#D6B77F" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">领针卡热阀</text>
+<text x="1424" y="668" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">盲吏救页先检视</text>
+<path d="M1050,495L1050,561L1740,561L1740,495" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,495L1050,561L1740,561L1740,495" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,495L1050,785" fill="none" stroke="#14191D" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,495L1050,785" fill="none" stroke="#98B6AD" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,738L1044.419,725.16L1055.581,725.16Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1071" y="642" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">制动后垂梯</text>
+<text x="1071" y="670" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">回西廊  203</text>
+<path d="M548,495L1050,495" fill="none" stroke="#14191D" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M548,495L1050,495" fill="none" stroke="#98B6AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M922,495L909.16,500.581L909.16,489.419Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="735" y="479" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">S04    龙Ⅱ</text>
+<path d="M2070,495L1740,495" fill="none" stroke="#14191D" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2070,495L1740,495" fill="none" stroke="#98B6AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1868,495L1880.84,489.419L1880.84,500.581Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1870" y="465" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">S03</text>
+<path d="M1740,495L1610,562L1609,712L1455,712L1400,785" fill="none" stroke="#14191D" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,495L1610,562L1609,712L1455,712L1400,785" fill="none" stroke="#98B6AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1435.411,738L1438.68,724.387L1447.594,731.103Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,785L1050,785L548,785L230,785" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,785L1050,785L548,785L230,785" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="748" y="761" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">西破廊先下</text>
+<path d="M230,785L230,636" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M230,785L230,636" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M230,785L230,954" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M230,785L230,954" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="255" y="870" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">首访必经裂墙</text>
+<path d="M548,785L548,636L548,495" fill="none" stroke="#14191D" stroke-width="9.2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M548,785L548,636L548,495" fill="none" stroke="#789993" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="16 7"/>
+<path d="M230,636L82,636L82,1965L230,1965" fill="none" stroke="#14191D" stroke-width="9.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M230,636L82,636L82,1965L230,1965" fill="none" stroke="#98B6AD" stroke-width="3.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M102,636L89.16,641.581L89.16,630.419Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M102,1965L89.16,1970.581L89.16,1959.419Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="109" y="1850" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">S06    龙Ⅱ破岩</text>
+<text x="109" y="1881" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">背面开架后双向</text>
+<path d="M1050,785L1050,955L548,955L548,1111" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,785L1050,955L548,955L548,1111" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="786" y="936" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="start" letter-spacing="0">319~322  工票台</text>
+<path d="M1050,955L1050,1203L1050,1372" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,955L1050,1203L1050,1372" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,1372L1400,1372" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,1372L1400,1372" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1372L1400,1451L1050,1451L1050,1530" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1372L1400,1451L1050,1451L1050,1530" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1075" y="1100" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">南岔   211</text>
+<path d="M1050,1203L751,1203L751,875L548,875L548,785" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,1203L751,1203L751,875L548,875L548,785" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M751,1203L751,1272L340,1272L230,1203" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M751,1203L751,1272L340,1272L230,1203" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M230,785L406,785L406,1203L230,1203L230,1372" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M230,785L406,785L406,1203L230,1203L230,1372" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="421" y="1047" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">猫 ＋ A1</text>
+<path d="M230,1372L230,1504L433,1504L433,1272" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M230,1372L230,1504L433,1504L433,1272" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<text x="242" y="1470" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">531    壁镜回洗墨台</text>
+<text x="113" y="1552" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">510 抄写台  →  206 避风席</text>
+<text x="113" y="1580" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">书吏救走蓝图与红契残页。</text>
+<path d="M1400,785L1400,955" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,785L1400,955" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="109" y="1080" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">G03   304 → 329</text>
+<text x="1248" y="882" fill="#AE9060" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">重铸断刃</text>
+<path d="M1400,785L1740,785L2070,785L2430,785L2430,955L2430,1130" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,785L1740,785L2070,785L2430,785L2430,955L2430,1130" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,785L1740,872L2070,872L2070,785" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,785L1740,872L2070,872L2070,785" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<text x="1668" y="907" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">401   先绕桥底</text>
+<text x="1720" y="725" fill="#789993" font-family="Microsoft YaHei" font-size="16.604" font-weight="normal" text-anchor="start" letter-spacing="0">12 H   放桥双向  /  龙Ⅱ 自西跃谷</text>
+<path d="M2430,955L2243,955L2243,830L2070,830L2070,785" fill="none" stroke="#14191D" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,955L2243,955L2243,830L2070,830L2070,785" fill="none" stroke="#98B6AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2070,832L2075.581,844.84L2064.419,844.84Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2290" y="892" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">424  东侧放桥</text>
+<path d="M2070,785L1740,785" fill="none" stroke="#14191D" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2070,785L1740,785" fill="none" stroke="#98B6AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1942,785L1929.16,790.581L1929.16,779.419Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1868,785L1880.84,779.419L1880.84,790.581Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,955L2622,955L2622,620L2430,620" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,955L2622,955L2622,620L2430,620" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M2430,620L2430,495L2070,495" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,620L2430,495L2070,495" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<text x="2215" y="478" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">龙Ⅱ放臂后接入</text>
+<path d="M2070,785L2070,1130L2070,1372L1740,1372" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2070,785L2070,1130L2070,1372L1740,1372" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M2070,785L1925,785L1925,1107L1883,1107L1883,1130L1740,1130" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2070,785L1925,785L1925,1107L1883,1107L1883,1130L1740,1130" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<text x="1700" y="1045" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">405   水塔后入干廊</text>
+<path d="M1740,1372L1740,1130L1400,1130" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,1372L1740,1130L1400,1130" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1372L1740,1372L1740,1530L1740,1694" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1372L1740,1372L1740,1530L1740,1694" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,1530L1400,1530L1400,1965" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1050,1530L1400,1530L1400,1965" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1130L1223,1130L1223,785L1400,785" fill="none" stroke="#14191D" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1130L1223,1130L1223,785L1400,785" fill="none" stroke="#98B6AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1272,1130L1259.16,1135.581L1259.16,1124.419Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1272,785L1259.16,790.581L1259.16,779.419Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1244" y="1059" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">S01    A3 从下顶栅</text>
+<text x="1244" y="1078" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">通道与解锁分离</text>
+<path d="M1740,1372L1569,1372L1569,1530L1400,1530" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,1372L1569,1372L1569,1530L1400,1530" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M1400,1372L1400,1130" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1372L1400,1130" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<text x="1420" y="1224" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">经 521 水轮台</text>
+<path d="M548,1111L550,1694" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M548,1111L550,1694" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="597" y="1494" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">327    旧矿夹梯</text>
+<text x="597" y="1523" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">冷却后探低地</text>
+<path d="M550,1694L550,1777L1740,1777L1740,1694" fill="none" stroke="#14191D" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M550,1694L550,1777L1740,1777L1740,1694" fill="none" stroke="#829091" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M550,1741L555.581,1753.84L544.419,1753.84Z" fill="#829091" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,1741L1745.581,1753.84L1734.419,1753.84Z" fill="#829091" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="693" y="1755" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">复压后 604 ⇄ 605 可走     /     出水前先复压，低地保持通行。</text>
+<path d="M2430,1130L2639,1130L2639,1694L2430,1694" fill="none" stroke="#14191D" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,1130L2639,1130L2639,1694L2430,1694" fill="none" stroke="#98B6AD" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2558,1130L2570.84,1124.419L2570.84,1135.581Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2558,1694L2570.84,1688.419L2570.84,1699.581Z" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2408" y="1582" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">S05    18 s</text>
+<path d="M2430,1694L2070,1694L2070,1877L2070,1965L1400,1965" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,1694L2070,1694L2070,1877L2070,1965L1400,1965" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,1130L1910,1130L1910,1694L2070,1694" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,1130L1910,1130L1910,1694L2070,1694" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<path d="M1740,1694L2070,1694" fill="none" stroke="#14191D" stroke-width="8.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1740,1694L2070,1694" fill="none" stroke="#829091" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<text x="1926" y="1497" fill="#829091" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">612   干套上梯</text>
+<path d="M1400,1965L1523,1965L1523,1811L2568,1811L2568,1393L2430,1393" fill="none" stroke="#14191D" stroke-width="9.2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1965L1523,1965L1523,1811L2568,1811L2568,1393L2430,1393" fill="none" stroke="#789993" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="16 7"/>
+<path d="M2430,1393L2265,1393L2265,785L2430,785" fill="none" stroke="#14191D" stroke-width="9.2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,1393L2265,1393L2265,785L2430,785" fill="none" stroke="#789993" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="16 7"/>
+<text x="1771" y="1853" fill="#789993" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">710   ⇄   606   排渣坡</text>
+<text x="2284" y="1300" fill="#789993" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">417 转向台</text>
+<path d="M2430,1393L2710,1393L2710,420L860,420L860,636L548,636" fill="none" stroke="#14191D" stroke-width="9.2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2430,1393L2710,1393L2710,420L860,420L860,636L548,636" fill="none" stroke="#789993" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="16 7"/>
+<text x="702" y="600" fill="#789993" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">外崖矿骡古道</text>
+<path d="M1400,1965L1050,1965L706,1965L230,1965" fill="none" stroke="#14191D" stroke-width="9.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1400,1965L1050,1965L706,1965L230,1965" fill="none" stroke="#C4C1B8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="440" y="1937" fill="#98B6AD" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">龙Ⅱ</text>
+<text x="882" y="1894" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">净风后锚实 7 H 断桥，二档破封。</text>
+<text x="1546" y="1911" fill="#D6B77F" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">A2 退水或 A3 破板</text>
+<text x="1546" y="1940" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">两路均能先找到龙。</text>
+<rect x="1275" y="268" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,268L1525,268" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,354L1525,354" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="306" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">高廊受台</text>
+<text x="1400" y="338" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">101   原路返回  +136 H</text>
+<rect x="1605" y="268" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1605,268L1855,268" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1605,354L1855,354" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1730" y="306" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">三组滑梭遗骨</text>
+<text x="1730" y="338" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">103~109   遗骨与碎针</text>
+<rect x="1935" y="268" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1935,268L2185,268" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1935,354L2185,354" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2060" y="306" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">放压间</text>
+<text x="2060" y="338" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">110~112   六阀归零</text>
+<rect x="2285" y="268" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2285,268L2535,268" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2285,354L2535,354" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2410" y="306" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">铅晶总槽</text>
+<text x="2410" y="338" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">113~114   洛克  ·  四楔</text>
+<rect x="423" y="452" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,452L673,452" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,538L673,538" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="548" y="490" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">旧教区风口</text>
+<text x="548" y="522" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">332   S04  借风东滑</text>
+<rect x="423" y="593" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,593L673,593" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,679L673,679" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="548" y="631" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">矿骡水槽</text>
+<text x="548" y="663" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">330~331   鸣哨接龙</text>
+<rect x="105" y="593" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,593L355,593" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,679L355,679" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="230" y="631" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">书架暗门</text>
+<text x="230" y="663" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">305   G08   梯背解扣</text>
+<rect x="423" y="742" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,742L673,742" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,828L673,828" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="548" y="780" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">晒衣断崖</text>
+<text x="548" y="812" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">301~303   西下初见</text>
+<rect x="105" y="742" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,742L355,742" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,828L355,828" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="230" y="780" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">禁书院裂墙</text>
+<text x="230" y="812" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">304 / 313   G03  猫探</text>
+<rect x="105" y="911" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,911L355,911" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,997L355,997" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="230" y="949" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">旧茶栈</text>
+<text x="230" y="981" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">309   随从猫  ·  中段断晶</text>
+<rect x="423" y="1068" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,1068L673,1068" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M423,1154L673,1154" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="548" y="1106" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">主排烟阀</text>
+<text x="548" y="1138" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">323   巴顿   A1  灰毛披风</text>
+<rect x="626" y="1160" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M626,1160L876,1160" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M626,1246L876,1246" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="751" y="1198" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">西闸回水间</text>
+<text x="751" y="1230" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">328   A1  穿雨栅</text>
+<rect x="105" y="1160" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,1160L355,1160" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,1246L355,1246" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="230" y="1198" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">圣殓司账簿密窖</text>
+<text x="230" y="1230" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">329→509   G03   猫 + A1</text>
+<rect x="105" y="1329" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,1329L355,1329" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,1415L355,1415" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="230" y="1367" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">硝灯簿房</text>
+<text x="230" y="1399" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">511   奥斯瓦尔德  A4  骨鞘</text>
+<rect x="925" y="452" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,452L1175,452" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,538L1175,538" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1050" y="490" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">北钟楼</text>
+<text x="1050" y="522" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">218→224→226   A4  释闸</text>
+<rect x="1615" y="452" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,452L1865,452" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,538L1865,538" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1740" y="490" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">东檐接翼面</text>
+<text x="1740" y="522" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">215→216   原穹顶破口</text>
+<rect x="1275" y="742" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,742L1525,742" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,828L1525,828" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="780" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">秤砣堂祭坛</text>
+<text x="1400" y="812" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">201   G04 / S01 / G12</text>
+<rect x="925" y="742" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,742L1175,742" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,828L1175,828" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1050" y="780" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">西管风琴脚</text>
+<text x="1050" y="812" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">204→207   G01  伏猫松扣</text>
+<rect x="925" y="912" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,912L1175,912" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,998L1175,998" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1050" y="950" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">圣水室暗井</text>
+<text x="1050" y="982" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">208~209   西烟井  ·  南渠</text>
+<rect x="1615" y="742" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,742L1865,742" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,828L1865,828" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1740" y="780" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">东圣器廊</text>
+<text x="1740" y="812" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">205→210   G02  A1 穿栅</text>
+<rect x="1275" y="912" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,912L1525,912" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,998L1525,998" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="950" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">避风席与工席</text>
+<text x="1400" y="982" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.667" font-weight="normal" text-anchor="middle" letter-spacing="0">202 / 206   钟匠  ·  盲吏</text>
+<rect x="1945" y="742" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,742L2195,742" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,828L2195,828" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2070" y="780" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">桥枢与检修床道</text>
+<text x="2070" y="812" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">401 / 402   G09 / S02</text>
+<rect x="2305" y="742" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,742L2555,742" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,828L2555,828" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2430" y="780" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">铁桥关校阅台</text>
+<text x="2430" y="812" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">407   菲奇   A3  棘肩护胫</text>
+<rect x="2305" y="912" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,912L2555,912" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,998L2555,998" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2430" y="950" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">制动塔</text>
+<text x="2430" y="982" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">423   二档重坠破总闸</text>
+<rect x="2305" y="577" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,577L2555,577" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,663L2555,663" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2430" y="615" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">超载放臂闸</text>
+<text x="2430" y="647" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">429   A2   断双锁</text>
+<rect x="1945" y="452" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,452L2195,452" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,538L2195,538" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2070" y="490" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">悬吊天车</text>
+<text x="2070" y="522" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.514" font-weight="normal" text-anchor="middle" letter-spacing="0">438   G10 / S03   放臂滑翔</text>
+<rect x="1945" y="1087" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,1087L2195,1087" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,1173L2195,1173" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2070" y="1125" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">水冷斜撑</text>
+<text x="2070" y="1157" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">408   A2  钩挂接东闸</text>
+<rect x="2305" y="1087" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,1087L2555,1087" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,1173L2555,1173" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2430" y="1125" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">斜轨上站</text>
+<text x="2430" y="1157" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">426   破闸后解制动</text>
+<rect x="2305" y="1350" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,1350L2555,1350" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,1436L2555,1436" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2430" y="1388" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">东栈歇马墩</text>
+<text x="2430" y="1420" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">414   外崖接东桥</text>
+<rect x="925" y="1160" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,1160L1175,1160" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,1246L1175,1246" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1050" y="1198" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">西上渠</text>
+<text x="1050" y="1230" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">505~507  病床墙刻</text>
+<rect x="925" y="1329" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,1329L1175,1329" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,1415L1175,1415" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1050" y="1367" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">沉水收容院</text>
+<text x="1050" y="1399" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">508   阿格尼丝   A2  绞筒</text>
+<rect x="1275" y="1329" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,1329L1525,1329" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,1415L1525,1415" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="1367" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">东水闸接篮井</text>
+<text x="1400" y="1399" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">512   G05   渡篮与三环</text>
+<rect x="925" y="1487" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,1487L1175,1487" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,1573L1175,1573" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1050" y="1525" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">干涸骨龛</text>
+<text x="1050" y="1557" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">513~517   锋尖沉砂斗</text>
+<rect x="1275" y="1487" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,1487L1525,1487" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,1573L1525,1573" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="1525" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">石灰古水脉</text>
+<text x="1400" y="1557" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">518   退水通浅窑</text>
+<rect x="1615" y="1329" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1329L1865,1329" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1415L1865,1415" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1740" y="1367" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">东厂冷却闸</text>
+<text x="1740" y="1399" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">519   排水后上接栈桥</text>
+<rect x="1615" y="1087" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1087L1865,1087" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1173L1865,1173" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1740" y="1125" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">上层干套筒</text>
+<text x="1740" y="1157" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">428→529   A3  挂壁</text>
+<rect x="1275" y="1087" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,1087L1525,1087" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,1173L1525,1173" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="1125" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">配重卡栓</text>
+<text x="1400" y="1157" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">530   A3 + A2   三短锁</text>
+<rect x="1615" y="1487" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1487L1865,1487" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1573L1865,1573" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1740" y="1525" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">下泄压力管</text>
+<text x="1740" y="1557" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">522   高位旁通</text>
+<rect x="1615" y="1651" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1651L1865,1651" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1615,1737L1865,1737" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1740" y="1689" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">独立旁阀</text>
+<text x="1740" y="1721" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">605   高口常干</text>
+<rect x="425" y="1651" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M425,1651L675,1651" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M425,1737L675,1737" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="550" y="1689" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">低洼泄洪道</text>
+<text x="550" y="1721" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">601~604   暂淹四房</text>
+<rect x="2305" y="1651" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,1651L2555,1651" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M2305,1737L2555,1737" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2430" y="1689" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">斜轨下站</text>
+<text x="2430" y="1721" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">611   S05   45°直轨</text>
+<rect x="1945" y="1651" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,1651L2195,1651" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,1737L2195,1737" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2070" y="1689" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">老蒸汽主炉</text>
+<text x="2070" y="1721" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">630   A3 + A1   复压</text>
+<rect x="1945" y="1834" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,1834L2195,1834" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1945,1920L2195,1920" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="2070" y="1872" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">煤窑龟裂铁板</text>
+<text x="2070" y="1904" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">629   G06   二档碎板</text>
+<rect x="1275" y="1922" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,1922L1525,1922" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M1275,2008L1525,2008" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="1960" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">废灰沟</text>
+<text x="1400" y="1992" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">705   鹭鹰龙初逢  ·  弃民</text>
+<rect x="925" y="1922" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,1922L1175,1922" fill="none" stroke="#C4C1B8" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M925,2008L1175,2008" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1050" y="1960" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">古兽喉管</text>
+<text x="1050" y="1992" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">713~724   G07  龙焰破雾</text>
+<rect x="581" y="1922" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M581,1922L831,1922" fill="none" stroke="#D6B77F" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M581,2008L831,2008" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="706" y="1960" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">母晶裂谷</text>
+<text x="706" y="1992" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">725~726   G07   A4 + A3</text>
+<rect x="105" y="1922" width="250" height="86" rx="0" fill="#212A2F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,1922L355,1922" fill="none" stroke="#98B6AD" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M105,2008L355,2008" fill="none" stroke="#50595C" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="230" y="1960" fill="#E2DFD4" font-family="SimSun" font-size="23" font-weight="bold" text-anchor="middle" letter-spacing="0">古封岩</text>
+<text x="230" y="1992" fill="#98B6AD" font-family="Microsoft YaHei" font-size="16.7" font-weight="normal" text-anchor="middle" letter-spacing="0">731~732   G08 / S06</text>
+<path d="M64,2063L2736,2063" fill="none" stroke="#50595C" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="83" y="2122" fill="#98B6AD" font-family="SimSun" font-size="25" font-weight="bold" text-anchor="start" letter-spacing="0">G11   光与回访</text>
+<text x="83" y="2166" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">213   ②隐壁      333   禁书夹库      431   军需镜室</text>
+<text x="83" y="2198" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">531~536   蓝图与暗账      631   灰样龛      725   断梁</text>
+<text x="758" y="2122" fill="#D6B77F" font-family="SimSun" font-size="25" font-weight="bold" text-anchor="start" letter-spacing="0">A2 / A3 / A4   中期任选</text>
+<text x="758" y="2166" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">A2 后暂淹四房，主炉先复压则免淹。</text>
+<text x="758" y="2198" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">龙Ⅱ 可不带 A2 走西脊，终局仍须 A2 解除配重。</text>
+<text x="1433" y="2122" fill="#C4C1B8" font-family="SimSun" font-size="25" font-weight="bold" text-anchor="start" letter-spacing="0">S01—S06   回路</text>
+<text x="1433" y="2166" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">链梯 22 秒    钢桥 12 秒    天车 / 西脊单向入顶</text>
+<text x="1433" y="2198" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">斜轨 18 秒    古梯 25 秒    均为全段设计目标。</text>
+<text x="2108" y="2122" fill="#C4C1B8" font-family="SimSun" font-size="25" font-weight="bold" text-anchor="start" letter-spacing="0">两次相遇</text>
+<text x="2108" y="2166" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">开场锁刃后坠落。再访由同轴升入受台。</text>
+<text x="2108" y="2198" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">四楔任序，余下最后四十秒由凡铁决胜。</text>
+<path d="M91,2286L156,2286" fill="none" stroke="#C4C1B8" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="179" y="2293" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">主通路</text>
+<path d="M536,2286L601,2286" fill="none" stroke="#829091" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="7 7"/>
+<text x="624" y="2293" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">支巷</text>
+<path d="M981,2286L1046,2286" fill="none" stroke="#98B6AD" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1069" y="2293" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">捷径  /  箭头指通行向</text>
+<path d="M1426,2286L1491,2286" fill="none" stroke="#789993" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="16 7"/>
+<text x="1514" y="2293" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">龙道</text>
+<path d="M1871,2286L1936,2286" fill="none" stroke="#D6B77F" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1959" y="2293" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">终局</text>
+<path d="M62,2334L2738,2334" fill="none" stroke="#50595C" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="62" y="2374" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">房号在本图写成三位数。例  513 = R5-13。无箭头实线、虚线按房组联系阅读，逐门方向与条件以明细表为准。</text>
+<text x="2738" y="2374" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="end" letter-spacing="0">220 房     /     273 段通行     /     3 段演出</text>
+</svg>

@@ -1,0 +1,117 @@
+{
+  "root": "/mnt/d/gamedev/",
+  "io": "async(cmd,opt={})=>{let r=await tools.exec_command({cmd:\"cd /mnt/d/gamedev; \"+cmd,...opt});text(r.output);if(r.session_id)text(r.session_id)}",
+  "v": "async(...ps)=>{for(let p of ps) image((await tools.view_image({path:p.startsWith('/')?p:'/mnt/d/gamedev/Art_Preproduction/'+p})).image_url)}",
+  "ab": "00_Art_Bible/Trials",
+  "art": "Art_Preproduction/",
+  "pdir": "14_Production_Manifest/Prompts",
+  "write": "async(p,t)=>{let r=await tools.exec_command({cmd:\"cd /mnt/d/gamedev/Art_Preproduction; mkdir -p '\"+p.split('/').slice(0,-1).join(\"/\")+\"' ; cat > '\"+p+\"' <<'BELL_PIT_END'\\n\"+t+\"\\nBELL_PIT_END\"});if(r.exit_code!==0)text(r)}",
+  "get": "async(p)=>JSON.parse((await tools.exec_command({cmd:\"cd /mnt/d/gamedev/Art_Preproduction; cat '\"+p+\"'\",max_output_tokens:80000})).output)",
+  "batch": "async(jobs,k=3)=>{\nlet run=async(cmd)=>{let q=await tools.exec_command({cmd:\"cd /mnt/d/gamedev/Art_Preproduction; \"+cmd});if(q.exit_code!==0)throw Error(q.output);return q.output}\nlet rem=jobs.slice(),stopped=false;\nawait Promise.all(Array.from({length:Math.min(k,rem.length)}, async()=>{while(rem.length&&!stopped){\nlet j=rem.shift(),id=j.id||j[0],prompt=j.prompt||j[1],refs=j.refs||j[2]||[],dir=j.dir||j[3]||load(\"ab\"),meta=j.meta||j[4]||{},png=dir+'/'+id+'.png',pr=load('pdir')+'/'+id+'.json'\ntry{\nif(await run(\"test ! -f '\"+png+\"' || echo SAVED\")){text(id+\" saved\");continue}\nlet inputs=refs.map(p=>p.startsWith('/')?p:load('root')+(/^(MHW|weapon|cat|ride|比例)\\.png$/.test(p)?'':load('art'))+p)\nfor(let p of inputs)if(!await run(\"test -f '\"+p+\"' && echo OK || true\"))throw Error(\"no image \"+p)\nlet a={prompt,transparent_background:!!meta.alpha,...inputs.length?{referenced_image_paths:inputs}:{}}\nawait run(\"mkdir -p '\"+dir+\"' \"+load(\"pdir\"))\nawait eval(load(\"write\"))(pr,JSON.stringify({id,prompt,refs,dir,meta,png},null,2))\nlet r=await tools.image_gen__imagegen(a),src=r.output_hint?.match(/\\/\\S+?\\.png/)?.[0];\nif(src&&src.startsWith('/home/'))await run(\"cp --update=none '\"+src+\"' '\"+png+\"'\")\nelse {text(r.output_hint);stopped=true}\ntext(id);generatedImage(r);await yield_control()\n}catch(e){let s=String(e);text([id,s]);if(/429|limit|quota/i.test(s))stopped=true;await run(\"echo '\"+id+\" \"+s.replaceAll(\"'\",\"\")+\" ' >> \"+load('pdir')+\"/events.log\");await yield_control()}\n}}))\n}",
+  "proof": "async(id,ps,w=333)=>{await eval(load('io'))(\"cd Art_Preproduction; NODE_PATH=/tmp/bp-node/node_modules node 13_Reviews/proof.cjs \"+id+\" '\"+JSON.stringify(ps)+\"' \"+w);await eval(load(\"v\"))(\"13_Reviews/Proofs/\"+id+\".png\")}",
+  "engine": "11_Technical_Breakdowns/BellPit",
+  "src": "11_Technical_Breakdowns/Source",
+  "code": "async(n,c,append=false)=>{let path=load(\"src\")+\"/\"+n;let fn=load(\"write\");if(append)fn=fn.replace(\"cat > '\",\"cat >> '\");await eval(fn)(path,c)}",
+  "build": "async(args='',opt={})=>eval(load('io'))(\"cd Art_Preproduction/11_Technical_Breakdowns/Source; cat [0-9][0-9]-*.cjs > studio.tmp.cjs; NODE_PATH=/tmp/bp-node/node_modules node studio.tmp.cjs \"+args,opt)",
+  "tiny": "async (ps,w=540)=>{for(let p of ps){let q=await tools.exec_command({cmd:\"cd /mnt/d/gamedev/Art_Preproduction; NODE_PATH=/tmp/bp-node/node_modules node -e \\\"require('sharp')('\"+p+\"').resize(\"+w+\").flatten({background:'#343638'}).toFile('/tmp/prootx.jpg')\\\"\"}); if(q.exit_code===0)await eval(load('v'))('/tmp/prootx.jpg');else text(q.output)}}",
+  "g": "(id,prompt,refs,dir,room='',kind='cinematic',meta={})=>[id,prompt,refs,dir,{room,kind,version:1,...meta}]",
+  "plates": "(keys)=>keys.split(' ').map(k=>\"00_Art_Bible/Trials/\"+k+\".png\")",
+  "artdir": "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. ",
+  "world": [
+    "W01",
+    "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. True establishing shot of the total metropolis in a vast wet mountainside rift, a cover painting of awe, solitude, vertigo. Back MUCH farther than the source screenshots: no actor, no platform, no game vista. Oblique 3/4 aerial slightly looking down the canyon with winter sky at top. Raking weak silver late sun after sleet, huge bands of luminous low cloud seep behind a towering central basalt buttress on the far wall. The whole civilization is vertical. Deep EXPOSED BLACK VOID in bottom third, lost foot of cliffs. At upper center-left crowning that remote spur far above the other buildings the strangest stark silhouette: two unequal tapered very thin crooked stone blade towers (the left is taller), across them a straight dark iron lintel and suspended from it ONE great inverted bell-shaped lead tank in the GAP of air between the two towers, a fine broken cantilever sticking out right. Silvery sky behind, savage empty bleakness above. In front of the same spur far BELOW it, only 12% image width, an ivory chapel on a SINGLE wide masonry arch buttressed into stone both sides, two short flat belfries flanking one squat battered rose stone dome; three iron chains go straight down beneath it. West cliff left dense charcoal slated roofs hundreds of impossibly tiny crammed terraced working-class flats, hanging laundry on steep cliff brackets, sparse warm windows trickling down vertically. East wall right much sparser, a massive bronze foundry, a few tall high stove stacks, visibly anchored red-iron lattice crane holding a half-cast bell, wan copper furnace glow beneath. One delicate narrow iron bascule bridge crosses a black drop from chapel toward foundry. Across low void tiny cable coal buckets describe a long graceful arc and an inclined railway descends to a deep factory with a few amber pinpricks below. Frame one near edge with a single outsize black silhouetted vertical chain dropping out of frame, no end. Three emphatic tones and subtle color, clouds separating distances, unforgettable negative space.",
+    [
+      "00_Art_Bible/Trials/C2.png",
+      "00_Art_Bible/Trials/D2.png"
+    ],
+    "01_World_Overview",
+    {
+      "room": "R1-01 R2-01 R3-03 R4-02 R6-11",
+      "kind": "world",
+      "version": 1
+    }
+  ],
+  "savetools": "async()=>eval(load('write'))(\"14_Production_Manifest/Session/tools.json\",JSON.stringify(Object.fromEntries(\"root io v ab art pdir write get batch proof engine src code build tiny g plates artdir world savetools artio update enginecode buildlive godot genline regs regdir scenes hshots fnjobs\".split(' ').map(k=>[k,load(k)])),null,2))",
+  "artio": "async(cmd,opt={})=>eval(load(\"io\"))(\"cd Art_Preproduction; \"+cmd,opt)",
+  "update": "async(p,q)=>{let f=load('write').replace(\"cat > '\",\"cat >> '\");await eval(f)(p,q)}",
+  "enginecode": "async(n,c,append=false)=>eval(load(append?\"update\":\"write\"))(load(\"engine\")+\"/\"+n,c)",
+  "godot": "async(a,opt={})=>eval(load(\"artio\"))(\"cd \"+load(\"engine\")+\"; source /tmp/bp-x/env; godot --path . --audio-driver Dummy --disable-vsync -- \"+a,opt)",
+  "regs": [
+    "",
+    "01_高廊",
+    "02_秤砣堂",
+    "03_崖街与旧教区",
+    "04_铸钟栈桥与铁桥关",
+    "05_淹骨渠与铅水竖井",
+    "06_下炉厂与矿索道",
+    "07_冷窑"
+  ],
+  "regdir": "n=>'02_Regions/'+load(\"regs\")[n]+'/Paintings'",
+  "scenes": "(id,num,room,beat,p,ref,ext=[])=>eval(load('g'))(id,load('artdir')+p,[...ext,...eval(load('plates'))(ref)],eval(load(\"regdir\"))(num),room,\"cinematic\",{beat})",
+  "hshots": [
+    [
+      "Hearth",
+      "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. CINEMATIC intimate character/environment painting. Steep low ground-level 28mm camera in the right recess of the ruined round hoist chapel looking ACROSS the fire bowl towards the altar. The 2 supplied sanctuary images show the definitive location from farther back. NO PROTAGONIST this time. In focus at right foreground a solitary human out-of-work 50-year-old coal miner in damp, worn tarred wool and flattened miner's cap slumps forward on a turned low pew, his enormous soot hands almost embracing an iron brazier holding a pitiful number of red-orange coals. Earnest haggard handsome face in 3/4, breath cold, eyes emptied, collar unbuttoned, punched iron shift tag on string, fingers around an unclaimed brass bread token. His shovel has been turned to reflect warmth. Low at our feet LEFT foreground exactly three little chipped, mismatched, stacked rough white soup bowls with a dried ochre tide line, no food. Counterpoint to this private moment: the much lighter background spans the enormous pale round stone altar. A broken length of cladding reveals the incredible dark mass of fluted gunmetal piston and locking shoulder below it. Six burnished flared organ windpipes rise up into fluted fan ribs overhead, one dim amber bench in the deep left apse. Colossal punched vertical scale, not a room full of junk, high cold ambient silver from tear in ceiling out of frame grazing cheek and benches. Against all that ruined weight, only a palmful of fire. A theatrical off-centre silhouette like a master social realist oil in the material language of the plates. Let his gaze and the empty space make the picture.",
+      [
+        "00_Art_Bible/Trials/C1.png",
+        "00_Art_Bible/Trials/D1.png"
+      ],
+      "02_Regions/02_秤砣堂/Paintings",
+      {
+        "room": "R2-01",
+        "kind": "cinematic",
+        "version": 1,
+        "beat": 17
+      }
+    ],
+    [
+      "Ferrule",
+      "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. Tight, cinematic, oblique over-workbench medium shot, a whole dramatic illustration of the disabled clockmaker cold-forming the second thin black ferrule on the repaired long sword. One long dark amethyst *crystal katana exactly like reference* occupies lower third horizontally, purple edge barely catches the bench oil light; full tang, slender curvature, decorated hooked ribcage guard LEFT, on right TWO short hair-thin riveted black retaining bands wrap two transverse fractures at one-quarter and two-thirds of blade. NO magic glow. A vise and leather pads secure blade, a drift and a worn clockmaker's little steel hammer poised above a hoop. A wizened, short, compact visibly old man with unruly balding white sidewhiskers, small brass monocular loupe projecting like a little barrel above right eye, faded striped work shirt, oil brown canvas apron, grime in the joints, folded on his low bench in upper left, the craft consumes all attention. Opposite at right in half profile, in shadow, pale silver bob-haired huntress exactly face and clothing of supplied source, without the iron right shoulder (no shoulder plate, ivory sleeve visible), ash patched fur on left, bending in close to observe his hands intently. Background is the west organ recess of the chapel reference. Ancient organ pipe mouths glint against darkness. No crowds, nothing breaks that thin bright line. Show three sets of textures in living contact: parchment skin, bitten crystal, cold black steel.",
+      [
+        "weapon.png",
+        "MHW.png",
+        "00_Art_Bible/Trials/C1.png"
+      ],
+      "02_Regions/02_秤砣堂/Paintings",
+      {
+        "room": "R2-04",
+        "kind": "cinematic",
+        "version": 1,
+        "beat": 24
+      }
+    ]
+  ],
+  "fnjobs": [
+    [
+      "Ferrule02",
+      "Precise local continuity edit of the first supplied painting. Preserve the entire beautifully detailed original composition, faces, colors, hands, silver bob, embroidery, hammer, tool, bench, hilt, proportions and background. There are currently THREE black ring bands on the blade. REMOVE the first, leftmost ring at x=33% y=76% just to the left of the old man's drift punch. Seamlessly restore the continuous slender purple dark crystal blade there. Leave the other TWO thin dark riveted rings ONLY, one directly touching the tip of the drift at x=41%, the other at x=72%. No third ring anywhere. Exactly TWO dark iron bands on the sword after the repair. Do not change the pose or add any object, no text. 16:9.",
+      [
+        "02_Regions/02_秤砣堂/Paintings/Ferrule.png"
+      ],
+      "02_Regions/02_秤砣堂/Paintings",
+      {
+        "room": "R2-02",
+        "kind": "cinematic",
+        "version": 2,
+        "beat": 24
+      }
+    ],
+    [
+      "CrownFurnace",
+      "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. A DEFINITIVE FINAL CONFRONTATION concept, freedom of cinematic camera. Extremely low angle seen from just below the frostbitten terrace lip so silver clouds under the entire city fill the negative space between two human silhouettes. Close 3/4 rear view of the slim adult silver bob woman on left third in a very low fencing stance, the wind winds her short fringe across her face. Copy supplied face proportions, matte black corset of scales and black tall boots but NO armor or gear left on her at all, no mantle, no fur, NO BACKPACK, no shoulder guards, no brooch, ivory gathered puff linen sleeves on both arms, narrow white jabot open at throat. Her ONE very long narrow curved katana from the detailed supplied weapon now completely matte STEEL BLACK, no luminous color, two thin black repair bands. Blade points to the right, ends just before the man's chest across the canvas. Both his legs kinked as he stops. A tough lean human WHITE-HAIRED old locksmith facing her at right, his weary eyes on the repaired blade, elderly 75, ragged cropped grey sideburns, rolled-up work shirt sleeves, charcoal waistcoat, bent leather smith apron, LEFT hand in heavy steel mechanical work glove, right hand gripping a short machinist's square-headed hammer, NO GIANT MONSTER. Near them the four empty slots in her belt. A huge dark upside-down flared cast iron pressure vessel suspended from an overhead trussed gantry by THREE taut load-bearing chains in background, heavy copper pipes from its four-tooth valve bolted to frostbitten pylon, a broken rope railing. These towers belong to the first landscape. The location of the last fight is the aerial stone platform UNDER that top tank above the clouds. Dramatic room to breathe, no companion visible, no magic, no sparks, only the subtle horizontal line of one blade.",
+      [
+        "MHW.png",
+        "weapon.png",
+        "01_World_Overview/W01.png",
+        "00_Art_Bible/Trials/C5.png"
+      ],
+      "02_Regions/01_高廊/Paintings",
+      {
+        "room": "R1-14",
+        "kind": "cinematic",
+        "version": 1,
+        "beat": 33
+      }
+    ]
+  ]
+}

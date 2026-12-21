@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "rooms": 99,
+  "subplanes": 1089,
+  "seam_pairs": 5445,
+  "corner_seam_checks": 98010,
+  "lift_checks": 495,
+  "width_short": 43,
+  "advance_cues": {
+    "R2-03": 0.91,
+    "R2-05": 6.91,
+    "R2-06": 4.91,
+    "R2-17": 1.91,
+    "R2-24": 1.91
+  },
+  "min_door_H": 3.2,
+  "sheet_most": [
+    9052,
+    "R6-06",
+    "Near"
+  ],
+  "mount_speed": 6.5,
+  "decision_H": 13.09,
+  "dynamic": {
+    "上鞍30": {
+      "frame": 30,
+      "time_s": 1.0,
+      "movement_H": 6.5
+    },
+    "掉头30": {
+      "frame": 25,
+      "time_s": 0.83333,
+      "movement_H": 5.417
+    },
+    "上鞍60": {
+      "frame": 60,
+      "time_s": 1.0,
+      "movement_H": 6.5
+    },
+    "掉头60": {
+      "frame": 49,
+      "time_s": 0.81667,
+      "movement_H": 5.308
+    },
+    "上鞍120": {
+      "frame": 120,
+      "time_s": 1.0,
+      "movement_H": 6.5
+    },
+    "掉头120": {
+      "frame": 98,
+      "time_s": 0.81667,
+      "movement_H": 5.308
+    }
+  },
+  "inputs_sha256": {
+    "14_Production_Manifest/Spatial/rooms.csv": "0d2c8a03be2bbc3c2ca5eeed8aa6a880c0705754e205baf950d35a6351fc8be9",
+    "13_Reviews/Independent/Camera/checkpoints.tsv": "004b0ca9085fac34c15bbf4c09f96d34c4cec97bfdaee12a5be6a2d822dc0224"
+  }
+}

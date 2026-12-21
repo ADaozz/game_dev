@@ -1,0 +1,34 @@
+[
+  {
+    "file": "02_Regions/02_秤砣堂/Paintings/Hearth.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 665,
+      "top": 544,
+      "width": 510,
+      "height": 286
+    },
+    "q": [
+      25,
+      59,
+      134
+    ]
+  },
+  {
+    "file": "02_Regions/02_秤砣堂/Paintings/Ferrule.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 428,
+      "top": 445,
+      "width": 769,
+      "height": 431
+    },
+    "q": [
+      23,
+      51,
+      111
+    ]
+  }
+]

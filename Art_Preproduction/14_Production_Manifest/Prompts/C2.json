@@ -1,0 +1,16 @@
+{
+  "id": "C2",
+  "dir": "00_Art_Bible/Trials",
+  "png": "00_Art_Bible/Trials/C2.png",
+  "refs": [
+    "00_Art_Bible/Trials/C1.png",
+    "MHW.png",
+    "cat.png"
+  ],
+  "meta": {
+    "room": "R3-03",
+    "kind": "style trial",
+    "version": 1
+  },
+  "prompt": "Original 16:9 landscape full bleed finished artwork as a playable side-on dark fantasy metroidvania screenshot, 2048x1152. Hard lateral elevation with tangible depth behind a very clear horizontal plane of action, no perspective running into screen, no centered avenue. No writing, sheets, UI, borders or logos. An impoverished Victorian cliff mining civilization built on a three-chain hoist, sanctified by a clergy. Reuse an unusual motif of three narrow incised drops ending in a clipped inverted trapezoid, once mechanical alignment marks, now liturgy. Hierarchy through mass and reserved open shapes, no generic spires, extraneous gears, godrays, bloom or saturated grading. Use provided hero reference for face, proportions and clothing construction with the story state changes below; paint her in the world with contact shadow, local bounce and cast light. C. Exquisitely handcrafted miniature theatre rendered as HD pixel art, crisp visible square pixels, 480x270 pixel grid upscaled nearest neighbour, tiny detailed sprite in physical layered light. Chunky overbuilt riveted foundations cut into steps, toy-like compressed slate roofs, clusters of asymmetric half levels, densely clustered tiles fading rapidly into spare pixel planes, jewel-like tiny oil lights amidst deep petroleum green, pewter and tobacco. No tilt-shift blur. Return to the WEST cliff tenement overlook, one breath after exiting a cramped iron door. On the leftmost quarter pin in place a cross-section of a soot-stained hanging laundry and tea house built into rock; one window with frayed checked lace, washing line, sagging stairs, raw tin repair. Its uneven wet pavement ledge reaches 39% across, breaks over NOTHING. Another short stone awning landing two body lengths further right, one step down, supported on braced iron triangles. In the gap below, the entire great pit opens: many working-class window fires peeling down BOTH sheer faces, miniature cable ore skips and a suspended unfinished bell. A squat twin-belfry shattered rose stone dome on a bridging arch halfway down. Immense open silver rain-grey sky swallowed by the distant High Gallery near top right: a thin cantilevered crown between two unequal blade pylons (higher on the left), an inverted bell shaped pressure vat held between them, broken right car arm. A central rock pinnacle below it. Scarcity of lit windows. No roads to a vanishing point. A small full-body slim adult white-haired huntress stands at left lip looking right, wind pulls her SINGLE left shoulder ash-tattered white cape to left; no shoulder or knee plate, no scabbard, black scale waistcoat with ivory puff sleeves, fine dark thorn sword just as long as her height. Beside her a hooded biped merchant cat 60 percent her height with gold fringe, dark teal mantle. No mount. Match only the drawing and mark-making of reference ONE, the previous room, replace its entire environment with the new location. Other references are model sheets only. Show a huge scale: camera 18 human heights wide, very small figures (10% image height), no close-up."
+}

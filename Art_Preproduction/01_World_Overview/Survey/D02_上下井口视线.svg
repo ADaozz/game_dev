@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2470" height="1780" viewBox="0 0 2470 1780">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0M-2 2L2 -2M6 10L10 6" stroke="#50595C" stroke-width="1.2"/></pattern>
+<pattern id="cut" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><path d="M0 8L8 0M-2 2L2 -2M6 10L10 6" stroke="#AE9060" stroke-width="1.25"/></pattern>
+<pattern id="wave" width="12" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H7M7 4H12" stroke="#789993" stroke-width=".8"/></pattern>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#303A3F"/><stop offset=".46" stop-color="#212A2F"/><stop offset="1" stop-color="#14191D"/></linearGradient>
+<linearGradient id="iron" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#50595C"/><stop offset=".48" stop-color="#14191D"/><stop offset="1" stop-color="#303A3F"/></linearGradient>
+<linearGradient id="shaft" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0E1316"/><stop offset=".62" stop-color="#212A2F"/><stop offset="1" stop-color="#303A3F"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="2470" height="1780" rx="0" fill="#14191D" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="62" y="60" fill="#D6B77F" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">圣 钟 城     /     B E L L   P I T       •       城 市 测 绘 卷</text>
+<path d="M62,82L2408,82" fill="none" stroke="#AE9060" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="61" y="148" fill="#E2DFD4" font-family="SimSun" font-size="50" font-weight="bold" text-anchor="start" letter-spacing="3">五个开口，三条视线</text>
+<text x="62" y="189" fill="#829091" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">只计算开口边界与视线的关系。实体遮光优先，星标位置仅用来检查几何方向。</text>
+<text x="2408" y="58" fill="#D6B77F" font-family="Georgia" font-size="25" font-weight="normal" text-anchor="end" letter-spacing="0">D   /   02      ·      VERTICAL SIGHT</text>
+<text x="2408" y="143" fill="#E2DFD4" font-family="Georgia" font-size="36" font-weight="normal" text-anchor="end" letter-spacing="0">H</text>
+<text x="2408" y="181" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="end" letter-spacing="0">1 H  =  猎人立高  =  100 世界单位</text>
+<rect x="62" y="241" width="748" height="734" rx="0" fill="#0E1316" stroke="#303A3F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="861" y="241" width="748" height="734" rx="0" fill="#0E1316" stroke="#303A3F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="1660" y="241" width="748" height="734" rx="0" fill="#0E1316" stroke="#303A3F" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="87" y="291" fill="#D6B77F" font-family="Georgia" font-size="20" font-weight="normal" text-anchor="start" letter-spacing="0">A3</text>
+<text x="783" y="291" fill="#E2DFD4" font-family="Microsoft YaHei" font-size="21" font-weight="normal" text-anchor="end" letter-spacing="0">祭坛中心仰视破口</text>
+<text x="886" y="291" fill="#D6B77F" font-family="Georgia" font-size="20" font-weight="normal" text-anchor="start" letter-spacing="0">A6  /  B3</text>
+<text x="1582" y="291" fill="#E2DFD4" font-family="Microsoft YaHei" font-size="21" font-weight="normal" text-anchor="end" letter-spacing="0">卡栓位仰看西翻栅</text>
+<text x="1685" y="291" fill="#D6B77F" font-family="Georgia" font-size="20" font-weight="normal" text-anchor="start" letter-spacing="0">A7  /  A8</text>
+<text x="2381" y="291" fill="#E2DFD4" font-family="Microsoft YaHei" font-size="21" font-weight="normal" text-anchor="end" letter-spacing="0">煤窑与废灰沟互望</text>
+<circle cx="436" cy="618" r="279.89" fill="#303A3F" stroke="#C4C1B8" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="436" cy="618" r="242.213" fill="#14191D" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M718.043,618L725.579,618" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M715.63,654.814L723.101,655.798" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M708.433,690.998L715.711,692.948" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M696.574,725.933L703.536,728.817" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M680.256,759.022L686.782,762.789" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M659.76,789.697L665.738,794.284" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M635.435,817.435L640.763,822.763" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M607.697,841.76L612.284,847.738" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M577.022,862.256L580.789,868.782" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M543.933,878.574L546.817,885.536" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M508.998,890.433L510.948,897.711" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M472.814,897.63L473.798,905.101" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M436,900.043L436,907.579" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M399.186,897.63L398.202,905.101" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M363.002,890.433L361.052,897.711" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M328.067,878.574L325.183,885.536" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M294.979,862.256L291.211,868.782" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M264.303,841.76L259.716,847.738" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M236.565,817.435L231.237,822.763" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M212.24,789.697L206.262,794.284" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M191.744,759.022L185.218,762.789" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M175.426,725.933L168.464,728.817" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M163.567,690.998L156.289,692.948" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M156.37,654.814L148.899,655.798" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M153.957,618L146.421,618" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M156.37,581.186L148.899,580.202" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M163.567,545.002L156.289,543.052" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M175.426,510.067L168.464,507.183" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M191.744,476.979L185.218,473.211" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M212.24,446.303L206.262,441.716" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M236.565,418.565L231.237,413.237" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M264.303,394.24L259.716,388.262" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M294.978,373.744L291.211,367.218" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M328.067,357.426L325.183,350.464" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M363.002,345.567L361.052,338.289" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M399.186,338.37L398.202,330.899" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M436,335.957L436,328.421" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M472.814,338.37L473.798,330.899" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M508.998,345.567L510.948,338.289" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M543.933,357.426L546.817,350.464" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M577.022,373.744L580.789,367.218" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M607.697,394.24L612.284,388.262" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M635.435,418.565L640.763,413.237" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M659.76,446.303L665.738,441.716" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M680.256,476.978L686.782,473.211" fill="none" stroke="#AE9060" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M696.574,510.067L703.536,507.183" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M708.433,545.002L715.711,543.052" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M715.63,581.186L723.101,580.202" fill="none" stroke="#50595C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M206.706,618L427.388,618" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
+<path d="M436,388.706L436,609.388" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
+<path d="M665.294,618L444.612,618" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
+<path d="M436,847.294L436,626.612" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="4 4"/>
+<text x="436" y="400.547" fill="#789993" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">北    Z+</text>
+<text x="655.606" y="641" fill="#789993" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">东</text>
+<path d="M385.178,516.356L326,445" fill="none" stroke="#50595C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="385.178" cy="516.356" r="5.4" fill="#14191D" stroke="#D6B77F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="385.178" cy="516.356" r="1.782" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="326" y="439" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">西刃</text>
+<path d="M483.487,507.198L549,451" fill="none" stroke="#50595C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="483.487" cy="507.198" r="5.4" fill="#14191D" stroke="#D6B77F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="483.487" cy="507.198" r="1.782" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="549" y="445" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">东刃</text>
+<path d="M436,571.432L490,544" fill="none" stroke="#50595C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="436" cy="571.432" r="5.4" fill="#14191D" stroke="#D6B77F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="436" cy="571.432" r="1.782" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="490" y="538" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">底阀上方</text>
+<path d="M436,508.284L437,467" fill="none" stroke="#50595C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="436" cy="508.284" r="5.4" fill="#14191D" stroke="#D6B77F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="436" cy="508.284" r="1.782" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="437" y="461" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">北桁</text>
+<path d="M589.387,507.561L620,570" fill="none" stroke="#50595C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="589.387" cy="507.561" r="5.4" fill="#14191D" stroke="#D6B77F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="589.387" cy="507.561" r="1.782" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="620" y="590" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">断轿</text>
+<path d="M325.561,562.781L262,515" fill="none" stroke="#50595C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="325.561" cy="562.781" r="5.4" fill="#14191D" stroke="#D6B77F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="325.561" cy="562.781" r="1.782" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="262" y="509" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">泊位</text>
+<path d="M436,618L435,679" fill="none" stroke="#50595C" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="436" cy="618" r="5.4" fill="#14191D" stroke="#D6B77F" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="436" cy="618" r="1.782" fill="#D6B77F" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="435" y="699" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="middle" letter-spacing="0">受台轴</text>
+<text x="436" y="835" fill="#D6B77F" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="middle" letter-spacing="0">升台外缘</text>
+<text x="436" y="943" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="middle" letter-spacing="0">内破口    Ø 5.2 H             单边净隙    0.35 H</text>
+<defs><clipPath id="piston-look"><rect x="864" y="316" width="742" height="591"/></clipPath></defs>
+<g clip-path="url(#piston-look)">
+<g id="lower-projection" transform="translate(1257 382) scale(12.6 -12.6)" opacity="1">
+<g transform="scale(-1 1)">
+<rect x="3.85" y="-44" width="4.95" height="44" rx="0" fill="url(#iron)" stroke="#50595C" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-3.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-8.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-13.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-18.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-23.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-28.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-33.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-38.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="4.69" y="-44" width="0.77" height="42" rx="0" fill="#14191D" stroke="#C4C1B8" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<g transform="scale(1 1)">
+<rect x="3.85" y="-44" width="4.95" height="44" rx="0" fill="url(#iron)" stroke="#50595C" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-3.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-8.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-13.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-18.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-23.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-28.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-33.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="3.43" y="-38.62" width="0.94" height="0.42" rx="0" fill="#50595C" stroke="#AE9060" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="4.69" y="-44" width="0.77" height="42" rx="0" fill="#14191D" stroke="#C4C1B8" stroke-width="0.12" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+<rect x="-2.25" y="-0.4" width="4.5" height="0.4" rx="0" fill="#AE9060" stroke="#D6B77F" stroke-width="0.13" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="-8" y="-0.52" width="4.08" height="0.52" rx="0" fill="#303A3F" stroke="#C4C1B8" stroke-width="0.13" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="2.25" y="-0.52" width="5.75" height="0.52" rx="0" fill="#303A3F" stroke="#C4C1B8" stroke-width="0.13" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M-3.95,-0.05L-4.43,1.5" fill="none" stroke="#C4C1B8" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="0.61" y="-44" width="2.13" height="35" rx="0" fill="url(#iron)" stroke="#AE9060" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M-0.25,-39.5L3.7,-39.5" fill="none" stroke="#CA7665" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M-0.25,-40.03L3.7,-40.03" fill="none" stroke="#CA7665" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M-0.25,-40.56L3.7,-40.56" fill="none" stroke="#CA7665" stroke-width="0.17" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M-2.5,0L0,-39.1" fill="none" stroke="#98B6AD" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M-2.5,0L0,-4.9" fill="none" stroke="#C4C1B8" stroke-width="0.13" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M0,-0.4L0,-39.1" fill="none" stroke="#50595C" stroke-width="0.1" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray=".71 .65"/>
+<rect x="-0.4" y="-40" width="0.8" height="0.12" rx="0" fill="#C4C1B8" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+</g>
+<path d="M1087,361L1209,363" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1087" y="355" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="end" letter-spacing="0">110° 靠石</text>
+<path d="M1400,400L1280,384" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1400" y="394" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="start" letter-spacing="0">动盘遮实</text>
+<path d="M1098,486L1257,444" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1098" y="480" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="end" letter-spacing="0">井肩  −5.8 H</text>
+<path d="M1392,688L1287,688" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1392" y="682" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="start" letter-spacing="0">后排活塞</text>
+<path d="M1078,823L1251,822" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1078" y="817" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="end" letter-spacing="0">西侧冷缝</text>
+<path d="M1397,857L1299,885" fill="none" stroke="#829091" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="1397" y="851" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="start" letter-spacing="0">三条短锁</text>
+<text x="1235" y="943" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="middle" letter-spacing="0">高位仰角    62.97°             低位仰角    86.34°</text>
+<defs><clipPath id="kiln"><rect x="1662" y="310" width="742" height="594"/></clipPath></defs>
+<g clip-path="url(#kiln)">
+<g id="kiln-view" transform="translate(1446 -1940) scale(34 -34)" opacity="1">
+<rect x="15.24" y="-77.43" width="0.38" height="9.43" rx="0" fill="#50595C" stroke="#C4C1B8" stroke-width="0.045" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-68.3" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-68.71" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-69.12" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-69.53" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-69.94" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-70.35" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-70.76" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-71.17" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-71.58" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-71.99" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-72.4" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-72.81" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-73.22" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-73.63" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-74.04" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-74.45" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-74.86" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-75.27" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-75.68" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-76.09" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-76.5" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="15.67" cy="-76.91" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="5.93" y="-68.49" width="9.31" height="0.49" rx="0" fill="#303A3F" stroke="#50595C" stroke-width="0.039" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M15.72,-68L15.72,-69.04" fill="none" stroke="#D6B77F" stroke-width="0.103" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="18.38" y="-77.43" width="0.38" height="9.43" rx="0" fill="#50595C" stroke="#C4C1B8" stroke-width="0.045" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-68.3" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-68.71" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-69.12" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-69.53" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-69.94" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-70.35" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-70.76" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-71.17" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-71.58" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-71.99" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-72.4" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-72.81" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-73.22" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-73.63" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-74.04" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-74.45" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-74.86" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-75.27" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-75.68" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-76.09" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-76.5" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="18.33" cy="-76.91" r="0.073" fill="#AE9060" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<rect x="18.76" y="-68.49" width="9.31" height="0.49" rx="0" fill="#303A3F" stroke="#50595C" stroke-width="0.039" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M18.28,-68L18.28,-69.04" fill="none" stroke="#D6B77F" stroke-width="0.103" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M15.7,-68L18.3,-68" fill="none" stroke="#AE9060" stroke-width="0.086" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray=".28 .17"/>
+<path d="M7 -82.43 L10 -82.2 L12 -82.4 L16 -82 L19 -82.2 L23 -81.8 L27 -82" fill="none" stroke="#829091" stroke-width="0.09" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M15.13,-81.99L15.53,-81.57" fill="none" stroke="#AE9060" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M15.78,-81.99L16.16,-81.57" fill="none" stroke="#AE9060" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M16.43,-81.99L16.79,-81.57" fill="none" stroke="#AE9060" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M17.08,-81.99L17.42,-81.57" fill="none" stroke="#AE9060" stroke-width="0.16" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M17,-67.1L17,-82" fill="none" stroke="#98B6AD" stroke-width="0.079" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray=".17 .17"/>
+<path d="M17,-74L17,-77" fill="none" stroke="#98B6AD" stroke-width="0.088" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="17" cy="-81.15" r="5.2" fill="none" stroke="#789993" stroke-width="0.055" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="17" cy="-81.15" r="0.17" fill="#98B6AD" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M10.2 -82 q-1.5 3.4 -4.1 4.3 l.6 .25 q3.2 -1.21 4.13 -4.55 Z" fill="#303A3F" stroke="#C4C1B8" stroke-width="0.052" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<path d="M21.3 -82 q-1.5 3.4 -4.1 4.3 l.6 .25 q3.2 -1.21 4.13 -4.55 Z" fill="#303A3F" stroke="#C4C1B8" stroke-width="0.052" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+</g>
+</g>
+<path d="M2074,372L2320,372" fill="none" stroke="#50595C" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="3 7"/>
+<text x="2327" y="359" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="end" letter-spacing="0">629    −68 H</text>
+<path d="M2074,644L2320,644" fill="none" stroke="#50595C" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="3 7"/>
+<text x="2327" y="631" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="end" letter-spacing="0">703    −76 H</text>
+<path d="M2074,848L2320,848" fill="none" stroke="#50595C" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="3 7"/>
+<text x="2327" y="835" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="end" letter-spacing="0">705    −82 H</text>
+<text x="1710" y="531" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">粗铆双壁</text>
+<text x="1709" y="640" fill="#D6B77F" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="start" letter-spacing="0">灰堆留四瓣铁痕</text>
+<text x="2034" y="943" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="18" font-weight="normal" text-anchor="middle" letter-spacing="0">同轴    X +17    Z +4            封板至沟底    14 H</text>
+<text x="77" y="1040" fill="#E2DFD4" font-family="SimSun" font-size="24" font-weight="bold" text-anchor="start" letter-spacing="0">先认受台，再认出塔刃的高低</text>
+<text x="77" y="1080" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">眼高 0.90 H，以视线穿过内穹 Y8.6 的位置落点。</text>
+<text x="77" y="1111" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">东轿为最偏目标，距孔心 1.76 H，内圈留余 0.84 H。</text>
+<text x="77" y="1142" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">破顶本身容得下视锥，北脊、槽底与实梁仍可挡住一部分。</text>
+<text x="77" y="1173" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">游戏仰镜在孔后压缩天际，轴向剖面不随构图变化。</text>
+<text x="876" y="1040" fill="#E2DFD4" font-family="SimSun" font-size="24" font-weight="bold" text-anchor="start" letter-spacing="0">冷缝在西，整座台面不透光</text>
+<text x="876" y="1080" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">从卡栓向上只认一条冷缝。侧向 2.50 H，眼位 Y−39.10。</text>
+<text x="876" y="1111" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">从肩口抬头，西侧活舌和铆钉才脱离透视重叠。</text>
+<text x="876" y="1142" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">放下梯后以外石环为固定点，轴心净空要让给动盘。</text>
+<text x="876" y="1173" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">双壁连跳、开顶栅和过载断锁是三个不同动作。</text>
+<text x="1676" y="1040" fill="#E2DFD4" font-family="SimSun" font-size="24" font-weight="bold" text-anchor="start" letter-spacing="0">玩家看到的是井底同一组残片</text>
+<text x="1676" y="1080" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">下夹井在板下 8 H。四瓣盖板落入沟底，只余边缘铰座。</text>
+<text x="1676" y="1111" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">伙伴焰心距台面 0.85 H，半径 5.2 H，照不到板底。</text>
+<text x="1676" y="1142" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">透过板缝只看见下方被照亮的骨影，不另设青色常亮灯。</text>
+<text x="1676" y="1173" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">离开后关闭伙伴光，挑高和回路只由暗面反差保留。</text>
+<path d="M63,1273L2407,1273" fill="none" stroke="#50595C" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="64" y="1334" fill="#E2DFD4" font-family="SimSun" font-size="27" font-weight="bold" text-anchor="start" letter-spacing="0">光路逐处止于实体边界</text>
+<text x="80" y="1410" fill="#D6B77F" font-family="SimSun" font-size="22" font-weight="bold" text-anchor="start" letter-spacing="0">①   南受台  →  ②   中殿</text>
+<text x="80" y="1457" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">轴高差 136 H，塔尖在北后排。</text>
+<text x="80" y="1493" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">云隙只在受台朝下开口处可见。</text>
+<text x="880" y="1410" fill="#D6B77F" font-family="SimSun" font-size="22" font-weight="bold" text-anchor="start" letter-spacing="0">②   中殿  →  ⑤   干井</text>
+<text x="880" y="1457" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">西栅与主盘在同层，翻栅外缘遮实。</text>
+<text x="880" y="1493" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">风琴排气先沿侧槽进入背墙，避开人物。</text>
+<text x="1680" y="1410" fill="#D6B77F" font-family="SimSun" font-size="22" font-weight="bold" text-anchor="start" letter-spacing="0">⑥   龟裂板  →  ⑦   废灰沟</text>
+<text x="1680" y="1457" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">井道上下互为 ±90°，无水平罗盘方位。</text>
+<text x="1680" y="1493" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start" letter-spacing="0">底端焰光撞铁壁截止，逐层切换遮光体。</text>
+<text x="65" y="1605" fill="#E2DFD4" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start" letter-spacing="0">开口验算只决定是否存在直视通道。冷青磷焰和灯具另按实际距离衰减，不能沿一根投影线把整井照亮。</text>
+<path d="M62,1704L2408,1704" fill="none" stroke="#50595C" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<text x="62" y="1744" fill="#C4C1B8" font-family="Microsoft YaHei" font-size="17" font-weight="normal" text-anchor="start" letter-spacing="0">A3、A6 等为视线机位，能力编号只用于地图册。观测坐标及 15 处机位明细可见 data/views.txt。</text>
+<text x="2408" y="1744" fill="#D6B77F" font-family="Microsoft YaHei" font-size="16" font-weight="normal" text-anchor="end" letter-spacing="0">D02     /     破顶投影    dome.csv</text>
+</svg>

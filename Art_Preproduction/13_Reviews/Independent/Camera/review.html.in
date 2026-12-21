@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><title>圣钟城 · 龙行镜头校验室</title>
+<style>
+:root{--paper:#161c1d;--ink:#e1daca;--line:#45493f;--dim:#adb3a9;--brass:#d9b578;--wind:#8ec4bb;--alert:#ed957d}
+*{box-sizing:border-box}body{margin:0;background:#101516;color:var(--ink);font:15px/1.55 "Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1300px;padding:28px;margin:auto}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1,h2{font:500 30px/1.4 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.04em}h2{font-size:23px;margin-bottom:10px}h3{font-size:15px;font-weight:500;color:var(--brass);margin-bottom:8px}
+label,small,.muted{font-size:13px;color:var(--dim)}p{margin-bottom:.65em}b,strong{font-weight:500;color:var(--wind)}a{color:var(--brass);text-decoration-thickness:1px;text-underline-offset:4px}code,.digits,output{font-family:Consolas,"Courier New",monospace}.red{color:var(--alert)}.gold{color:var(--brass)}.eyebrow{font:13px/1.5 Consolas,monospace;letter-spacing:.17em;color:var(--brass);margin-bottom:5px}
+nav{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:20px 0}select,input[type=search],button{padding:9px 13px;max-width:100%;border:1px solid #555d54;color:var(--ink);background:var(--paper);font:inherit}button,select{cursor:pointer}button:hover{border-color:var(--brass)}button:disabled{opacity:.4;cursor:default}input[type=range]{width:100%;accent-color:var(--brass);margin:9px 0 0}
+#room{flex:1;min-width:200px}#search{width:170px}#status{min-width:46px}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:15px;margin:14px 0}
+section{padding:21px 23px;background:var(--paper);border-top:1px solid #64563c;min-width:0}
+.numbers{display:flex;flex-wrap:wrap;gap:7px 18px;margin:10px 0 15px}.numbers strong{display:block;font-size:21px;letter-spacing:.02em;line-height:1.3}
+#cues{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin-top:12px}#cues span{color:var(--brass)}
+.note{color:var(--dim);font-size:13px;margin-top:12px}
+.settings{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}.settings label{display:block}.settings output{float:right;color:var(--ink);font-size:14px}
+.track{position:relative;height:32px;background:#0d1213;border:1px solid var(--line);margin:19px 0 8px}
+.track>*{position:absolute;top:0;height:100%}#bodyBar{background:#a28863}#seeBar{background:#38665f}#riskBar{background:#8f4e3f}#needLine{width:2px;background:#fff0c0}
+.gauge{font-size:27px;font-family:Consolas,"Courier New",monospace}
+table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap}th,td{border-bottom:1px solid #303735;padding:8px 11px;font-size:14px}th{color:var(--dim);font-weight:400}td{font-family:Consolas,monospace}th:first-child,td:first-child{text-align:left}tr.pick{background:#2e3936}tr:hover{background:#283130}tr.pick td:first-child{color:var(--brass)}.table{overflow:auto;margin-top:10px}
+footer{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0;font-size:14px}
+@media(max-width:850px){main{padding:18px}.grid{grid-template-columns:1fr}section{padding:17px 16px}h1{font-size:25px}h2{font-size:21px}.settings{gap:10px}.settings output{float:none;display:block}#room{width:100%}#search{width:100%}th,td{padding:7px 8px}#cues{gap:8px}}
+@media print{body{background:white;color:#111}nav,.settings,footer,.track{display:none}.grid{display:block}section{break-inside:avoid;background:white;padding:8px}h3,small,label,.note,.muted,.eyebrow,#cues span,b,strong{color:#222}td,th{font-size:11px;color:#222}}
+</style>
+</head>
+<body><main>
+<header><div><p class="eyebrow">SANCTUM &nbsp; / &nbsp; CAMERA &nbsp; 09.1</p><h1>圣钟城 · 龙行镜头校验室</h1></div>
+<div class="muted">设计推算　·　尚无实机判定<br>1600 × 900　·　1 H = 100 世界单位</div></header>
+<nav aria-label="按房检索"><input type="search" placeholder="房号、区域、关键词" id="search" aria-label="筛选房号、区域、关键词">
+<select id="room" aria-label="选择房间"></select><small id="status"></small>
+<button id="prev" aria-label="上一房">上间</button><button id="next" aria-label="下一房">下间</button><button id="reset">复位</button></nav>
+<div id="panels">
+<div class="grid">
+<section><div class="row"><h2 id="name"></h2><span class="muted" id="area"></span></div>
+<div id="stats" class="numbers"></div><div id="cues"></div><div id="warning" class="note"></div></section>
+<section><h2>前方还剩几秒</h2>
+<div class="settings">
+<label>速度 <output id="speedOut"></output><input id="speed" type="range" min="550" max="650" step="5" value="650"></label>
+<label>朝向预留 <output id="leadOut"></output><input id="lead" type="range" min="15" max="20" step=".25" value="20"></label>
+<label>边缘实遮 <output id="edgeOut"></output><input id="edge" type="range" min="0" max="110" step="1" value="20"></label>
+</div><div class="track" aria-hidden="true"><div id="bodyBar"></div><div id="seeBar"></div><div id="riskBar"></div><div id="needLine"></div></div>
+<div class="row"><small>铜色为龙身，青绿为前视，竖线为两秒要求</small><strong class="gauge" id="ahead" aria-live="polite"></strong></div>
+<div id="result"></div><div class="note">视口宽 20.8H。以龙身中点跟镜，扣除喙前 0.91H、抖动 0.16H、跟随偏差 0.20H 及右端遮挡。反向行进时左右对调。这里只算稳速可见上限，雾、实墙、掉头与上鞍还需另查。</div>
+</section></div>
+<div class="grid">
+<section><h2>开口后面补到哪里</h2>
+<div class="row"><label>前层 <select id="front"></select></label><label>后层 <select id="back"></select></label></div>
+<div id="edges" class="numbers"></div><div id="edgeNote"></div>
+<div class="note">方位指后层原稿需加画的边。前层移动更快时，向上摇见后层下边。每边已含 150 单位安全量。倍率相同的两层没有视差错位。</div></section>
+<section><h2>镜头极限与交接</h2>
+<div id="limits" class="numbers"></div><div id="tilt"></div>
+<div class="note">单侧行程从基准机位算起。横向按向邻室看穿的压力情景，含朝向、抖动和跟随误差。硬边只适用于已停住的死端。每层整宽和整高已含两端余量。</div></section>
+</div>
+<section><div class="row"><h2>分层整幅需求</h2><small>世界单位　·　高亮当前开口两层　·　倍率和整幅均按最大骑乘视口核算</small></div>
+<div class="table"><table><thead><tr><th>层</th><th>X / Y 倍率</th><th>接房总宽 × 高</th><th>左扩</th><th>右扩</th><th>上扩</th><th>下扩</th><th>硬边总宽</th><th>全程相对舞台滑动 X / Y</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="note">按局部房长做覆盖压力测试。空着的层无需作画。与玩家共地的铁轨、门槛、柱脚留在 L5–L7，共用一套世界空间变换。前视滑块只改变上方决策测试，下面的原画预算始终按双向 20% 预留。</div></section></div>
+<footer><a href="README.md">核算口径与例外</a><a href="rooms.csv">房号与检查点</a><a href="layers.csv">整层</a><a href="seams.csv">全部开口</a><a href="motion.csv">上鞍与掉头</a><a href="G12.csv">穿顶升井</a><a href="audit.py">计算源文件</a></footer>
+</main>
+<script>
+"use strict";
+const DATA=/*DATA*/[];
+const el=id=>document.getElementById(id);
+const fmt=(x,n=2)=>Number(x).toFixed(n);
+const fkey=id=>id.replace(/[^A-Za-z0-9\u3400-\u9FFF]/g,'').toLowerCase();
+const tile=(k,v)=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>';
+let active, layers, filtered;
+function fill(selector,items,idx){selector.replaceChildren(...items.map(([v,l])=>new Option(l,v)));selector.value=String(idx)}
+function selected(id){return DATA.find(x=>x[0][0]===id)}
+function filter(to){
+ const q=fkey(el('search').value);filtered=DATA.filter(([r])=>fkey(r.slice(0,3).concat(r.slice(23,27)).join(' ')).includes(q));
+ el('status').textContent=filtered.length+' / '+DATA.length;
+ const choice=filtered.find(x=>x[0][0]===to)||filtered[0];
+ fill(el('room'),filtered.map(([r])=>[r[0],r[0]+'　'+r[2]+' · '+r[1]]),choice?choice[0][0]:'');
+ el('panels').hidden=!choice;el('room').disabled=!choice;
+ el('prev').disabled=el('next').disabled=!choice||filtered.length<2;
+ if(choice)show();
+}
+function show(){
+ [active,layers]=selected(el('room').value);const r=active;
+ try{history.replaceState({},'', '#'+r[0])}catch{}
+ el('name').textContent=r[0]+'　'+r[2];el('area').textContent=r[1]+' · '+r[8];
+ el('stats').innerHTML=tile('局部长 × 高',r[3]+' × '+r[4]+'H')+tile('登记门高',r[5]+'H')+tile('脚线屏幕 Y',r[9])+tile('上 / 下缘',fmt(r[10])+' / '+fmt(r[11])+'H');
+ el('cues').innerHTML=['停帧','光路','回看'].map((s,i)=>'<span>'+s+'</span><div>'+r[24+i]+'</div>').join('');
+ el('warning').innerHTML=(r[17]>0?'<span class="gold">视口比房长多 '+fmt(r[17])+'H，补邻室或封闭端景。</span> ':'')+
+ (r[18]>0?'<span class="red">若房尾是必判点，至少前移 '+fmt(r[18])+'H 在上间预告。</span> ' :'')+'门宽待测。';
+ el('limits').innerHTML=['向左','向右','上摇','下摇','硬边单侧'].map((s,i)=>tile(s,r[12+i])).join('');
+ el('tilt').textContent=(r[23]==='常规'?'从最低通行面预留纵向行程':r[23])+'。剖面标高锚点 '+r[7]+'H。';
+ const fc=el('front').value||6;
+ fill(el('front'),layers.map((l,i)=>[i,l[1]]).slice(1),fc);chooseRear();budget();
+}
+function chooseRear(){
+ const fi=+el('front').value;const idx=el('back').value;
+ fill(el('back'),layers.map((l,i)=>[i,l[1]]).slice(0,fi),idx!==''&&+idx<fi?+idx:Math.min(4,fi-1));table();
+}
+function table(){
+ const r=active, fi=+el('front').value,bi=+el('back').value;
+ const fx=Math.round(layers[fi][2]*100),fy=Math.round(layers[fi][3]*100),bx=Math.round(layers[bi][2]*100),by=Math.round(layers[bi][3]*100);
+ const ext=[r[fx>bx?13:12],r[fx>bx?12:13],r[fy>by?15:14],r[fy>by?14:15]].map((v,i)=>150+Math.ceil(v*Math.abs(i<2?fx-bx:fy-by)/100));
+ el('edges').innerHTML=['补左','补右','补上','补下'].map((k,i)=>tile(k,ext[i])).join('');
+ el('edgeNote').innerHTML='横向倍率差 <b>'+fmt(Math.abs(fx-bx)/100)+'</b>，纵向倍率差 <b>'+fmt(Math.abs(fy-by)/100)+'</b>。';
+ el('rows').innerHTML=layers.map((e,i)=>'<tr class="'+(i===fi||i===bi?'pick':'')+'">'+[e[0]+' '+e[1],fmt(e[2])+' / '+fmt(e[3]),e[4]+' × '+e[5],...e.slice(6,11),fmt(e[11])+' / '+fmt(e[12])].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+}
+function budget(){
+ const speed=+el('speed').value,a=+el('lead').value/100,edge=+el('edge').value;
+ el('speedOut').value=fmt(speed/100)+' H/s';el('leadOut').value=fmt(a*100,2)+'%';el('edgeOut').value=fmt(edge/100)+' H';
+ const root=(.5-a)*2080,tip=root+91,loss=edge+16+20,usable=2080-tip-loss,spare=usable-2*speed;
+ const pct=x=>(x/20.8)+'%';function bar(id,left,len){const e=el(id);e.style.left=pct(left);if(len!=null)e.style.width=pct(len)}
+ bar('bodyBar',root-91,182);bar('seeBar',tip,usable);bar('riskBar',2080-loss,loss);bar('needLine',Math.min(2078,tip+speed*2),null);
+ el('ahead').textContent=fmt(usable/speed,3)+' s';el('ahead').className='gauge'+(spare<0?' red':'');
+ el('result').innerHTML='净前视 '+fmt(usable/100)+'H，'+(spare>=0?'尚余 <b>':'短缺 <span class="red">')+fmt(Math.abs(spare/100))+'H'+(spare>=0?'</b>':'</span>')+'。'+(tip+speed*2>2080?'两秒判定线已超出画框。':'');
+}
+el('room').onchange=show;el('search').oninput=()=>filter(el('room').value);
+for(const [id,step] of [['prev',-1],['next',1]])el(id).onclick=()=>{const s=el('room');s.selectedIndex=(s.selectedIndex+step+filtered.length)%filtered.length;show()};
+el('front').onchange=chooseRear;el('back').onchange=table;
+for(const k of ['speed','lead','edge'])el(k).oninput=budget;
+el('reset').onclick=()=>{el('search').value='';el('speed').value=650;el('lead').value=20;el('edge').value=20;el('front').value='6';el('back').value='';filter('R2-01')};
+window.addEventListener('hashchange',()=>{if(selected(location.hash.slice(1))){el('search').value='';filter(location.hash.slice(1))}});
+filter(location.hash.slice(1)||'R2-01');
+</script>
+</body></html>

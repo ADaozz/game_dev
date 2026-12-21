@@ -1,0 +1,15 @@
+{
+  "id": "Ferrule02",
+  "prompt": "Precise local continuity edit of the first supplied painting. Preserve the entire beautifully detailed original composition, faces, colors, hands, silver bob, embroidery, hammer, tool, bench, hilt, proportions and background. There are currently THREE black ring bands on the blade. REMOVE the first, leftmost ring at x=33% y=76% just to the left of the old man's drift punch. Seamlessly restore the continuous slender purple dark crystal blade there. Leave the other TWO thin dark riveted rings ONLY, one directly touching the tip of the drift at x=41%, the other at x=72%. No third ring anywhere. Exactly TWO dark iron bands on the sword after the repair. Do not change the pose or add any object, no text. 16:9.",
+  "refs": [
+    "02_Regions/02_秤砣堂/Paintings/Ferrule.png"
+  ],
+  "dir": "02_Regions/02_秤砣堂/Paintings",
+  "meta": {
+    "room": "R2-02",
+    "kind": "cinematic",
+    "version": 2,
+    "beat": 24
+  },
+  "png": "02_Regions/02_秤砣堂/Paintings/Ferrule02.png"
+}

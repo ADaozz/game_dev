@@ -1,0 +1,50 @@
+[
+  {
+    "file": "00_Art_Bible/Style_Explorations/A/A1.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 401,
+      "top": 415,
+      "width": 535,
+      "height": 300
+    },
+    "q": [
+      36,
+      74,
+      126
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Style_Explorations/C/C1.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 401,
+      "top": 415,
+      "width": 535,
+      "height": 300
+    },
+    "q": [
+      32,
+      65,
+      144
+    ]
+  },
+  {
+    "file": "00_Art_Bible/Style_Explorations/D/D1.png",
+    "w": 1672,
+    "v": 941,
+    "box": {
+      "left": 401,
+      "top": 415,
+      "width": 535,
+      "height": 300
+    },
+    "q": [
+      39,
+      77,
+      136
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "id": "CrownFurnace",
+  "prompt": "Original project Bell Pit, one new full-bleed 16:9 landscape plate, exquisitely art-directed level of a lavish artbook. These supplied paintings are in-world style and landmark guides; design the specified new shot from scratch. Painted, carved masses with intricate broken edges, deliberately grouped pixel-like stepped gouache marks and crisp micro-detail ONLY at human distance. Pigment in shadows, weathered surfaces, oxidised copper, smoked walnut and grey flaking rose-limestone flecked with chalk. Lights subdued. Victorian cliff mining, wealth spent sanctifying industrial hardware, large flared organ-fold corbels, the occasional carved mill datum of three thin cuts over a blunt inverted trapezoid. No caption or typography, no logos, no frame, no UI, no gallery layout. Avoid excess bloom, oversaturation, gears, shafts of light, floating structures, center-vanishing-point streets, fantasy-castle spires and visual clutter. A DEFINITIVE FINAL CONFRONTATION concept, freedom of cinematic camera. Extremely low angle seen from just below the frostbitten terrace lip so silver clouds under the entire city fill the negative space between two human silhouettes. Close 3/4 rear view of the slim adult silver bob woman on left third in a very low fencing stance, the wind winds her short fringe across her face. Copy supplied face proportions, matte black corset of scales and black tall boots but NO armor or gear left on her at all, no mantle, no fur, NO BACKPACK, no shoulder guards, no brooch, ivory gathered puff linen sleeves on both arms, narrow white jabot open at throat. Her ONE very long narrow curved katana from the detailed supplied weapon now completely matte STEEL BLACK, no luminous color, two thin black repair bands. Blade points to the right, ends just before the man's chest across the canvas. Both his legs kinked as he stops. A tough lean human WHITE-HAIRED old locksmith facing her at right, his weary eyes on the repaired blade, elderly 75, ragged cropped grey sideburns, rolled-up work shirt sleeves, charcoal waistcoat, bent leather smith apron, LEFT hand in heavy steel mechanical work glove, right hand gripping a short machinist's square-headed hammer, NO GIANT MONSTER. Near them the four empty slots in her belt. A huge dark upside-down flared cast iron pressure vessel suspended from an overhead trussed gantry by THREE taut load-bearing chains in background, heavy copper pipes from its four-tooth valve bolted to frostbitten pylon, a broken rope railing. These towers belong to the first landscape. The location of the last fight is the aerial stone platform UNDER that top tank above the clouds. Dramatic room to breathe, no companion visible, no magic, no sparks, only the subtle horizontal line of one blade.",
+  "refs": [
+    "MHW.png",
+    "weapon.png",
+    "01_World_Overview/W01.png",
+    "00_Art_Bible/Trials/C5.png"
+  ],
+  "dir": "02_Regions/01_高廊/Paintings",
+  "meta": {
+    "room": "R1-14",
+    "kind": "cinematic",
+    "version": 1,
+    "beat": 33
+  },
+  "png": "02_Regions/01_高廊/Paintings/CrownFurnace.png"
+}
