@@ -24,7 +24,7 @@ def publish(redraw=True):
             for m in ns:assert labels.count(str(m))==3,(f,m,labels.count(str(m)))
             base=','.join(rid(m) for m in ns)
         else:base='全城'
-        catalog.append([code,title,base,'00_Art_Bible/Trials/C2.png、D1.png、D2.png','r1.2','生成并回读','方案级核验','接缝与操作手感须白盒复核',f.relative_to(ROOT).as_posix()])
+        catalog.append([code,title,base,'C2（历史试稿，Git 0c78c7f）、00_Art_Bible/Trials/D1.png、00_Art_Bible/Trials/D2.png','r1.2','生成并回读','方案级核验','接缝与操作手感须白盒复核',f.relative_to(ROOT).as_posix()])
     write_csv('publication.csv',['图号','设计','范围','视觉依据','版次','状态','复审','待跟进','文件'],catalog)
     pdf=SURVEY/'圣钟城_世界测绘卷.pdf'
     render.execute([str(f) for f in files],str(pdf),1280)
